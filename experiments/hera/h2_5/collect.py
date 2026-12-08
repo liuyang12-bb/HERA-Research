@@ -26,7 +26,7 @@ class PairJob:
         self.dll = ctypes.WinDLL("kernel32",use_last_error=True)
         signatures = {
             "CreateJobObjectW":([ctypes.c_void_p,wintypes.LPCWSTR],wintypes.HANDLE),
-            "OpenProcess":([wintypes.DWORD,wintypes.BOOL,wintypes.DWORD],wintypes.HANDLE),
+            "GetCurrentProcess":([],wintypes.HANDLE),
             "AssignProcessToJobObject":([wintypes.HANDLE,wintypes.HANDLE],wintypes.BOOL),
             "SetInformationJobObject":([wintypes.HANDLE,wintypes.DWORD,ctypes.c_void_p,wintypes.DWORD],wintypes.BOOL),
             "QueryInformationJobObject":([wintypes.HANDLE,wintypes.DWORD,ctypes.c_void_p,wintypes.DWORD,ctypes.c_void_p],wintypes.BOOL),
@@ -62,13 +62,8 @@ class PairJob:
         self.checked(self.dll.QueryInformationJobObject(self.handle,9,ctypes.byref(values),ctypes.sizeof(values),None))
         return values
 
-    def add(self,pid):
-        proc = self.dll.OpenProcess(0x0101,False,pid)
-        self.checked(proc)
-        try:
-            self.checked(self.dll.AssignProcessToJobObject(self.handle,proc))
-        finally:
-            self.dll.CloseHandle(proc)
+    def attach_launcher(self):
+        self.checked(self.dll.AssignProcessToJobObject(self.handle,self.dll.GetCurrentProcess()))
 
 
 def write_json(path,value):
@@ -97,22 +92,48 @@ def sanitized_log(path, work):
     return value
 
 
-def _assign_pair(job, launched, barrier, payload):
+def _release_bootstrap(launched, barrier, payload):
     import psutil
     for name,_,_,proc in launched:
         pid = int((barrier/f"{name}.bootstrap").read_text(encoding="ascii"))
         allowed = {proc.pid,*[child.pid for child in psutil.Process(proc.pid).children(recursive=True)]}
         if pid not in allowed:
             raise RuntimeError("Reported worker PID is not within its launched process tree")
-        if job:
-            job.add(pid)
     tmp = barrier/"outer.tmp"
     write_json(tmp,payload)
     tmp.replace(barrier/"outer.json")
 
 
-def run_group(args,matrix,names,repeat,work,pair):
+def _launch_nested_group(args,matrix,names,repeat,work,pair,label):
+    request,response = work/f"{label}.request.json",work/f"{label}.response.json"
+    options = {name:getattr(args,name) for name in ("matrix","data","cgroup_root","mode","gpu","host_label")}
+    for name in ("matrix","data","cgroup_root"):
+        if options[name] is not None:
+            options[name] = str(Path(options[name]).resolve())
+    write_json(request,{"options":options,"matrix":matrix,"names":names,"repeat":repeat,"pair":pair})
+    command = [sys.executable,"-B","-X","utf8","-m","experiments.hera.h2_5.cohost_worker",
+               "--request",str(request),"--response",str(response)]
+    log = work/f"{label}.launcher.log"
+    with log.open("w",encoding="utf-8") as stdout:
+        proc = subprocess.Popen(command,stdout=stdout,stderr=subprocess.STDOUT,creationflags=subprocess.CREATE_NO_WINDOW)
+        try:
+            proc.wait(matrix["run_timeout_seconds"]+20)
+        except subprocess.TimeoutExpired:
+            _stop(proc)
+    if response.is_file() and proc.returncode==0:
+        envelope = json.loads(response.read_text(encoding="utf-8"))
+        return envelope["profiles"],envelope["logs"]
+    return [],[{
+        "configuration":name,"phase":"CONCURRENT","run_id":f"{label}-{name}","repeat_index":repeat,
+        "status":"LAUNCHER_FAILED","return_code":proc.returncode,"collector_failure":"Inherited cohost launcher failed",
+        "worker_output":sanitized_log(log,work),
+    } for name in names]
+
+
+def run_group(args,matrix,names,repeat,work,pair,*,inside_parent=False):
     label = f"{args.mode}-{pair['id'] if pair else names[0]}-r{repeat:02d}"
+    if pair and sys.platform=="win32" and not inside_parent:
+        return _launch_nested_group(args,matrix,names,repeat,work,pair,label)
     barrier = work/label if pair else None
     if barrier:
         barrier.mkdir()
@@ -125,6 +146,7 @@ def run_group(args,matrix,names,repeat,work,pair):
         if pair and sys.platform=="win32":
             parent_job = PairJob(pair["cohost_memory_limit_mib"]*2**20)
             stack.callback(parent_job.close)
+            parent_job.attach_launcher()
         cohost = {"id":pair["id"],"configurations":names,"memory_limit_bytes":parent_job.read().job_memory_limit
                   if parent_job else None,"mode":"SAME_PHYSICAL_GPU_TIMESHARING"} if pair else None
         deadline = perf_counter()+matrix["run_timeout_seconds"]
@@ -143,7 +165,7 @@ def run_group(args,matrix,names,repeat,work,pair):
                 if any(proc.poll() not in (None,0) for *_,proc in launched):
                     break
                 if not assigned and all((barrier/f"{name}.bootstrap").is_file() for name in names):
-                    _assign_pair(parent_job,launched,barrier,cohost)
+                    _release_bootstrap(launched,barrier,cohost)
                     assigned = True
                 if not released and assigned and all((barrier/f"{name}.ready").is_file() for name in names):
                     (barrier/"steady.go").touch()
@@ -171,6 +193,7 @@ def run_group(args,matrix,names,repeat,work,pair):
                 status = "COMPLETE"
             logs.append({"configuration":name,"phase":args.mode.upper(),"run_id":target.stem,"repeat_index":repeat,
                          "status":status,"return_code":proc.returncode,"collector_failure":failure,
+                         "cohost_control":cohost,"cohost_commit_peak_bytes":peak,
                          "worker_output":sanitized_log(log,work)})
     return rows,logs
 

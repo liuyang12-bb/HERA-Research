@@ -1,0 +1,1240 @@
+{
+  "data_class": "MEASURED_TRAINING",
+  "pairs": [
+    {
+      "pair": "cnn-cpu-ram-pair",
+      "repeat": 0,
+      "data_class": "MEASURED_TRAINING",
+      "members": [
+        {
+          "configuration": "mobile-micro8",
+          "solo_run_id": "solo-mobile-micro8-r00",
+          "concurrent_run_id": "concurrent-cnn-cpu-ram-pair-r00-mobile-micro8",
+          "observations": {
+            "performance_wall": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.9635028000047896,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 2.0348381999938283,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              }
+            },
+            "performance_optimizer_step": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.19604055999661796,
+                  "p50": 0.19820964998507407,
+                  "p95": 0.2160781999991741,
+                  "min": 0.18111340000177734,
+                  "max": 0.2160781999991741
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.20306038999406156,
+                  "p50": 0.20474734998424537,
+                  "p95": 0.22577589997672476,
+                  "min": 0.18739609999465756,
+                  "max": 0.22577589997672476
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              }
+            },
+            "cpu_time": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.75,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.765625,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              }
+            },
+            "cpu_sampled_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.074913748714536,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.2470529646412443,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              }
+            },
+            "cpu_throttled_events": {
+              "solo": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              },
+              "concurrent": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              }
+            },
+            "host_ram_process_tree_rss_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 812208128,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 812756992,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              }
+            },
+            "host_ram_job_commit_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1871491072,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1868197888,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              }
+            },
+            "gpu_vram_allocated_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 97979904,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 97979904,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              }
+            },
+            "gpu_busy": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 33,
+                  "mean": 21.393939393939394,
+                  "p50": 22,
+                  "p95": 25,
+                  "min": 16,
+                  "max": 25
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 34,
+                  "mean": 50.05882352941177,
+                  "p50": 41.0,
+                  "p95": 94,
+                  "min": 16,
+                  "max": 94
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              }
+            }
+          }
+        },
+        {
+          "configuration": "resnet-worker1",
+          "solo_run_id": "solo-resnet-worker1-r00",
+          "concurrent_run_id": "concurrent-cnn-cpu-ram-pair-r00-resnet-worker1",
+          "observations": {
+            "performance_wall": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 0.5266080000146758,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 0.8005638000031468,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              }
+            },
+            "performance_optimizer_step": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.05247193000104744,
+                  "p50": 0.051065849998849444,
+                  "p95": 0.06229100000928156,
+                  "min": 0.04427520002354868,
+                  "max": 0.06229100000928156
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.07964332000119612,
+                  "p50": 0.07819139999628533,
+                  "p95": 0.09156589998747222,
+                  "min": 0.06864690000656992,
+                  "max": 0.09156589998747222
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              }
+            },
+            "cpu_time": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 0.5,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 0.796875,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              }
+            },
+            "cpu_sampled_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.0286034033032248,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.2681415253610164,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              }
+            },
+            "cpu_throttled_events": {
+              "solo": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              },
+              "concurrent": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              }
+            },
+            "host_ram_process_tree_rss_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1184669696,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1184915456,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              }
+            },
+            "host_ram_job_commit_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 3152089088,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 3152039936,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              }
+            },
+            "gpu_vram_allocated_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 280776704,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 280776704,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              }
+            },
+            "gpu_busy": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 65.1,
+                  "p50": 65.0,
+                  "p95": 100,
+                  "min": 53,
+                  "max": 100
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 14,
+                  "mean": 78.57142857142857,
+                  "p50": 84.0,
+                  "p95": 93,
+                  "min": 56,
+                  "max": 93
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              }
+            }
+          }
+        }
+      ],
+      "cohost_limit_bytes": 5368709120,
+      "cohost_peak_commit_bytes": 5075628032,
+      "solo_sum_steady_seconds": 2.4901108000194654,
+      "concurrent_span_seconds": 2.0348686,
+      "overlap_seconds": 0.8005428
+    },
+    {
+      "pair": "cnn-cpu-ram-pair",
+      "repeat": 1,
+      "data_class": "MEASURED_TRAINING",
+      "members": [
+        {
+          "configuration": "mobile-micro8",
+          "solo_run_id": "solo-mobile-micro8-r01",
+          "concurrent_run_id": "concurrent-cnn-cpu-ram-pair-r01-mobile-micro8",
+          "observations": {
+            "performance_wall": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.901825100008864,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 2.142980800010264,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              }
+            },
+            "performance_optimizer_step": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.1898217999958433,
+                  "p50": 0.18815979998908006,
+                  "p95": 0.20511479998822324,
+                  "min": 0.17235439998330548,
+                  "max": 0.20511479998822324
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.2139098599960562,
+                  "p50": 0.2156438999954844,
+                  "p95": 0.23664749998715706,
+                  "min": 0.18859400000656024,
+                  "max": 0.23664749998715706
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              }
+            },
+            "cpu_time": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.75,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 2.09375,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              }
+            },
+            "cpu_sampled_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.028330928658318,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.2453136359941868,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              }
+            },
+            "cpu_throttled_events": {
+              "solo": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              },
+              "concurrent": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              }
+            },
+            "host_ram_process_tree_rss_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 811569152,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 811499520,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              }
+            },
+            "host_ram_job_commit_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1871245312,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1865728000,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              }
+            },
+            "gpu_vram_allocated_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 97979904,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 97979904,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              }
+            },
+            "gpu_busy": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 32,
+                  "mean": 22.375,
+                  "p50": 23.0,
+                  "p95": 25,
+                  "min": 17,
+                  "max": 25
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 36,
+                  "mean": 46.138888888888886,
+                  "p50": 26.0,
+                  "p95": 94,
+                  "min": 14,
+                  "max": 94
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              }
+            }
+          }
+        },
+        {
+          "configuration": "resnet-worker1",
+          "solo_run_id": "solo-resnet-worker1-r01",
+          "concurrent_run_id": "concurrent-cnn-cpu-ram-pair-r01-resnet-worker1",
+          "observations": {
+            "performance_wall": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 0.5162344000127632,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 0.7591805999982171,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              }
+            },
+            "performance_optimizer_step": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.05140568999922834,
+                  "p50": 0.05070095001428854,
+                  "p95": 0.054882199998246506,
+                  "min": 0.04734199997619726,
+                  "max": 0.054882199998246506
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.07570015999954194,
+                  "p50": 0.07602995001070667,
+                  "p95": 0.08641170000191778,
+                  "min": 0.0686363999848254,
+                  "max": 0.08641170000191778
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              }
+            },
+            "cpu_time": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 0.546875,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 0.734375,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              }
+            },
+            "cpu_sampled_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.2101577346670476,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.5645652267073369,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              }
+            },
+            "cpu_throttled_events": {
+              "solo": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              },
+              "concurrent": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              }
+            },
+            "host_ram_process_tree_rss_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1184485376,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1183948800,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              }
+            },
+            "host_ram_job_commit_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 3152707584,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 3147550720,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              }
+            },
+            "gpu_vram_allocated_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 280776704,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 280776704,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              }
+            },
+            "gpu_busy": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 73.9,
+                  "p50": 73.0,
+                  "p95": 95,
+                  "min": 54,
+                  "max": 95
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 14,
+                  "mean": 77.5,
+                  "p50": 79.5,
+                  "p95": 94,
+                  "min": 58,
+                  "max": 94
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              }
+            }
+          }
+        }
+      ],
+      "cohost_limit_bytes": 5368709120,
+      "cohost_peak_commit_bytes": 5069070336,
+      "solo_sum_steady_seconds": 2.418059500021627,
+      "concurrent_span_seconds": 2.1429858,
+      "overlap_seconds": 0.7591856
+    },
+    {
+      "pair": "cnn-cpu-ram-pair",
+      "repeat": 2,
+      "data_class": "MEASURED_TRAINING",
+      "members": [
+        {
+          "configuration": "mobile-micro8",
+          "solo_run_id": "solo-mobile-micro8-r02",
+          "concurrent_run_id": "concurrent-cnn-cpu-ram-pair-r02-mobile-micro8",
+          "observations": {
+            "performance_wall": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.9573300000047311,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 2.0502672999864444,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              }
+            },
+            "performance_optimizer_step": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.19538684000144713,
+                  "p50": 0.1982496499986155,
+                  "p95": 0.20215520000783727,
+                  "min": 0.18640430000959896,
+                  "max": 0.20215520000783727
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.20462540999578777,
+                  "p50": 0.20305505000578705,
+                  "p95": 0.22635789998457767,
+                  "min": 0.1742495999787934,
+                  "max": 0.22635789998457767
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              }
+            },
+            "cpu_time": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.734375,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.78125,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              }
+            },
+            "cpu_sampled_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.2450040479781406,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.0398780764153717,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              }
+            },
+            "cpu_throttled_events": {
+              "solo": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              },
+              "concurrent": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              }
+            },
+            "host_ram_process_tree_rss_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 812134400,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 812605440,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              }
+            },
+            "host_ram_job_commit_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1872048128,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1868578816,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              }
+            },
+            "gpu_vram_allocated_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 97979904,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 97979904,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              }
+            },
+            "gpu_busy": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 33,
+                  "mean": 21.21212121212121,
+                  "p50": 22,
+                  "p95": 24,
+                  "min": 15,
+                  "max": 24
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 34,
+                  "mean": 49.05882352941177,
+                  "p50": 34.5,
+                  "p95": 93,
+                  "min": 16,
+                  "max": 93
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              }
+            }
+          }
+        },
+        {
+          "configuration": "resnet-worker1",
+          "solo_run_id": "solo-resnet-worker1-r02",
+          "concurrent_run_id": "concurrent-cnn-cpu-ram-pair-r02-resnet-worker1",
+          "observations": {
+            "performance_wall": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 0.4880898999981582,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 0.7809160000178963,
+                "unit": "seconds",
+                "scope": "TRAINER",
+                "method": "Steady elapsed perf_counter window",
+                "reason": null
+              }
+            },
+            "performance_optimizer_step": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.04862264000112191,
+                  "p50": 0.04857740001170896,
+                  "p95": 0.05216560000553727,
+                  "min": 0.04468629998154938,
+                  "max": 0.05216560000553727
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 0.07775173999834806,
+                  "p50": 0.07640570000512525,
+                  "p95": 0.08545859999139793,
+                  "min": 0.06841599999461323,
+                  "max": 0.08545859999139793
+                },
+                "unit": "seconds_per_optimizer_step",
+                "scope": "TRAINER",
+                "method": "End to end steady step",
+                "reason": null
+              }
+            },
+            "cpu_time": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 0.640625,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 0.84375,
+                "unit": "cpu_seconds",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": null
+              }
+            },
+            "cpu_sampled_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1.8438567323814663,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1.5095548789141842,
+                "unit": "cpu_cores",
+                "scope": "PROCESS_TREE",
+                "method": "CPU seconds per sample interval second",
+                "reason": null
+              }
+            },
+            "cpu_throttled_events": {
+              "solo": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              },
+              "concurrent": {
+                "status": "UNKNOWN",
+                "value": null,
+                "unit": "events",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "OS job or delegated cgroup steady-window accounting",
+                "reason": "Unavailable"
+              }
+            },
+            "host_ram_process_tree_rss_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 1185218560,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 1183133696,
+                "unit": "bytes",
+                "scope": "PROCESS_TREE",
+                "method": "Sampled summed RSS; shared pages can be counted repeatedly",
+                "reason": null
+              }
+            },
+            "host_ram_job_commit_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 3147640832,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 3150942208,
+                "unit": "bytes",
+                "scope": "WINDOWS_JOB_OBJECT",
+                "method": "Windows job peak committed bytes",
+                "reason": null
+              }
+            },
+            "gpu_vram_allocated_peak": {
+              "solo": {
+                "status": "MEASURED",
+                "value": 280776704,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": 280776704,
+                "unit": "bytes",
+                "scope": "TRAINER_CUDA_ALLOCATOR",
+                "method": "PyTorch peak allocated",
+                "reason": null
+              }
+            },
+            "gpu_busy": {
+              "solo": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 10,
+                  "mean": 64.4,
+                  "p50": 66.0,
+                  "p95": 78,
+                  "min": 56,
+                  "max": 78
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              },
+              "concurrent": {
+                "status": "MEASURED",
+                "value": {
+                  "n": 14,
+                  "mean": 79.14285714285714,
+                  "p50": 89.0,
+                  "p95": 93,
+                  "min": 51,
+                  "max": 93
+                },
+                "unit": "percent",
+                "scope": "DEVICE",
+                "method": "NVML samples for the whole device",
+                "reason": null
+              }
+            }
+          }
+        }
+      ],
+      "cohost_limit_bytes": 5368709120,
+      "cohost_peak_commit_bytes": 5075546112,
+      "solo_sum_steady_seconds": 2.4454199000028893,
+      "concurrent_span_seconds": 2.0502711,
+      "overlap_seconds": 0.7809202
+    }
+  ],
+  "unmatched": [],
+  "solo_sum": {
+    "n": 3,
+    "mean": 2.451196733347994,
+    "p50": 2.4454199000028893,
+    "p95": 2.4901108000194654,
+    "min": 2.418059500021627,
+    "max": 2.4901108000194654
+  },
+  "concurrent_span": {
+    "n": 3,
+    "mean": 2.076041833333333,
+    "p50": 2.0502711,
+    "p95": 2.1429858,
+    "min": 2.0348686,
+    "max": 2.1429858
+  }
+}

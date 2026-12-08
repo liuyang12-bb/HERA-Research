@@ -129,6 +129,13 @@ def _validate_metric(value, units):
     if isinstance(observed, dict):
         if not observed:
             raise ValueError("Empty measured mapping")
+        for field in observed.values():
+            if isinstance(field, dict):
+                for item in field.values():
+                    if type(item) not in (int, float) or not isfinite(item) or item < 0:
+                        raise ValueError("Invalid numeric value in measured detail")
+            elif type(field) not in (int, float) or not isfinite(field) or field < 0:
+                raise ValueError("Invalid numeric value in measured summary")
     elif type(observed) not in (int, float) or not isfinite(observed) or observed < 0:
         raise ValueError("Measured quantity must be finite and nonnegative")
 
@@ -166,6 +173,9 @@ def validate(row, source=None):
         raise ValueError("CPU quota observation does not match plan")
     if memory["value"] != controls["memory_limit_bytes"] or metrics["cpu"]["dataloader_workers"]["value"] != row["plan"]["workers"]:
         raise ValueError("Host limit or worker observation does not match plan")
+    device_limit = metrics["gpu"]["allocator_limit"]["value"]
+    if device_limit is not None and device_limit != row["plan"]["allocator_limit_bytes"]:
+        raise ValueError("GPU allocator observation does not match plan")
     if not isclose(metrics["performance"]["wall"]["value"],
                    (row["steady_end_unix_ns"]-row["steady_start_unix_ns"])/1e9, rel_tol=.02, abs_tol=.01):
         raise ValueError("Wall and Unix timestamps disagree")

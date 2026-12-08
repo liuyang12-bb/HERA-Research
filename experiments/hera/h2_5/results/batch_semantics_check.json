@@ -1,0 +1,22 @@
+{
+  "data_class": "NUMERICAL_CHECK_ONLY",
+  "device": "CPU",
+  "results": {
+    "resnet18_cifar": {
+      "same_global_batch": 8,
+      "microbatches": [
+        8,
+        4
+      ],
+      "max_parameter_difference": 1.4901161193847656e-08
+    },
+    "mobilenet_v2_cifar": {
+      "same_global_batch": 8,
+      "microbatches": [
+        8,
+        4
+      ],
+      "max_parameter_difference": 8.731149137020111e-11
+    }
+  }
+}
