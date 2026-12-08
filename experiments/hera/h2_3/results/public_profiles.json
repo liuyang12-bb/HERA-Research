@@ -1,0 +1,6024 @@
+{
+  "data_class": "PUBLIC_PROFILE_PROJECTION",
+  "scheduling_runs": 0,
+  "model": "llama7b_bsz16",
+  "objective": "Meet the seconds-per-step threshold and then minimize archived GPU count",
+  "tie_break": "Faster observed seconds/step, then stable candidate ID",
+  "source_sha256": {
+    "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv": "bc251f0dfa470aee45f65c642f89edca07361bbd92b82f0f7614f800a1f9f5ea",
+    "research/audit/rubick/PROFILE_COVERAGE.csv": "d5d6b59e5ce335eb32eb6c6508af887c6241e2a53b0144ccf2ae6963c9e04993"
+  },
+  "arena_adapter": {
+    "records": 5092,
+    "native_parallelism_sample": [
+      {
+        "candidate_id": "sha256:3f58d73000c6de95226fcec323fc471b75b8e83f5c19a3dcd47d6e601c9b3e4b",
+        "model": "wide_resnet_1B_512",
+        "gpu_sku": "a100",
+        "gpu_count": 4,
+        "raw_placement": "2_a100_2_n_2_d",
+        "raw_plan": null,
+        "parallelism": [
+          2,
+          2,
+          1
+        ],
+        "parallelism_kind": "ARENA_PP_DP_MP",
+        "batch_samples": 512,
+        "batch_kind": "GLOBAL_SAMPLES_PER_ITERATION",
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3578",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a100_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Arena's public performance row has no plan-bound host or link requirement",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "ESTIMATED",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3578",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a100_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": 17.009309177378533,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "ESTIMATED",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3578",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a100_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": 30.101163701635365,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "row_status": "ESTIMATED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3578",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a100_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION"
+        ]
+      },
+      {
+        "candidate_id": "sha256:4e822212f7587f9a84842d1cb3f5234037492aefcc666a9dc523ad400a26cdb5",
+        "model": "wide_resnet_1B_512",
+        "gpu_sku": "a10",
+        "gpu_count": 4,
+        "raw_placement": "2_a10_2_n_2_d",
+        "raw_plan": null,
+        "parallelism": [
+          2,
+          2,
+          1
+        ],
+        "parallelism_kind": "ARENA_PP_DP_MP",
+        "batch_samples": 512,
+        "batch_kind": "GLOBAL_SAMPLES_PER_ITERATION",
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3588",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a10_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Arena's public performance row has no plan-bound host or link requirement",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "ESTIMATED",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3588",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a10_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": 28.375585725830877,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "ESTIMATED",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3588",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a10_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": 18.04368040001077,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "row_status": "ESTIMATED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3588",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a10_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION"
+        ]
+      },
+      {
+        "candidate_id": "sha256:859327c4ab70558e45d0cbef5f9599070a88389628de81ddc4f5b17b8155921a",
+        "model": "wide_resnet_1B_512",
+        "gpu_sku": "a40",
+        "gpu_count": 4,
+        "raw_placement": "2_a40_2_n_2_d",
+        "raw_plan": null,
+        "parallelism": [
+          2,
+          2,
+          1
+        ],
+        "parallelism_kind": "ARENA_PP_DP_MP",
+        "batch_samples": 512,
+        "batch_kind": "GLOBAL_SAMPLES_PER_ITERATION",
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3597",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a40_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Arena's public performance row has no plan-bound host or link requirement",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "ESTIMATED",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3597",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a40_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": 22.55922238893383,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "ESTIMATED",
+          "source": {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3597",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a40_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          },
+          "value": 22.695817753503587,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "row_status": "ESTIMATED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "arena",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3597",
+            "query_key": [
+              [
+                "source",
+                "estimate"
+              ],
+              [
+                "model_key",
+                "wide_resnet_1B_512"
+              ],
+              [
+                "device_key",
+                "2_a40_2_n_2_d"
+              ],
+              [
+                "pp",
+                "2"
+              ],
+              [
+                "dp",
+                "2"
+              ],
+              [
+                "mp",
+                "1"
+              ],
+              [
+                "row_index",
+                "4"
+              ],
+              [
+                "sentinel",
+                ""
+              ],
+              [
+                "reason",
+                "uniform_profiler_estimate"
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION"
+        ]
+      }
+    ],
+    "source_status_counts": {
+      "UNKNOWN": 2406,
+      "ESTIMATED": 2054,
+      "FAILED": 305,
+      "EXACT": 327
+    }
+  },
+  "rubick_adapter": {
+    "records": 576,
+    "published_rows_for_model": 21,
+    "eligible_source_rows": 17,
+    "projected_candidates": 17,
+    "excluded_rows": [
+      {
+        "source": "simulator/traces/llama7b_bsz16/placements.csv",
+        "source_line": 3,
+        "raw_gpu_count": "16",
+        "raw_plan": "182",
+        "raw_cpu_threads_per_gpu": "2",
+        "raw_seconds": "0",
+        "raw_milliseconds": "",
+        "raw_status": "INVALID",
+        "reasons": [
+          "ZERO_REPORTED_TIME",
+          "FAILED_OR_INVALID",
+          "NO_USABLE_POSITIVE_TIME"
+        ]
+      },
+      {
+        "source": "simulator/traces/llama7b_bsz16/placements.csv",
+        "source_line": 16,
+        "raw_gpu_count": "1",
+        "raw_plan": "111",
+        "raw_cpu_threads_per_gpu": "2",
+        "raw_seconds": "0",
+        "raw_milliseconds": "",
+        "raw_status": "INVALID",
+        "reasons": [
+          "ZERO_REPORTED_TIME",
+          "FAILED_OR_INVALID",
+          "NO_USABLE_POSITIVE_TIME"
+        ]
+      },
+      {
+        "source": "simulator/traces/llama7b_bsz16/placements.csv",
+        "source_line": 17,
+        "raw_gpu_count": "1",
+        "raw_plan": "111",
+        "raw_cpu_threads_per_gpu": "4",
+        "raw_seconds": "0",
+        "raw_milliseconds": "",
+        "raw_status": "INVALID",
+        "reasons": [
+          "ZERO_REPORTED_TIME",
+          "FAILED_OR_INVALID",
+          "NO_USABLE_POSITIVE_TIME"
+        ]
+      },
+      {
+        "source": "simulator/traces/llama7b_bsz16/placements.csv",
+        "source_line": 18,
+        "raw_gpu_count": "32",
+        "raw_plan": "zero-offload+gc",
+        "raw_cpu_threads_per_gpu": "2",
+        "raw_seconds": "0",
+        "raw_milliseconds": "",
+        "raw_status": "INVALID",
+        "reasons": [
+          "ZERO_REPORTED_TIME",
+          "FAILED_OR_INVALID",
+          "NO_USABLE_POSITIVE_TIME"
+        ]
+      }
+    ],
+    "excluded_reason_counts": {
+      "ZERO_REPORTED_TIME": 4,
+      "FAILED_OR_INVALID": 4,
+      "NO_USABLE_POSITIVE_TIME": 4
+    },
+    "valid_candidates": [
+      {
+        "candidate_id": "sha256:037d07930053045ea93585b8f742672439526843cfaf0b0f0084b3b409f8faf6",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 16,
+        "raw_placement": "4444",
+        "raw_plan": "144",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:219",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "14"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "144"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:219",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "14"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "144"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2.372,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:219",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "14"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "144"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:219",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "14"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "144"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:04137bf204190c7310ca1eef12dbecdc9a7be1b360c3a11dcf6c3c1ff1f4f9d4",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 32,
+        "raw_placement": "8888",
+        "raw_plan": "418",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:209",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "4"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "418"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:209",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "4"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "418"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.537,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:209",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "4"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "418"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:209",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "4"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "418"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:315cea7985bc439f61bc6dec7835e275fd6ed9ed8bdabf15bff063f2f6c50a90",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 32,
+        "raw_placement": "8888",
+        "raw_plan": "148",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:210",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "5"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "148"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:210",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "5"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "148"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.332,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:210",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "5"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "148"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:210",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "5"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "148"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 32,
+        "raw_placement": "8888",
+        "raw_plan": "244",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:212",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "7"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "244"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:212",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "7"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "244"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.165,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:212",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "7"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "244"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:212",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "7"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "244"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 16,
+        "raw_placement": "4444",
+        "raw_plan": "441",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:217",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "12"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "441"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:217",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "12"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "441"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.803,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:217",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "12"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "441"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:217",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "12"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "441"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:462873b80870d767874197fc53e3d2575b3d143cdc0a5a2cf66f4f171b5e94d8",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 4,
+        "raw_placement": "4",
+        "raw_plan": "zero-offload+gc",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:225",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "20"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:225",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "20"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 30.0,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:225",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "20"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:225",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "20"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:4dcae340613a6a9d9762a12571047c00e554aad3c78177ff18f2ff7b37500f6a",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 1,
+        "raw_placement": "1",
+        "raw_plan": "zero-offload+gc",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "21"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "21"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 66.0,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "21"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "21"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:52c0a5f51c88dc408daea2af71bb507cf0116de310964b23952f390883e07784",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 32,
+        "raw_placement": "8888",
+        "raw_plan": "184",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:218",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "13"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "184"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:218",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "13"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "184"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.306,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:218",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "13"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "184"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:218",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "13"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "184"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:55e2fc72c6a91aa89dcd7c7d582854d78831e0de6852433d590e0061d18ddd63",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 32,
+        "raw_placement": "8888",
+        "raw_plan": "481",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:216",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "11"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "481"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:216",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "11"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "481"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.36,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:216",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "11"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "481"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:216",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "11"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "481"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:6b2bd3e307323d8b51b1696ff73b15aa5ca8ee398122b3ce6bef9692867b5558",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 32,
+        "raw_placement": "8888",
+        "raw_plan": "228",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:213",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "8"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "228"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:213",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "8"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "228"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.269,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:213",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "8"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "228"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:213",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "8"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "228"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 1,
+        "raw_placement": "1",
+        "raw_plan": "zero-offload+gc",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "22"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "4"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 4,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "22"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "4"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 46.0,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "22"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "4"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "22"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "1"
+              ],
+              [
+                "gpus",
+                "1"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "4"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:8d0ef49b45e08449da469ce0e62ec79c41d4c2db0ac810d29a527b0e1f7f3759",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 4,
+        "raw_placement": "4",
+        "raw_plan": "141",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:220",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "15"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "141"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:220",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "15"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "141"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 5.704,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:220",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "15"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "141"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:220",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "15"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "141"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 4,
+        "raw_placement": "4",
+        "raw_plan": "221",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "10"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "221"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "10"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "221"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 5.107,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "10"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "221"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "10"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4"
+              ],
+              [
+                "gpus",
+                "4"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "221"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:97236fcfd9cff795ffa88f25f61946076b9baec68ad7796ce5d78b40ce19ecbb",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 16,
+        "raw_placement": "4444",
+        "raw_plan": "242",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:207",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "2"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "242"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:207",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "2"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "242"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.955,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:207",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "2"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "242"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:207",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "2"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "242"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:98baae0865fbb47e09100e9e7bf6a672b72f9b1eedb81a2de83fd80c85295e7d",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 32,
+        "raw_placement": "8888",
+        "raw_plan": "282",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:211",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "6"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "282"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:211",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "6"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "282"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 1.223,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:211",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "6"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "282"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:211",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "6"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "8888"
+              ],
+              [
+                "gpus",
+                "32"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "282"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:99fcca25e3e4fd69afafc9b0ac0f13d35e5fce7f7934252436322dc20b0b379c",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 16,
+        "raw_placement": "4444",
+        "raw_plan": "zero-offload+gc",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:224",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "19"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:224",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "19"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 15.0,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:224",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "19"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:224",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "19"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "zero-offload+gc"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      },
+      {
+        "candidate_id": "sha256:dcac0e493ba3d58ade6b64afb47cbe730e85e8bdd77ab04b77ab647f0dc43a33",
+        "model": "llama7b_bsz16",
+        "gpu_sku": null,
+        "gpu_count": 16,
+        "raw_placement": "4444",
+        "raw_plan": "224",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "batch_samples": null,
+        "batch_kind": null,
+        "cpu_threads_per_gpu": {
+          "unit": "threads",
+          "status": "EXACT",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:214",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "9"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "224"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "iteration_time": {
+          "unit": "seconds_per_step",
+          "status": "MEASURED",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:214",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "9"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "224"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": 2.084,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "",
+          "version": 1
+        },
+        "throughput": {
+          "unit": "samples_per_second",
+          "status": "UNKNOWN",
+          "source": {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:214",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "9"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "224"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          },
+          "value": null,
+          "certified_lower": null,
+          "certified_upper": null,
+          "reason": "Profile does not specify verified global optimizer-step samples",
+          "version": 1
+        },
+        "row_status": "MEASURED",
+        "ambiguous_latency": false,
+        "sources": [
+          {
+            "system": "rubick",
+            "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+            "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:214",
+            "query_key": [
+              [
+                "source",
+                "simulator/traces/llama7b_bsz16/placements.csv"
+              ],
+              [
+                "source_line",
+                "9"
+              ],
+              [
+                "evidence_kind",
+                "PUBLISHED_PROFILE"
+              ],
+              [
+                "model",
+                "llama7b_bsz16"
+              ],
+              [
+                "gpu_sku",
+                ""
+              ],
+              [
+                "placement",
+                "4444"
+              ],
+              [
+                "gpus",
+                "16"
+              ],
+              [
+                "cpu_threads_per_gpu",
+                "2"
+              ],
+              [
+                "plan",
+                "224"
+              ],
+              [
+                "raw_strategy_flags",
+                ""
+              ],
+              [
+                "zero_type",
+                ""
+              ],
+              [
+                "global_or_profile_batch",
+                ""
+              ]
+            ],
+            "version": 1
+          }
+        ],
+        "deployment": "UNKNOWN",
+        "unknown_resources": [
+          "BOUND_PLAN_AND_PLACEMENT",
+          "CPU_QUOTA",
+          "HOST_RAM_PEAK",
+          "VRAM_PEAK",
+          "LINK_RESERVATION",
+          "GPU_SKU"
+        ]
+      }
+    ]
+  },
+  "breakpoints": [
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": null,
+      "upper_threshold_seconds_exclusive": 1.165,
+      "preference": "NO_ARCHIVE_MATCH",
+      "gpu_count": null,
+      "threads_per_gpu": null,
+      "plan": null,
+      "raw_placement": null,
+      "seconds_per_step": null,
+      "source_line": null,
+      "candidate_id": null,
+      "deployment": null
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.165,
+      "upper_threshold_seconds_exclusive": 1.223,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.223,
+      "upper_threshold_seconds_exclusive": 1.269,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.269,
+      "upper_threshold_seconds_exclusive": 1.306,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.306,
+      "upper_threshold_seconds_exclusive": 1.332,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.332,
+      "upper_threshold_seconds_exclusive": 1.36,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.36,
+      "upper_threshold_seconds_exclusive": 1.537,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.537,
+      "upper_threshold_seconds_exclusive": 1.803,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.803,
+      "upper_threshold_seconds_exclusive": 1.955,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 1.955,
+      "upper_threshold_seconds_exclusive": 2.084,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 2.084,
+      "upper_threshold_seconds_exclusive": 2.372,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 2.372,
+      "upper_threshold_seconds_exclusive": 5.107,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 5.107,
+      "upper_threshold_seconds_exclusive": 5.704,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 5.704,
+      "upper_threshold_seconds_exclusive": 15.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 15.0,
+      "upper_threshold_seconds_exclusive": 30.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 30.0,
+      "upper_threshold_seconds_exclusive": 46.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 46.0,
+      "upper_threshold_seconds_exclusive": 66.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 2,
+      "lower_threshold_seconds_inclusive": 66.0,
+      "upper_threshold_seconds_exclusive": null,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 1,
+      "threads_per_gpu": 2,
+      "plan": "zero-offload+gc",
+      "raw_placement": "1",
+      "seconds_per_step": 66.0,
+      "source_line": 21,
+      "candidate_id": "sha256:4dcae340613a6a9d9762a12571047c00e554aad3c78177ff18f2ff7b37500f6a",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": null,
+      "upper_threshold_seconds_exclusive": 1.165,
+      "preference": "NO_ARCHIVE_MATCH",
+      "gpu_count": null,
+      "threads_per_gpu": null,
+      "plan": null,
+      "raw_placement": null,
+      "seconds_per_step": null,
+      "source_line": null,
+      "candidate_id": null,
+      "deployment": null
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.165,
+      "upper_threshold_seconds_exclusive": 1.223,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.223,
+      "upper_threshold_seconds_exclusive": 1.269,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.269,
+      "upper_threshold_seconds_exclusive": 1.306,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.306,
+      "upper_threshold_seconds_exclusive": 1.332,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.332,
+      "upper_threshold_seconds_exclusive": 1.36,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.36,
+      "upper_threshold_seconds_exclusive": 1.537,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.537,
+      "upper_threshold_seconds_exclusive": 1.803,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 32,
+      "threads_per_gpu": 2,
+      "plan": "244",
+      "raw_placement": "8888",
+      "seconds_per_step": 1.165,
+      "source_line": 7,
+      "candidate_id": "sha256:3513881ad95584ca2152a658579fc9fda2bd8f5ab75edb5151393107569817cd",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.803,
+      "upper_threshold_seconds_exclusive": 1.955,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 1.955,
+      "upper_threshold_seconds_exclusive": 2.084,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 2.084,
+      "upper_threshold_seconds_exclusive": 2.372,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 2.372,
+      "upper_threshold_seconds_exclusive": 5.107,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 16,
+      "threads_per_gpu": 2,
+      "plan": "441",
+      "raw_placement": "4444",
+      "seconds_per_step": 1.803,
+      "source_line": 12,
+      "candidate_id": "sha256:360b834efe74375f7c0783bd315328a2cbbd3fb264ac2692cb4e5c9d66b17bff",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 5.107,
+      "upper_threshold_seconds_exclusive": 5.704,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 5.704,
+      "upper_threshold_seconds_exclusive": 15.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 15.0,
+      "upper_threshold_seconds_exclusive": 30.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 30.0,
+      "upper_threshold_seconds_exclusive": 46.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 4,
+      "threads_per_gpu": 2,
+      "plan": "221",
+      "raw_placement": "4",
+      "seconds_per_step": 5.107,
+      "source_line": 10,
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 46.0,
+      "upper_threshold_seconds_exclusive": 66.0,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 1,
+      "threads_per_gpu": 4,
+      "plan": "zero-offload+gc",
+      "raw_placement": "1",
+      "seconds_per_step": 46.0,
+      "source_line": 22,
+      "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+      "deployment": "UNKNOWN"
+    },
+    {
+      "data_class": "PUBLIC_PROFILE_PROJECTION",
+      "thread_cap_per_gpu": 4,
+      "lower_threshold_seconds_inclusive": 66.0,
+      "upper_threshold_seconds_exclusive": null,
+      "preference": "ARCHIVE_MATCH",
+      "gpu_count": 1,
+      "threads_per_gpu": 4,
+      "plan": "zero-offload+gc",
+      "raw_placement": "1",
+      "seconds_per_step": 46.0,
+      "source_line": 22,
+      "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+      "deployment": "UNKNOWN"
+    }
+  ]
+}

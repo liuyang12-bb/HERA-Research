@@ -1,0 +1,2594 @@
+{
+  "data_class": "SYNTHETIC_FIXTURE",
+  "design": "experiments/hera/h2_3/design.json",
+  "configurations": {
+    "Sequential": null,
+    "GPUOnly": null,
+    "HeraJoint": {
+      "horizon_seconds": 4,
+      "weights": {
+        "cpu": 0.15,
+        "ram": 0.2,
+        "bandwidth": 0.05,
+        "fragmentation": 0.75,
+        "reconfiguration": 0
+      }
+    },
+    "NoFragmentation": {
+      "horizon_seconds": 4,
+      "weights": {
+        "cpu": 0.15,
+        "ram": 0.2,
+        "bandwidth": 0.05,
+        "fragmentation": 0,
+        "reconfiguration": 0
+      }
+    },
+    "NoCpuRamCost": {
+      "horizon_seconds": 4,
+      "weights": {
+        "cpu": 0,
+        "ram": 0,
+        "bandwidth": 0.05,
+        "fragmentation": 0.75,
+        "reconfiguration": 0
+      }
+    }
+  },
+  "legacy_order_seeds": {
+    "fragmentation": 2202,
+    "competition": 2203,
+    "arena": 2204,
+    "rubick": 2205,
+    "public_cpu": 2206
+  },
+  "trace_count": 62,
+  "runs_including_window": 536,
+  "legacy_window_ablations": [
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-00",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-01",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-02",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-03",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-04",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-05",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-06",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-07",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-08",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "fragmentation",
+      "trace_id": "fragmentation-09",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-00",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-01",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-02",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-03",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-04",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-05",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-06",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-07",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-08",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    },
+    {
+      "scenario": "competition",
+      "trace_id": "competition-09",
+      "NoFragmentation": {
+        "reference": "Sequential",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      },
+      "NoCpuRamCost": {
+        "reference": "HeraJoint",
+        "same_started_jobs": true,
+        "same_job_start_and_completion_times": true,
+        "same_demand_blocking_score": true
+      }
+    }
+  ],
+  "means": {
+    "fragmentation": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 3.2,
+          "unfinished_jobs": 0.8,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 6.216666666666667,
+          "demand_blocking_score": 0.5888888888888888,
+          "gpu_reserved_fraction": 0.325,
+          "cpu_reserved_fraction": 0.17222222222222222,
+          "ram_reserved_fraction": 0.13680555555555557,
+          "scheduler_total_ns": 7932220,
+          "candidate_generation_total_ns": 6993880,
+          "runner_wall_ns": 40270410,
+          "transient_candidate_failures": 4.9,
+          "already_fail_in_empty_cluster_candidate_failures": 4.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 3.7,
+          "unfinished_jobs": 0.3,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 6.0375,
+          "demand_blocking_score": 0.4319444444444444,
+          "gpu_reserved_fraction": 0.3527777777777778,
+          "cpu_reserved_fraction": 0.19999999999999998,
+          "ram_reserved_fraction": 0.16111111111111112,
+          "scheduler_total_ns": 47810230,
+          "candidate_generation_total_ns": 7677540,
+          "runner_wall_ns": 82289790,
+          "transient_candidate_failures": 3.6,
+          "already_fail_in_empty_cluster_candidate_failures": 2,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 7,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 3.2,
+          "unfinished_jobs": 0.8,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 6.216666666666667,
+          "demand_blocking_score": 0.5888888888888888,
+          "gpu_reserved_fraction": 0.325,
+          "cpu_reserved_fraction": 0.17222222222222222,
+          "ram_reserved_fraction": 0.13680555555555557,
+          "scheduler_total_ns": 50505340,
+          "candidate_generation_total_ns": 7285030,
+          "runner_wall_ns": 82748370,
+          "transient_candidate_failures": 4.9,
+          "already_fail_in_empty_cluster_candidate_failures": 4.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 3.7,
+          "unfinished_jobs": 0.3,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 6.0375,
+          "demand_blocking_score": 0.4319444444444444,
+          "gpu_reserved_fraction": 0.3527777777777778,
+          "cpu_reserved_fraction": 0.19999999999999998,
+          "ram_reserved_fraction": 0.16111111111111112,
+          "scheduler_total_ns": 50787740,
+          "candidate_generation_total_ns": 7510010,
+          "runner_wall_ns": 86043610,
+          "transient_candidate_failures": 3.6,
+          "already_fail_in_empty_cluster_candidate_failures": 2,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 7,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "GPUOnly": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 3.2,
+          "unfinished_jobs": 0.8,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 6.216666666666667,
+          "demand_blocking_score": 0.5888888888888888,
+          "gpu_reserved_fraction": 0.325,
+          "cpu_reserved_fraction": 0.17222222222222222,
+          "ram_reserved_fraction": 0.13680555555555557,
+          "scheduler_total_ns": 9166970,
+          "candidate_generation_total_ns": 7250740,
+          "runner_wall_ns": 42332240,
+          "transient_candidate_failures": 4.9,
+          "already_fail_in_empty_cluster_candidate_failures": 4.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 4,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.65,
+          "complete_mean_jct_seconds": 7.4,
+          "complete_makespan_seconds": 13.7,
+          "completed_subset_mean_jct_seconds": 7.4,
+          "demand_blocking_score": 0.6014098401598401,
+          "gpu_reserved_fraction": 0.3325231018981019,
+          "cpu_reserved_fraction": 0.19705072705072704,
+          "ram_reserved_fraction": 0.16010371572871573,
+          "scheduler_total_ns": 8457960,
+          "candidate_generation_total_ns": 7842620,
+          "runner_wall_ns": 42900440,
+          "transient_candidate_failures": 4.9,
+          "already_fail_in_empty_cluster_candidate_failures": 4.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 4,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.6875,
+          "complete_mean_jct_seconds": 6.4375,
+          "complete_makespan_seconds": 11.85,
+          "completed_subset_mean_jct_seconds": 6.4375,
+          "demand_blocking_score": 0.4873905723905724,
+          "gpu_reserved_fraction": 0.39181818181818184,
+          "cpu_reserved_fraction": 0.2321885521885522,
+          "ram_reserved_fraction": 0.18865319865319866,
+          "scheduler_total_ns": 52237880,
+          "candidate_generation_total_ns": 7474490,
+          "runner_wall_ns": 87432620,
+          "transient_candidate_failures": 3.6,
+          "already_fail_in_empty_cluster_candidate_failures": 2,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 4,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.65,
+          "complete_mean_jct_seconds": 7.4,
+          "complete_makespan_seconds": 13.7,
+          "completed_subset_mean_jct_seconds": 7.4,
+          "demand_blocking_score": 0.6014098401598401,
+          "gpu_reserved_fraction": 0.3325231018981019,
+          "cpu_reserved_fraction": 0.19705072705072704,
+          "ram_reserved_fraction": 0.16010371572871573,
+          "scheduler_total_ns": 54563520,
+          "candidate_generation_total_ns": 7712080,
+          "runner_wall_ns": 89148900,
+          "transient_candidate_failures": 4.9,
+          "already_fail_in_empty_cluster_candidate_failures": 4.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 4,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.6875,
+          "complete_mean_jct_seconds": 6.4375,
+          "complete_makespan_seconds": 11.85,
+          "completed_subset_mean_jct_seconds": 6.4375,
+          "demand_blocking_score": 0.4873905723905724,
+          "gpu_reserved_fraction": 0.39181818181818184,
+          "cpu_reserved_fraction": 0.2321885521885522,
+          "ram_reserved_fraction": 0.18865319865319866,
+          "scheduler_total_ns": 49308700,
+          "candidate_generation_total_ns": 7707180,
+          "runner_wall_ns": 82569020,
+          "transient_candidate_failures": 3.6,
+          "already_fail_in_empty_cluster_candidate_failures": 2,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "GPUOnly": {
+          "submitted_jobs": 4,
+          "cohort_jobs": 4,
+          "started_jobs": 4,
+          "completed_jobs": 4,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.65,
+          "complete_mean_jct_seconds": 7.4,
+          "complete_makespan_seconds": 13.7,
+          "completed_subset_mean_jct_seconds": 7.4,
+          "demand_blocking_score": 0.6014098401598401,
+          "gpu_reserved_fraction": 0.3325231018981019,
+          "cpu_reserved_fraction": 0.19705072705072704,
+          "ram_reserved_fraction": 0.16010371572871573,
+          "scheduler_total_ns": 8384730,
+          "candidate_generation_total_ns": 7045600,
+          "runner_wall_ns": 41718530,
+          "transient_candidate_failures": 4.9,
+          "already_fail_in_empty_cluster_candidate_failures": 4.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    },
+    "competition": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 4.9,
+          "completed_jobs": 4.1,
+          "unfinished_jobs": 0.9,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 5.995,
+          "demand_blocking_score": 0.6527777777777777,
+          "gpu_reserved_fraction": 0.5402777777777777,
+          "cpu_reserved_fraction": 0.3076851851851852,
+          "ram_reserved_fraction": 0.2569444444444444,
+          "scheduler_total_ns": 19178730,
+          "candidate_generation_total_ns": 18938980,
+          "runner_wall_ns": 73310270,
+          "transient_candidate_failures": 21.9,
+          "already_fail_in_empty_cluster_candidate_failures": 5.7,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 5,
+          "completed_jobs": 4.2,
+          "unfinished_jobs": 0.8,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 5.92,
+          "demand_blocking_score": 0.6388888888888888,
+          "gpu_reserved_fraction": 0.5541666666666667,
+          "cpu_reserved_fraction": 0.32157407407407407,
+          "ram_reserved_fraction": 0.2690972222222222,
+          "scheduler_total_ns": 91762670,
+          "candidate_generation_total_ns": 19455350,
+          "runner_wall_ns": 145265700,
+          "transient_candidate_failures": 21.8,
+          "already_fail_in_empty_cluster_candidate_failures": 5.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 4.9,
+          "completed_jobs": 4.1,
+          "unfinished_jobs": 0.9,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 5.995,
+          "demand_blocking_score": 0.6527777777777777,
+          "gpu_reserved_fraction": 0.5402777777777777,
+          "cpu_reserved_fraction": 0.3076851851851852,
+          "ram_reserved_fraction": 0.2569444444444444,
+          "scheduler_total_ns": 95015960,
+          "candidate_generation_total_ns": 17788230,
+          "runner_wall_ns": 148415860,
+          "transient_candidate_failures": 21.9,
+          "already_fail_in_empty_cluster_candidate_failures": 5.7,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 5,
+          "completed_jobs": 4.2,
+          "unfinished_jobs": 0.8,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 5.92,
+          "demand_blocking_score": 0.6388888888888888,
+          "gpu_reserved_fraction": 0.5541666666666667,
+          "cpu_reserved_fraction": 0.32157407407407407,
+          "ram_reserved_fraction": 0.2690972222222222,
+          "scheduler_total_ns": 93529360,
+          "candidate_generation_total_ns": 20359480,
+          "runner_wall_ns": 149523640,
+          "transient_candidate_failures": 21.8,
+          "already_fail_in_empty_cluster_candidate_failures": 5.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "GPUOnly": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 4.7,
+          "completed_jobs": 3.9,
+          "unfinished_jobs": 1.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 6.178333333333334,
+          "demand_blocking_score": 0.6416666666666666,
+          "gpu_reserved_fraction": 0.5222222222222223,
+          "cpu_reserved_fraction": 0.30166666666666664,
+          "ram_reserved_fraction": 0.2515625,
+          "scheduler_total_ns": 22852420,
+          "candidate_generation_total_ns": 18816110,
+          "runner_wall_ns": 76301410,
+          "transient_candidate_failures": 26,
+          "already_fail_in_empty_cluster_candidate_failures": 7.9,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 2,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 5,
+          "completed_jobs": 5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.28,
+          "complete_mean_jct_seconds": 6.88,
+          "complete_makespan_seconds": 13.6,
+          "completed_subset_mean_jct_seconds": 6.88,
+          "demand_blocking_score": 0.6363637016578192,
+          "gpu_reserved_fraction": 0.521864116275881,
+          "cpu_reserved_fraction": 0.30566326810444455,
+          "ram_reserved_fraction": 0.256272557099763,
+          "scheduler_total_ns": 18320250,
+          "candidate_generation_total_ns": 19432370,
+          "runner_wall_ns": 74391060,
+          "transient_candidate_failures": 21.9,
+          "already_fail_in_empty_cluster_candidate_failures": 5.8,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 5,
+          "completed_jobs": 5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.0,
+          "complete_mean_jct_seconds": 6.6,
+          "complete_makespan_seconds": 13.1,
+          "completed_subset_mean_jct_seconds": 6.6,
+          "demand_blocking_score": 0.6232034632034631,
+          "gpu_reserved_fraction": 0.5378671328671328,
+          "cpu_reserved_fraction": 0.31503646353646353,
+          "ram_reserved_fraction": 0.2641311813186813,
+          "scheduler_total_ns": 91972120,
+          "candidate_generation_total_ns": 19257170,
+          "runner_wall_ns": 145186550,
+          "transient_candidate_failures": 21.8,
+          "already_fail_in_empty_cluster_candidate_failures": 5.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 5,
+          "completed_jobs": 5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.28,
+          "complete_mean_jct_seconds": 6.88,
+          "complete_makespan_seconds": 13.6,
+          "completed_subset_mean_jct_seconds": 6.88,
+          "demand_blocking_score": 0.6363637016578192,
+          "gpu_reserved_fraction": 0.521864116275881,
+          "cpu_reserved_fraction": 0.30566326810444455,
+          "ram_reserved_fraction": 0.256272557099763,
+          "scheduler_total_ns": 95491800,
+          "candidate_generation_total_ns": 18840210,
+          "runner_wall_ns": 151648870,
+          "transient_candidate_failures": 21.9,
+          "already_fail_in_empty_cluster_candidate_failures": 5.8,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 5,
+          "completed_jobs": 5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.0,
+          "complete_mean_jct_seconds": 6.6,
+          "complete_makespan_seconds": 13.1,
+          "completed_subset_mean_jct_seconds": 6.6,
+          "demand_blocking_score": 0.6232034632034631,
+          "gpu_reserved_fraction": 0.5378671328671328,
+          "cpu_reserved_fraction": 0.31503646353646353,
+          "ram_reserved_fraction": 0.2641311813186813,
+          "scheduler_total_ns": 93998370,
+          "candidate_generation_total_ns": 20619070,
+          "runner_wall_ns": 153022870,
+          "transient_candidate_failures": 21.8,
+          "already_fail_in_empty_cluster_candidate_failures": 5.1,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "GPUOnly": {
+          "submitted_jobs": 5,
+          "cohort_jobs": 5,
+          "started_jobs": 4.9,
+          "completed_jobs": 4.9,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 7.17,
+          "demand_blocking_score": 0.6311105658474079,
+          "gpu_reserved_fraction": 0.5158125792336319,
+          "cpu_reserved_fraction": 0.3035257228151965,
+          "ram_reserved_fraction": 0.2541801491637018,
+          "scheduler_total_ns": 25369670,
+          "candidate_generation_total_ns": 19996270,
+          "runner_wall_ns": 83559440,
+          "transient_candidate_failures": 26,
+          "already_fail_in_empty_cluster_candidate_failures": 8,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "COMPLETE": 9,
+            "BLOCKED": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    },
+    "cpu_demo": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.1666666666666667,
+          "complete_mean_jct_seconds": 4.333333333333333,
+          "complete_makespan_seconds": 7.5,
+          "completed_subset_mean_jct_seconds": 4.333333333333333,
+          "demand_blocking_score": 0.2916666666666667,
+          "gpu_reserved_fraction": 0.13194444444444445,
+          "cpu_reserved_fraction": 0.10231481481481482,
+          "ram_reserved_fraction": 0.036458333333333336,
+          "scheduler_total_ns": 7529500,
+          "candidate_generation_total_ns": 6231900,
+          "runner_wall_ns": 24268100,
+          "transient_candidate_failures": 6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.5,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.5,
+          "demand_blocking_score": 0.3333333333333333,
+          "gpu_reserved_fraction": 0.14583333333333334,
+          "cpu_reserved_fraction": 0.06388888888888888,
+          "ram_reserved_fraction": 0.03993055555555555,
+          "scheduler_total_ns": 19365400,
+          "candidate_generation_total_ns": 4290900,
+          "runner_wall_ns": 33310700,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.1666666666666667,
+          "complete_mean_jct_seconds": 4.333333333333333,
+          "complete_makespan_seconds": 7.5,
+          "completed_subset_mean_jct_seconds": 4.333333333333333,
+          "demand_blocking_score": 0.2916666666666667,
+          "gpu_reserved_fraction": 0.13194444444444445,
+          "cpu_reserved_fraction": 0.10231481481481482,
+          "ram_reserved_fraction": 0.036458333333333336,
+          "scheduler_total_ns": 23320900,
+          "candidate_generation_total_ns": 5811700,
+          "runner_wall_ns": 38802900,
+          "transient_candidate_failures": 6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.5,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.5,
+          "demand_blocking_score": 0.3333333333333333,
+          "gpu_reserved_fraction": 0.14583333333333334,
+          "cpu_reserved_fraction": 0.06388888888888888,
+          "ram_reserved_fraction": 0.03993055555555555,
+          "scheduler_total_ns": 16471900,
+          "candidate_generation_total_ns": 6062100,
+          "runner_wall_ns": 29178700,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.1666666666666667,
+          "complete_mean_jct_seconds": 4.333333333333333,
+          "complete_makespan_seconds": 7.5,
+          "completed_subset_mean_jct_seconds": 4.333333333333333,
+          "demand_blocking_score": 0.4666666666666667,
+          "gpu_reserved_fraction": 0.2111111111111111,
+          "cpu_reserved_fraction": 0.1637037037037037,
+          "ram_reserved_fraction": 0.058333333333333334,
+          "scheduler_total_ns": 4393900,
+          "candidate_generation_total_ns": 5408900,
+          "runner_wall_ns": 15133500,
+          "transient_candidate_failures": 6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.5,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.5,
+          "demand_blocking_score": 0.8888888888888888,
+          "gpu_reserved_fraction": 0.3888888888888889,
+          "cpu_reserved_fraction": 0.17037037037037037,
+          "ram_reserved_fraction": 0.10648148148148148,
+          "scheduler_total_ns": 21397200,
+          "candidate_generation_total_ns": 5100000,
+          "runner_wall_ns": 36239400,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.1666666666666667,
+          "complete_mean_jct_seconds": 4.333333333333333,
+          "complete_makespan_seconds": 7.5,
+          "completed_subset_mean_jct_seconds": 4.333333333333333,
+          "demand_blocking_score": 0.4666666666666667,
+          "gpu_reserved_fraction": 0.2111111111111111,
+          "cpu_reserved_fraction": 0.1637037037037037,
+          "ram_reserved_fraction": 0.058333333333333334,
+          "scheduler_total_ns": 21967700,
+          "candidate_generation_total_ns": 4440500,
+          "runner_wall_ns": 35302100,
+          "transient_candidate_failures": 6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.5,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.5,
+          "demand_blocking_score": 0.8888888888888888,
+          "gpu_reserved_fraction": 0.3888888888888889,
+          "cpu_reserved_fraction": 0.17037037037037037,
+          "ram_reserved_fraction": 0.10648148148148148,
+          "scheduler_total_ns": 12676800,
+          "candidate_generation_total_ns": 4507400,
+          "runner_wall_ns": 23004100,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    },
+    "ram_demo": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.1666666666666667,
+          "complete_mean_jct_seconds": 4.5,
+          "complete_makespan_seconds": 8.0,
+          "completed_subset_mean_jct_seconds": 4.5,
+          "demand_blocking_score": 0.3194444444444444,
+          "gpu_reserved_fraction": 0.1388888888888889,
+          "cpu_reserved_fraction": 0.05092592592592592,
+          "ram_reserved_fraction": 0.0842013888888889,
+          "scheduler_total_ns": 6277800,
+          "candidate_generation_total_ns": 4416600,
+          "runner_wall_ns": 18118700,
+          "transient_candidate_failures": 6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.6666666666666665,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.6666666666666665,
+          "demand_blocking_score": 0.375,
+          "gpu_reserved_fraction": 0.1527777777777778,
+          "cpu_reserved_fraction": 0.05555555555555555,
+          "ram_reserved_fraction": 0.057291666666666664,
+          "scheduler_total_ns": 13825500,
+          "candidate_generation_total_ns": 5416800,
+          "runner_wall_ns": 26075600,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.6666666666666665,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.6666666666666665,
+          "demand_blocking_score": 0.375,
+          "gpu_reserved_fraction": 0.1527777777777778,
+          "cpu_reserved_fraction": 0.05555555555555555,
+          "ram_reserved_fraction": 0.057291666666666664,
+          "scheduler_total_ns": 18357700,
+          "candidate_generation_total_ns": 4471800,
+          "runner_wall_ns": 27797800,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.6666666666666665,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.6666666666666665,
+          "demand_blocking_score": 0.375,
+          "gpu_reserved_fraction": 0.1527777777777778,
+          "cpu_reserved_fraction": 0.05555555555555555,
+          "ram_reserved_fraction": 0.057291666666666664,
+          "scheduler_total_ns": 18823100,
+          "candidate_generation_total_ns": 6825200,
+          "runner_wall_ns": 32216300,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "FIXED_WINDOW": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.1666666666666667,
+          "complete_mean_jct_seconds": 4.5,
+          "complete_makespan_seconds": 8.0,
+          "completed_subset_mean_jct_seconds": 4.5,
+          "demand_blocking_score": 0.47916666666666663,
+          "gpu_reserved_fraction": 0.20833333333333334,
+          "cpu_reserved_fraction": 0.0763888888888889,
+          "ram_reserved_fraction": 0.12630208333333334,
+          "scheduler_total_ns": 6035400,
+          "candidate_generation_total_ns": 5351800,
+          "runner_wall_ns": 19766700,
+          "transient_candidate_failures": 6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.6666666666666665,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.6666666666666665,
+          "demand_blocking_score": 1.0,
+          "gpu_reserved_fraction": 0.4074074074074074,
+          "cpu_reserved_fraction": 0.14814814814814814,
+          "ram_reserved_fraction": 0.1527777777777778,
+          "scheduler_total_ns": 14045500,
+          "candidate_generation_total_ns": 5810700,
+          "runner_wall_ns": 25878900,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.6666666666666665,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.6666666666666665,
+          "demand_blocking_score": 1.0,
+          "gpu_reserved_fraction": 0.4074074074074074,
+          "cpu_reserved_fraction": 0.14814814814814814,
+          "ram_reserved_fraction": 0.1527777777777778,
+          "scheduler_total_ns": 20111800,
+          "candidate_generation_total_ns": 3993400,
+          "runner_wall_ns": 32247400,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 3,
+          "cohort_jobs": 3,
+          "started_jobs": 3,
+          "completed_jobs": 3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.0,
+          "complete_mean_jct_seconds": 3.6666666666666665,
+          "complete_makespan_seconds": 4.5,
+          "completed_subset_mean_jct_seconds": 3.6666666666666665,
+          "demand_blocking_score": 1.0,
+          "gpu_reserved_fraction": 0.4074074074074074,
+          "cpu_reserved_fraction": 0.14814814814814814,
+          "ram_reserved_fraction": 0.1527777777777778,
+          "scheduler_total_ns": 17650000,
+          "candidate_generation_total_ns": 5210600,
+          "runner_wall_ns": 29555000,
+          "transient_candidate_failures": 1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 1,
+          "complete_cohort_traces": 1,
+          "terminations": {
+            "COMPLETE": 1
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    },
+    "loose": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.39,
+          "complete_mean_jct_seconds": 3.7475,
+          "complete_makespan_seconds": 8.25,
+          "completed_subset_mean_jct_seconds": 3.7475,
+          "demand_blocking_score": 0.46458333333333335,
+          "gpu_reserved_fraction": 0.21840277777777778,
+          "cpu_reserved_fraction": 0.12258254716981132,
+          "ram_reserved_fraction": 0.09627976190476191,
+          "scheduler_total_ns": 9175810,
+          "candidate_generation_total_ns": 8686030,
+          "runner_wall_ns": 32377870,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.42000000000000004,
+          "complete_mean_jct_seconds": 3.8375,
+          "complete_makespan_seconds": 8.45,
+          "completed_subset_mean_jct_seconds": 3.8375,
+          "demand_blocking_score": 0.47291666666666665,
+          "gpu_reserved_fraction": 0.22256944444444446,
+          "cpu_reserved_fraction": 0.11397405660377359,
+          "ram_reserved_fraction": 0.09300595238095238,
+          "scheduler_total_ns": 31092300,
+          "candidate_generation_total_ns": 9250230,
+          "runner_wall_ns": 56770090,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.42000000000000004,
+          "complete_mean_jct_seconds": 3.8375,
+          "complete_makespan_seconds": 8.45,
+          "completed_subset_mean_jct_seconds": 3.8375,
+          "demand_blocking_score": 0.47291666666666665,
+          "gpu_reserved_fraction": 0.22256944444444446,
+          "cpu_reserved_fraction": 0.11397405660377359,
+          "ram_reserved_fraction": 0.09300595238095238,
+          "scheduler_total_ns": 31738100,
+          "candidate_generation_total_ns": 8590220,
+          "runner_wall_ns": 56718590,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.39,
+          "complete_mean_jct_seconds": 3.7475,
+          "complete_makespan_seconds": 8.25,
+          "completed_subset_mean_jct_seconds": 3.7475,
+          "demand_blocking_score": 0.46458333333333335,
+          "gpu_reserved_fraction": 0.21840277777777778,
+          "cpu_reserved_fraction": 0.12258254716981132,
+          "ram_reserved_fraction": 0.09627976190476191,
+          "scheduler_total_ns": 30288540,
+          "candidate_generation_total_ns": 8506070,
+          "runner_wall_ns": 53826480,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.39,
+          "complete_mean_jct_seconds": 3.7475,
+          "complete_makespan_seconds": 8.25,
+          "completed_subset_mean_jct_seconds": 3.7475,
+          "demand_blocking_score": 0.6737857907367889,
+          "gpu_reserved_fraction": 0.318232543486627,
+          "cpu_reserved_fraction": 0.17895803488251183,
+          "ram_reserved_fraction": 0.13985096630676097,
+          "scheduler_total_ns": 8849120,
+          "candidate_generation_total_ns": 8165080,
+          "runner_wall_ns": 30220380,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.42000000000000004,
+          "complete_mean_jct_seconds": 3.8375,
+          "complete_makespan_seconds": 8.45,
+          "completed_subset_mean_jct_seconds": 3.8375,
+          "demand_blocking_score": 0.6676606740234369,
+          "gpu_reserved_fraction": 0.31590450115858465,
+          "cpu_reserved_fraction": 0.16160342008061623,
+          "ram_reserved_fraction": 0.13236797310948206,
+          "scheduler_total_ns": 28636400,
+          "candidate_generation_total_ns": 8169550,
+          "runner_wall_ns": 50997340,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.42000000000000004,
+          "complete_mean_jct_seconds": 3.8375,
+          "complete_makespan_seconds": 8.45,
+          "completed_subset_mean_jct_seconds": 3.8375,
+          "demand_blocking_score": 0.6676606740234369,
+          "gpu_reserved_fraction": 0.31590450115858465,
+          "cpu_reserved_fraction": 0.16160342008061623,
+          "ram_reserved_fraction": 0.13236797310948206,
+          "scheduler_total_ns": 28296440,
+          "candidate_generation_total_ns": 8262380,
+          "runner_wall_ns": 50252350,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.7,
+          "cohort_jobs": 4.7,
+          "started_jobs": 4.7,
+          "completed_jobs": 4.7,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.39,
+          "complete_mean_jct_seconds": 3.7475,
+          "complete_makespan_seconds": 8.25,
+          "completed_subset_mean_jct_seconds": 3.7475,
+          "demand_blocking_score": 0.6737857907367889,
+          "gpu_reserved_fraction": 0.318232543486627,
+          "cpu_reserved_fraction": 0.17895803488251183,
+          "ram_reserved_fraction": 0.13985096630676097,
+          "scheduler_total_ns": 30788370,
+          "candidate_generation_total_ns": 9007730,
+          "runner_wall_ns": 54598930,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    },
+    "cpu_tight": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.1,
+          "unfinished_jobs": 0.5,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 4.1225,
+          "demand_blocking_score": 0.5638888888888889,
+          "gpu_reserved_fraction": 0.23194444444444445,
+          "cpu_reserved_fraction": 0.12736111111111112,
+          "ram_reserved_fraction": 0.06979166666666667,
+          "scheduler_total_ns": 9413770,
+          "candidate_generation_total_ns": 8371020,
+          "runner_wall_ns": 30149210,
+          "transient_candidate_failures": 11.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 6,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.4,
+          "unfinished_jobs": 0.2,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 4.4191666666666665,
+          "demand_blocking_score": 0.5458333333333334,
+          "gpu_reserved_fraction": 0.2465277777777778,
+          "cpu_reserved_fraction": 0.1050925925925926,
+          "ram_reserved_fraction": 0.06294642857142857,
+          "scheduler_total_ns": 32546110,
+          "candidate_generation_total_ns": 8873580,
+          "runner_wall_ns": 55581100,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 8,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.2,
+          "unfinished_jobs": 0.4,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 4.2425,
+          "demand_blocking_score": 0.5680555555555555,
+          "gpu_reserved_fraction": 0.2388888888888889,
+          "cpu_reserved_fraction": 0.1175925925925926,
+          "ram_reserved_fraction": 0.06443452380952382,
+          "scheduler_total_ns": 31239160,
+          "candidate_generation_total_ns": 9532380,
+          "runner_wall_ns": 53519560,
+          "transient_candidate_failures": 12.2,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 7,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.4,
+          "unfinished_jobs": 0.2,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 4.409166666666667,
+          "demand_blocking_score": 0.5520833333333334,
+          "gpu_reserved_fraction": 0.24583333333333335,
+          "cpu_reserved_fraction": 0.10666666666666667,
+          "ram_reserved_fraction": 0.06383928571428571,
+          "scheduler_total_ns": 30708390,
+          "candidate_generation_total_ns": 8718150,
+          "runner_wall_ns": 52058600,
+          "transient_candidate_failures": 10.5,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 8,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.6,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.045,
+          "complete_mean_jct_seconds": 4.7875,
+          "complete_makespan_seconds": 10.65,
+          "completed_subset_mean_jct_seconds": 4.7875,
+          "demand_blocking_score": 0.6407142900095416,
+          "gpu_reserved_fraction": 0.27287722401937087,
+          "cpu_reserved_fraction": 0.14711058784722753,
+          "ram_reserved_fraction": 0.0819671567024089,
+          "scheduler_total_ns": 8965920,
+          "candidate_generation_total_ns": 8372610,
+          "runner_wall_ns": 28926960,
+          "transient_candidate_failures": 11.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.6,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.74625,
+          "complete_mean_jct_seconds": 4.64875,
+          "complete_makespan_seconds": 10.05,
+          "completed_subset_mean_jct_seconds": 4.64875,
+          "demand_blocking_score": 0.6786642948382074,
+          "gpu_reserved_fraction": 0.3053258675705452,
+          "cpu_reserved_fraction": 0.12960606699871235,
+          "ram_reserved_fraction": 0.07801663087052906,
+          "scheduler_total_ns": 31545810,
+          "candidate_generation_total_ns": 8294510,
+          "runner_wall_ns": 52908620,
+          "transient_candidate_failures": 10.6,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.6,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.9387500000000001,
+          "complete_mean_jct_seconds": 4.75375,
+          "complete_makespan_seconds": 10.25,
+          "completed_subset_mean_jct_seconds": 4.75375,
+          "demand_blocking_score": 0.6933052192202463,
+          "gpu_reserved_fraction": 0.29500314260517513,
+          "cpu_reserved_fraction": 0.1407840480151158,
+          "ram_reserved_fraction": 0.0785826931883917,
+          "scheduler_total_ns": 30178190,
+          "candidate_generation_total_ns": 8843160,
+          "runner_wall_ns": 50243340,
+          "transient_candidate_failures": 12.2,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.6,
+          "cohort_jobs": 4.6,
+          "started_jobs": 4.6,
+          "completed_jobs": 4.6,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.74625,
+          "complete_mean_jct_seconds": 4.63875,
+          "complete_makespan_seconds": 10.05,
+          "completed_subset_mean_jct_seconds": 4.63875,
+          "demand_blocking_score": 0.6854824766563893,
+          "gpu_reserved_fraction": 0.30456829181296946,
+          "cpu_reserved_fraction": 0.13132323871588408,
+          "ram_reserved_fraction": 0.07899065684455503,
+          "scheduler_total_ns": 32496660,
+          "candidate_generation_total_ns": 9741530,
+          "runner_wall_ns": 55440000,
+          "transient_candidate_failures": 10.5,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    },
+    "ram_tight": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.2,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 4.23,
+          "demand_blocking_score": 0.4847222222222222,
+          "gpu_reserved_fraction": 0.17881944444444445,
+          "cpu_reserved_fraction": 0.0702437106918239,
+          "ram_reserved_fraction": 0.10095486111111111,
+          "scheduler_total_ns": 9577630,
+          "candidate_generation_total_ns": 7381330,
+          "runner_wall_ns": 29999100,
+          "transient_candidate_failures": 12.7,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.2,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 3.94375,
+          "demand_blocking_score": 0.4326388888888889,
+          "gpu_reserved_fraction": 0.2003472222222222,
+          "cpu_reserved_fraction": 0.06792452830188679,
+          "ram_reserved_fraction": 0.06953125,
+          "scheduler_total_ns": 28202820,
+          "candidate_generation_total_ns": 8004130,
+          "runner_wall_ns": 49010850,
+          "transient_candidate_failures": 8.9,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.2,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 3.96875,
+          "demand_blocking_score": 0.4527777777777778,
+          "gpu_reserved_fraction": 0.19826388888888888,
+          "cpu_reserved_fraction": 0.07193396226415094,
+          "ram_reserved_fraction": 0.07265624999999999,
+          "scheduler_total_ns": 29830800,
+          "candidate_generation_total_ns": 8515940,
+          "runner_wall_ns": 50852040,
+          "transient_candidate_failures": 9.1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.2,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 3.91875,
+          "demand_blocking_score": 0.43125,
+          "gpu_reserved_fraction": 0.19965277777777776,
+          "cpu_reserved_fraction": 0.06926100628930817,
+          "ram_reserved_fraction": 0.07057291666666667,
+          "scheduler_total_ns": 27528000,
+          "candidate_generation_total_ns": 8264900,
+          "runner_wall_ns": 48407650,
+          "transient_candidate_failures": 8.8,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.3425,
+          "complete_mean_jct_seconds": 4.3825,
+          "complete_makespan_seconds": 9.025,
+          "completed_subset_mean_jct_seconds": 4.3825,
+          "demand_blocking_score": 0.6528399499986962,
+          "gpu_reserved_fraction": 0.2539365815250547,
+          "cpu_reserved_fraction": 0.10028994373522389,
+          "ram_reserved_fraction": 0.13698171495536257,
+          "scheduler_total_ns": 9656120,
+          "candidate_generation_total_ns": 8538690,
+          "runner_wall_ns": 30428100,
+          "transient_candidate_failures": 12.7,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.7112499999999999,
+          "complete_mean_jct_seconds": 4.05625,
+          "complete_makespan_seconds": 8.125,
+          "completed_subset_mean_jct_seconds": 4.05625,
+          "demand_blocking_score": 0.6481161486992689,
+          "gpu_reserved_fraction": 0.3038613918997551,
+          "cpu_reserved_fraction": 0.10145935179202563,
+          "ram_reserved_fraction": 0.10488213243136517,
+          "scheduler_total_ns": 27800870,
+          "candidate_generation_total_ns": 8259690,
+          "runner_wall_ns": 46749420,
+          "transient_candidate_failures": 8.9,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.7737499999999999,
+          "complete_mean_jct_seconds": 4.08125,
+          "complete_makespan_seconds": 8.125,
+          "completed_subset_mean_jct_seconds": 4.08125,
+          "demand_blocking_score": 0.6695976301807504,
+          "gpu_reserved_fraction": 0.30163916967753285,
+          "cpu_reserved_fraction": 0.10573608135177406,
+          "ram_reserved_fraction": 0.10821546576469851,
+          "scheduler_total_ns": 27875890,
+          "candidate_generation_total_ns": 8571270,
+          "runner_wall_ns": 47193320,
+          "transient_candidate_failures": 9.1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.3,
+          "cohort_jobs": 4.3,
+          "started_jobs": 4.3,
+          "completed_jobs": 4.3,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.69875,
+          "complete_mean_jct_seconds": 4.03125,
+          "complete_makespan_seconds": 8.075,
+          "completed_subset_mean_jct_seconds": 4.03125,
+          "demand_blocking_score": 0.6542699948531151,
+          "gpu_reserved_fraction": 0.3060836141219773,
+          "cpu_reserved_fraction": 0.1078018771911548,
+          "ram_reserved_fraction": 0.11026674781598056,
+          "scheduler_total_ns": 28548490,
+          "candidate_generation_total_ns": 8665730,
+          "runner_wall_ns": 49264100,
+          "transient_candidate_failures": 8.8,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    },
+    "mixed": {
+      "window": {
+        "Sequential": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.1,
+          "unfinished_jobs": 0.4,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 3.8520833333333333,
+          "demand_blocking_score": 0.4979166666666667,
+          "gpu_reserved_fraction": 0.1954861111111111,
+          "cpu_reserved_fraction": 0.1053125,
+          "ram_reserved_fraction": 0.08519965277777777,
+          "scheduler_total_ns": 9659120,
+          "candidate_generation_total_ns": 8358790,
+          "runner_wall_ns": 30930240,
+          "transient_candidate_failures": 15.2,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 7,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.4,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 4.06625,
+          "demand_blocking_score": 0.41597222222222224,
+          "gpu_reserved_fraction": 0.215625,
+          "cpu_reserved_fraction": 0.0871875,
+          "ram_reserved_fraction": 0.06762152777777777,
+          "scheduler_total_ns": 29354040,
+          "candidate_generation_total_ns": 8343980,
+          "runner_wall_ns": 51481940,
+          "transient_candidate_failures": 13.1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.4,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 4.06625,
+          "demand_blocking_score": 0.4263888888888889,
+          "gpu_reserved_fraction": 0.2142361111111111,
+          "cpu_reserved_fraction": 0.09103009259259259,
+          "ram_reserved_fraction": 0.06727430555555555,
+          "scheduler_total_ns": 31190170,
+          "candidate_generation_total_ns": 8402440,
+          "runner_wall_ns": 53702170,
+          "transient_candidate_failures": 13.4,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.4,
+          "unfinished_jobs": 0.1,
+          "complete_mean_wait_seconds": null,
+          "complete_mean_jct_seconds": null,
+          "complete_makespan_seconds": null,
+          "completed_subset_mean_jct_seconds": 3.97375,
+          "demand_blocking_score": 0.43194444444444446,
+          "gpu_reserved_fraction": 0.21215277777777777,
+          "cpu_reserved_fraction": 0.09505787037037038,
+          "ram_reserved_fraction": 0.07282986111111112,
+          "scheduler_total_ns": 28169900,
+          "candidate_generation_total_ns": 8084650,
+          "runner_wall_ns": 49939070,
+          "transient_candidate_failures": 13.2,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 9,
+          "terminations": {
+            "FIXED_WINDOW": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      },
+      "drain": {
+        "Sequential": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 1.16125,
+          "complete_mean_jct_seconds": 4.3825,
+          "complete_makespan_seconds": 10.05,
+          "completed_subset_mean_jct_seconds": 4.3825,
+          "demand_blocking_score": 0.6177151468213175,
+          "gpu_reserved_fraction": 0.24850183288730848,
+          "cpu_reserved_fraction": 0.13545959010563474,
+          "ram_reserved_fraction": 0.10634499705063252,
+          "scheduler_total_ns": 9352570,
+          "candidate_generation_total_ns": 7768890,
+          "runner_wall_ns": 29943250,
+          "transient_candidate_failures": 15.2,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "HeraJoint": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.7412500000000001,
+          "complete_mean_jct_seconds": 4.1975,
+          "complete_makespan_seconds": 9.5,
+          "completed_subset_mean_jct_seconds": 4.1975,
+          "demand_blocking_score": 0.5327361825748923,
+          "gpu_reserved_fraction": 0.2764707684963852,
+          "cpu_reserved_fraction": 0.11077488299879192,
+          "ram_reserved_fraction": 0.08629710944582861,
+          "scheduler_total_ns": 28251520,
+          "candidate_generation_total_ns": 8259990,
+          "runner_wall_ns": 48399880,
+          "transient_candidate_failures": 13.1,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoFragmentation": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.76125,
+          "complete_mean_jct_seconds": 4.1975,
+          "complete_makespan_seconds": 9.625,
+          "completed_subset_mean_jct_seconds": 4.1975,
+          "demand_blocking_score": 0.5363246993213038,
+          "gpu_reserved_fraction": 0.2703968716330146,
+          "cpu_reserved_fraction": 0.1137546809785899,
+          "ram_reserved_fraction": 0.08461250019542989,
+          "scheduler_total_ns": 29984220,
+          "candidate_generation_total_ns": 8068940,
+          "runner_wall_ns": 49929100,
+          "transient_candidate_failures": 13.4,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        },
+        "NoCpuRamCost": {
+          "submitted_jobs": 4.5,
+          "cohort_jobs": 4.5,
+          "started_jobs": 4.5,
+          "completed_jobs": 4.5,
+          "unfinished_jobs": 0,
+          "complete_mean_wait_seconds": 0.70625,
+          "complete_mean_jct_seconds": 4.105,
+          "complete_makespan_seconds": 9.3,
+          "completed_subset_mean_jct_seconds": 4.105,
+          "demand_blocking_score": 0.5651307235178203,
+          "gpu_reserved_fraction": 0.2788424693761506,
+          "cpu_reserved_fraction": 0.12681724833954436,
+          "ram_reserved_fraction": 0.09758731453643693,
+          "scheduler_total_ns": 27723020,
+          "candidate_generation_total_ns": 8477350,
+          "runner_wall_ns": 48262800,
+          "transient_candidate_failures": 13.2,
+          "already_fail_in_empty_cluster_candidate_failures": 0,
+          "unknown_candidate_evaluations": 0,
+          "traces": 10,
+          "complete_cohort_traces": 10,
+          "terminations": {
+            "COMPLETE": 10
+          },
+          "wall_metrics_are_not_subtracted_from_simulation": true
+        }
+      }
+    }
+  },
+  "paired_outcomes": {
+    "fragmentation": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 0,
+          "tie": 2,
+          "regressed": 0,
+          "incomplete": 8
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 0,
+          "tie": 2,
+          "regressed": 0,
+          "incomplete": 8
+        },
+        "complete_makespan_seconds": {
+          "improved": 0,
+          "tie": 2,
+          "regressed": 0,
+          "incomplete": 8
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 5,
+          "tie": 5,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 5,
+          "tie": 5,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 5,
+          "tie": 5,
+          "regressed": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "competition": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 0,
+          "tie": 2,
+          "regressed": 0,
+          "incomplete": 8
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 0,
+          "tie": 2,
+          "regressed": 0,
+          "incomplete": 8
+        },
+        "complete_makespan_seconds": {
+          "improved": 0,
+          "tie": 2,
+          "regressed": 0,
+          "incomplete": 8
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 2,
+          "tie": 8,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 2,
+          "tie": 8,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 2,
+          "tie": 8,
+          "regressed": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "cpu_demo": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "ram_demo": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 1,
+          "tie": 0,
+          "regressed": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "loose": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 0,
+          "tie": 6,
+          "regressed": 4,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 0,
+          "tie": 8,
+          "regressed": 2,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 0,
+          "tie": 8,
+          "regressed": 2,
+          "incomplete": 0
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 0,
+          "tie": 6,
+          "regressed": 4,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 0,
+          "tie": 8,
+          "regressed": 2,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 0,
+          "tie": 8,
+          "regressed": 2,
+          "incomplete": 0
+        }
+      }
+    },
+    "cpu_tight": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 2,
+          "tie": 3,
+          "regressed": 1,
+          "incomplete": 4
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 2,
+          "tie": 4,
+          "regressed": 0,
+          "incomplete": 4
+        },
+        "complete_makespan_seconds": {
+          "improved": 2,
+          "tie": 4,
+          "regressed": 0,
+          "incomplete": 4
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 4,
+          "tie": 3,
+          "regressed": 3,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 4,
+          "tie": 5,
+          "regressed": 1,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 4,
+          "tie": 6,
+          "regressed": 0,
+          "incomplete": 0
+        }
+      }
+    },
+    "ram_tight": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 6,
+          "tie": 2,
+          "regressed": 1,
+          "incomplete": 1
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 6,
+          "tie": 2,
+          "regressed": 1,
+          "incomplete": 1
+        },
+        "complete_makespan_seconds": {
+          "improved": 4,
+          "tie": 4,
+          "regressed": 1,
+          "incomplete": 1
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 7,
+          "tie": 2,
+          "regressed": 1,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 7,
+          "tie": 2,
+          "regressed": 1,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 5,
+          "tie": 4,
+          "regressed": 1,
+          "incomplete": 0
+        }
+      }
+    },
+    "mixed": {
+      "window": {
+        "complete_mean_jct_seconds": {
+          "improved": 2,
+          "tie": 3,
+          "regressed": 2,
+          "incomplete": 3
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 3,
+          "tie": 2,
+          "regressed": 2,
+          "incomplete": 3
+        },
+        "complete_makespan_seconds": {
+          "improved": 2,
+          "tie": 3,
+          "regressed": 2,
+          "incomplete": 3
+        }
+      },
+      "drain": {
+        "complete_mean_jct_seconds": {
+          "improved": 4,
+          "tie": 4,
+          "regressed": 2,
+          "incomplete": 0
+        },
+        "complete_mean_wait_seconds": {
+          "improved": 5,
+          "tie": 3,
+          "regressed": 2,
+          "incomplete": 0
+        },
+        "complete_makespan_seconds": {
+          "improved": 4,
+          "tie": 4,
+          "regressed": 2,
+          "incomplete": 0
+        }
+      }
+    }
+  }
+}

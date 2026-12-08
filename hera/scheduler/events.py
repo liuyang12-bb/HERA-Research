@@ -64,6 +64,8 @@ class ReplayResult:
     final_residual: dict
     mean_jct_seconds: float | None
     completed_samples: int | None
+    observation_end_seconds: float
+    termination: str
 
 
 _PRIORITY = {JobComplete: 0, ResourceRelease: 1, JobSubmit: 2, SchedulingRound: 3}
@@ -99,7 +101,7 @@ class _Occupancy:
         self.last = time
 
     def utilization(self, horizon):
-        return {kind.value: self.area[kind] / (horizon * capacity) if capacity else None
+        return {kind.value: self.area[kind] / (horizon * capacity) if horizon and capacity else None
                 for kind, capacity in self.capacity.items()}
 
 
@@ -109,21 +111,24 @@ class TraceReplay:
         self.provider = candidate_provider
         self.fragmentation = fragmentation if fragmentation is not None else FragmentationEstimator()
 
-    def run(self, events, *, horizon_seconds: float, simulate_execution: bool = False) -> ReplayResult:
+    def run(self, events, *, horizon_seconds: float, simulate_execution: bool = False,
+            drain: bool = False) -> ReplayResult:
+        """Replay within a fixed window or drain the event queue up to its safety limit."""
         if not isfinite(horizon_seconds) or horizon_seconds <= 0:
             raise ValueError("Replay horizon must be finite and positive")
-        state = _ReplayState(self, horizon_seconds, simulate_execution)
+        state = _ReplayState(self, horizon_seconds, simulate_execution, drain)
         for event in events:
             state.enqueue(event)
         return state.run()
 
 
 class _ReplayState:
-    def __init__(self, replay, horizon, simulate_execution):
+    def __init__(self, replay, horizon, simulate_execution, drain):
         self.scheduler = replay.scheduler
         self.provider = replay.provider
         self.horizon = horizon
         self.simulate_execution = simulate_execution
+        self.drain = drain
         self.ledger = self.scheduler.ledger
         self.heap = []
         self.sequence = count()
@@ -163,7 +168,15 @@ class _ReplayState:
                 self.round_times.remove(event.at)
                 self.schedule(event)
         snapshot = self.ledger.snapshot()
-        self.occupancy.advance(self.horizon, snapshot)
+        observation_end = self.horizon
+        termination = "FIXED_WINDOW"
+        if self.drain:
+            if self.heap:
+                termination = "SAFETY_LIMIT"
+            else:
+                observation_end = self.clock
+                termination = "BLOCKED" if self.pending or self.running else "COMPLETE"
+        self.occupancy.advance(observation_end, snapshot)
         self.ledger.validate()
         jct = (sum(at - self.submissions[owner] for owner, at in self.completions.items()) / len(self.completions)
                if self.completions else None)
@@ -182,7 +195,8 @@ class _ReplayState:
         return ReplayResult(
             self.horizon, self.submissions, self.starts, self.completions, tuple(self.pending), tuple(self.running),
             tuple(self.rounds), tuple(self.events), self.candidates, self.generation_ns,
-            self.occupancy.utilization(self.horizon), frag, residual_resources(snapshot), jct, completed_samples,
+            self.occupancy.utilization(observation_end), frag, residual_resources(snapshot), jct, completed_samples,
+            observation_end, termination,
         )
 
     def submit(self, event):
