@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "scope": "SUPPLEMENTAL_SHARED_CUDA_CONTEXT",
+  "reason": "Paired 160 MiB two-process treatments reached the original 1280 MiB floor; keep the floor and reduce framework residency",
+  "repeats": 5,
+  "pilot": "one baseline in a separate output directory, excluded from analysis",
+  "seed": 26061,
+  "cpu_quota_bp": 4000,
+  "commit_mib": 4096,
+  "minimum_available_mib": 1280,
+  "conditions": [
+    {"name":"gpu_only_reference","cpu_threads":0,"ram_mib":0},
+    {"name":"cpu_only_increment","cpu_threads":6,"ram_mib":0},
+    {"name":"ram_only_increment","cpu_threads":0,"ram_mib":64},
+    {"name":"combined_increment","cpu_threads":6,"ram_mib":64}
+  ]
+}
