@@ -1,0 +1,127 @@
+{
+  "version": 1,
+  "models": [
+    "resnet18_cifar",
+    "mobilenet_v2_cifar"
+  ],
+  "dataset": "CIFAR-10/train/data_batch_1.bin + deterministic CPU bicubic/Gaussian/Lanczos",
+  "global_batch": 32,
+  "microbatch": 16,
+  "gradient_accumulation": 2,
+  "affinity_logical_cpus": 8,
+  "allocator_guard_mib": 1536,
+  "seed": 26001,
+  "warmup_steps": 2,
+  "measured_steps": 7,
+  "poll_seconds": 0.05,
+  "phase_timeout_seconds": 150,
+  "host_minimum_available_mib": 4096,
+  "max_ballast_mib": 1024,
+  "A": {
+    "primary_workers": 2,
+    "primary_quota_bp": [
+      1000,
+      2000,
+      4000,
+      8000
+    ],
+    "secondary_workers": 0,
+    "secondary_quota_bp": [
+      1000,
+      8000
+    ],
+    "repeats": 5,
+    "job_commit_mib": 4096,
+    "preload_bundle": 3
+  },
+  "B": {
+    "model": "resnet18_cifar",
+    "workers": 2,
+    "quota_bp": 4000,
+    "job_commit_mib": 3072,
+    "levels_mib": [
+      0,
+      256,
+      512,
+      768,
+      1024
+    ],
+    "repeats": 3
+  },
+  "C": {
+    "workers": 2,
+    "quota_bp": 4000,
+    "job_commit_mib": 4096,
+    "paired_job_commit_mib": 6144,
+    "repeats": 5,
+    "conditions": [
+      {
+        "name": "gpu_only_reference",
+        "cpu_threads": 0,
+        "ram_mib": 0
+      },
+      {
+        "name": "cpu_only_increment",
+        "cpu_threads": 6,
+        "ram_mib": 0
+      },
+      {
+        "name": "ram_only_increment",
+        "cpu_threads": 0,
+        "ram_mib": 768
+      },
+      {
+        "name": "combined_increment",
+        "cpu_threads": 6,
+        "ram_mib": 768
+      }
+    ]
+  },
+  "D": {
+    "empirical_quantile": 0.95,
+    "simulation_headroom": 1.25
+  },
+  "E": {
+    "step_budget": 30,
+    "horizon_seconds": 100,
+    "search": {
+      "top_k": 16,
+      "placements_per_plan": 4,
+      "search_budget": 16
+    },
+    "scenarios": [
+      {
+        "id": "roomy",
+        "cpu_millicores": 8000,
+        "ram_mib": 4096
+      },
+      {
+        "id": "cpu_tight",
+        "cpu_millicores": 2000,
+        "ram_mib": 4096
+      },
+      {
+        "id": "ram_tight",
+        "cpu_millicores": 8000,
+        "ram_mib": 1300
+      },
+      {
+        "id": "mixed",
+        "cpu_millicores": 2000,
+        "ram_mib": 1300
+      }
+    ],
+    "orders": [
+      [
+        "resnet18_cifar",
+        "mobilenet_v2_cifar",
+        "resnet18_cifar"
+      ],
+      [
+        "mobilenet_v2_cifar",
+        "resnet18_cifar",
+        "mobilenet_v2_cifar"
+      ]
+    ]
+  }
+}
