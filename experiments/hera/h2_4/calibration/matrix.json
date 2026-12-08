@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "dataset": {
+    "name": "MNIST-train",
+    "source": "https://storage.googleapis.com/cvdf-datasets/mnist/",
+    "sha256": {
+      "train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+      "train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+    }
+  },
+  "repeats": 3,
+  "seed": 24024,
+  "global_batch": 64,
+  "warmup_steps": 3,
+  "measured_steps": 20,
+  "sample_interval_seconds": 0.1,
+  "run_timeout_seconds": 180,
+  "cpu_controls": {
+    "windows_default_basis_points": 4000,
+    "linux_default_millicores": 4000
+  },
+  "configs": {
+    "loader-quota-low": {
+      "workload": "dataloader",
+      "microbatch": 32,
+      "workers": 2,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 1000,
+      "linux_cpu_millicores": 1000
+    },
+    "loader-quota-high": {
+      "workload": "dataloader",
+      "microbatch": 32,
+      "workers": 2,
+      "pin_memory": false
+    },
+    "loader-workers0": {
+      "workload": "dataloader",
+      "microbatch": 32,
+      "workers": 0,
+      "pin_memory": false
+    },
+    "ram-limit-low": {
+      "workload": "host_ram",
+      "microbatch": 32,
+      "workers": 0,
+      "pin_memory": false,
+      "memory_limit_mib": 2048
+    },
+    "ram-limit-high": {
+      "workload": "host_ram",
+      "microbatch": 32,
+      "workers": 0,
+      "pin_memory": false,
+      "memory_limit_mib": 4096
+    },
+    "compute-micro32": {
+      "workload": "gpu_compute",
+      "microbatch": 32,
+      "workers": 0,
+      "pin_memory": false
+    },
+    "compute-micro16": {
+      "workload": "gpu_compute",
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false
+    },
+    "h2d-pageable": {
+      "workload": "h2d",
+      "microbatch": 32,
+      "workers": 0,
+      "pin_memory": false
+    },
+    "h2d-pinned": {
+      "workload": "h2d",
+      "microbatch": 32,
+      "workers": 0,
+      "pin_memory": true
+    }
+  },
+  "concurrent_groups": [
+    [
+      "loader-quota-high",
+      "compute-micro32"
+    ]
+  ]
+}
