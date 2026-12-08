@@ -15,8 +15,8 @@
   "measured_steps": 7,
   "poll_seconds": 0.05,
   "phase_timeout_seconds": 150,
-  "host_minimum_available_mib": 4096,
-  "max_ballast_mib": 1024,
+  "host_minimum_available_mib": 1280,
+  "max_ballast_mib": 352,
   "A": {
     "primary_workers": 2,
     "primary_quota_bp": [
@@ -32,19 +32,19 @@
     ],
     "repeats": 5,
     "job_commit_mib": 4096,
-    "preload_bundle": 3
+    "preload_bundle": 2
   },
   "B": {
     "model": "resnet18_cifar",
     "workers": 2,
     "quota_bp": 4000,
-    "job_commit_mib": 3072,
+    "job_commit_mib": 2432,
     "levels_mib": [
       0,
-      256,
-      512,
-      768,
-      1024
+      64,
+      128,
+      224,
+      352
     ],
     "repeats": 3
   },
@@ -68,12 +68,12 @@
       {
         "name": "ram_only_increment",
         "cpu_threads": 0,
-        "ram_mib": 768
+        "ram_mib": 160
       },
       {
         "name": "combined_increment",
         "cpu_threads": 6,
-        "ram_mib": 768
+        "ram_mib": 160
       }
     ]
   },
@@ -123,5 +123,7 @@
         "mobilenet_v2_cifar"
       ]
     ]
-  }
+  },
+  "preload_another_min_available_mib": 2900,
+  "absolute_emergency_available_mib": 896
 }
