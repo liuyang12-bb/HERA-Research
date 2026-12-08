@@ -1,0 +1,2013 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:hera:resource-schema:1.0.0",
+  "title": "HERA H1 resource and execution model",
+  "description": "Structural contract. Runtime admission additionally validates references, identifiers, topology, certified bounds, and all-node resource accounting.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "jobs",
+    "execution_plans",
+    "gpu_configurations",
+    "cpu_requirements",
+    "host_memory_requirements",
+    "bandwidth_requirements",
+    "node_placements",
+    "performance_predictions",
+    "transition_costs"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0.0"
+    },
+    "jobs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/Job"
+      },
+      "minItems": 0
+    },
+    "execution_plans": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ExecutionPlan"
+      },
+      "minItems": 0
+    },
+    "gpu_configurations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/GPUConfiguration"
+      },
+      "minItems": 0
+    },
+    "cpu_requirements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/CPURequirement"
+      },
+      "minItems": 0
+    },
+    "host_memory_requirements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/HostMemoryRequirement"
+      },
+      "minItems": 0
+    },
+    "bandwidth_requirements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/BandwidthRequirement"
+      },
+      "minItems": 0
+    },
+    "node_placements": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/NodePlacement"
+      },
+      "minItems": 0
+    },
+    "performance_predictions": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/PerformancePrediction"
+      },
+      "minItems": 0
+    },
+    "transition_costs": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/TransitionCost"
+      },
+      "minItems": 0
+    }
+  },
+  "$defs": {
+    "Provenance": {
+      "description": "Evidence identity for a value or record. Optional digest and observation time are retained when available.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "source",
+        "revision",
+        "locator",
+        "validity_domain"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "SOURCE_IMPLEMENTATION",
+            "PUBLIC_MEASURED",
+            "PUBLIC_ESTIMATED",
+            "CALIBRATED_MEASURED",
+            "CALIBRATED_ESTIMATED",
+            "USER_DECLARED",
+            "DESIGN_ASSUMPTION",
+            "UNKNOWN"
+          ]
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1
+        },
+        "validity_domain": {
+          "type": "string",
+          "minLength": 1
+        },
+        "content_sha256": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "observed_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+    "Scope": {
+      "description": "A selector identifies the plan role/rank/device/node/NUMA or link. A shared object requires an explicit sharing key and domain.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "kind",
+        "selector",
+        "accounting",
+        "sharing_key"
+      ],
+      "properties": {
+        "kind": {
+          "enum": [
+            "JOB",
+            "RANK",
+            "GPU",
+            "NODE",
+            "NUMA",
+            "LINK"
+          ]
+        },
+        "selector": {
+          "type": "string",
+          "minLength": 1
+        },
+        "accounting": {
+          "enum": [
+            "EXCLUSIVE",
+            "SHARED_ON_DOMAIN"
+          ]
+        },
+        "sharing_key": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "accounting": {
+                "const": "SHARED_ON_DOMAIN"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "sharing_key": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "sharing_key": {
+                "type": "null"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "Metric": {
+      "description": "Numeric value with units and provenance. UNKNOWN and FAILED cannot have a numeric value. Confidence bounds alone do not authorize hard admission.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "status",
+        "value",
+        "unit",
+        "sources"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "KNOWN",
+            "UNKNOWN",
+            "FAILED"
+          ]
+        },
+        "value": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "unit": {
+          "enum": [
+            "bytes",
+            "bytes_per_second",
+            "millicores",
+            "threads",
+            "cpu_seconds_per_step",
+            "work_units_per_second",
+            "seconds_per_step",
+            "seconds",
+            "samples_per_second",
+            "count",
+            "bytes_per_step",
+            "optimizer_steps"
+          ]
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 0
+        },
+        "reason": {
+          "type": "string",
+          "minLength": 1
+        },
+        "lower": {
+          "type": "number",
+          "minimum": 0
+        },
+        "upper": {
+          "type": "number",
+          "minimum": 0
+        },
+        "bound_semantics": {
+          "enum": [
+            "CERTIFIED_ENVELOPE",
+            "CONFIDENCE_INTERVAL",
+            "EMPIRICAL_RANGE"
+          ]
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "status": {
+                "const": "KNOWN"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "value": {
+                "type": "number",
+                "minimum": 0
+              },
+              "sources": {
+                "minItems": 1,
+                "items": {
+                  "properties": {
+                    "kind": {
+                      "not": {
+                        "const": "UNKNOWN"
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "value": {
+                "type": "null"
+              }
+            },
+            "required": [
+              "reason"
+            ],
+            "not": {
+              "anyOf": [
+                {
+                  "required": [
+                    "lower"
+                  ]
+                },
+                {
+                  "required": [
+                    "upper"
+                  ]
+                },
+                {
+                  "required": [
+                    "bound_semantics"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "dependentRequired": {
+            "lower": [
+              "upper",
+              "bound_semantics"
+            ],
+            "upper": [
+              "lower",
+              "bound_semantics"
+            ],
+            "bound_semantics": [
+              "lower",
+              "upper"
+            ]
+          }
+        }
+      ]
+    },
+    "Job": {
+      "description": "Workload identity, optimizer-step progress and scheduler policy. A null active binding indicates no allocation.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "sources",
+        "job_id",
+        "tenant_id",
+        "workload_fingerprint",
+        "model_revision",
+        "input_signature",
+        "dtype",
+        "optimizer_signature",
+        "training_semantics_version",
+        "remaining_optimizer_steps",
+        "global_batch_samples",
+        "policy_class",
+        "step_slo",
+        "active_binding_id",
+        "admission_generation"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1
+        },
+        "job_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "tenant_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "workload_fingerprint": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "model_revision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "input_signature": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dtype": {
+          "type": "string",
+          "minLength": 1
+        },
+        "optimizer_signature": {
+          "type": "string",
+          "minLength": 1
+        },
+        "training_semantics_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "remaining_optimizer_steps": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "global_batch_samples": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "policy_class": {
+          "type": "string",
+          "minLength": 1
+        },
+        "step_slo": {
+          "description": "Optional policy target represented by UNKNOWN when no target is declared.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "seconds_per_step"
+                }
+              }
+            }
+          ]
+        },
+        "active_binding_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^sha256:[a-f0-9]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "admission_generation": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "ParallelStage": {
+      "description": "Explicit per-stage operator partition and rank mesh declaration; graph/order and rank consistency are semantic checks.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "stage_id",
+        "operator_ids",
+        "rank_ids",
+        "dp",
+        "tp",
+        "compute_role",
+        "partition_version"
+      ],
+      "properties": {
+        "stage_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "operator_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 1
+        },
+        "rank_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "minItems": 1
+        },
+        "dp": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "tp": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "compute_role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "partition_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ExecutionPlan": {
+      "description": "Full candidate execution identity. Raw plan labels and aggregate profile shapes do not instantiate this definition.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "sources",
+        "plan_id",
+        "workload_fingerprint",
+        "gpu_configuration_id",
+        "backend",
+        "backend_version",
+        "plan_manifest_version",
+        "pipeline_schedule",
+        "pp",
+        "stages",
+        "global_batch_samples",
+        "microbatch_samples",
+        "gradient_accumulation_steps",
+        "activation_checkpointing",
+        "zero_stage",
+        "offload",
+        "execution_options_sha256"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "workload_fingerprint": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "backend": {
+          "type": "string",
+          "minLength": 1
+        },
+        "backend_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "plan_manifest_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pipeline_schedule": {
+          "type": "string",
+          "minLength": 1
+        },
+        "pp": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "stages": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/ParallelStage"
+          },
+          "minItems": 1
+        },
+        "global_batch_samples": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "microbatch_samples": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "gradient_accumulation_steps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "activation_checkpointing": {
+          "type": "string",
+          "minLength": 1
+        },
+        "zero_stage": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 3
+        },
+        "offload": {
+          "description": "Explicit offload semantics. NONE has an empty object list.",
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "target",
+            "objects",
+            "implementation_version",
+            "pinned_buffers"
+          ],
+          "properties": {
+            "target": {
+              "enum": [
+                "NONE",
+                "HOST",
+                "NVME"
+              ]
+            },
+            "objects": {
+              "type": "array",
+              "items": {
+                "enum": [
+                  "PARAMETERS",
+                  "GRADIENTS",
+                  "OPTIMIZER",
+                  "ACTIVATIONS"
+                ]
+              },
+              "minItems": 0
+            },
+            "implementation_version": {
+              "type": "string",
+              "minLength": 1
+            },
+            "pinned_buffers": {
+              "type": "boolean"
+            }
+          },
+          "allOf": [
+            {
+              "if": {
+                "properties": {
+                  "target": {
+                    "const": "NONE"
+                  }
+                }
+              },
+              "then": {
+                "properties": {
+                  "objects": {
+                    "maxItems": 0
+                  },
+                  "pinned_buffers": {
+                    "const": false
+                  }
+                }
+              },
+              "else": {
+                "properties": {
+                  "objects": {
+                    "minItems": 1,
+                    "uniqueItems": true
+                  }
+                }
+              }
+            }
+          ]
+        },
+        "execution_options_sha256": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        }
+      }
+    },
+    "GPUGroup": {
+      "description": "Homogeneous GPU group within one abstract node role.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_role",
+        "sku",
+        "gpu_count",
+        "architectural_signature",
+        "vram_capacity"
+      ],
+      "properties": {
+        "node_role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 1
+        },
+        "gpu_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "architectural_signature": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vram_capacity": {
+          "description": "Physical capacity per device, from inventory of the specified SKU.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "GPUConfiguration": {
+      "description": "Versioned GPU shape. Mixed SKU groups are expressible and outside H2 initial admission.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "sources",
+        "gpu_configuration_id",
+        "mode",
+        "groups",
+        "total_gpus",
+        "topology_class",
+        "software_stack_id"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "mode": {
+          "enum": [
+            "HOMOGENEOUS",
+            "MIXED"
+          ]
+        },
+        "groups": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/GPUGroup"
+          },
+          "minItems": 1
+        },
+        "total_gpus": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "topology_class": {
+          "type": "string",
+          "minLength": 1
+        },
+        "software_stack_id": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "CPURequirement": {
+      "description": "Plan- and binding-specific CPU demand and service measurements.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "plan_id",
+        "gpu_configuration_id",
+        "binding_id",
+        "placement_domain_id",
+        "scope",
+        "phase",
+        "requirement_id",
+        "execution_role",
+        "reserved_cpu",
+        "worker_threads",
+        "cpu_work",
+        "cpu_rate",
+        "work_unit",
+        "affinity_policy"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "binding_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "placement_domain_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "phase": {
+          "enum": [
+            "STEADY",
+            "CHECKPOINT",
+            "INIT",
+            "TRANSFER",
+            "WARMUP",
+            "RECOVERY"
+          ]
+        },
+        "requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "execution_role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reserved_cpu": {
+          "description": "Schedulable CPU reservation; 1,000 mCPU represents one logical CPU entitlement.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "millicores"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "worker_threads": {
+          "description": "Configured software worker threads in scope; not equivalent to cores.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "threads"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "cpu_work": {
+          "description": "Processor time summed over workers for one optimizer step.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "cpu_seconds_per_step"
+                }
+              }
+            }
+          ]
+        },
+        "cpu_rate": {
+          "description": "CPU work achieved per second at the given host allocations.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "work_units_per_second"
+                }
+              }
+            }
+          ]
+        },
+        "work_unit": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "affinity_policy": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "cpu_rate": {
+                "properties": {
+                  "status": {
+                    "const": "KNOWN"
+                  }
+                }
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "work_unit": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    },
+    "HostMemoryRequirement": {
+      "description": "Host capacity by phase and NUMA domain. Host bandwidth uses BandwidthRequirement.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "plan_id",
+        "gpu_configuration_id",
+        "binding_id",
+        "placement_domain_id",
+        "scope",
+        "phase",
+        "requirement_id",
+        "resident",
+        "peak",
+        "pinned",
+        "numa_policy",
+        "allocation_kind"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "binding_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "placement_domain_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "phase": {
+          "enum": [
+            "STEADY",
+            "CHECKPOINT",
+            "INIT",
+            "TRANSFER",
+            "WARMUP",
+            "RECOVERY"
+          ]
+        },
+        "requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "resident": {
+          "description": "Steady resident host memory attributed to scope.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "peak": {
+          "description": "Host-memory capacity bound for this phase including pinned subset.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "pinned": {
+          "description": "Pinned host-memory subset with explicit accounting identity.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "numa_policy": {
+          "enum": [
+            "LOCAL_REQUIRED",
+            "LOCAL_PREFERRED",
+            "INTERLEAVE",
+            "ANY"
+          ]
+        },
+        "allocation_kind": {
+          "enum": [
+            "ANONYMOUS",
+            "PINNED_SUBSET",
+            "PAGE_CACHE",
+            "SHARED_SEGMENT",
+            "MIXED"
+          ]
+        }
+      }
+    },
+    "BandwidthRequirement": {
+      "description": "Versioned link demand. Hard reservation requires evidence and an enforceable domain; duplex/group capacities are validated outside the schema.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "plan_id",
+        "gpu_configuration_id",
+        "binding_id",
+        "placement_domain_id",
+        "scope",
+        "phase",
+        "requirement_id",
+        "channel",
+        "direction",
+        "sharing_domain_id",
+        "bytes_per_step",
+        "minimum_rate",
+        "burst_rate",
+        "duration",
+        "enforcement"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "binding_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "placement_domain_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "scope": {
+          "$ref": "#/$defs/Scope"
+        },
+        "phase": {
+          "enum": [
+            "STEADY",
+            "CHECKPOINT",
+            "INIT",
+            "TRANSFER",
+            "WARMUP",
+            "RECOVERY"
+          ]
+        },
+        "requirement_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "channel": {
+          "enum": [
+            "HOST_MEMORY",
+            "PCIE",
+            "GPU_FABRIC",
+            "INTER_NODE_NETWORK",
+            "CHECKPOINT_IO"
+          ]
+        },
+        "direction": {
+          "enum": [
+            "READ",
+            "WRITE",
+            "H2D",
+            "D2H",
+            "TX",
+            "RX",
+            "BIDIRECTIONAL"
+          ]
+        },
+        "sharing_domain_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "bytes_per_step": {
+          "description": "Traffic bytes per optimizer step on this path.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes_per_step"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "minimum_rate": {
+          "description": "Hard reservation when enforceable or UNKNOWN for best effort.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes_per_second"
+                }
+              }
+            }
+          ]
+        },
+        "burst_rate": {
+          "description": "Peak service demand over the identified window.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes_per_second"
+                }
+              }
+            }
+          ]
+        },
+        "duration": {
+          "description": "Traffic or overlap window duration.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "seconds"
+                }
+              }
+            }
+          ]
+        },
+        "enforcement": {
+          "enum": [
+            "RESERVED",
+            "BEST_EFFORT"
+          ]
+        }
+      }
+    },
+    "RankBinding": {
+      "description": "Physical binding of a training rank. Null topology fields are unresolved and require assessment under plan policy.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "rank_id",
+        "stage_id",
+        "gpu_id",
+        "sku",
+        "numa_id",
+        "pcie_root_id",
+        "vram_reservation"
+      ],
+      "properties": {
+        "rank_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "stage_id": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "gpu_id": {
+          "type": "string",
+          "minLength": 1,
+          "description": "A physical device identifier. Multiple ranks can share it only if execution policy and VRAM accounting explicitly allow this."
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 1
+        },
+        "numa_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pcie_root_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "vram_reservation": {
+          "description": "Peak GPU memory bound for this rank in the exact selected binding. Capacity is checked per actual device, including overlapping ranks.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "PlacedNode": {
+      "description": "Actual node and its scoped rank, CPU/NUMA/link resource bindings.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "node_id",
+        "node_role",
+        "ranks",
+        "cpu_set",
+        "numa_ids",
+        "path_ids",
+        "requirement_ids"
+      ],
+      "properties": {
+        "node_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "node_role": {
+          "type": "string",
+          "minLength": 1
+        },
+        "ranks": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/RankBinding"
+          },
+          "minItems": 0
+        },
+        "cpu_set": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "minItems": 0
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "numa_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "path_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        },
+        "requirement_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "NodePlacement": {
+      "description": "Gang binding at a snapshot generation. A coordinator-only node may have no training ranks.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "sources",
+        "plan_id",
+        "gpu_configuration_id",
+        "binding_id",
+        "placement_domain_id",
+        "placement_id",
+        "capacity_snapshot_version",
+        "topology_snapshot_version",
+        "assignment_generation",
+        "nodes",
+        "apply_status",
+        "requirement_ids"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "binding_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "placement_domain_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "placement_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "capacity_snapshot_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "topology_snapshot_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "assignment_generation": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "nodes": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/PlacedNode"
+          },
+          "minItems": 1
+        },
+        "apply_status": {
+          "enum": [
+            "PROPOSED",
+            "RESERVED",
+            "ACTIVE",
+            "RELEASED"
+          ]
+        },
+        "requirement_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "minItems": 0
+        }
+      }
+    },
+    "PerformancePrediction": {
+      "description": "Performance bound to exact allocation, workload, placement and contention domain; component durations are not summed implicitly.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "sources",
+        "plan_id",
+        "gpu_configuration_id",
+        "binding_id",
+        "placement_domain_id",
+        "prediction_id",
+        "workload_fingerprint",
+        "model_version",
+        "allocation_signature",
+        "contention_signature",
+        "step_kind",
+        "iteration_time",
+        "throughput",
+        "components",
+        "overlap_model_version"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "binding_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "placement_domain_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "prediction_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "workload_fingerprint": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "model_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "allocation_signature": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "contention_signature": {
+          "type": "string",
+          "minLength": 1
+        },
+        "step_kind": {
+          "const": "OPTIMIZER_STEP"
+        },
+        "iteration_time": {
+          "description": "Predicted or observed end-to-end steady iteration latency.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "seconds_per_step"
+                }
+              }
+            }
+          ]
+        },
+        "throughput": {
+          "description": "Validated batch throughput on the same semantic step and allocation.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "samples_per_second"
+                }
+              }
+            }
+          ]
+        },
+        "components": {
+          "type": "array",
+          "items": {
+            "description": "Optional component duration.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "name",
+              "duration"
+            ],
+            "properties": {
+              "name": {
+                "enum": [
+                  "GPU_EXECUTION",
+                  "CPU_OPTIMIZER",
+                  "DATA_PIPELINE",
+                  "PCIE",
+                  "GPU_COMMUNICATION",
+                  "NUMA_REMOTE",
+                  "OTHER"
+                ]
+              },
+              "duration": {
+                "description": "Component duration before overlap correction.",
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Metric"
+                  },
+                  {
+                    "properties": {
+                      "unit": {
+                        "const": "seconds_per_step"
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          },
+          "minItems": 0
+        },
+        "overlap_model_version": {
+          "anyOf": [
+            {
+              "type": "string",
+              "minLength": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "TransitionCost": {
+      "description": "Versioned old-to-new transformation. Per-node/device/window peak capacity is derived from phase requirements and live allocation masks.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "record_version",
+        "sources",
+        "transition_id",
+        "mode",
+        "old_binding_id",
+        "new_binding_id",
+        "old_placement_id",
+        "new_placement_id",
+        "transition_model_version",
+        "allowed_checkpoint_format",
+        "checkpoint_bytes",
+        "lost_work",
+        "outage",
+        "phases"
+      ],
+      "properties": {
+        "record_version": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/Provenance"
+          },
+          "minItems": 1
+        },
+        "transition_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "mode": {
+          "enum": [
+            "IN_PLACE",
+            "CHECKPOINT_RESTART",
+            "INCREMENTAL_RESHARD"
+          ]
+        },
+        "old_binding_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "new_binding_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "old_placement_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "new_placement_id": {
+          "type": "string",
+          "pattern": "^sha256:[a-f0-9]{64}$"
+        },
+        "transition_model_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "allowed_checkpoint_format": {
+          "type": "string",
+          "minLength": 1
+        },
+        "checkpoint_bytes": {
+          "description": "Bytes written to the checkpoint or incremental transfer path.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "bytes"
+                },
+                "value": {
+                  "anyOf": [
+                    {
+                      "type": "integer",
+                      "minimum": 0
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "lower": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "upper": {
+                  "type": "integer",
+                  "minimum": 0
+                }
+              }
+            }
+          ]
+        },
+        "lost_work": {
+          "description": "Lost or replayed optimizer steps.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "optimizer_steps"
+                }
+              }
+            }
+          ]
+        },
+        "outage": {
+          "description": "Critical-path pause until target is ready and committed.",
+          "allOf": [
+            {
+              "$ref": "#/$defs/Metric"
+            },
+            {
+              "properties": {
+                "unit": {
+                  "const": "seconds"
+                }
+              }
+            }
+          ]
+        },
+        "phases": {
+          "type": "array",
+          "items": {
+            "description": "Phase-specific reservations represent incremental requirements over counted old/new allocations.",
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "phase",
+              "delay",
+              "extra_requirement_ids",
+              "extra_gpu_requirements"
+            ],
+            "properties": {
+              "phase": {
+                "enum": [
+                  "RESERVATION",
+                  "CHECKPOINT",
+                  "TRANSFER",
+                  "RESHARD",
+                  "COMPILE",
+                  "RESTORE",
+                  "WARMUP",
+                  "ACK",
+                  "ROLLBACK"
+                ]
+              },
+              "delay": {
+                "description": "Phase elapsed time; phase overlap is modeled separately.",
+                "allOf": [
+                  {
+                    "$ref": "#/$defs/Metric"
+                  },
+                  {
+                    "properties": {
+                      "unit": {
+                        "const": "seconds"
+                      }
+                    }
+                  }
+                ]
+              },
+              "extra_requirement_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "minItems": 0
+              },
+              "extra_gpu_requirements": {
+                "description": "Additional GPU ownership or GPU bytes over the live old/new bindings in this window.",
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "node_id",
+                    "gpu_id",
+                    "exclusive_device_required",
+                    "temporary_vram"
+                  ],
+                  "properties": {
+                    "node_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "gpu_id": {
+                      "type": "string",
+                      "minLength": 1
+                    },
+                    "exclusive_device_required": {
+                      "type": "boolean"
+                    },
+                    "temporary_vram": {
+                      "description": "Incremental GPU bytes in this phase per device.",
+                      "allOf": [
+                        {
+                          "$ref": "#/$defs/Metric"
+                        },
+                        {
+                          "properties": {
+                            "unit": {
+                              "const": "bytes"
+                            },
+                            "value": {
+                              "anyOf": [
+                                {
+                                  "type": "integer",
+                                  "minimum": 0
+                                },
+                                {
+                                  "type": "null"
+                                }
+                              ]
+                            },
+                            "lower": {
+                              "type": "integer",
+                              "minimum": 0
+                            },
+                            "upper": {
+                              "type": "integer",
+                              "minimum": 0
+                            }
+                          }
+                        }
+                      ]
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "minItems": 1
+        }
+      }
+    }
+  }
+}
