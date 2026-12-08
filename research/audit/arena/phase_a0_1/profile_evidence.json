@@ -1,0 +1,131 @@
+{
+  "inputs": {
+    "database/prof_database.pkl": {
+      "bytes": 9417,
+      "sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+      "opcodes": [
+        "BINFLOAT",
+        "EMPTY_DICT",
+        "FRAME",
+        "MARK",
+        "MEMOIZE",
+        "PROTO",
+        "SETITEM",
+        "SETITEMS",
+        "SHORT_BINUNICODE",
+        "STOP"
+      ]
+    },
+    "runtime/jaxpr/prof_log/optimal/prof_database_opt.pkl": {
+      "bytes": 9404,
+      "sha256": "9483b4baa739adca9b1676af6c78482d89c67ef8f6c5bc37d7e594fdb90fbece",
+      "opcodes": [
+        "BINFLOAT",
+        "EMPTY_DICT",
+        "FRAME",
+        "MARK",
+        "MEMOIZE",
+        "PROTO",
+        "SETITEM",
+        "SETITEMS",
+        "SHORT_BINUNICODE",
+        "STOP"
+      ]
+    },
+    "runtime/jaxpr/prof_log/estimate_all/prof_database_est.pkl": {
+      "bytes": 117251,
+      "sha256": "1ab2b4067b52f246d1afd6b9b139993e02b4bae22362244f5019429a19cd43da",
+      "opcodes": [
+        "APPEND",
+        "APPENDS",
+        "BINFLOAT",
+        "BININT",
+        "BININT1",
+        "EMPTY_DICT",
+        "EMPTY_LIST",
+        "FRAME",
+        "MARK",
+        "MEMOIZE",
+        "PROTO",
+        "SETITEM",
+        "SETITEMS",
+        "SHORT_BINUNICODE",
+        "STOP",
+        "TUPLE",
+        "TUPLE3"
+      ]
+    }
+  },
+  "published_sections": [
+    "optimal"
+  ],
+  "normalized_optimal_equals_published": true,
+  "normalized_optimal_model_batch_keys": 46,
+  "published_device_rows": 329,
+  "estimated_model_batch_keys": 54,
+  "estimated_device_keys": 549,
+  "estimated_nonempty_device_keys": 381,
+  "estimated_device_keys_with_plan_rows": 373,
+  "estimated_device_keys_with_sentinel_rows": 8,
+  "estimated_sentinel_rows": 120,
+  "estimated_plan_rows": 2228,
+  "common_device_keys_including_empty_estimate": 243,
+  "common_device_keys_with_estimates": 182,
+  "estimated_plan_rows_by_gpu_type": {
+    "a10": 889,
+    "a100": 482,
+    "a40": 857
+  },
+  "estimated_plan_rows_by_gpu_count": {
+    "1": 32,
+    "2": 356,
+    "4": 949,
+    "8": 480,
+    "16": 411
+  },
+  "estimated_plan_rows_by_pp_dp_mp": {
+    "1/1/1": 32,
+    "1/1/16": 32,
+    "1/1/2": 134,
+    "1/1/4": 153,
+    "1/1/8": 49,
+    "1/16/1": 20,
+    "1/2/1": 133,
+    "1/2/2": 152,
+    "1/2/4": 49,
+    "1/2/8": 29,
+    "1/4/1": 150,
+    "1/4/2": 50,
+    "1/4/4": 32,
+    "1/8/1": 49,
+    "1/8/2": 28,
+    "16/1/1": 18,
+    "2/1/1": 89,
+    "2/1/2": 176,
+    "2/1/4": 49,
+    "2/1/8": 28,
+    "2/2/1": 178,
+    "2/2/2": 50,
+    "2/2/4": 28,
+    "2/4/1": 49,
+    "2/4/2": 28,
+    "2/8/1": 28,
+    "4/1/1": 140,
+    "4/1/2": 49,
+    "4/1/4": 28,
+    "4/2/1": 50,
+    "4/2/2": 28,
+    "4/4/1": 28,
+    "8/1/1": 36,
+    "8/1/2": 28,
+    "8/2/1": 28
+  },
+  "dp_memory_keys": 36,
+  "dp_memory_row_lengths": [
+    5
+  ],
+  "dp_memory_value_counts": {
+    "minus_one": 90,
+    "positive": 90
+  }
+}
