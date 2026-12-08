@@ -1,0 +1,745 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HERA H2.4 workload resource profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "source_class",
+    "evidence_source",
+    "workload",
+    "execution_plan",
+    "gpu_configuration",
+    "placement",
+    "binding",
+    "cpu_requirement",
+    "host_memory_requirement",
+    "gpu_observation",
+    "performance_prediction"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "source_class": {
+      "enum": [
+        "MEASURED_TRAINING",
+        "PUBLIC_PROFILE",
+        "SYNTHETIC_FIXTURE"
+      ]
+    },
+    "evidence_source": {
+      "$ref": "#/$defs/EvidenceSource"
+    },
+    "workload": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Workload"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "execution_plan": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/ExecutionPlan"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "gpu_configuration": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/GPUConfiguration"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "placement": {
+      "anyOf": [
+        {
+          "$ref": "#/$defs/Placement"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "binding": {
+      "type": "object",
+      "required": [
+        "workload_id",
+        "plan_id",
+        "placement_id"
+      ],
+      "properties": {
+        "workload_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "plan_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "placement_id": {
+          "anyOf": [
+            {
+              "type": "string",
+              "pattern": "^sha256:[0-9a-f]{64}$"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "cpu_requirement": {
+      "$ref": "#/$defs/CPURequirement"
+    },
+    "host_memory_requirement": {
+      "$ref": "#/$defs/HostMemoryRequirement"
+    },
+    "gpu_observation": {
+      "$ref": "#/$defs/GPUObservation"
+    },
+    "performance_prediction": {
+      "$ref": "#/$defs/PerformancePrediction"
+    },
+    "phase": {
+      "enum": [
+        "SOLO",
+        "CONCURRENT"
+      ]
+    },
+    "configuration": {
+      "type": "string",
+      "minLength": 1
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repeat": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "steady_wall_start_unix_ns": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "steady_wall_end_unix_ns": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "step_seconds",
+          "h2d_stream_seconds",
+          "gpu_training_stream_seconds",
+          "one_pinned_microbatch_bytes",
+          "cross_entropy"
+        ],
+        "properties": {
+          "step_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "h2d_stream_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "gpu_training_stream_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "one_pinned_microbatch_bytes": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "cross_entropy": {
+            "type": "number",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "samples": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "offset_seconds",
+          "trainer_rss_bytes",
+          "process_tree_rss_bytes",
+          "interval_cpu_cores",
+          "device_gpu_busy_percent"
+        ],
+        "properties": {
+          "offset_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "trainer_rss_bytes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "process_tree_rss_bytes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "interval_cpu_cores": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "device_gpu_busy_percent": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "source_class": {
+            "const": "MEASURED_TRAINING"
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "configuration",
+          "phase",
+          "run_id",
+          "repeat",
+          "seed",
+          "steady_wall_start_unix_ns",
+          "steady_wall_end_unix_ns",
+          "steps",
+          "samples"
+        ],
+        "properties": {
+          "workload": {
+            "$ref": "#/$defs/Workload"
+          },
+          "execution_plan": {
+            "$ref": "#/$defs/ExecutionPlan"
+          },
+          "gpu_configuration": {
+            "$ref": "#/$defs/GPUConfiguration"
+          },
+          "placement": {
+            "$ref": "#/$defs/Placement"
+          },
+          "evidence_source": {
+            "required": [
+              "started_at_utc",
+              "finished_at_utc",
+              "os",
+              "os_version",
+              "cpu_logical_processors",
+              "memory_total_bytes",
+              "python",
+              "framework_version",
+              "driver_version"
+            ]
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "Quantity": {
+      "type": "object",
+      "required": [
+        "status",
+        "value",
+        "unit",
+        "scope",
+        "method",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "MEASURED",
+            "PUBLISHED",
+            "SIMULATED",
+            "UNKNOWN"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "object",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "status": {
+            "const": "UNKNOWN"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "null"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "value": {
+            "type": [
+              "number",
+              "object"
+            ],
+            "minimum": 0
+          },
+          "reason": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "EvidenceSource": {
+      "type": "object",
+      "required": [
+        "source_class",
+        "collector"
+      ],
+      "properties": {
+        "source_class": {
+          "enum": [
+            "MEASURED_TRAINING",
+            "PUBLIC_PROFILE",
+            "SYNTHETIC_FIXTURE"
+          ]
+        },
+        "collector": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "Workload": {
+      "type": "object",
+      "required": [
+        "id",
+        "variant",
+        "dataset",
+        "trainer_sha256",
+        "dtype",
+        "task"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "variant": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataset": {
+          "type": "object"
+        },
+        "trainer_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "dtype": {
+          "type": "string",
+          "minLength": 1
+        },
+        "task": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ExecutionPlan": {
+      "type": "object",
+      "required": [
+        "id",
+        "workload_id",
+        "gpu_configuration_id",
+        "global_batch",
+        "microbatch",
+        "accumulation_steps",
+        "optimizer",
+        "parallelism",
+        "dataloader_workers",
+        "pin_memory",
+        "seed_policy",
+        "loader_implementation",
+        "training_backend",
+        "framework_version",
+        "cuda_runtime_version"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "workload_id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "global_batch": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "microbatch": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "accumulation_steps": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "optimizer": {
+          "type": "string",
+          "minLength": 1
+        },
+        "parallelism": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dataloader_workers": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pin_memory": {
+          "type": "boolean"
+        },
+        "seed_policy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "loader_implementation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "training_backend": {
+          "type": "string",
+          "minLength": 1
+        },
+        "framework_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cuda_runtime_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "GPUConfiguration": {
+      "type": "object",
+      "required": [
+        "id",
+        "sku",
+        "count",
+        "memory_bytes_per_device"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 1
+        },
+        "count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "memory_bytes_per_device": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "Placement": {
+      "type": "object",
+      "required": [
+        "id",
+        "host_label",
+        "device_keys",
+        "gpu_configuration_id",
+        "cpu_affinity",
+        "resource_controls",
+        "concurrent_group",
+        "driver_version"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "host_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "device_keys": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^sha256:[0-9a-f]{64}$"
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "cpu_affinity": {
+          "type": [
+            "array",
+            "null"
+          ],
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "resource_controls": {
+          "type": "object",
+          "required": [
+            "cpu_value",
+            "cpu_unit",
+            "memory_limit_bytes",
+            "memory_kind"
+          ],
+          "properties": {
+            "cpu_value": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "cpu_unit": {
+              "type": "string",
+              "minLength": 1
+            },
+            "memory_limit_bytes": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 0
+            },
+            "memory_kind": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "concurrent_group": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "driver_version": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "CPURequirement": {
+      "type": "object",
+      "required": [
+        "quota",
+        "cpu_time",
+        "cpu_peak_sampled",
+        "nr_throttled",
+        "throttled_time",
+        "dataloader_workers"
+      ],
+      "properties": {
+        "quota": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "cpu_time": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "cpu_peak_sampled": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "nr_throttled": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "throttled_time": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "dataloader_workers": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "HostMemoryRequirement": {
+      "type": "object",
+      "required": [
+        "limit",
+        "trainer_rss_peak_sampled",
+        "process_tree_rss_peak_sampled",
+        "job_memory_peak",
+        "numa_distribution",
+        "pinned_memory_total",
+        "pinned_input_microbatch_peak"
+      ],
+      "properties": {
+        "limit": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "trainer_rss_peak_sampled": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "process_tree_rss_peak_sampled": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "job_memory_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "numa_distribution": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "pinned_memory_total": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "pinned_input_microbatch_peak": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "GPUObservation": {
+      "type": "object",
+      "required": [
+        "peak_framework_allocated",
+        "peak_framework_reserved",
+        "device_busy"
+      ],
+      "properties": {
+        "peak_framework_allocated": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "peak_framework_reserved": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "device_busy": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "PerformancePrediction": {
+      "type": "object",
+      "required": [
+        "warmup",
+        "end_to_end",
+        "optimizer_step",
+        "gpu_training_stream",
+        "h2d_stream"
+      ],
+      "properties": {
+        "warmup": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "end_to_end": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "optimizer_step": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "gpu_training_stream": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "h2d_stream": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}
