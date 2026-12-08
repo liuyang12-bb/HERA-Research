@@ -1,0 +1,18 @@
+{
+  "schema_version": 1,
+  "h2_3_commit": "4ea144f57cfe60f25e639207744e61a94909fa66",
+  "archived_inputs": "experiments/hera/h2_3/results/inputs.jsonl.gz",
+  "archive_trace_count": 40,
+  "data_class": "SYNTHETIC_FIXTURE",
+  "inherited_weights": "experiments/hera/h2_2/policy_weights.json",
+  "pressure_gate_min_free_gpus": 2,
+  "maximum_extra_service_seconds": "INHERIT_SCORING_HORIZON",
+  "opportunity_pool_policy": "MAX_KNOWN_QUEUED_OR_FIXED_PROBE_LOSS_BY_RESOURCE",
+  "scenarios": [
+    "loose",
+    "cpu_tight",
+    "ram_tight",
+    "mixed"
+  ],
+  "validation_goal": "Improve loose full-cohort JCT without increasing mean JCT, mean wait, or mean makespan versus H2.3 in any of the three contention groups."
+}
