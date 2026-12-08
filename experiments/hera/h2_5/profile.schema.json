@@ -1,0 +1,732 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HERA H2.5 exact real workload measurement",
+  "$defs": {
+    "Quantity": {
+      "type": "object",
+      "required": [
+        "status",
+        "value",
+        "unit",
+        "scope",
+        "method",
+        "reason"
+      ],
+      "properties": {
+        "status": {
+          "enum": [
+            "MEASURED",
+            "UNKNOWN"
+          ]
+        },
+        "value": {
+          "type": [
+            "number",
+            "object",
+            "null"
+          ]
+        },
+        "unit": {
+          "type": "string",
+          "minLength": 1
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        },
+        "method": {
+          "type": "string",
+          "minLength": 1
+        },
+        "reason": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "status": {
+            "const": "UNKNOWN"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "value": {
+            "type": "null"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "value": {
+            "type": [
+              "number",
+              "object"
+            ],
+            "minimum": 0
+          },
+          "reason": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    "GPU": {
+      "type": "object",
+      "required": [
+        "vram_allocated_peak",
+        "vram_reserved_peak",
+        "busy",
+        "training_stream",
+        "h2d_stream",
+        "allocator_limit"
+      ],
+      "properties": {
+        "vram_allocated_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "vram_reserved_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "busy": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "training_stream": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "h2d_stream": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "allocator_limit": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "CPU": {
+      "type": "object",
+      "required": [
+        "quota",
+        "time",
+        "sampled_peak",
+        "throttled_events",
+        "throttled_time",
+        "dataloader_workers"
+      ],
+      "properties": {
+        "quota": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "time": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "sampled_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "throttled_events": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "throttled_time": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "dataloader_workers": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "HostRAM": {
+      "type": "object",
+      "required": [
+        "trainer_rss_peak",
+        "process_tree_rss_peak",
+        "job_commit_peak",
+        "numa",
+        "pinned_input_microbatch_peak",
+        "pinned_total",
+        "memory_limit",
+        "cohost_commit_peak",
+        "cohost_memory_limit"
+      ],
+      "properties": {
+        "trainer_rss_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "process_tree_rss_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "job_commit_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "numa": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "pinned_input_microbatch_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "pinned_total": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "memory_limit": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "cohost_commit_peak": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "cohost_memory_limit": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    },
+    "Performance": {
+      "type": "object",
+      "required": [
+        "warmup",
+        "optimizer_step",
+        "wall",
+        "parameter_delta_l2"
+      ],
+      "properties": {
+        "warmup": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "optimizer_step": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "wall": {
+          "$ref": "#/$defs/Quantity"
+        },
+        "parameter_delta_l2": {
+          "$ref": "#/$defs/Quantity"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "type": "object",
+  "required": [
+    "schema_version",
+    "data_class",
+    "run_id",
+    "repeat_index",
+    "repeat_id",
+    "seed",
+    "phase",
+    "steady_start_unix_ns",
+    "steady_end_unix_ns",
+    "evidence",
+    "workload",
+    "device",
+    "plan",
+    "environment",
+    "steps",
+    "samples",
+    "metrics",
+    "binding"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "data_class": {
+      "const": "MEASURED_TRAINING"
+    },
+    "run_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repeat_index": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "repeat_id": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "phase": {
+      "enum": [
+        "SMOKE",
+        "SOLO",
+        "CONCURRENT"
+      ]
+    },
+    "steady_start_unix_ns": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "steady_end_unix_ns": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "evidence": {
+      "type": "object",
+      "required": [
+        "collector",
+        "collector_sha256",
+        "started_at_utc",
+        "finished_at_utc"
+      ],
+      "properties": {
+        "collector": {
+          "const": "HERA_H2.5_PYTORCH"
+        },
+        "collector_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "started_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "finished_at_utc": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "additionalProperties": false
+    },
+    "workload": {
+      "type": "object",
+      "required": [
+        "model",
+        "workloads_sha256",
+        "dataset",
+        "sample_order",
+        "dtype",
+        "semantics",
+        "optimizer"
+      ],
+      "properties": {
+        "model": {
+          "enum": [
+            "resnet18_cifar",
+            "mobilenet_v2_cifar",
+            "tiny_transformer"
+          ]
+        },
+        "workloads_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "dataset": {
+          "type": "object",
+          "required": [
+            "dataset",
+            "split"
+          ]
+        },
+        "sample_order": {
+          "type": "string",
+          "minLength": 1
+        },
+        "dtype": {
+          "const": "float32"
+        },
+        "semantics": {
+          "type": "string",
+          "minLength": 1
+        },
+        "optimizer": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "device": {
+      "type": "object",
+      "required": [
+        "sku",
+        "uuid",
+        "driver",
+        "vram_capacity_bytes",
+        "vram_free_bytes_before_context",
+        "driver_model",
+        "count"
+      ],
+      "properties": {
+        "sku": {
+          "type": "string",
+          "minLength": 1
+        },
+        "uuid": {
+          "type": "string",
+          "pattern": "^GPU-[a-fA-F0-9]{8}(-[a-fA-F0-9]{4}){3}-[a-fA-F0-9]{12}$"
+        },
+        "driver": {
+          "type": "string",
+          "minLength": 1
+        },
+        "vram_capacity_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "vram_free_bytes_before_context": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "driver_model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "count": {
+          "const": 1
+        }
+      },
+      "additionalProperties": false
+    },
+    "plan": {
+      "type": "object",
+      "required": [
+        "name",
+        "global_batch",
+        "microbatch",
+        "accumulation",
+        "workers",
+        "pin_memory",
+        "allocator_limit_bytes",
+        "controls"
+      ],
+      "properties": {
+        "name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "global_batch": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "microbatch": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "accumulation": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "workers": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "pin_memory": {
+          "type": "boolean"
+        },
+        "allocator_limit_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "controls": {
+          "type": "object",
+          "required": [
+            "cpu_value",
+            "cpu_unit",
+            "memory_limit_bytes",
+            "memory_kind"
+          ],
+          "properties": {
+            "cpu_value": {
+              "type": "integer",
+              "minimum": 1
+            },
+            "cpu_unit": {
+              "enum": [
+                "windows_job_cycle_basis_points",
+                "millicores"
+              ]
+            },
+            "memory_limit_bytes": {
+              "type": [
+                "integer",
+                "null"
+              ],
+              "minimum": 1
+            },
+            "memory_kind": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "environment": {
+      "type": "object",
+      "required": [
+        "host_label",
+        "os",
+        "os_version",
+        "cpu_affinity",
+        "logical_cpus",
+        "host_ram_bytes",
+        "python",
+        "torch",
+        "torchvision",
+        "cuda",
+        "cudnn",
+        "numpy",
+        "psutil",
+        "cohost"
+      ],
+      "properties": {
+        "host_label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "os": {
+          "type": "string",
+          "minLength": 1
+        },
+        "os_version": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cpu_affinity": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "logical_cpus": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "host_ram_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "python": {
+          "type": "string",
+          "minLength": 1
+        },
+        "torch": {
+          "type": "string",
+          "minLength": 1
+        },
+        "torchvision": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cuda": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cudnn": {
+          "type": [
+            "integer",
+            "null"
+          ]
+        },
+        "numpy": {
+          "type": "string",
+          "minLength": 1
+        },
+        "psutil": {
+          "type": "string",
+          "minLength": 1
+        },
+        "cohost": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "required": [
+                "id",
+                "configurations",
+                "memory_limit_bytes",
+                "mode"
+              ],
+              "properties": {
+                "id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "configurations": {
+                  "type": "array",
+                  "minItems": 2,
+                  "maxItems": 2,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                },
+                "memory_limit_bytes": {
+                  "type": [
+                    "integer",
+                    "null"
+                  ],
+                  "minimum": 1
+                },
+                "mode": {
+                  "const": "SAME_PHYSICAL_GPU_TIMESHARING"
+                }
+              },
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "step_seconds",
+          "loss",
+          "h2d_seconds",
+          "gpu_training_seconds",
+          "pinned_microbatch_bytes"
+        ],
+        "properties": {
+          "step_seconds": {
+            "type": "number",
+            "exclusiveMinimum": 0
+          },
+          "loss": {
+            "type": "number",
+            "minimum": 0
+          },
+          "h2d_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "gpu_training_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "pinned_microbatch_bytes": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "samples": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "offset_seconds",
+          "trainer_rss_bytes",
+          "process_tree_rss_bytes",
+          "interval_cpu_cores",
+          "device_gpu_busy_percent"
+        ],
+        "properties": {
+          "offset_seconds": {
+            "type": "number",
+            "minimum": 0
+          },
+          "trainer_rss_bytes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "process_tree_rss_bytes": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "interval_cpu_cores": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "device_gpu_busy_percent": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0,
+            "maximum": 100
+          }
+        },
+        "additionalProperties": false
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "required": [
+        "gpu",
+        "cpu",
+        "host_ram",
+        "performance"
+      ],
+      "properties": {
+        "gpu": {
+          "$ref": "#/$defs/GPU"
+        },
+        "cpu": {
+          "$ref": "#/$defs/CPU"
+        },
+        "host_ram": {
+          "$ref": "#/$defs/HostRAM"
+        },
+        "performance": {
+          "$ref": "#/$defs/Performance"
+        }
+      },
+      "additionalProperties": false
+    },
+    "binding": {
+      "type": "object",
+      "required": [
+        "workload_id",
+        "plan_id",
+        "gpu_configuration_id",
+        "placement_id"
+      ],
+      "properties": {
+        "workload_id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "plan_id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "gpu_configuration_id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        },
+        "placement_id": {
+          "type": "string",
+          "pattern": "^sha256:[0-9a-f]{64}$"
+        }
+      },
+      "additionalProperties": false
+    }
+  },
+  "additionalProperties": false
+}
