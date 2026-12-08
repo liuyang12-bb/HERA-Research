@@ -213,8 +213,9 @@ def main(argv=None):
     d=json.loads(DESIGN.read_text(encoding="utf-8"))
     device=probe_gpu(0)
     opts.out.mkdir(parents=True,exist_ok=True)
-    with gzip.open(opts.out/"calibration.jsonl.gz","xt",encoding="utf-8",newline="\n") as archive, (
-            opts.out/"run_logs.jsonl").open("x",encoding="utf-8",newline="\n") as logs, TemporaryDirectory(prefix="hera-h26-") as root:
+    with (opts.out/"run_logs.jsonl").open("x",encoding="utf-8",newline="\n") as logs, gzip.open(
+            opts.out/"calibration.jsonl.gz","xt",encoding="utf-8",newline="\n") as archive, TemporaryDirectory(
+            prefix="hera-h26-") as root:
         task=list(specs(opts,d))
         if opts.pilot:
             task=task[:1]

@@ -1,0 +1,75 @@
+{
+  "implementation": "CPython",
+  "packages": {
+    "Jinja2": {
+      "installation": "inherited_base_site",
+      "version": "3.1.6"
+    },
+    "MarkupSafe": {
+      "installation": "inherited_base_site",
+      "version": "3.0.3"
+    },
+    "Pillow": {
+      "installation": "inherited_base_site",
+      "version": "12.0.0"
+    },
+    "attrs": {
+      "installation": "inherited_base_site",
+      "version": "25.4.0"
+    },
+    "filelock": {
+      "installation": "h2.6_venv",
+      "version": "4.3.3"
+    },
+    "fsspec": {
+      "installation": "h2.6_venv",
+      "version": "2026.9.0"
+    },
+    "jsonschema": {
+      "installation": "inherited_base_site",
+      "version": "4.25.1"
+    },
+    "mpmath": {
+      "installation": "h2.6_venv",
+      "version": "1.3.0"
+    },
+    "networkx": {
+      "installation": "h2.6_venv",
+      "version": "3.7"
+    },
+    "numpy": {
+      "installation": "inherited_base_site",
+      "version": "2.3.4"
+    },
+    "psutil": {
+      "installation": "inherited_base_site",
+      "version": "7.1.3"
+    },
+    "referencing": {
+      "installation": "inherited_base_site",
+      "version": "0.37.0"
+    },
+    "rpds-py": {
+      "installation": "inherited_base_site",
+      "version": "0.28.0"
+    },
+    "sympy": {
+      "installation": "h2.6_venv",
+      "version": "1.14.0"
+    },
+    "torch": {
+      "installation": "h2.6_venv",
+      "version": "2.7.1+cu118"
+    },
+    "torchvision": {
+      "installation": "h2.6_venv",
+      "version": "0.22.1+cu118"
+    },
+    "typing_extensions": {
+      "installation": "inherited_base_site",
+      "version": "4.15.0"
+    }
+  },
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.9"
+}

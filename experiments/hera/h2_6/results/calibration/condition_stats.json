@@ -1,0 +1,6437 @@
+[
+  {
+    "design": {
+      "experiment": "A",
+      "model": "mobilenet_v2_cifar",
+      "workers": 0,
+      "quota_bp": 1000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w0-q1000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5551303199999633,
+          "p50": 0.5537488857184404,
+          "p95": 0.56545169999507,
+          "min": 0.5444570857175027,
+          "max": 0.56545169999507
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.557055040000705,
+          "p50": 0.5514248999825213,
+          "p95": 0.5748674999922514,
+          "min": 0.5471899000112899,
+          "max": 0.5748674999922514
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5723535200057086,
+          "p50": 0.5817670999967959,
+          "p95": 0.5871053000155371,
+          "min": 0.5524510999966878,
+          "max": 0.5871053000155371
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.8960429200029467,
+          "p50": 3.8853396000049543,
+          "p95": 3.9690727000124753,
+          "min": 3.821268900006544,
+          "max": 3.9690727000124753
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 24.4478,
+          "p50": 24.45,
+          "p95": 24.652,
+          "min": 24.254,
+          "max": 24.652
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.44677263428623387,
+          "p50": 0.4447710571444726,
+          "p95": 0.45440325714298524,
+          "min": 0.4384556571479022,
+          "max": 0.45440325714298524
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.4607721600041259,
+          "p50": 0.4666387000179384,
+          "p95": 0.4725891000125557,
+          "min": 0.44620159998885356,
+          "max": 0.4725891000125557
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.903125,
+          "p50": 3.875,
+          "p95": 3.984375,
+          "min": 3.84375,
+          "max": 3.984375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.3753438436341987,
+          "p50": 1.2908017261715714,
+          "p95": 1.518380911932685,
+          "min": 1.2683000476925554,
+          "max": 1.518380911932685
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 847763046.4,
+          "p50": 847310848,
+          "p95": 849006592,
+          "min": 846925824,
+          "max": 849006592
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 847763046.4,
+          "p50": 847310848,
+          "p95": 849006592,
+          "min": 846925824,
+          "max": 849006592
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 847763046.4,
+          "p50": 847310848,
+          "p95": 849006592,
+          "min": 846925824,
+          "max": 849006592
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1976659968,
+          "p50": 1976004608,
+          "p95": 1978855424,
+          "min": 1975181312,
+          "max": 1978855424
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4.96401646964147,
+          "p50": 4.921875,
+          "p95": 5.25,
+          "min": 4.803030303030303,
+          "max": 5.25
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.10603420314107623,
+          "p50": 0.10521102169581822,
+          "p95": 0.10944028741972787,
+          "min": 0.10330536627769471,
+          "max": 0.10944028741972787
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0008880045703479222,
+          "p50": 0.0006775405726262501,
+          "p95": 0.0016535222828388213,
+          "min": 0.0005954971441200802,
+          "max": 0.0016535222828388213
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 6864.2,
+          "p50": 6875,
+          "p95": 7002,
+          "min": 6735,
+          "max": 7002
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1730348646.4,
+          "p50": 1715924992,
+          "p95": 1864998912,
+          "min": 1632092160,
+          "max": 1864998912
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "mobilenet_v2_cifar",
+      "workers": 0,
+      "quota_bp": 8000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w0-q8000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5481646028588459,
+          "p50": 0.5469396571404234,
+          "p95": 0.5548568285718959,
+          "min": 0.5420680142955722,
+          "max": 0.5548568285718959
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5505564999999478,
+          "p50": 0.5491363999899477,
+          "p95": 0.5615167999931145,
+          "min": 0.5443390000145882,
+          "max": 0.5615167999931145
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.560386200004723,
+          "p50": 0.557526799995685,
+          "p95": 0.5705615000042599,
+          "min": 0.5526055000082124,
+          "max": 0.5705615000042599
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.847499760001665,
+          "p50": 3.838235100003658,
+          "p95": 3.8965691000048537,
+          "min": 3.8050786000094377,
+          "max": 3.8965691000048537
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 24.4424,
+          "p50": 24.362,
+          "p95": 24.866,
+          "min": 24.268,
+          "max": 24.866
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.44371294570903824,
+          "p50": 0.44097369999092606,
+          "p95": 0.4511142714181915,
+          "min": 0.4400109285738186,
+          "max": 0.4511142714181915
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.45466293998761104,
+          "p50": 0.45355979999294505,
+          "p95": 0.46939019998535514,
+          "min": 0.4457490999775473,
+          "max": 0.46939019998535514
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.853125,
+          "p50": 3.859375,
+          "p95": 3.875,
+          "min": 3.8125,
+          "max": 3.875
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.3585485409666644,
+          "p50": 1.283831528380834,
+          "p95": 1.4952582371788974,
+          "min": 1.2553528242819396,
+          "max": 1.4952582371788974
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 848000614.4,
+          "p50": 848109568,
+          "p95": 848474112,
+          "min": 847142912,
+          "max": 848474112
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 848000614.4,
+          "p50": 848109568,
+          "p95": 848474112,
+          "min": 847142912,
+          "max": 848474112
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 848000614.4,
+          "p50": 848109568,
+          "p95": 848474112,
+          "min": 847142912,
+          "max": 848474112
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1976628019.2,
+          "p50": 1976827904,
+          "p95": 1978138624,
+          "min": 1975160832,
+          "max": 1978138624
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5.045180860805861,
+          "p50": 4.936507936507937,
+          "p95": 5.333333333333333,
+          "min": 4.921875,
+          "max": 5.333333333333333
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.10196986143929618,
+          "p50": 0.10277478453091213,
+          "p95": 0.10362999292782375,
+          "min": 0.09908416921751839,
+          "max": 0.10362999292782375
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0008722084556307112,
+          "p50": 0.0008302720082657678,
+          "p95": 0.0011721096911600658,
+          "min": 0.0006037257122141974,
+          "max": 0.0011721096911600658
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 6913,
+          "p50": 6901,
+          "p95": 6959,
+          "min": 6888,
+          "max": 6959
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1676307660.8,
+          "p50": 1667919872,
+          "p95": 1801469952,
+          "min": 1562386432,
+          "max": 1801469952
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 1000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q1000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.3520136857164159,
+          "p50": 0.3508635857184085,
+          "p95": 0.36142738571340616,
+          "min": 0.34307035714820294,
+          "max": 0.36142738571340616
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.39944405999267474,
+          "p50": 0.39474609997705556,
+          "p95": 0.4081675999914296,
+          "min": 0.39252500000293367,
+          "max": 0.4081675999914296
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.4544246200064663,
+          "p50": 0.4507241000246722,
+          "p95": 0.4726931999903172,
+          "min": 0.4437595000199508,
+          "max": 0.4726931999903172
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.4754085600026885,
+          "p50": 2.4671140999998897,
+          "p95": 2.5418492000026163,
+          "min": 2.4115821000013966,
+          "max": 2.5418492000026163
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 23.4286,
+          "p50": 22.495,
+          "p95": 27.455,
+          "min": 22.309,
+          "max": 27.455
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.1560521142856617,
+          "p50": 0.15232157142600045,
+          "p95": 0.19559908571786114,
+          "min": 0.12896699999276148,
+          "max": 0.19559908571786114
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.2789316399954259,
+          "p50": 0.303086700005224,
+          "p95": 0.33448709998629056,
+          "min": 0.151529800001299,
+          "max": 0.33448709998629056
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4.034375,
+          "p50": 4.0,
+          "p95": 4.25,
+          "min": 3.90625,
+          "max": 4.25
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.8490070241454934,
+          "p50": 2.805196390743592,
+          "p95": 2.984656045474263,
+          "min": 2.7983601400605402,
+          "max": 2.984656045474263
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854835200,
+          "p50": 853630976,
+          "p95": 860291072,
+          "min": 851525632,
+          "max": 860291072
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854835200,
+          "p50": 853630976,
+          "p95": 860291072,
+          "min": 851525632,
+          "max": 860291072
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854836019.2,
+          "p50": 853635072,
+          "p95": 860291072,
+          "min": 851525632,
+          "max": 860291072
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1980296396.8,
+          "p50": 1979682816,
+          "p95": 1982914560,
+          "min": 1978109952,
+          "max": 1982914560
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 7.113212365591398,
+          "p50": 7,
+          "p95": 7.580645161290323,
+          "min": 6.766666666666667,
+          "max": 7.580645161290323
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.19302240388734,
+          "p50": 0.1953578370298658,
+          "p95": 0.22935392301423208,
+          "min": 0.14507246507917132,
+          "max": 0.22935392301423208
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0010545216002634593,
+          "p50": 0.0009372434275490897,
+          "p95": 0.0015795108612094606,
+          "min": 0.0007199314257928303,
+          "max": 0.0015795108612094606
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5181.6,
+          "p50": 5119,
+          "p95": 5363,
+          "min": 5011,
+          "max": 5363
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1804766412.8,
+          "p50": 1717596160,
+          "p95": 2296266752,
+          "min": 1566703616,
+          "max": 2296266752
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 2000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q2000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24833872571387994,
+          "p50": 0.2421815142858707,
+          "p95": 0.2624194428540899,
+          "min": 0.2394234857097867,
+          "max": 0.2624194428540899
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.25305084000574424,
+          "p50": 0.24959510000189766,
+          "p95": 0.2716090999892913,
+          "min": 0.23661220000940375,
+          "max": 0.2716090999892913
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.27363235999364405,
+          "p50": 0.2659042000013869,
+          "p95": 0.29534239997155964,
+          "min": 0.2608165999990888,
+          "max": 0.29534239997155964
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.7491201599943451,
+          "p50": 1.7053534000006039,
+          "p95": 1.847980099992128,
+          "min": 1.6866811999934725,
+          "max": 1.847980099992128
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 22.063,
+          "p50": 21.729,
+          "p95": 23.561,
+          "min": 21.55,
+          "max": 23.561
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.12533081142714114,
+          "p50": 0.1250344857107848,
+          "p95": 0.13018870000295074,
+          "min": 0.12223421429267287,
+          "max": 0.13018870000295074
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.1470354800054338,
+          "p50": 0.14356039999984205,
+          "p95": 0.15832830002182163,
+          "min": 0.1395757999853231,
+          "max": 0.15832830002182163
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4.046875,
+          "p50": 3.984375,
+          "p95": 4.34375,
+          "min": 3.828125,
+          "max": 4.34375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.9221379314027485,
+          "p50": 2.9750004768118172,
+          "p95": 3.034417578609037,
+          "min": 2.789164329338017,
+          "max": 3.034417578609037
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854004531.2,
+          "p50": 854228992,
+          "p95": 856932352,
+          "min": 850210816,
+          "max": 856932352
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854004531.2,
+          "p50": 854228992,
+          "p95": 856932352,
+          "min": 850210816,
+          "max": 856932352
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854004531.2,
+          "p50": 854228992,
+          "p95": 856932352,
+          "min": 850210816,
+          "max": 856932352
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1979587788.8,
+          "p50": 1979789312,
+          "p95": 1981923328,
+          "min": 1977114624,
+          "max": 1981923328
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 10.90967741935484,
+          "p50": 11.03448275862069,
+          "p95": 11.517241379310345,
+          "min": 10.096774193548388,
+          "max": 11.517241379310345
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.1202790612084525,
+          "p50": 0.11637863223893302,
+          "p95": 0.12952574985367912,
+          "min": 0.11140648170879909,
+          "max": 0.12952574985367912
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0008996141723224096,
+          "p50": 0.0008005439979689462,
+          "p95": 0.0015001828585352217,
+          "min": 0.0006403245691742216,
+          "max": 0.0015001828585352217
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4990,
+          "p50": 4909,
+          "p95": 5237,
+          "min": 4736,
+          "max": 5237
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1608300134.4,
+          "p50": 1616584704,
+          "p95": 1784619008,
+          "min": 1364459520,
+          "max": 1784619008
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.2410079914286533,
+          "p50": 0.24078155713920882,
+          "p95": 0.24795427143440715,
+          "min": 0.23375362857560894,
+          "max": 0.24795427143440715
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24558038000250235,
+          "p50": 0.24558379998779856,
+          "p95": 0.25461480001104064,
+          "min": 0.23411730001680553,
+          "max": 0.25461480001104064
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.26350890000467186,
+          "p50": 0.26076480001211166,
+          "p95": 0.27605169999878854,
+          "min": 0.25646979999146424,
+          "max": 0.27605169999878854
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.697202180000022,
+          "p50": 1.6946851000247989,
+          "p95": 1.7473547999979928,
+          "min": 1.6459266999736428,
+          "max": 1.7473547999979928
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 21.6722,
+          "p50": 21.582,
+          "p95": 21.831,
+          "min": 21.548,
+          "max": 21.831
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.12278909428693753,
+          "p50": 0.12219900000075411,
+          "p95": 0.1285945000085381,
+          "min": 0.1168580571372461,
+          "max": 0.1285945000085381
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.1405580800026655,
+          "p50": 0.14017000002786517,
+          "p95": 0.14605489998939447,
+          "min": 0.13611769999261014,
+          "max": 0.14605489998939447
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.85625,
+          "p50": 3.828125,
+          "p95": 4.078125,
+          "min": 3.734375,
+          "max": 4.078125
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.860718036575017,
+          "p50": 2.7804964859089827,
+          "p95": 3.072722743729047,
+          "min": 2.739218437046259,
+          "max": 3.072722743729047
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 853089484.8,
+          "p50": 854011904,
+          "p95": 855101440,
+          "min": 850800640,
+          "max": 855101440
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 853089484.8,
+          "p50": 854011904,
+          "p95": 855101440,
+          "min": 850800640,
+          "max": 855101440
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 853090304,
+          "p50": 854011904,
+          "p95": 855105536,
+          "min": 850800640,
+          "max": 855105536
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1979443609.6,
+          "p50": 1979473920,
+          "p95": 1981329408,
+          "min": 1978163200,
+          "max": 1981329408
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 10.99830870279146,
+          "p50": 10.96551724137931,
+          "p95": 11.321428571428571,
+          "min": 10.566666666666666,
+          "max": 11.321428571428571
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.11547104026249477,
+          "p50": 0.11502603820392064,
+          "p95": 0.12423638551575797,
+          "min": 0.10843793892860412,
+          "max": 0.12423638551575797
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0009163273185491562,
+          "p50": 0.0008512548548834665,
+          "p95": 0.0013859794374023165,
+          "min": 0.0007235062909977777,
+          "max": 0.0013859794374023165
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5131.2,
+          "p50": 5081,
+          "p95": 5429,
+          "min": 5028,
+          "max": 5429
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1663300403.2,
+          "p50": 1669967872,
+          "p95": 1697021952,
+          "min": 1621602304,
+          "max": 1697021952
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 8000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q8000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24460513428452293,
+          "p50": 0.2445497571357659,
+          "p95": 0.2550870999943332,
+          "min": 0.23687305715118004,
+          "max": 0.2550870999943332
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24967223999556154,
+          "p50": 0.24804249999579042,
+          "p95": 0.26477239999803714,
+          "min": 0.23995010001817718,
+          "max": 0.26477239999803714
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.2724160999932792,
+          "p50": 0.272398000000976,
+          "p95": 0.29620349998003803,
+          "min": 0.2510119999933522,
+          "max": 0.29620349998003803
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.722695159999421,
+          "p50": 1.7236491999938153,
+          "p95": 1.795462200010661,
+          "min": 1.6686213000211865,
+          "max": 1.795462200010661
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 22.813,
+          "p50": 21.487,
+          "p95": 28.064,
+          "min": 21.427,
+          "max": 28.064
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.12504627142500666,
+          "p50": 0.12466011427126691,
+          "p95": 0.12931572857113288,
+          "min": 0.12200255714040915,
+          "max": 0.12931572857113288
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.14911747999140063,
+          "p50": 0.1479303000087384,
+          "p95": 0.1653511000040453,
+          "min": 0.13921679998748004,
+          "max": 0.1653511000040453
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.990625,
+          "p50": 4.0,
+          "p95": 4.109375,
+          "min": 3.828125,
+          "max": 4.109375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.9612613009205138,
+          "p50": 3.036368406018751,
+          "p95": 3.1096383751625813,
+          "min": 2.7857421862910496,
+          "max": 3.1096383751625813
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854303539.2,
+          "p50": 853635072,
+          "p95": 858906624,
+          "min": 851501056,
+          "max": 858906624
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854303539.2,
+          "p50": 853635072,
+          "p95": 858906624,
+          "min": 851501056,
+          "max": 858906624
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854303539.2,
+          "p50": 853635072,
+          "p95": 858906624,
+          "min": 851501056,
+          "max": 858906624
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1980021145.6,
+          "p50": 1978974208,
+          "p95": 1983602688,
+          "min": 1978408960,
+          "max": 1983602688
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 10.92642089093702,
+          "p50": 11.03448275862069,
+          "p95": 11.166666666666666,
+          "min": 10.32258064516129,
+          "max": 11.166666666666666
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.11670023033278329,
+          "p50": 0.11713867378234864,
+          "p95": 0.12319668248721531,
+          "min": 0.11143620545523507,
+          "max": 0.12319668248721531
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0009770084593977246,
+          "p50": 0.0009538560083934239,
+          "p95": 0.0011791725882462094,
+          "min": 0.0008889645763805934,
+          "max": 0.0011791725882462094
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5090.8,
+          "p50": 5067,
+          "p95": 5256,
+          "min": 4880,
+          "max": 5256
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1729954611.2,
+          "p50": 1738641408,
+          "p95": 1881387008,
+          "min": 1613942784,
+          "max": 1881387008
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "resnet18_cifar",
+      "workers": 0,
+      "quota_bp": 1000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w0-q1000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5009663600000619,
+          "p50": 0.5018252428521269,
+          "p95": 0.5069289142889569,
+          "min": 0.49200592857336495,
+          "max": 0.5069289142889569
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5011885999992955,
+          "p50": 0.5009989000100177,
+          "p95": 0.5088543999881949,
+          "min": 0.49184990001958795,
+          "max": 0.5088543999881949
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5264195600058883,
+          "p50": 0.5194816000002902,
+          "p95": 0.5623282000015024,
+          "min": 0.5036105000181124,
+          "max": 0.5623282000015024
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.5159292399999686,
+          "p50": 3.5233142000215594,
+          "p95": 3.557376499986276,
+          "min": 3.4525903000030667,
+          "max": 3.557376499986276
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 23.95,
+          "p50": 23.9,
+          "p95": 24.163,
+          "min": 23.789,
+          "max": 24.163
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.44677807714158135,
+          "p50": 0.4463628857172028,
+          "p95": 0.45364947143077317,
+          "min": 0.4367654857051093,
+          "max": 0.45364947143077317
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.47016508000087925,
+          "p50": 0.45956700001261197,
+          "p95": 0.5115283999766689,
+          "min": 0.4430916999990586,
+          "max": 0.5115283999766689
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.559375,
+          "p50": 3.578125,
+          "p95": 3.609375,
+          "min": 3.5,
+          "max": 3.609375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.3591013681592072,
+          "p50": 1.271706504040729,
+          "p95": 1.7013680948478156,
+          "min": 1.2652313611305883,
+          "max": 1.7013680948478156
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 869820825.6,
+          "p50": 869728256,
+          "p95": 870580224,
+          "min": 869281792,
+          "max": 870580224
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 869820825.6,
+          "p50": 869728256,
+          "p95": 870580224,
+          "min": 869281792,
+          "max": 870580224
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 869820825.6,
+          "p50": 869728256,
+          "p95": 870580224,
+          "min": 869281792,
+          "max": 870580224
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2104721408,
+          "p50": 2104483840,
+          "p95": 2107113472,
+          "min": 2102943744,
+          "max": 2107113472
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 9.374509622976202,
+          "p50": 9.322033898305085,
+          "p95": 9.96551724137931,
+          "min": 8.929824561403509,
+          "max": 9.96551724137931
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.05523800040313176,
+          "p50": 0.054897215996469774,
+          "p95": 0.05676907902104514,
+          "min": 0.05406734551702227,
+          "max": 0.05676907902104514
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0007399716551814761,
+          "p50": 0.0007556479956422533,
+          "p95": 0.0008237531419311251,
+          "min": 0.0006507657149008343,
+          "max": 0.0008237531419311251
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 6617.2,
+          "p50": 6574,
+          "p95": 6755,
+          "min": 6551,
+          "max": 6755
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1759657164.8,
+          "p50": 1736679424,
+          "p95": 2036551680,
+          "min": 1608060928,
+          "max": 2036551680
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "resnet18_cifar",
+      "workers": 0,
+      "quota_bp": 8000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w0-q8000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5012393514293113,
+          "p50": 0.5011026142830295,
+          "p95": 0.5089740285724734,
+          "min": 0.4908143714336412,
+          "max": 0.5089740285724734
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5011720400070772,
+          "p50": 0.5002925000153482,
+          "p95": 0.5113575000141282,
+          "min": 0.49229490000288934,
+          "max": 0.5113575000141282
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5265081599995028,
+          "p50": 0.5319337999972049,
+          "p95": 0.5469556000025477,
+          "min": 0.5010411000112072,
+          "max": 0.5469556000025477
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.517269259999739,
+          "p50": 3.5167478999937885,
+          "p95": 3.5710117999988142,
+          "min": 3.4438098999962676,
+          "max": 3.5710117999988142
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 25.137,
+          "p50": 24.071,
+          "p95": 29.617,
+          "min": 23.808,
+          "max": 29.617
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.4478062885680369,
+          "p50": 0.4477976856994376,
+          "p95": 0.45660062856872435,
+          "min": 0.43749661428903763,
+          "max": 0.45660062856872435
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.47284777999739164,
+          "p50": 0.47694740002043545,
+          "p95": 0.4952495000034105,
+          "min": 0.4492180999950506,
+          "max": 0.4952495000034105
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.509375,
+          "p50": 3.515625,
+          "p95": 3.546875,
+          "min": 3.46875,
+          "max": 3.546875
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.4101412932515764,
+          "p50": 1.4813656059796008,
+          "p95": 1.5146888462557935,
+          "min": 1.2771094579495228,
+          "max": 1.5146888462557935
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 869347328,
+          "p50": 869380096,
+          "p95": 869916672,
+          "min": 868630528,
+          "max": 869916672
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 869347328,
+          "p50": 869380096,
+          "p95": 869916672,
+          "min": 868630528,
+          "max": 869916672
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 869347328,
+          "p50": 869380096,
+          "p95": 869916672,
+          "min": 868630528,
+          "max": 869916672
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2102968320,
+          "p50": 2103480320,
+          "p95": 2104741888,
+          "min": 2100510720,
+          "max": 2104741888
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 9.298175889753606,
+          "p50": 9.448275862068966,
+          "p95": 9.894736842105264,
+          "min": 8.474576271186441,
+          "max": 9.894736842105264
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.05476103114059993,
+          "p50": 0.0546415034702846,
+          "p95": 0.05633608749934605,
+          "min": 0.05382640881197793,
+          "max": 0.05633608749934605
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0006581705127443586,
+          "p50": 0.0006526080071926117,
+          "p95": 0.0007823039953197752,
+          "min": 0.0005144228509494236,
+          "max": 0.0007823039953197752
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 6579.2,
+          "p50": 6533,
+          "p95": 6789,
+          "min": 6491,
+          "max": 6789
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1776742400,
+          "p50": 1642967040,
+          "p95": 2253737984,
+          "min": 1605545984,
+          "max": 2253737984
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 1000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q1000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.33373648285466645,
+          "p50": 0.33516081427972366,
+          "p95": 0.3412131428527313,
+          "min": 0.3254838714284623,
+          "max": 0.3412131428527313
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.3631879199994728,
+          "p50": 0.3618164999934379,
+          "p95": 0.39150810000137426,
+          "min": 0.34317370000644587,
+          "max": 0.39150810000137426
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.43269903999753295,
+          "p50": 0.429377199994633,
+          "p95": 0.4686611999932211,
+          "min": 0.3950273999944329,
+          "max": 0.4686611999932211
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.346063879999565,
+          "p50": 2.3553429000021424,
+          "p95": 2.3988036999944597,
+          "min": 2.288075699994806,
+          "max": 2.3988036999944597
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 22.2742,
+          "p50": 22.247,
+          "p95": 22.508,
+          "min": 22.133,
+          "max": 22.508
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24670915429097864,
+          "p50": 0.251621014284735,
+          "p95": 0.27828731429846293,
+          "min": 0.22016541428664432,
+          "max": 0.27828731429846293
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.36543434000923297,
+          "p50": 0.36121110001113266,
+          "p95": 0.399686799995834,
+          "min": 0.3333234000019729,
+          "max": 0.399686799995834
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.76875,
+          "p50": 3.8125,
+          "p95": 3.9375,
+          "min": 3.609375,
+          "max": 3.9375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.643126213880787,
+          "p50": 2.5767627945127853,
+          "p95": 2.7816597390628637,
+          "min": 2.537345668097654,
+          "max": 2.7816597390628637
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875416780.8,
+          "p50": 874225664,
+          "p95": 880205824,
+          "min": 870055936,
+          "max": 880205824
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875416780.8,
+          "p50": 874225664,
+          "p95": 880205824,
+          "min": 870055936,
+          "max": 880205824
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875416780.8,
+          "p50": 874225664,
+          "p95": 880205824,
+          "min": 870055936,
+          "max": 880205824
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2107038924.8,
+          "p50": 2107285504,
+          "p95": 2108002304,
+          "min": 2105942016,
+          "max": 2108002304
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 13.344240196078431,
+          "p50": 13.212121212121213,
+          "p95": 14.15625,
+          "min": 12.794117647058824,
+          "max": 14.15625
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.08499189811774663,
+          "p50": 0.08163926449843815,
+          "p95": 0.10431983244419098,
+          "min": 0.060458857212747845,
+          "max": 0.10431983244419098
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0008104621708393097,
+          "p50": 0.0008507840058633259,
+          "p95": 0.0008777965583971569,
+          "min": 0.0007195611468383244,
+          "max": 0.0008777965583971569
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5160,
+          "p50": 5146,
+          "p95": 5373,
+          "min": 4934,
+          "max": 5373
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1636829593.6,
+          "p50": 1640300544,
+          "p95": 1760309248,
+          "min": 1560199168,
+          "max": 1760309248
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 2000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q2000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24567298856979636,
+          "p50": 0.24774362857403634,
+          "p95": 0.2542983714208406,
+          "min": 0.229001985717332,
+          "max": 0.2542983714208406
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.25442495999741366,
+          "p50": 0.2589178000052925,
+          "p95": 0.2619282999949064,
+          "min": 0.23450320001575164,
+          "max": 0.2619282999949064
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.26774352000211366,
+          "p50": 0.27399489999515936,
+          "p95": 0.2781560000148602,
+          "min": 0.24687950001680292,
+          "max": 0.2781560000148602
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.7295742800051812,
+          "p50": 1.745272100000875,
+          "p95": 1.7896782000025269,
+          "min": 1.6116411000257358,
+          "max": 1.7896782000025269
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 21.5264,
+          "p50": 21.449,
+          "p95": 22.018,
+          "min": 21.142,
+          "max": 22.018
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.1831944800015273,
+          "p50": 0.1849610999966639,
+          "p95": 0.1929297142861677,
+          "min": 0.16981635715845705,
+          "max": 0.1929297142861677
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.20655002000276,
+          "p50": 0.21031130000483245,
+          "p95": 0.21679340000264347,
+          "min": 0.18556830001762137,
+          "max": 0.21679340000264347
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.740625,
+          "p50": 3.75,
+          "p95": 3.875,
+          "min": 3.5,
+          "max": 3.875
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.6045967153950773,
+          "p50": 2.5512328378002698,
+          "p95": 2.8180136446228383,
+          "min": 2.534608559440665,
+          "max": 2.8180136446228383
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 876994560,
+          "p50": 876462080,
+          "p95": 880209920,
+          "min": 874627072,
+          "max": 880209920
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 876994560,
+          "p50": 876462080,
+          "p95": 880209920,
+          "min": 874627072,
+          "max": 880209920
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 876996198.4,
+          "p50": 876462080,
+          "p95": 880214016,
+          "min": 874631168,
+          "max": 880214016
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2107105280,
+          "p50": 2107068416,
+          "p95": 2108649472,
+          "min": 2105151488,
+          "max": 2108649472
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 18.734074074074073,
+          "p50": 18.633333333333333,
+          "p95": 20.037037037037038,
+          "min": 17.266666666666666,
+          "max": 20.037037037037038
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.06075706782000405,
+          "p50": 0.06059182114260537,
+          "p95": 0.06391295530114854,
+          "min": 0.05817196362359183,
+          "max": 0.06391295530114854
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0008890121144907816,
+          "p50": 0.0008479085756199701,
+          "p95": 0.0009931291469505855,
+          "min": 0.0008445897144930704,
+          "max": 0.0009931291469505855
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5012.8,
+          "p50": 5044,
+          "p95": 5161,
+          "min": 4857,
+          "max": 5161
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1742022246.4,
+          "p50": 1725984768,
+          "p95": 1975726080,
+          "min": 1625448448,
+          "max": 1975726080
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24208688285517774,
+          "p50": 0.24397644285844372,
+          "p95": 0.24726364285535446,
+          "min": 0.23092648570725163,
+          "max": 0.24726364285535446
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24852451999904587,
+          "p50": 0.2527499000134412,
+          "p95": 0.25642819999484345,
+          "min": 0.23175439998158254,
+          "max": 0.25642819999484345
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.270790139993187,
+          "p50": 0.26215319999028,
+          "p95": 0.289815299998736,
+          "min": 0.2588093999947887,
+          "max": 0.289815299998736
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.7044009600067511,
+          "p50": 1.7174940000113565,
+          "p95": 1.7399184000096284,
+          "min": 1.6268163000058848,
+          "max": 1.7399184000096284
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 21.9842,
+          "p50": 21.531,
+          "p95": 24.12,
+          "min": 21.195,
+          "max": 24.12
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.18166188285935536,
+          "p50": 0.18312561430086913,
+          "p95": 0.18592372857217146,
+          "min": 0.1742566571462833,
+          "max": 0.18592372857217146
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.20689826000016182,
+          "p50": 0.20516119996318594,
+          "p95": 0.22409249999327585,
+          "min": 0.19806739999330603,
+          "max": 0.22409249999327585
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.725,
+          "p50": 3.703125,
+          "p95": 3.953125,
+          "min": 3.546875,
+          "max": 3.953125
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.725664576875482,
+          "p50": 2.768217082472628,
+          "p95": 2.994810591739808,
+          "min": 2.539865733332148,
+          "max": 2.994810591739808
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875647795.2,
+          "p50": 875696128,
+          "p95": 878268416,
+          "min": 873967616,
+          "max": 878268416
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875647795.2,
+          "p50": 875696128,
+          "p95": 878268416,
+          "min": 873967616,
+          "max": 878268416
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875648614.4,
+          "p50": 875696128,
+          "p95": 878268416,
+          "min": 873967616,
+          "max": 878268416
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2107918745.6,
+          "p50": 2107822080,
+          "p95": 2109116416,
+          "min": 2107076608,
+          "max": 2109116416
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 18.763957307060757,
+          "p50": 18.689655172413794,
+          "p95": 19.607142857142858,
+          "min": 18.03448275862069,
+          "max": 19.607142857142858
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.05929424443585532,
+          "p50": 0.0594341082743236,
+          "p95": 0.06146765637397766,
+          "min": 0.05619799757003784,
+          "max": 0.06146765637397766
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0007776960079159055,
+          "p50": 0.0007620480081864765,
+          "p95": 0.0009644663035869598,
+          "min": 0.0005926674306392669,
+          "max": 0.0009644663035869598
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5045.6,
+          "p50": 5029,
+          "p95": 5231,
+          "min": 4873,
+          "max": 5231
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1612645990.4,
+          "p50": 1587576832,
+          "p95": 1704353792,
+          "min": 1562386432,
+          "max": 1704353792
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "A",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 8000,
+      "condition": "cpu_sweep",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q8000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.23930379714085054,
+          "p50": 0.23758648570843174,
+          "p95": 0.24952322856656142,
+          "min": 0.22575189999770373,
+          "max": 0.24952322856656142
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.24777843999909238,
+          "p50": 0.24898130001383834,
+          "p95": 0.2571708000032231,
+          "min": 0.2342077000066638,
+          "max": 0.2571708000032231
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.257797159999609,
+          "p50": 0.26022110000485554,
+          "p95": 0.26819679999607615,
+          "min": 0.24034109999774955,
+          "max": 0.26819679999607615
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1.685826820001239,
+          "p50": 1.6727322000078857,
+          "p95": 1.7583646000130102,
+          "min": 1.5906357000058051,
+          "max": 1.7583646000130102
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 21.817,
+          "p50": 21.682,
+          "p95": 22.683,
+          "min": 21.369,
+          "max": 22.683
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.17994339999692913,
+          "p50": 0.1795527142780234,
+          "p95": 0.1882805428509268,
+          "min": 0.16649945714743808,
+          "max": 0.1882805428509268
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.19905386000173167,
+          "p50": 0.2010387000045739,
+          "p95": 0.20652399997925386,
+          "min": 0.18381310001132078,
+          "max": 0.20652399997925386
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.646875,
+          "p50": 3.640625,
+          "p95": 3.859375,
+          "min": 3.5,
+          "max": 3.859375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.609986787565111,
+          "p50": 2.5866079106157933,
+          "p95": 2.748017031166747,
+          "min": 2.5336221797715868,
+          "max": 2.748017031166747
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875981209.6,
+          "p50": 875081728,
+          "p95": 879353856,
+          "min": 872898560,
+          "max": 879353856
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875981209.6,
+          "p50": 875081728,
+          "p95": 879353856,
+          "min": 872898560,
+          "max": 879353856
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875982848,
+          "p50": 875081728,
+          "p95": 879353856,
+          "min": 872898560,
+          "max": 879353856
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2107854848,
+          "p50": 2107564032,
+          "p95": 2108977152,
+          "min": 2107031552,
+          "max": 2108977152
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 19.44063492063492,
+          "p50": 19.066666666666666,
+          "p95": 20.88888888888889,
+          "min": 18.533333333333335,
+          "max": 20.88888888888889
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.058165442715372356,
+          "p50": 0.057988827177456445,
+          "p95": 0.05941349514893123,
+          "min": 0.05713553352015359,
+          "max": 0.05941349514893123
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0009478262850216456,
+          "p50": 0.0008575268558093479,
+          "p95": 0.0012595017126628332,
+          "min": 0.0006776594370603562,
+          "max": 0.0012595017126628332
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5034.4,
+          "p50": 5001,
+          "p95": 5188,
+          "min": 4901,
+          "max": 5188
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1729767833.6,
+          "p50": 1671684096,
+          "p95": 1978568704,
+          "min": 1595047936,
+          "max": 1978568704
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "B",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "ballast-0",
+      "commit_mib": 2432,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 3,
+    "raw_captured": 3,
+    "completed": 3,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 3
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.2410007904746592,
+          "p50": 0.23676902857343002,
+          "p95": 0.2527693285665009,
+          "min": 0.23346401428404664,
+          "max": 0.2527693285665009
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.2488487999944482,
+          "p50": 0.2500253000180237,
+          "p95": 0.2608909999835305,
+          "min": 0.2356300999817904,
+          "max": 0.2608909999835305
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.25821333333927515,
+          "p50": 0.2557496000081301,
+          "p95": 0.26732330000959337,
+          "min": 0.2515671000001021,
+          "max": 0.26732330000959337
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1.6967418999993242,
+          "p50": 1.6669173999980558,
+          "p95": 1.7804884999932256,
+          "min": 1.6428198000066914,
+          "max": 1.7804884999932256
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 21.578,
+          "p50": 21.526,
+          "p95": 21.708,
+          "min": 21.5,
+          "max": 21.708
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.18164192380278282,
+          "p50": 0.17974339999325042,
+          "p95": 0.18916429998768894,
+          "min": 0.17601807142740913,
+          "max": 0.18916429998768894
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.20035400000051595,
+          "p50": 0.19888370000990108,
+          "p95": 0.20712909998837858,
+          "min": 0.1950492000032682,
+          "max": 0.20712909998837858
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 3.6614583333333335,
+          "p50": 3.640625,
+          "p95": 3.828125,
+          "min": 3.515625,
+          "max": 3.828125
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 2.624500960902096,
+          "p50": 2.6432563612040525,
+          "p95": 2.694630240157098,
+          "min": 2.535616281345138,
+          "max": 2.694630240157098
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 876511232,
+          "p50": 876851200,
+          "p95": 877101056,
+          "min": 875581440,
+          "max": 877101056
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 876511232,
+          "p50": 876851200,
+          "p95": 877101056,
+          "min": 875581440,
+          "max": 877101056
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 876511232,
+          "p50": 876851200,
+          "p95": 877101056,
+          "min": 875581440,
+          "max": 877101056
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 2109319850.6666667,
+          "p50": 2109202432,
+          "p95": 2110648320,
+          "min": 2108108800,
+          "max": 2110648320
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 19.074603174603176,
+          "p50": 19.714285714285715,
+          "p95": 20.142857142857142,
+          "min": 17.366666666666667,
+          "max": 20.142857142857142
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.05868153461388179,
+          "p50": 0.0575173487663269,
+          "p95": 0.06169306993484497,
+          "min": 0.0568341851404735,
+          "max": 0.06169306993484497
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.0009046674335286731,
+          "p50": 0.0008042057199137551,
+          "p95": 0.00112852572117533,
+          "min": 0.000781270859496934,
+          "max": 0.00112852572117533
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 5050,
+          "p50": 5037,
+          "p95": 5113,
+          "min": 5000,
+          "max": 5113
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1614841173.3333333,
+          "p50": 1617813504,
+          "p95": 1669509120,
+          "min": 1557200896,
+          "max": 1669509120
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "B",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "ballast-128",
+      "commit_mib": 2432,
+      "local_ballast_mib": 128,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 3,
+    "raw_captured": 3,
+    "completed": 3,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 3
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.23160985713946589,
+          "p50": 0.23123345714079083,
+          "p95": 0.23350697142138546,
+          "min": 0.23008914285622137,
+          "max": 0.23350697142138546
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.24525623332010582,
+          "p50": 0.24536760000046343,
+          "p95": 0.2496073999791406,
+          "min": 0.24079369998071343,
+          "max": 0.2496073999791406
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.24965616665819348,
+          "p50": 0.24913519999245182,
+          "p95": 0.25224159998469986,
+          "min": 0.2475916999974288,
+          "max": 0.25224159998469986
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1.6322115999937523,
+          "p50": 1.631668499991065,
+          "p95": 1.6451726999948733,
+          "min": 1.6197935999953188,
+          "max": 1.6451726999948733
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 21.469333333333335,
+          "p50": 21.489,
+          "p95": 21.573,
+          "min": 21.346,
+          "max": 21.573
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.17337376190282938,
+          "p50": 0.1733398142886082,
+          "p95": 0.17418822856104402,
+          "min": 0.1725932428588359,
+          "max": 0.17418822856104402
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.19372879999961393,
+          "p50": 0.19366220000665635,
+          "p95": 0.19697419999283738,
+          "min": 0.19054999999934807,
+          "max": 0.19697419999283738
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 3.5572916666666665,
+          "p50": 3.5625,
+          "p95": 3.609375,
+          "min": 3.5,
+          "max": 3.609375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 2.5494856102294405,
+          "p50": 2.5386360089876367,
+          "p95": 2.5738382724884032,
+          "min": 2.535982549212281,
+          "max": 2.5738382724884032
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1007940949.3333334,
+          "p50": 1006247936,
+          "p95": 1013239808,
+          "min": 1004335104,
+          "max": 1013239808
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1007940949.3333334,
+          "p50": 1006247936,
+          "p95": 1013239808,
+          "min": 1004335104,
+          "max": 1013239808
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1007940949.3333334,
+          "p50": 1006247936,
+          "p95": 1013239808,
+          "min": 1004335104,
+          "max": 1013239808
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 2108302677.3333333,
+          "p50": 2108432384,
+          "p95": 2108653568,
+          "min": 2107822080,
+          "max": 2108653568
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 20.178571428571427,
+          "p50": 20.5,
+          "p95": 20.535714285714285,
+          "min": 19.5,
+          "max": 20.535714285714285
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.057513241818973,
+          "p50": 0.05719536914144244,
+          "p95": 0.05847783756256104,
+          "min": 0.05686651875291552,
+          "max": 0.05847783756256104
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.0011642239966562816,
+          "p50": 0.0011510171336787088,
+          "p95": 0.0011960228638989586,
+          "min": 0.0011456319923911775,
+          "max": 0.0011960228638989586
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 4942,
+          "p50": 4984,
+          "p95": 5037,
+          "min": 4805,
+          "max": 5037
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1518275242.6666667,
+          "p50": 1550155776,
+          "p95": 1568079872,
+          "min": 1436590080,
+          "max": 1568079872
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 134217728,
+          "p50": 134217728,
+          "p95": 134217728,
+          "min": 134217728,
+          "max": 134217728
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 4.68333309981972e-05,
+          "p50": 4.129999433644116e-05,
+          "p95": 5.8299978263676167e-05,
+          "min": 4.090002039447427e-05,
+          "max": 5.8299978263676167e-05
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.06800790000124834,
+          "p50": 0.06706560001475736,
+          "p95": 0.07059409999055788,
+          "min": 0.06636399999842979,
+          "max": 0.07059409999055788
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 134255957.33333334,
+          "p50": 134258688,
+          "p95": 134258688,
+          "min": 134250496,
+          "max": 134258688
+        }
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "B",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "ballast-224",
+      "commit_mib": 2432,
+      "local_ballast_mib": 224,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 3,
+    "raw_captured": 2,
+    "completed": 2,
+    "failed": 1,
+    "outcomes": {
+      "COMPLETE": 2,
+      "RAM_SAFETY_GUARD": 1
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.2339155428593845,
+          "p50": 0.2339155428593845,
+          "p95": 0.2346252714300395,
+          "min": 0.23320581428872952,
+          "max": 0.2346252714300395
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.24189839999598917,
+          "p50": 0.24189839999598917,
+          "p95": 0.2455881999921985,
+          "min": 0.23820859999977984,
+          "max": 0.2455881999921985
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.2485368500056211,
+          "p50": 0.2485368500056211,
+          "p95": 0.25067579999449663,
+          "min": 0.24639790001674555,
+          "max": 0.25067579999449663
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 1.647819099991466,
+          "p50": 1.647819099991466,
+          "p95": 1.6527061999950092,
+          "min": 1.6429319999879226,
+          "max": 1.6527061999950092
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 21.6525,
+          "p50": 21.6525,
+          "p95": 21.725,
+          "min": 21.58,
+          "max": 21.725
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.17713736428621424,
+          "p50": 0.17713736428621424,
+          "p95": 0.17793959999939293,
+          "min": 0.17633512857303554,
+          "max": 0.17793959999939293
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.1920982500014361,
+          "p50": 0.1920982500014361,
+          "p95": 0.19426920000114478,
+          "min": 0.18992730000172742,
+          "max": 0.19426920000114478
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 3.6328125,
+          "p50": 3.6328125,
+          "p95": 3.65625,
+          "min": 3.609375,
+          "max": 3.65625
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 2.5553132665315017,
+          "p50": 2.5553132665315017,
+          "p95": 2.561412424352536,
+          "min": 2.5492141087104674,
+          "max": 2.561412424352536
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 1110497280,
+          "p50": 1110497280.0,
+          "p95": 1111269376,
+          "min": 1109725184,
+          "max": 1111269376
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 1110497280,
+          "p50": 1110497280.0,
+          "p95": 1111269376,
+          "min": 1109725184,
+          "max": 1111269376
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 1110497280,
+          "p50": 1110497280.0,
+          "p95": 1111269376,
+          "min": 1109725184,
+          "max": 1111269376
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 2108737536,
+          "p50": 2108737536.0,
+          "p95": 2110558208,
+          "min": 2106916864,
+          "max": 2110558208
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0,
+          "p50": 0.0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 20.125,
+          "p50": 20.125,
+          "p95": 20.571428571428573,
+          "min": 19.678571428571427,
+          "max": 20.571428571428573
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.05569366865498679,
+          "p50": 0.05569366865498679,
+          "p95": 0.05686827875886645,
+          "min": 0.054519058551107134,
+          "max": 0.05686827875886645
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.0011200502855437141,
+          "p50": 0.0011200502855437141,
+          "p95": 0.0014995611480304173,
+          "min": 0.0007405394230570112,
+          "max": 0.0014995611480304173
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 272629760,
+          "p50": 272629760.0,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 254430208,
+          "p50": 254430208.0,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 4926.5,
+          "p50": 4926.5,
+          "p95": 5031,
+          "min": 4822,
+          "max": 5031
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 1403904000,
+          "p50": 1403904000.0,
+          "p95": 1462095872,
+          "min": 1345712128,
+          "max": 1462095872
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 234881024,
+          "p50": 234881024.0,
+          "p95": 234881024,
+          "min": 234881024,
+          "max": 234881024
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 4.370001261122525e-05,
+          "p50": 4.370001261122525e-05,
+          "p95": 4.400001489557326e-05,
+          "min": 4.3400010326877236e-05,
+          "max": 4.400001489557326e-05
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 0.11878499999875203,
+          "p50": 0.11878499999875203,
+          "p95": 0.12004680000245571,
+          "min": 0.11752319999504834,
+          "max": 0.12004680000245571
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 2,
+        "statistics": {
+          "n": 2,
+          "mean": 234948608,
+          "p50": 234948608.0,
+          "p95": 234950656,
+          "min": 234946560,
+          "max": 234950656
+        }
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "B",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "ballast-352",
+      "commit_mib": 2432,
+      "local_ballast_mib": 352,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 3,
+    "raw_captured": 0,
+    "completed": 0,
+    "failed": 3,
+    "outcomes": {
+      "RAM_SAFETY_GUARD": 3
+    },
+    "statistics": {}
+  },
+  {
+    "design": {
+      "experiment": "B",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "ballast-64",
+      "commit_mib": 2432,
+      "local_ballast_mib": 64,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 3,
+    "raw_captured": 3,
+    "completed": 3,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 3
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.23614501904757204,
+          "p50": 0.23359509999863803,
+          "p95": 0.24862491429251218,
+          "min": 0.22621504285156593,
+          "max": 0.24862491429251218
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.24317973333139284,
+          "p50": 0.24147629999788478,
+          "p95": 0.25208600002224557,
+          "min": 0.23597689997404814,
+          "max": 0.25208600002224557
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.25426230000448413,
+          "p50": 0.2502806000120472,
+          "p95": 0.2732479000114836,
+          "min": 0.2392583999899216,
+          "max": 0.2732479000114836
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1.662695666658692,
+          "p50": 1.6437344999867491,
+          "p95": 1.7518455999961589,
+          "min": 1.5925068999931682,
+          "max": 1.7518455999961589
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 21.533,
+          "p50": 21.552,
+          "p95": 21.701,
+          "min": 21.346,
+          "max": 21.701
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.17638211904808745,
+          "p50": 0.17695471428201667,
+          "p95": 0.18490691428970812,
+          "min": 0.1672847285725376,
+          "max": 0.18490691428970812
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.193683200001639,
+          "p50": 0.1978244000056293,
+          "p95": 0.20387279998976737,
+          "min": 0.17935240000952035,
+          "max": 0.20387279998976737
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 3.6041666666666665,
+          "p50": 3.546875,
+          "p95": 3.828125,
+          "min": 3.4375,
+          "max": 3.828125
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 2.6123865098971923,
+          "p50": 2.6125099515325503,
+          "p95": 2.6141742627924875,
+          "min": 2.6104753153665397,
+          "max": 2.6141742627924875
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 943493120,
+          "p50": 943206400,
+          "p95": 944521216,
+          "min": 942751744,
+          "max": 944521216
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 943493120,
+          "p50": 943206400,
+          "p95": 944521216,
+          "min": 942751744,
+          "max": 944521216
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 943494485.3333334,
+          "p50": 943210496,
+          "p95": 944521216,
+          "min": 942751744,
+          "max": 944521216
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 2108258986.6666667,
+          "p50": 2108653568,
+          "p95": 2109706240,
+          "min": 2106417152,
+          "max": 2109706240
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 19.24541446208113,
+          "p50": 20.14814814814815,
+          "p95": 20.321428571428573,
+          "min": 17.266666666666666,
+          "max": 20.321428571428573
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.05838946596781413,
+          "p50": 0.05721307465008327,
+          "p95": 0.06077706503868103,
+          "min": 0.057178258214678084,
+          "max": 0.06077706503868103
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.0011133744702452705,
+          "p50": 0.001136690263237272,
+          "p95": 0.0013326720063175474,
+          "min": 0.0008707611411809921,
+          "max": 0.0013326720063175474
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "page_faults_window": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 4957.333333333333,
+          "p50": 4935,
+          "p95": 5101,
+          "min": 4836,
+          "max": 5101
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 1558832469.3333333,
+          "p50": 1561042944,
+          "p95": 1621721088,
+          "min": 1493733376,
+          "max": 1621721088
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 67108864,
+          "p50": 67108864,
+          "p95": 67108864,
+          "min": 67108864,
+          "max": 67108864
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 6.0266669606789947e-05,
+          "p50": 5.699999746866524e-05,
+          "p95": 7.020001066848636e-05,
+          "min": 5.360000068321824e-05,
+          "max": 7.020001066848636e-05
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 0.03425266666454263,
+          "p50": 0.03428839999833144,
+          "p95": 0.0344766000052914,
+          "min": 0.033992999990005046,
+          "max": 0.0344766000052914
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 3,
+        "statistics": {
+          "n": 3,
+          "mean": 67127978.66666667,
+          "p50": 67129344,
+          "p95": 67133440,
+          "min": 67121152,
+          "max": 67133440
+        }
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "combined_increment",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 0,
+    "completed": 0,
+    "failed": 5,
+    "outcomes": {
+      "RAM_SAFETY_GUARD": 5
+    },
+    "statistics": {}
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "combined_increment",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 0,
+    "completed": 0,
+    "failed": 5,
+    "outcomes": {
+      "RAM_SAFETY_GUARD": 5
+    },
+    "statistics": {}
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "cpu_only_increment",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.45225844857050107,
+          "p50": 0.4540661285656305,
+          "p95": 0.4713954571426647,
+          "min": 0.43582872857223265,
+          "max": 0.4713954571426647
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.4679006599995773,
+          "p50": 0.4662891000043601,
+          "p95": 0.4931747000082396,
+          "min": 0.452344199991785,
+          "max": 0.4931747000082396
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5152860200032592,
+          "p50": 0.5087732000101823,
+          "p95": 0.5493530000094324,
+          "min": 0.49384870001813397,
+          "max": 0.5493530000094324
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.1798298800014893,
+          "p50": 3.191333399998257,
+          "p95": 3.3132615000067744,
+          "min": 3.0658906000026036,
+          "max": 3.3132615000067744
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 24.921,
+          "p50": 24.818,
+          "p95": 25.204,
+          "min": 24.743,
+          "max": 25.204
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.27974724000170165,
+          "p50": 0.2767127142911444,
+          "p95": 0.29147067143016364,
+          "min": 0.27230604286471916,
+          "max": 0.29147067143016364
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.3373798799933866,
+          "p50": 0.33586570000625215,
+          "p95": 0.3500460000068415,
+          "min": 0.3272964999778196,
+          "max": 0.3500460000068415
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4.984375,
+          "p50": 4.953125,
+          "p95": 5.265625,
+          "min": 4.765625,
+          "max": 5.265625
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.431522069797666,
+          "p50": 2.4819566266274276,
+          "p95": 2.6591136237568462,
+          "min": 2.066727180386013,
+          "max": 2.6591136237568462
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 852051558.4,
+          "p50": 852484096,
+          "p95": 855134208,
+          "min": 848232448,
+          "max": 855134208
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 852051558.4,
+          "p50": 852484096,
+          "p95": 855134208,
+          "min": 848232448,
+          "max": 855134208
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 852051558.4,
+          "p50": 852484096,
+          "p95": 855134208,
+          "min": 848232448,
+          "max": 855134208
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1979872870.4,
+          "p50": 1979428864,
+          "p95": 1982943232,
+          "min": 1977683968,
+          "max": 1982943232
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 17.24888041959828,
+          "p50": 17.375,
+          "p95": 18.27659574468085,
+          "min": 15.807692307692308,
+          "max": 18.27659574468085
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.16598985003062658,
+          "p50": 0.16421319828714642,
+          "p95": 0.1783013631275722,
+          "min": 0.15507337151254927,
+          "max": 0.1783013631275722
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0035639936264072144,
+          "p50": 0.0035427840139184677,
+          "p95": 0.007149357842547553,
+          "min": 0.0013722285756043026,
+          "max": 0.007149357842547553
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4166778060.8,
+          "p50": 4166746112,
+          "p95": 4171001856,
+          "min": 4162314240,
+          "max": 4171001856
+        }
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 6369.4,
+          "p50": 6320,
+          "p95": 6795,
+          "min": 6109,
+          "max": 6795
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1061907660.8,
+          "p50": 1037205504,
+          "p95": 1231351808,
+          "min": 976375808,
+          "max": 1231351808
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "cpu_only_increment",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.4561446971426319,
+          "p50": 0.4587106857174409,
+          "p95": 0.4637581428645977,
+          "min": 0.4458037285658065,
+          "max": 0.4637581428645977
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.468674060003832,
+          "p50": 0.4820261999848299,
+          "p95": 0.4868662999942899,
+          "min": 0.4422340000164695,
+          "max": 0.4868662999942899
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.5367161599977408,
+          "p50": 0.535037800000282,
+          "p95": 0.5654100000101607,
+          "min": 0.5200735999969766,
+          "max": 0.5654100000101607
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 3.207821419998072,
+          "p50": 3.22268829998211,
+          "p95": 3.259742800000822,
+          "min": 3.139518699987093,
+          "max": 3.259742800000822
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 24.9772,
+          "p50": 24.878,
+          "p95": 25.187,
+          "min": 24.788,
+          "max": 25.187
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.37239861428388393,
+          "p50": 0.3745589714173028,
+          "p95": 0.3882929714330073,
+          "min": 0.35875682857502916,
+          "max": 0.3882929714330073
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.4458159999921918,
+          "p50": 0.44643929999438114,
+          "p95": 0.4657273999764584,
+          "min": 0.4206110999803059,
+          "max": 0.4657273999764584
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4.528125,
+          "p50": 4.515625,
+          "p95": 4.640625,
+          "min": 4.421875,
+          "max": 4.640625
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.1729535183381574,
+          "p50": 2.068023828722497,
+          "p95": 2.609124002382396,
+          "min": 1.969505748429652,
+          "max": 2.609124002382396
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 876224512,
+          "p50": 877146112,
+          "p95": 877297664,
+          "min": 874160128,
+          "max": 877297664
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 876224512,
+          "p50": 877146112,
+          "p95": 877297664,
+          "min": 874160128,
+          "max": 877297664
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 876224512,
+          "p50": 877146112,
+          "p95": 877297664,
+          "min": 874160128,
+          "max": 877297664
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2108702720,
+          "p50": 2108964864,
+          "p95": 2110005248,
+          "min": 2106961920,
+          "max": 2110005248
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 17.221533613445377,
+          "p50": 17.166666666666668,
+          "p95": 18.520833333333332,
+          "min": 16.040816326530614,
+          "max": 18.520833333333332
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.08200620579719543,
+          "p50": 0.08090798110621317,
+          "p95": 0.0882690783057894,
+          "min": 0.0761000269651413,
+          "max": 0.0882690783057894
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0026200694812195642,
+          "p50": 0.0027457370992217747,
+          "p95": 0.003192973690373557,
+          "min": 0.0014639040103980473,
+          "max": 0.003192973690373557
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4166778060.8,
+          "p50": 4166746112,
+          "p95": 4171001856,
+          "min": 4162314240,
+          "max": 4171001856
+        }
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 6356.2,
+          "p50": 6357,
+          "p95": 6619,
+          "min": 6187,
+          "max": 6619
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1064185856,
+          "p50": 1062055936,
+          "p95": 1211813888,
+          "min": 957759488,
+          "max": 1211813888
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "gpu_only_reference",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.2930427342819582,
+          "p50": 0.2935007571442319,
+          "p95": 0.2985242714265561,
+          "min": 0.28845205713878386,
+          "max": 0.2985242714265561
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.3018154999881517,
+          "p50": 0.30147399997804314,
+          "p95": 0.31063789999461733,
+          "min": 0.29644969999208115,
+          "max": 0.31063789999461733
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.31987481999676676,
+          "p50": 0.3204746000119485,
+          "p95": 0.32634439997491427,
+          "min": 0.3117511000018567,
+          "max": 0.32634439997491427
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.0633983200008514,
+          "p50": 2.066481300018495,
+          "p95": 2.1021388999943156,
+          "min": 2.031009799975436,
+          "max": 2.1021388999943156
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 23.7378,
+          "p50": 23.737,
+          "p95": 24.072,
+          "min": 23.239,
+          "max": 24.072
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.1611016342882067,
+          "p50": 0.16170738572171622,
+          "p95": 0.1656767142953218,
+          "min": 0.1575907142957606,
+          "max": 0.1656767142953218
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.1848283200059086,
+          "p50": 0.18386049996479414,
+          "p95": 0.18779440002981573,
+          "min": 0.1823597000038717,
+          "max": 0.18779440002981573
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4.528125,
+          "p50": 4.515625,
+          "p95": 4.59375,
+          "min": 4.5,
+          "max": 4.59375
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.9834135808718156,
+          "p50": 3.021016607997507,
+          "p95": 3.1199353044126816,
+          "min": 2.733637539301924,
+          "max": 3.1199353044126816
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854301900.8,
+          "p50": 854241280,
+          "p95": 856289280,
+          "min": 851718144,
+          "max": 856289280
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854301900.8,
+          "p50": 854241280,
+          "p95": 856289280,
+          "min": 851718144,
+          "max": 856289280
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 854301900.8,
+          "p50": 854241280,
+          "p95": 856289280,
+          "min": 851718144,
+          "max": 856289280
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1980372582.4,
+          "p50": 1980375040,
+          "p95": 1982029824,
+          "min": 1979183104,
+          "max": 1982029824
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 28.050252100840336,
+          "p50": 28.65714285714286,
+          "p95": 29.82857142857143,
+          "min": 24.97142857142857,
+          "max": 29.82857142857143
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.12830657200557846,
+          "p50": 0.1287775125162942,
+          "p95": 0.133051365341459,
+          "min": 0.1236413585799081,
+          "max": 0.133051365341459
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0015847707395042691,
+          "p50": 0.0017045760048287255,
+          "p95": 0.0019612434123243605,
+          "min": 0.0010549485640866415,
+          "max": 0.0019612434123243605
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 169869312,
+          "p50": 169869312,
+          "p95": 169869312,
+          "min": 169869312,
+          "max": 169869312
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 149481472,
+          "p50": 149481472,
+          "p95": 149481472,
+          "min": 149481472,
+          "max": 149481472
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4169605120,
+          "p50": 4165951488,
+          "p95": 4183437312,
+          "min": 4164157440,
+          "max": 4183437312
+        }
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5729.8,
+          "p50": 5742,
+          "p95": 5950,
+          "min": 5502,
+          "max": 5950
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1058580889.6,
+          "p50": 1045401600,
+          "p95": 1116594176,
+          "min": 1013121024,
+          "max": 1116594176
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "gpu_only_reference",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 5,
+    "completed": 5,
+    "failed": 0,
+    "outcomes": {
+      "COMPLETE": 5
+    },
+    "statistics": {
+      "step_mean_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.28641209428481357,
+          "p50": 0.28614979999838397,
+          "p95": 0.28824985713747864,
+          "min": 0.28413400000343764,
+          "max": 0.28824985713747864
+        }
+      },
+      "step_p50_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.2951595600054134,
+          "p50": 0.29739610000979155,
+          "p95": 0.29833369998959824,
+          "min": 0.28768200002377853,
+          "max": 0.29833369998959824
+        }
+      },
+      "step_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.31805019999155776,
+          "p50": 0.3185100999835413,
+          "p95": 0.3244107000064105,
+          "min": 0.31008520000614226,
+          "max": 0.3244107000064105
+        }
+      },
+      "wall_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.0171208600047974,
+          "p50": 2.0150180000055116,
+          "p95": 2.030483099981211,
+          "min": 2.000089300010586,
+          "max": 2.030483099981211
+        }
+      },
+      "worker_elapsed_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 23.7122,
+          "p50": 23.659,
+          "p95": 24.022,
+          "min": 23.259,
+          "max": 24.022
+        }
+      },
+      "loader_wait_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.21464993143371042,
+          "p50": 0.21436520000653608,
+          "p95": 0.21668481429307057,
+          "min": 0.21264615714400342,
+          "max": 0.21668481429307057
+        }
+      },
+      "loader_wait_p95_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.2460631199995987,
+          "p50": 0.24618039999040775,
+          "p95": 0.25116409998736344,
+          "min": 0.24034670001128688,
+          "max": 0.25116409998736344
+        }
+      },
+      "cpu_time_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4.190625,
+          "p50": 4.1875,
+          "p95": 4.28125,
+          "min": 4.078125,
+          "max": 4.28125
+        }
+      },
+      "cpu_peak_cores_sampled": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2.678044099840533,
+          "p50": 2.7185947930790917,
+          "p95": 2.834013771114343,
+          "min": 2.5126921110903275,
+          "max": 2.834013771114343
+        }
+      },
+      "cpu_throttling_events": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "cpu_throttling_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "tree_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875910758.4,
+          "p50": 875900928,
+          "p95": 878002176,
+          "min": 874188800,
+          "max": 878002176
+        }
+      },
+      "trainer_rss_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875910758.4,
+          "p50": 875900928,
+          "p95": 878002176,
+          "min": 874188800,
+          "max": 878002176
+        }
+      },
+      "trainer_working_set_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 875910758.4,
+          "p50": 875900928,
+          "p95": 878002176,
+          "min": 874188800,
+          "max": 878002176
+        }
+      },
+      "job_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 2107142144,
+          "p50": 2106511360,
+          "p95": 2109186048,
+          "min": 2105815040,
+          "max": 2109186048
+        }
+      },
+      "pinned_microbatch_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "pinned_total_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "numa_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "device_busy_percent": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 27.888235294117646,
+          "p50": 28.441176470588236,
+          "p95": 30.294117647058822,
+          "min": 24.323529411764707,
+          "max": 30.294117647058822
+        }
+      },
+      "gpu_stream_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0766043002128601,
+          "p50": 0.07805790204661232,
+          "p95": 0.08222164058685302,
+          "min": 0.06834925270080566,
+          "max": 0.08222164058685302
+        }
+      },
+      "h2d_seconds_per_step": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0009581037738493511,
+          "p50": 0.001010948570711272,
+          "p95": 0.0010776137241295405,
+          "min": 0.0008316982771669116,
+          "max": 0.0010776137241295405
+        }
+      },
+      "gpu_idle_seconds": {
+        "known_repeats": 0,
+        "statistics": null
+      },
+      "vram_reserved_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 272629760,
+          "p50": 272629760,
+          "p95": 272629760,
+          "min": 272629760,
+          "max": 272629760
+        }
+      },
+      "vram_allocated_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 254430208,
+          "p50": 254430208,
+          "p95": 254430208,
+          "min": 254430208,
+          "max": 254430208
+        }
+      },
+      "cohost_commit_peak_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 4169605120,
+          "p50": 4165951488,
+          "p95": 4183437312,
+          "min": 4164157440,
+          "max": 4183437312
+        }
+      },
+      "page_faults_window": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 5619.6,
+          "p50": 5572,
+          "p95": 5811,
+          "min": 5497,
+          "max": 5811
+        }
+      },
+      "system_available_min_bytes": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 1069821132.8,
+          "p50": 1065934848,
+          "p95": 1132695552,
+          "min": 1028743168,
+          "max": 1132695552
+        }
+      },
+      "ballast_bytes_touched": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0,
+          "p50": 0,
+          "p95": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "ballast_allocation_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_touch_seconds": {
+        "known_repeats": 5,
+        "statistics": {
+          "n": 5,
+          "mean": 0.0,
+          "p50": 0.0,
+          "p95": 0.0,
+          "min": 0.0,
+          "max": 0.0
+        }
+      },
+      "ballast_process_rss_change_bytes": {
+        "known_repeats": 0,
+        "statistics": null
+      }
+    }
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "mobilenet_v2_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "ram_only_increment",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "mobilenet_v2_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 0,
+    "completed": 0,
+    "failed": 5,
+    "outcomes": {
+      "RAM_SAFETY_GUARD": 5
+    },
+    "statistics": {}
+  },
+  {
+    "design": {
+      "experiment": "C",
+      "model": "resnet18_cifar",
+      "workers": 2,
+      "quota_bp": 4000,
+      "condition": "ram_only_increment",
+      "commit_mib": 4096,
+      "local_ballast_mib": 0,
+      "plan_name": "resnet18_cifar-w2-q4000",
+      "host_label": "win-rtx3060-laptop"
+    },
+    "attempts": 5,
+    "raw_captured": 0,
+    "completed": 0,
+    "failed": 5,
+    "outcomes": {
+      "RAM_SAFETY_GUARD": 5
+    },
+    "statistics": {}
+  }
+]

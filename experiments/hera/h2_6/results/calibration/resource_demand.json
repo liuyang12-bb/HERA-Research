@@ -1,0 +1,3528 @@
+[
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:b36f58ecaaed145c23155af614d38235c285fecada441dcca35819135fd2caee",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:40999622ab1e275346fe5fd03a01a8c4c11ad537f4322ec513fd4a12a1708b27",
+      "sha256:09480a1b5c3ca3c6ad91485071937dd6cf0c59df9bb5bd18183fb710d237f6cd",
+      "sha256:cf2b386e33b44c0ed6353b4112e00e9b88876e518c83163a42032b1b35f71910",
+      "sha256:b3059345fcacf74076ef1f30b740b014b3442153ddadc4748e7f40a15e6fbf02",
+      "sha256:54949871c09e950fae2e62a4cce8b919ef2373cff18608375f7d4376a54bccfe"
+    ],
+    "resource_control": {
+      "cpu_value": 1000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 1701.3680948478157,
+        "measured_average": 1359.1013681592071,
+        "measured_percentile": 1701.3680948478157,
+        "estimated_reservation": 2127,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:40999622ab1e275346fe5fd03a01a8c4c11ad537f4322ec513fd4a12a1708b27",
+            "held_out": 1701.3680948478157,
+            "estimate": 1608,
+            "signed_error": -93.36809484781566,
+            "undercovers": true
+          },
+          {
+            "repeat_id": "sha256:09480a1b5c3ca3c6ad91485071937dd6cf0c59df9bb5bd18183fb710d237f6cd",
+            "held_out": 1286.2453658853,
+            "estimate": 2127,
+            "signed_error": 840.7546341146999,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cf2b386e33b44c0ed6353b4112e00e9b88876e518c83163a42032b1b35f71910",
+            "held_out": 1271.706504040729,
+            "estimate": 2127,
+            "signed_error": 855.293495959271,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:b3059345fcacf74076ef1f30b740b014b3442153ddadc4748e7f40a15e6fbf02",
+            "held_out": 1265.2313611305883,
+            "estimate": 2127,
+            "signed_error": 861.7686388694117,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:54949871c09e950fae2e62a4cce8b919ef2373cff18608375f7d4376a54bccfe",
+            "held_out": 1270.955514891603,
+            "estimate": 2127,
+            "signed_error": 856.0444851083971,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 870580224,
+        "measured_average": 869820825.6,
+        "measured_percentile": 870580224,
+        "estimated_reservation": 1088225280,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:40999622ab1e275346fe5fd03a01a8c4c11ad537f4322ec513fd4a12a1708b27",
+            "held_out": 869494784,
+            "estimate": 1088225280,
+            "signed_error": 218730496,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:09480a1b5c3ca3c6ad91485071937dd6cf0c59df9bb5bd18183fb710d237f6cd",
+            "held_out": 870580224,
+            "estimate": 1087523840,
+            "signed_error": 216943616,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cf2b386e33b44c0ed6353b4112e00e9b88876e518c83163a42032b1b35f71910",
+            "held_out": 869728256,
+            "estimate": 1088225280,
+            "signed_error": 218497024,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:b3059345fcacf74076ef1f30b740b014b3442153ddadc4748e7f40a15e6fbf02",
+            "held_out": 870019072,
+            "estimate": 1088225280,
+            "signed_error": 218206208,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:54949871c09e950fae2e62a4cce8b919ef2373cff18608375f7d4376a54bccfe",
+            "held_out": 869281792,
+            "estimate": 1088225280,
+            "signed_error": 218943488,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:40999622ab1e275346fe5fd03a01a8c4c11ad537f4322ec513fd4a12a1708b27",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:09480a1b5c3ca3c6ad91485071937dd6cf0c59df9bb5bd18183fb710d237f6cd",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cf2b386e33b44c0ed6353b4112e00e9b88876e518c83163a42032b1b35f71910",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:b3059345fcacf74076ef1f30b740b014b3442153ddadc4748e7f40a15e6fbf02",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:54949871c09e950fae2e62a4cce8b919ef2373cff18608375f7d4376a54bccfe",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:abd36398d11ae7f9a25a86334a7fec2433ed9e4b884c2968a5355b8cca575633",
+      "sha256:9364f6fef2ce73f6baf6e4bf6fab722370171b8974ede11a5e024a58f693edaf",
+      "sha256:fa380c54d13960e565b31b114260255036b2356235ad40214d7d730fad195729",
+      "sha256:c1b818dbfc6e1e30db43e1123d371d0dd7998bde6e7b7dc64f23186a56e0fffb",
+      "sha256:6a900b4f4899588c8db00c96de97fe55b011feac2bee8b4becebfd8387dd6b9e"
+    ],
+    "resource_control": {
+      "cpu_value": 2000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2818.0136446228385,
+        "measured_average": 2604.5967153950774,
+        "measured_percentile": 2818.0136446228385,
+        "estimated_reservation": 3523,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:abd36398d11ae7f9a25a86334a7fec2433ed9e4b884c2968a5355b8cca575633",
+            "held_out": 2535.4846140934815,
+            "estimate": 3523,
+            "signed_error": 987.5153859065185,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9364f6fef2ce73f6baf6e4bf6fab722370171b8974ede11a5e024a58f693edaf",
+            "held_out": 2818.0136446228385,
+            "estimate": 3230,
+            "signed_error": 411.98635537716154,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:fa380c54d13960e565b31b114260255036b2356235ad40214d7d730fad195729",
+            "held_out": 2583.6439210181316,
+            "estimate": 3523,
+            "signed_error": 939.3560789818684,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c1b818dbfc6e1e30db43e1123d371d0dd7998bde6e7b7dc64f23186a56e0fffb",
+            "held_out": 2551.23283780027,
+            "estimate": 3523,
+            "signed_error": 971.7671621997301,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:6a900b4f4899588c8db00c96de97fe55b011feac2bee8b4becebfd8387dd6b9e",
+            "held_out": 2534.608559440665,
+            "estimate": 3523,
+            "signed_error": 988.391440559335,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 880209920,
+        "measured_average": 876994560,
+        "measured_percentile": 880209920,
+        "estimated_reservation": 1100262400,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:abd36398d11ae7f9a25a86334a7fec2433ed9e4b884c2968a5355b8cca575633",
+            "held_out": 878268416,
+            "estimate": 1100262400,
+            "signed_error": 221993984,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9364f6fef2ce73f6baf6e4bf6fab722370171b8974ede11a5e024a58f693edaf",
+            "held_out": 875405312,
+            "estimate": 1100262400,
+            "signed_error": 224857088,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:fa380c54d13960e565b31b114260255036b2356235ad40214d7d730fad195729",
+            "held_out": 874627072,
+            "estimate": 1100262400,
+            "signed_error": 225635328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c1b818dbfc6e1e30db43e1123d371d0dd7998bde6e7b7dc64f23186a56e0fffb",
+            "held_out": 880209920,
+            "estimate": 1097835520,
+            "signed_error": 217625600,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:6a900b4f4899588c8db00c96de97fe55b011feac2bee8b4becebfd8387dd6b9e",
+            "held_out": 876462080,
+            "estimate": 1100262400,
+            "signed_error": 223800320,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:abd36398d11ae7f9a25a86334a7fec2433ed9e4b884c2968a5355b8cca575633",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9364f6fef2ce73f6baf6e4bf6fab722370171b8974ede11a5e024a58f693edaf",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:fa380c54d13960e565b31b114260255036b2356235ad40214d7d730fad195729",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c1b818dbfc6e1e30db43e1123d371d0dd7998bde6e7b7dc64f23186a56e0fffb",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:6a900b4f4899588c8db00c96de97fe55b011feac2bee8b4becebfd8387dd6b9e",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:630ac55981e1e687c8c047ebb1ea53fdb20e06ef54707f136f4a54f7bff779d5",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:bc51ba2fb24aaca1857413fa2e8bee371794ed5e045c84cb545db31c8b5f0cf2",
+      "sha256:accb3af69c2c6d6b5bb3576218bbd846754e97c1cda6610a049ca18bd4d12453",
+      "sha256:5e9dc929b51ab9f69ab88da28b64b122d7cb62cc9ab63a32ab02008a4eae91d8",
+      "sha256:a954dd436cda02e6d9445f44e226658b26316961eeb519ef4be0d69061845df5",
+      "sha256:f5a62b11c09d2ceacd644877157be08f0ca5fb91a1bf1ec0b086e82ac6e5c0f8"
+    ],
+    "resource_control": {
+      "cpu_value": 1000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2984.656045474263,
+        "measured_average": 2849.0070241454932,
+        "measured_percentile": 2984.656045474263,
+        "estimated_reservation": 3731,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:bc51ba2fb24aaca1857413fa2e8bee371794ed5e045c84cb545db31c8b5f0cf2",
+            "held_out": 2798.3601400605403,
+            "estimate": 3731,
+            "signed_error": 932.6398599394597,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:accb3af69c2c6d6b5bb3576218bbd846754e97c1cda6610a049ca18bd4d12453",
+            "held_out": 2855.2267558608764,
+            "estimate": 3731,
+            "signed_error": 875.7732441391236,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:5e9dc929b51ab9f69ab88da28b64b122d7cb62cc9ab63a32ab02008a4eae91d8",
+            "held_out": 2984.656045474263,
+            "estimate": 3570,
+            "signed_error": 585.343954525737,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:a954dd436cda02e6d9445f44e226658b26316961eeb519ef4be0d69061845df5",
+            "held_out": 2805.196390743592,
+            "estimate": 3731,
+            "signed_error": 925.803609256408,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f5a62b11c09d2ceacd644877157be08f0ca5fb91a1bf1ec0b086e82ac6e5c0f8",
+            "held_out": 2801.595788588195,
+            "estimate": 3731,
+            "signed_error": 929.4042114118051,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 860291072,
+        "measured_average": 854835200,
+        "measured_percentile": 860291072,
+        "estimated_reservation": 1075363840,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:bc51ba2fb24aaca1857413fa2e8bee371794ed5e045c84cb545db31c8b5f0cf2",
+            "held_out": 851525632,
+            "estimate": 1075363840,
+            "signed_error": 223838208,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:accb3af69c2c6d6b5bb3576218bbd846754e97c1cda6610a049ca18bd4d12453",
+            "held_out": 856166400,
+            "estimate": 1075363840,
+            "signed_error": 219197440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:5e9dc929b51ab9f69ab88da28b64b122d7cb62cc9ab63a32ab02008a4eae91d8",
+            "held_out": 853630976,
+            "estimate": 1075363840,
+            "signed_error": 221732864,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:a954dd436cda02e6d9445f44e226658b26316961eeb519ef4be0d69061845df5",
+            "held_out": 860291072,
+            "estimate": 1070208000,
+            "signed_error": 209916928,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f5a62b11c09d2ceacd644877157be08f0ca5fb91a1bf1ec0b086e82ac6e5c0f8",
+            "held_out": 852561920,
+            "estimate": 1075363840,
+            "signed_error": 222801920,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:bc51ba2fb24aaca1857413fa2e8bee371794ed5e045c84cb545db31c8b5f0cf2",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:accb3af69c2c6d6b5bb3576218bbd846754e97c1cda6610a049ca18bd4d12453",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:5e9dc929b51ab9f69ab88da28b64b122d7cb62cc9ab63a32ab02008a4eae91d8",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:a954dd436cda02e6d9445f44e226658b26316961eeb519ef4be0d69061845df5",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f5a62b11c09d2ceacd644877157be08f0ca5fb91a1bf1ec0b086e82ac6e5c0f8",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:6bf3afc9507dff3aafea0db2a58fb8eff01a4f36976abcfa6c18977acf586541",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:4de4ff15af29557d4ceb24306e4013df38d6d5f59a873caf87dcdd055ce71f10",
+      "sha256:1972600d3759449a85f39861c3d1ffb840fad2f92aed786ca54e52f1f88f14bc",
+      "sha256:65c8181c81297890011a579eda0679355762b3815e075ea44082cef017974dfc",
+      "sha256:e53f8e1386cafe8e0152596b4401870c5fb02328368e8b915298ead2f0c0025a",
+      "sha256:d84b7b599aa2d56827c663db25680d3019f6bb2dc135eb5b8a3e5a1b5c2138e6"
+    ],
+    "resource_control": {
+      "cpu_value": 8000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2748.017031166747,
+        "measured_average": 2609.986787565111,
+        "measured_percentile": 2748.017031166747,
+        "estimated_reservation": 3436,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:4de4ff15af29557d4ceb24306e4013df38d6d5f59a873caf87dcdd055ce71f10",
+            "held_out": 2748.017031166747,
+            "estimate": 3303,
+            "signed_error": 554.9829688332529,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:1972600d3759449a85f39861c3d1ffb840fad2f92aed786ca54e52f1f88f14bc",
+            "held_out": 2586.607910615793,
+            "estimate": 3436,
+            "signed_error": 849.3920893842069,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:65c8181c81297890011a579eda0679355762b3815e075ea44082cef017974dfc",
+            "held_out": 2539.5478706621207,
+            "estimate": 3436,
+            "signed_error": 896.4521293378793,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e53f8e1386cafe8e0152596b4401870c5fb02328368e8b915298ead2f0c0025a",
+            "held_out": 2533.6221797715866,
+            "estimate": 3436,
+            "signed_error": 902.3778202284134,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d84b7b599aa2d56827c663db25680d3019f6bb2dc135eb5b8a3e5a1b5c2138e6",
+            "held_out": 2642.1389456093084,
+            "estimate": 3436,
+            "signed_error": 793.8610543906916,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 879353856,
+        "measured_average": 875981209.6,
+        "measured_percentile": 879353856,
+        "estimated_reservation": 1099192320,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:4de4ff15af29557d4ceb24306e4013df38d6d5f59a873caf87dcdd055ce71f10",
+            "held_out": 872898560,
+            "estimate": 1099192320,
+            "signed_error": 226293760,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:1972600d3759449a85f39861c3d1ffb840fad2f92aed786ca54e52f1f88f14bc",
+            "held_out": 877789184,
+            "estimate": 1099192320,
+            "signed_error": 221403136,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:65c8181c81297890011a579eda0679355762b3815e075ea44082cef017974dfc",
+            "held_out": 875081728,
+            "estimate": 1099192320,
+            "signed_error": 224110592,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e53f8e1386cafe8e0152596b4401870c5fb02328368e8b915298ead2f0c0025a",
+            "held_out": 874782720,
+            "estimate": 1099192320,
+            "signed_error": 224409600,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d84b7b599aa2d56827c663db25680d3019f6bb2dc135eb5b8a3e5a1b5c2138e6",
+            "held_out": 879353856,
+            "estimate": 1097236480,
+            "signed_error": 217882624,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:4de4ff15af29557d4ceb24306e4013df38d6d5f59a873caf87dcdd055ce71f10",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:1972600d3759449a85f39861c3d1ffb840fad2f92aed786ca54e52f1f88f14bc",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:65c8181c81297890011a579eda0679355762b3815e075ea44082cef017974dfc",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e53f8e1386cafe8e0152596b4401870c5fb02328368e8b915298ead2f0c0025a",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d84b7b599aa2d56827c663db25680d3019f6bb2dc135eb5b8a3e5a1b5c2138e6",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:e0a9cd9d58dfe39017ac29f041e1bbbe845fa8bb4f13193f889a3ba5b05c6ba9",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:8aeb4e88ce716ab920330f2cb8c0b7adc3f357a45592215c7e58debb3b258f71",
+      "sha256:d3b94bbb17ed9da1034fc3f3a5ffab68feac66860a4c53a221682e9da9218025",
+      "sha256:bb07090867c22acbc84f567a1514b0f9acad2232969417faa7fdacaecf3e49b0",
+      "sha256:99bdbaf7cc5d603cbb1f17da30b462abc0ab9933f098d1c7f4169ca06d4d9758",
+      "sha256:aa445e5ad418cc9c3fccec7f844701e93f45ada8a9d42664385c5efe0660f1f0"
+    ],
+    "resource_control": {
+      "cpu_value": 8000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 1514.6888462557936,
+        "measured_average": 1410.1412932515764,
+        "measured_percentile": 1514.6888462557936,
+        "estimated_reservation": 1894,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:8aeb4e88ce716ab920330f2cb8c0b7adc3f357a45592215c7e58debb3b258f71",
+            "held_out": 1280.2759658570221,
+            "estimate": 1894,
+            "signed_error": 613.7240341429779,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d3b94bbb17ed9da1034fc3f3a5ffab68feac66860a4c53a221682e9da9218025",
+            "held_out": 1277.1094579495227,
+            "estimate": 1894,
+            "signed_error": 616.8905420504773,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:bb07090867c22acbc84f567a1514b0f9acad2232969417faa7fdacaecf3e49b0",
+            "held_out": 1514.6888462557936,
+            "estimate": 1872,
+            "signed_error": 357.3111537442064,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:99bdbaf7cc5d603cbb1f17da30b462abc0ab9933f098d1c7f4169ca06d4d9758",
+            "held_out": 1497.266590215943,
+            "estimate": 1894,
+            "signed_error": 396.7334097840569,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:aa445e5ad418cc9c3fccec7f844701e93f45ada8a9d42664385c5efe0660f1f0",
+            "held_out": 1481.3656059796008,
+            "estimate": 1894,
+            "signed_error": 412.6343940203992,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 869916672,
+        "measured_average": 869347328,
+        "measured_percentile": 869916672,
+        "estimated_reservation": 1087395840,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:8aeb4e88ce716ab920330f2cb8c0b7adc3f357a45592215c7e58debb3b258f71",
+            "held_out": 869847040,
+            "estimate": 1087395840,
+            "signed_error": 217548800,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d3b94bbb17ed9da1034fc3f3a5ffab68feac66860a4c53a221682e9da9218025",
+            "held_out": 868962304,
+            "estimate": 1087395840,
+            "signed_error": 218433536,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:bb07090867c22acbc84f567a1514b0f9acad2232969417faa7fdacaecf3e49b0",
+            "held_out": 868630528,
+            "estimate": 1087395840,
+            "signed_error": 218765312,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:99bdbaf7cc5d603cbb1f17da30b462abc0ab9933f098d1c7f4169ca06d4d9758",
+            "held_out": 869380096,
+            "estimate": 1087395840,
+            "signed_error": 218015744,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:aa445e5ad418cc9c3fccec7f844701e93f45ada8a9d42664385c5efe0660f1f0",
+            "held_out": 869916672,
+            "estimate": 1087308800,
+            "signed_error": 217392128,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:8aeb4e88ce716ab920330f2cb8c0b7adc3f357a45592215c7e58debb3b258f71",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d3b94bbb17ed9da1034fc3f3a5ffab68feac66860a4c53a221682e9da9218025",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:bb07090867c22acbc84f567a1514b0f9acad2232969417faa7fdacaecf3e49b0",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:99bdbaf7cc5d603cbb1f17da30b462abc0ab9933f098d1c7f4169ca06d4d9758",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:aa445e5ad418cc9c3fccec7f844701e93f45ada8a9d42664385c5efe0660f1f0",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:b3fb1bd71bc440f20aa65b4ea8f3f279e4e35bb83845d43c94b0c59a416c057a",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:d72d7672d01247d478fa1b830bb8414fac4489ccb1e2adbb3bdd1a3a96992711",
+      "sha256:569a089ef2f3f4807cd65a4a06eba13c8bf34e2caa79894a45e181227783ae7e",
+      "sha256:8afbc7ba2d796a78b92a3517090973c1720e27c4a050fa2f59fc655ee6159d70",
+      "sha256:057397b0a9e2696b8e837585768434ed75921fbc25292e689de2f7e50370b853",
+      "sha256:0d84c96a1832773d5922599b4983b8143d93d7fac52553fa39c87268516dcb69"
+    ],
+    "resource_control": {
+      "cpu_value": 2000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 3034.4175786090373,
+        "measured_average": 2922.1379314027486,
+        "measured_percentile": 3034.4175786090373,
+        "estimated_reservation": 3794,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:d72d7672d01247d478fa1b830bb8414fac4489ccb1e2adbb3bdd1a3a96992711",
+            "held_out": 2808.7435057955076,
+            "estimate": 3794,
+            "signed_error": 985.2564942044924,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:569a089ef2f3f4807cd65a4a06eba13c8bf34e2caa79894a45e181227783ae7e",
+            "held_out": 2789.1643293380166,
+            "estimate": 3794,
+            "signed_error": 1004.8356706619834,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8afbc7ba2d796a78b92a3517090973c1720e27c4a050fa2f59fc655ee6159d70",
+            "held_out": 3003.363766459365,
+            "estimate": 3794,
+            "signed_error": 790.6362335406352,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:057397b0a9e2696b8e837585768434ed75921fbc25292e689de2f7e50370b853",
+            "held_out": 2975.0004768118174,
+            "estimate": 3794,
+            "signed_error": 818.9995231881826,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:0d84c96a1832773d5922599b4983b8143d93d7fac52553fa39c87268516dcb69",
+            "held_out": 3034.4175786090373,
+            "estimate": 3755,
+            "signed_error": 720.5824213909627,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 856932352,
+        "measured_average": 854004531.2,
+        "measured_percentile": 856932352,
+        "estimated_reservation": 1071165440,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:d72d7672d01247d478fa1b830bb8414fac4489ccb1e2adbb3bdd1a3a96992711",
+            "held_out": 854228992,
+            "estimate": 1071165440,
+            "signed_error": 216936448,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:569a089ef2f3f4807cd65a4a06eba13c8bf34e2caa79894a45e181227783ae7e",
+            "held_out": 850210816,
+            "estimate": 1071165440,
+            "signed_error": 220954624,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8afbc7ba2d796a78b92a3517090973c1720e27c4a050fa2f59fc655ee6159d70",
+            "held_out": 855597056,
+            "estimate": 1071165440,
+            "signed_error": 215568384,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:057397b0a9e2696b8e837585768434ed75921fbc25292e689de2f7e50370b853",
+            "held_out": 856932352,
+            "estimate": 1069496320,
+            "signed_error": 212563968,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:0d84c96a1832773d5922599b4983b8143d93d7fac52553fa39c87268516dcb69",
+            "held_out": 853053440,
+            "estimate": 1071165440,
+            "signed_error": 218112000,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:d72d7672d01247d478fa1b830bb8414fac4489ccb1e2adbb3bdd1a3a96992711",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:569a089ef2f3f4807cd65a4a06eba13c8bf34e2caa79894a45e181227783ae7e",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8afbc7ba2d796a78b92a3517090973c1720e27c4a050fa2f59fc655ee6159d70",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:057397b0a9e2696b8e837585768434ed75921fbc25292e689de2f7e50370b853",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:0d84c96a1832773d5922599b4983b8143d93d7fac52553fa39c87268516dcb69",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:b15dffc096617d66f1325784c241df46937c3899d1c34d8c0d26f377d87a31d4",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:b745b9acd08b20d29fae147ab38a18048fdef8c19c574240267a97032dc33be7",
+      "sha256:c410ef6936d523a9f21fdf9d26d6f15788bb0952fbdba9cc4ce166ff9225ad9f",
+      "sha256:c2865275589e56849c1b15439e40c57c53566b12914438dce9c24719cc4deb70",
+      "sha256:7463c46a38d14206bed9e29d81069889982cd07c6f7b9fab564013fbb883a6b6",
+      "sha256:edbf2ef5e9d3b2ff7a8c53ca3ce84adbdf14313bc620086e637cc1e02e29e8c1"
+    ],
+    "resource_control": {
+      "cpu_value": 8000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 3109.6383751625813,
+        "measured_average": 2961.2613009205133,
+        "measured_percentile": 3109.6383751625813,
+        "estimated_reservation": 3888,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b745b9acd08b20d29fae147ab38a18048fdef8c19c574240267a97032dc33be7",
+            "held_out": 3043.0555853781993,
+            "estimate": 3888,
+            "signed_error": 844.9444146218007,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c410ef6936d523a9f21fdf9d26d6f15788bb0952fbdba9cc4ce166ff9225ad9f",
+            "held_out": 2831.5019517519863,
+            "estimate": 3888,
+            "signed_error": 1056.4980482480137,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c2865275589e56849c1b15439e40c57c53566b12914438dce9c24719cc4deb70",
+            "held_out": 3109.6383751625813,
+            "estimate": 3804,
+            "signed_error": 694.3616248374187,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7463c46a38d14206bed9e29d81069889982cd07c6f7b9fab564013fbb883a6b6",
+            "held_out": 2785.7421862910496,
+            "estimate": 3888,
+            "signed_error": 1102.2578137089504,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:edbf2ef5e9d3b2ff7a8c53ca3ce84adbdf14313bc620086e637cc1e02e29e8c1",
+            "held_out": 3036.368406018751,
+            "estimate": 3888,
+            "signed_error": 851.6315939812489,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 858906624,
+        "measured_average": 854303539.2,
+        "measured_percentile": 858906624,
+        "estimated_reservation": 1073633280,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b745b9acd08b20d29fae147ab38a18048fdef8c19c574240267a97032dc33be7",
+            "held_out": 858906624,
+            "estimate": 1067637760,
+            "signed_error": 208731136,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c410ef6936d523a9f21fdf9d26d6f15788bb0952fbdba9cc4ce166ff9225ad9f",
+            "held_out": 853635072,
+            "estimate": 1073633280,
+            "signed_error": 219998208,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c2865275589e56849c1b15439e40c57c53566b12914438dce9c24719cc4deb70",
+            "held_out": 853364736,
+            "estimate": 1073633280,
+            "signed_error": 220268544,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7463c46a38d14206bed9e29d81069889982cd07c6f7b9fab564013fbb883a6b6",
+            "held_out": 851501056,
+            "estimate": 1073633280,
+            "signed_error": 222132224,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:edbf2ef5e9d3b2ff7a8c53ca3ce84adbdf14313bc620086e637cc1e02e29e8c1",
+            "held_out": 854110208,
+            "estimate": 1073633280,
+            "signed_error": 219523072,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b745b9acd08b20d29fae147ab38a18048fdef8c19c574240267a97032dc33be7",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c410ef6936d523a9f21fdf9d26d6f15788bb0952fbdba9cc4ce166ff9225ad9f",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c2865275589e56849c1b15439e40c57c53566b12914438dce9c24719cc4deb70",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7463c46a38d14206bed9e29d81069889982cd07c6f7b9fab564013fbb883a6b6",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:edbf2ef5e9d3b2ff7a8c53ca3ce84adbdf14313bc620086e637cc1e02e29e8c1",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:b2c60a15f834fcc98289ba77bf3978a1a6cd2e5c4eae6c38517441d409e5ec58",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:5eb7b42c89f745bb89106b17ed3097a35792f51a6cc5d80c98b5600c82739572",
+      "sha256:131cf672a69d228b0bcd8c9b6f45ae8c9261fe38e7c39455c70879f1459f7852",
+      "sha256:d8d8b80e868075f911f2d60f756546e46b87f430ba67dc1cd40223fd0eeabc9a",
+      "sha256:0fe7b4e9607625c06a95160483e24b308c1502c24fc88e6a8c7d7bbf22296ccf",
+      "sha256:b71462d07ff9320432f7b76da77f929de127eb757e44b6c80c82e9fc9e70d0a1"
+    ],
+    "resource_control": {
+      "cpu_value": 1000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 1518.380911932685,
+        "measured_average": 1375.3438436341987,
+        "measured_percentile": 1518.380911932685,
+        "estimated_reservation": 1898,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:5eb7b42c89f745bb89106b17ed3097a35792f51a6cc5d80c98b5600c82739572",
+            "held_out": 1518.380911932685,
+            "estimate": 1893,
+            "signed_error": 374.61908806731503,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:131cf672a69d228b0bcd8c9b6f45ae8c9261fe38e7c39455c70879f1459f7852",
+            "held_out": 1290.8017261715713,
+            "estimate": 1898,
+            "signed_error": 607.1982738284287,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d8d8b80e868075f911f2d60f756546e46b87f430ba67dc1cd40223fd0eeabc9a",
+            "held_out": 1268.3000476925554,
+            "estimate": 1898,
+            "signed_error": 629.6999523074446,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:0fe7b4e9607625c06a95160483e24b308c1502c24fc88e6a8c7d7bbf22296ccf",
+            "held_out": 1285.5088391683778,
+            "estimate": 1898,
+            "signed_error": 612.4911608316222,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:b71462d07ff9320432f7b76da77f929de127eb757e44b6c80c82e9fc9e70d0a1",
+            "held_out": 1513.727693205804,
+            "estimate": 1898,
+            "signed_error": 384.2723067941961,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 849006592,
+        "measured_average": 847763046.4,
+        "measured_percentile": 849006592,
+        "estimated_reservation": 1061258240,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:5eb7b42c89f745bb89106b17ed3097a35792f51a6cc5d80c98b5600c82739572",
+            "held_out": 847282176,
+            "estimate": 1061258240,
+            "signed_error": 213976064,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:131cf672a69d228b0bcd8c9b6f45ae8c9261fe38e7c39455c70879f1459f7852",
+            "held_out": 846925824,
+            "estimate": 1061258240,
+            "signed_error": 214332416,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d8d8b80e868075f911f2d60f756546e46b87f430ba67dc1cd40223fd0eeabc9a",
+            "held_out": 847310848,
+            "estimate": 1061258240,
+            "signed_error": 213947392,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:0fe7b4e9607625c06a95160483e24b308c1502c24fc88e6a8c7d7bbf22296ccf",
+            "held_out": 849006592,
+            "estimate": 1060362240,
+            "signed_error": 211355648,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:b71462d07ff9320432f7b76da77f929de127eb757e44b6c80c82e9fc9e70d0a1",
+            "held_out": 848289792,
+            "estimate": 1061258240,
+            "signed_error": 212968448,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:5eb7b42c89f745bb89106b17ed3097a35792f51a6cc5d80c98b5600c82739572",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:131cf672a69d228b0bcd8c9b6f45ae8c9261fe38e7c39455c70879f1459f7852",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d8d8b80e868075f911f2d60f756546e46b87f430ba67dc1cd40223fd0eeabc9a",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:0fe7b4e9607625c06a95160483e24b308c1502c24fc88e6a8c7d7bbf22296ccf",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:b71462d07ff9320432f7b76da77f929de127eb757e44b6c80c82e9fc9e70d0a1",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:9896e88d2bc83915e1e38593f863b99c43e3945589dbf503389073b00b0715c8",
+      "sha256:c930cee2aac0235d6f5bff7bf6704ab745bab6329ed788f7ae849ba413acd908",
+      "sha256:e566330caedd24e2574f879489992b18e9e3c8a64853161aec533480a2803e1e",
+      "sha256:3b20f3cd016b6484510a7cea842934128a9ac4c9904249abc9e9b1591e15082a",
+      "sha256:8319b9d9a72d0435dc26be543fcedbb6558e83b19dedf85e5930682706848981"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2994.810591739808,
+        "measured_average": 2725.664576875482,
+        "measured_percentile": 2994.810591739808,
+        "estimated_reservation": 3744,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:9896e88d2bc83915e1e38593f863b99c43e3945589dbf503389073b00b0715c8",
+            "held_out": 2994.810591739808,
+            "estimate": 3476,
+            "signed_error": 481.18940826019207,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c930cee2aac0235d6f5bff7bf6704ab745bab6329ed788f7ae849ba413acd908",
+            "held_out": 2539.865733332148,
+            "estimate": 3744,
+            "signed_error": 1204.134266667852,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e566330caedd24e2574f879489992b18e9e3c8a64853161aec533480a2803e1e",
+            "held_out": 2768.217082472628,
+            "estimate": 3744,
+            "signed_error": 975.7829175273719,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:3b20f3cd016b6484510a7cea842934128a9ac4c9904249abc9e9b1591e15082a",
+            "held_out": 2544.9374890806835,
+            "estimate": 3744,
+            "signed_error": 1199.0625109193165,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8319b9d9a72d0435dc26be543fcedbb6558e83b19dedf85e5930682706848981",
+            "held_out": 2780.491987752142,
+            "estimate": 3744,
+            "signed_error": 963.508012247858,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 878268416,
+        "measured_average": 875647795.2,
+        "measured_percentile": 878268416,
+        "estimated_reservation": 1097835520,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:9896e88d2bc83915e1e38593f863b99c43e3945589dbf503389073b00b0715c8",
+            "held_out": 875724800,
+            "estimate": 1097835520,
+            "signed_error": 222110720,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c930cee2aac0235d6f5bff7bf6704ab745bab6329ed788f7ae849ba413acd908",
+            "held_out": 874582016,
+            "estimate": 1097835520,
+            "signed_error": 223253504,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e566330caedd24e2574f879489992b18e9e3c8a64853161aec533480a2803e1e",
+            "held_out": 875696128,
+            "estimate": 1097835520,
+            "signed_error": 222139392,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:3b20f3cd016b6484510a7cea842934128a9ac4c9904249abc9e9b1591e15082a",
+            "held_out": 873967616,
+            "estimate": 1097835520,
+            "signed_error": 223867904,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8319b9d9a72d0435dc26be543fcedbb6558e83b19dedf85e5930682706848981",
+            "held_out": 878268416,
+            "estimate": 1094656000,
+            "signed_error": 216387584,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:9896e88d2bc83915e1e38593f863b99c43e3945589dbf503389073b00b0715c8",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c930cee2aac0235d6f5bff7bf6704ab745bab6329ed788f7ae849ba413acd908",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e566330caedd24e2574f879489992b18e9e3c8a64853161aec533480a2803e1e",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:3b20f3cd016b6484510a7cea842934128a9ac4c9904249abc9e9b1591e15082a",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8319b9d9a72d0435dc26be543fcedbb6558e83b19dedf85e5930682706848981",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:73bdc2e065ecc92ab472d3799134ac8271bdfafe50ef107347d1616d7ccce485",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:215bcd972e60283a9fc042405bf79fd6f931964e75050e32628f3c06a5d91777",
+      "sha256:193fe05e3070f564e7543a9aa9487ebe954630b7705017c0bfe2da66e53fdee8",
+      "sha256:c622001c8d37655d3eca3e58677fa63d5649521c4a2a9e5c9439360750f2f16e",
+      "sha256:faeefd6fd9cdbe717ec863236a2c143774454e2699c65fdcf782c41f66ac4e1d",
+      "sha256:6869521e31f4aac7322f19940c5a5ef4d4ba980c6ae2edbe75339a55f17c2a86"
+    ],
+    "resource_control": {
+      "cpu_value": 1000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2781.6597390628635,
+        "measured_average": 2643.126213880787,
+        "measured_percentile": 2781.6597390628635,
+        "estimated_reservation": 3478,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:215bcd972e60283a9fc042405bf79fd6f931964e75050e32628f3c06a5d91777",
+            "held_out": 2569.7660648666765,
+            "estimate": 3478,
+            "signed_error": 908.2339351333235,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:193fe05e3070f564e7543a9aa9487ebe954630b7705017c0bfe2da66e53fdee8",
+            "held_out": 2537.3456680976537,
+            "estimate": 3478,
+            "signed_error": 940.6543319023463,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c622001c8d37655d3eca3e58677fa63d5649521c4a2a9e5c9439360750f2f16e",
+            "held_out": 2576.762794512785,
+            "estimate": 3478,
+            "signed_error": 901.2372054872149,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:faeefd6fd9cdbe717ec863236a2c143774454e2699c65fdcf782c41f66ac4e1d",
+            "held_out": 2750.0968028639563,
+            "estimate": 3478,
+            "signed_error": 727.9031971360437,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:6869521e31f4aac7322f19940c5a5ef4d4ba980c6ae2edbe75339a55f17c2a86",
+            "held_out": 2781.6597390628635,
+            "estimate": 3438,
+            "signed_error": 656.3402609371365,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 880205824,
+        "measured_average": 875416780.8,
+        "measured_percentile": 880205824,
+        "estimated_reservation": 1100257280,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:215bcd972e60283a9fc042405bf79fd6f931964e75050e32628f3c06a5d91777",
+            "held_out": 879382528,
+            "estimate": 1100257280,
+            "signed_error": 220874752,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:193fe05e3070f564e7543a9aa9487ebe954630b7705017c0bfe2da66e53fdee8",
+            "held_out": 880205824,
+            "estimate": 1099228160,
+            "signed_error": 219022336,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c622001c8d37655d3eca3e58677fa63d5649521c4a2a9e5c9439360750f2f16e",
+            "held_out": 870055936,
+            "estimate": 1100257280,
+            "signed_error": 230201344,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:faeefd6fd9cdbe717ec863236a2c143774454e2699c65fdcf782c41f66ac4e1d",
+            "held_out": 873213952,
+            "estimate": 1100257280,
+            "signed_error": 227043328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:6869521e31f4aac7322f19940c5a5ef4d4ba980c6ae2edbe75339a55f17c2a86",
+            "held_out": 874225664,
+            "estimate": 1100257280,
+            "signed_error": 226031616,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:215bcd972e60283a9fc042405bf79fd6f931964e75050e32628f3c06a5d91777",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:193fe05e3070f564e7543a9aa9487ebe954630b7705017c0bfe2da66e53fdee8",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:c622001c8d37655d3eca3e58677fa63d5649521c4a2a9e5c9439360750f2f16e",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:faeefd6fd9cdbe717ec863236a2c143774454e2699c65fdcf782c41f66ac4e1d",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:6869521e31f4aac7322f19940c5a5ef4d4ba980c6ae2edbe75339a55f17c2a86",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:286a87df2d0ef875d3e8974ff0d765ee488fb62364edf0b84371212cd842033d",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:14e18696d42fbe38a6e5a1faf39c2ac64c7b0354faee2511fcabca89bb55dbb8",
+      "sha256:22c1fb20cbc2f2dc4c4f2b0034d3422782b9d4edd510907bb8261fd8b1a2272a",
+      "sha256:d49992f0d179959a2b114b2a3883b0cd41ce4e74092efe33f8d4840a485ba2da",
+      "sha256:1f106ce147f498f352fc7c213e8a37c79b8a41c1d7b79a0f3286e15d6f13f93a",
+      "sha256:014b1f7553ddfe2e2c247cb1ba1c95f6efe4fa4153cdc7cd806a812de0ed6d30"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 3072.722743729047,
+        "measured_average": 2860.7180365750173,
+        "measured_percentile": 3072.722743729047,
+        "estimated_reservation": 3841,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:14e18696d42fbe38a6e5a1faf39c2ac64c7b0354faee2511fcabca89bb55dbb8",
+            "held_out": 2773.03169177798,
+            "estimate": 3841,
+            "signed_error": 1067.96830822202,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:22c1fb20cbc2f2dc4c4f2b0034d3422782b9d4edd510907bb8261fd8b1a2272a",
+            "held_out": 2739.2184370462587,
+            "estimate": 3841,
+            "signed_error": 1101.7815629537413,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d49992f0d179959a2b114b2a3883b0cd41ce4e74092efe33f8d4840a485ba2da",
+            "held_out": 2780.496485908983,
+            "estimate": 3841,
+            "signed_error": 1060.5035140910172,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:1f106ce147f498f352fc7c213e8a37c79b8a41c1d7b79a0f3286e15d6f13f93a",
+            "held_out": 2938.1208244128175,
+            "estimate": 3841,
+            "signed_error": 902.8791755871825,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:014b1f7553ddfe2e2c247cb1ba1c95f6efe4fa4153cdc7cd806a812de0ed6d30",
+            "held_out": 3072.722743729047,
+            "estimate": 3673,
+            "signed_error": 600.2772562709529,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 855101440,
+        "measured_average": 853089484.8,
+        "measured_percentile": 855101440,
+        "estimated_reservation": 1068876800,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:14e18696d42fbe38a6e5a1faf39c2ac64c7b0354faee2511fcabca89bb55dbb8",
+            "held_out": 850800640,
+            "estimate": 1068876800,
+            "signed_error": 218076160,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:22c1fb20cbc2f2dc4c4f2b0034d3422782b9d4edd510907bb8261fd8b1a2272a",
+            "held_out": 854011904,
+            "estimate": 1068876800,
+            "signed_error": 214864896,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d49992f0d179959a2b114b2a3883b0cd41ce4e74092efe33f8d4840a485ba2da",
+            "held_out": 854728704,
+            "estimate": 1068876800,
+            "signed_error": 214148096,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:1f106ce147f498f352fc7c213e8a37c79b8a41c1d7b79a0f3286e15d6f13f93a",
+            "held_out": 855101440,
+            "estimate": 1068410880,
+            "signed_error": 213309440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:014b1f7553ddfe2e2c247cb1ba1c95f6efe4fa4153cdc7cd806a812de0ed6d30",
+            "held_out": 850804736,
+            "estimate": 1068876800,
+            "signed_error": 218072064,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:14e18696d42fbe38a6e5a1faf39c2ac64c7b0354faee2511fcabca89bb55dbb8",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:22c1fb20cbc2f2dc4c4f2b0034d3422782b9d4edd510907bb8261fd8b1a2272a",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:d49992f0d179959a2b114b2a3883b0cd41ce4e74092efe33f8d4840a485ba2da",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:1f106ce147f498f352fc7c213e8a37c79b8a41c1d7b79a0f3286e15d6f13f93a",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:014b1f7553ddfe2e2c247cb1ba1c95f6efe4fa4153cdc7cd806a812de0ed6d30",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:c87a6e48ef58851421478dbc003243f44b9fdb95d7fdbf77d9feea7b16113ca0",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "A",
+    "condition": "cpu_sweep",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:b06467f199fd8882e5226d762bf4c8f87e1e04c34bf1085393dd5bf802789cbd",
+      "sha256:4397f70d423d44ef0589e91cb420557d5b6f83394ea9b65a88d819248b91263d",
+      "sha256:12026a8fd3a0092a262992b9940b9e369889f695c903a1b9bd0d584e8253cb57",
+      "sha256:96433aaffd87b8f9ad5da77aef1c19b84d68314875ace122de4d629c1655c447",
+      "sha256:46d4b02fa8b7b27bf478cd32566547c4327a753fd25ad341897607bc72e17bbb"
+    ],
+    "resource_control": {
+      "cpu_value": 8000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 1495.2582371788974,
+        "measured_average": 1358.5485409666646,
+        "measured_percentile": 1495.2582371788974,
+        "estimated_reservation": 1870,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b06467f199fd8882e5226d762bf4c8f87e1e04c34bf1085393dd5bf802789cbd",
+            "held_out": 1271.934251777332,
+            "estimate": 1870,
+            "signed_error": 598.0657482226679,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:4397f70d423d44ef0589e91cb420557d5b6f83394ea9b65a88d819248b91263d",
+            "held_out": 1255.3528242819395,
+            "estimate": 1870,
+            "signed_error": 614.6471757180605,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:12026a8fd3a0092a262992b9940b9e369889f695c903a1b9bd0d584e8253cb57",
+            "held_out": 1283.831528380834,
+            "estimate": 1870,
+            "signed_error": 586.168471619166,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:96433aaffd87b8f9ad5da77aef1c19b84d68314875ace122de4d629c1655c447",
+            "held_out": 1495.2582371788974,
+            "estimate": 1858,
+            "signed_error": 362.7417628211026,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:46d4b02fa8b7b27bf478cd32566547c4327a753fd25ad341897607bc72e17bbb",
+            "held_out": 1486.3658632143197,
+            "estimate": 1870,
+            "signed_error": 383.6341367856803,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 848474112,
+        "measured_average": 848000614.4,
+        "measured_percentile": 848474112,
+        "estimated_reservation": 1060592640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b06467f199fd8882e5226d762bf4c8f87e1e04c34bf1085393dd5bf802789cbd",
+            "held_out": 848224256,
+            "estimate": 1060592640,
+            "signed_error": 212368384,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:4397f70d423d44ef0589e91cb420557d5b6f83394ea9b65a88d819248b91263d",
+            "held_out": 848109568,
+            "estimate": 1060592640,
+            "signed_error": 212483072,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:12026a8fd3a0092a262992b9940b9e369889f695c903a1b9bd0d584e8253cb57",
+            "held_out": 847142912,
+            "estimate": 1060592640,
+            "signed_error": 213449728,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:96433aaffd87b8f9ad5da77aef1c19b84d68314875ace122de4d629c1655c447",
+            "held_out": 848052224,
+            "estimate": 1060592640,
+            "signed_error": 212540416,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:46d4b02fa8b7b27bf478cd32566547c4327a753fd25ad341897607bc72e17bbb",
+            "held_out": 848474112,
+            "estimate": 1060280320,
+            "signed_error": 211806208,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b06467f199fd8882e5226d762bf4c8f87e1e04c34bf1085393dd5bf802789cbd",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:4397f70d423d44ef0589e91cb420557d5b6f83394ea9b65a88d819248b91263d",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:12026a8fd3a0092a262992b9940b9e369889f695c903a1b9bd0d584e8253cb57",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:96433aaffd87b8f9ad5da77aef1c19b84d68314875ace122de4d629c1655c447",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:46d4b02fa8b7b27bf478cd32566547c4327a753fd25ad341897607bc72e17bbb",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:3bc34da3939dda4e324e6fff4b5c8b7f622fbd4d43f961c66e3cea82ba0f0711",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "B",
+    "condition": "ballast-0",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:19f6f41b7a0e5bb8a4c83cceeddd02e758063785912158e0e85117d149f85906",
+      "sha256:8853b330b961259cbcf71ce2dc93d66a876d35c49af668b9564a5fa6b4929705",
+      "sha256:69896a6753e4730621e14320729a2946900e8237c30723f5416f41ac4c3a7f41"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 2550136832,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2694.630240157098,
+        "measured_average": 2624.5009609020963,
+        "measured_percentile": 2694.630240157098,
+        "estimated_reservation": 3369,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:19f6f41b7a0e5bb8a4c83cceeddd02e758063785912158e0e85117d149f85906",
+            "held_out": 2694.630240157098,
+            "estimate": 3305,
+            "signed_error": 610.3697598429021,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8853b330b961259cbcf71ce2dc93d66a876d35c49af668b9564a5fa6b4929705",
+            "held_out": 2643.2563612040526,
+            "estimate": 3369,
+            "signed_error": 725.7436387959474,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:69896a6753e4730621e14320729a2946900e8237c30723f5416f41ac4c3a7f41",
+            "held_out": 2535.616281345138,
+            "estimate": 3369,
+            "signed_error": 833.3837186548622,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 877101056,
+        "measured_average": 876511232,
+        "measured_percentile": 877101056,
+        "estimated_reservation": 1096376320,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:19f6f41b7a0e5bb8a4c83cceeddd02e758063785912158e0e85117d149f85906",
+            "held_out": 877101056,
+            "estimate": 1096064000,
+            "signed_error": 218962944,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8853b330b961259cbcf71ce2dc93d66a876d35c49af668b9564a5fa6b4929705",
+            "held_out": 875581440,
+            "estimate": 1096376320,
+            "signed_error": 220794880,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:69896a6753e4730621e14320729a2946900e8237c30723f5416f41ac4c3a7f41",
+            "held_out": 876851200,
+            "estimate": 1096376320,
+            "signed_error": 219525120,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:19f6f41b7a0e5bb8a4c83cceeddd02e758063785912158e0e85117d149f85906",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8853b330b961259cbcf71ce2dc93d66a876d35c49af668b9564a5fa6b4929705",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:69896a6753e4730621e14320729a2946900e8237c30723f5416f41ac4c3a7f41",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:3bc34da3939dda4e324e6fff4b5c8b7f622fbd4d43f961c66e3cea82ba0f0711",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "B",
+    "condition": "ballast-64",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:524df73499f1291a2b6683fea38d967ac43ce45bf1e5fcf750ab759ac5c96ad9",
+      "sha256:2d9654ad49afc25d40b26fabcdfcaf92e901d4dec51812ce9a7e3c8aae789d21",
+      "sha256:7bbf39bb54fe63de1fa2f3c823cf71bf08424fc0fd50058c94497f3c7e39c72d"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 2550136832,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 67108864,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2614.1742627924878,
+        "measured_average": 2612.3865098971924,
+        "measured_percentile": 2614.1742627924878,
+        "estimated_reservation": 3268,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:524df73499f1291a2b6683fea38d967ac43ce45bf1e5fcf750ab759ac5c96ad9",
+            "held_out": 2612.50995153255,
+            "estimate": 3268,
+            "signed_error": 655.4900484674499,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2d9654ad49afc25d40b26fabcdfcaf92e901d4dec51812ce9a7e3c8aae789d21",
+            "held_out": 2610.4753153665397,
+            "estimate": 3268,
+            "signed_error": 657.5246846334603,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7bbf39bb54fe63de1fa2f3c823cf71bf08424fc0fd50058c94497f3c7e39c72d",
+            "held_out": 2614.1742627924878,
+            "estimate": 3266,
+            "signed_error": 651.8257372075122,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 944521216,
+        "measured_average": 943493120,
+        "measured_percentile": 944521216,
+        "estimated_reservation": 1180651520,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:524df73499f1291a2b6683fea38d967ac43ce45bf1e5fcf750ab759ac5c96ad9",
+            "held_out": 943206400,
+            "estimate": 1180651520,
+            "signed_error": 237445120,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2d9654ad49afc25d40b26fabcdfcaf92e901d4dec51812ce9a7e3c8aae789d21",
+            "held_out": 942751744,
+            "estimate": 1180651520,
+            "signed_error": 237899776,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7bbf39bb54fe63de1fa2f3c823cf71bf08424fc0fd50058c94497f3c7e39c72d",
+            "held_out": 944521216,
+            "estimate": 1179008000,
+            "signed_error": 234486784,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:524df73499f1291a2b6683fea38d967ac43ce45bf1e5fcf750ab759ac5c96ad9",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2d9654ad49afc25d40b26fabcdfcaf92e901d4dec51812ce9a7e3c8aae789d21",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7bbf39bb54fe63de1fa2f3c823cf71bf08424fc0fd50058c94497f3c7e39c72d",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:3bc34da3939dda4e324e6fff4b5c8b7f622fbd4d43f961c66e3cea82ba0f0711",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "B",
+    "condition": "ballast-128",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:b6a60027a330572f39aa542cbf62f92807b84bf0d2e28c95dc42db2ef304e7e1",
+      "sha256:9909eb053c478551f9008d4354f39080e7045db72ec7349f1b176e568099e65d",
+      "sha256:051503a8876994c9e17f43077d22b3750129c9fe05181237fd2396a6a7382706"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 2550136832,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 134217728,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2573.838272488403,
+        "measured_average": 2549.48561022944,
+        "measured_percentile": 2573.838272488403,
+        "estimated_reservation": 3218,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b6a60027a330572f39aa542cbf62f92807b84bf0d2e28c95dc42db2ef304e7e1",
+            "held_out": 2538.6360089876366,
+            "estimate": 3218,
+            "signed_error": 679.3639910123634,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9909eb053c478551f9008d4354f39080e7045db72ec7349f1b176e568099e65d",
+            "held_out": 2573.838272488403,
+            "estimate": 3174,
+            "signed_error": 600.1617275115968,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:051503a8876994c9e17f43077d22b3750129c9fe05181237fd2396a6a7382706",
+            "held_out": 2535.9825492122814,
+            "estimate": 3218,
+            "signed_error": 682.0174507877186,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 1013239808,
+        "measured_average": 1007940949.3333334,
+        "measured_percentile": 1013239808,
+        "estimated_reservation": 1266549760,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b6a60027a330572f39aa542cbf62f92807b84bf0d2e28c95dc42db2ef304e7e1",
+            "held_out": 1006247936,
+            "estimate": 1266549760,
+            "signed_error": 260301824,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9909eb053c478551f9008d4354f39080e7045db72ec7349f1b176e568099e65d",
+            "held_out": 1004335104,
+            "estimate": 1266549760,
+            "signed_error": 262214656,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:051503a8876994c9e17f43077d22b3750129c9fe05181237fd2396a6a7382706",
+            "held_out": 1013239808,
+            "estimate": 1257809920,
+            "signed_error": 244570112,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:b6a60027a330572f39aa542cbf62f92807b84bf0d2e28c95dc42db2ef304e7e1",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9909eb053c478551f9008d4354f39080e7045db72ec7349f1b176e568099e65d",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:051503a8876994c9e17f43077d22b3750129c9fe05181237fd2396a6a7382706",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:3bc34da3939dda4e324e6fff4b5c8b7f622fbd4d43f961c66e3cea82ba0f0711",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+    },
+    "experiment": "B",
+    "condition": "ballast-224",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:3f3f361871ce9922fb311aaec79891cb92108718c0bf2a7a37275dfa60fe5c14",
+      "sha256:42845d609ba57f49613aceec5c3410ef4e95dbe7d9cb5d7ea8e3b639dae35f3b"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 2550136832,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 234881024,
+      "companion_control": null
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2561.412424352536,
+        "measured_average": 2555.3132665315015,
+        "measured_percentile": 2561.412424352536,
+        "estimated_reservation": 3202,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:3f3f361871ce9922fb311aaec79891cb92108718c0bf2a7a37275dfa60fe5c14",
+            "held_out": 2549.2141087104674,
+            "estimate": 3202,
+            "signed_error": 652.7858912895326,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:42845d609ba57f49613aceec5c3410ef4e95dbe7d9cb5d7ea8e3b639dae35f3b",
+            "held_out": 2561.412424352536,
+            "estimate": 3187,
+            "signed_error": 625.5875756474638,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 1111269376,
+        "measured_average": 1110497280,
+        "measured_percentile": 1111269376,
+        "estimated_reservation": 1389086720,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:3f3f361871ce9922fb311aaec79891cb92108718c0bf2a7a37275dfa60fe5c14",
+            "held_out": 1109725184,
+            "estimate": 1389086720,
+            "signed_error": 279361536,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:42845d609ba57f49613aceec5c3410ef4e95dbe7d9cb5d7ea8e3b639dae35f3b",
+            "held_out": 1111269376,
+            "estimate": 1387156480,
+            "signed_error": 275887104,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:3f3f361871ce9922fb311aaec79891cb92108718c0bf2a7a37275dfa60fe5c14",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:42845d609ba57f49613aceec5c3410ef4e95dbe7d9cb5d7ea8e3b639dae35f3b",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:08f5692255eee2485d428f7b0d518197786b797906249137ffb30e86c5820ba1"
+    },
+    "experiment": "C",
+    "condition": "cpu_only_increment",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:3af46b09495ecf4daa5db95b4c942ae18c3b116e2f4d40c359b0abea877a3521",
+      "sha256:f4280f1c3865fce8c07c8f4c97303ff8eed573952012f162a97d04b183e94361",
+      "sha256:8cd2ccd5c42ae1d517c4236907a04d9613ebca9f18c65d3c618c15eef6360383",
+      "sha256:56bc7af4e51ea4b15736c0d9a77cd5f4ac2ef1a626080ca63881af9a1d274554",
+      "sha256:ae2eb9555421302cd7fa9f8038fdbbe2c4609a915a024f8f9ae8d390ca46265b"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ram_mib": 0,
+        "cpu_threads": 6,
+        "minimum_mib": 896,
+        "maximum_mib": 352,
+        "timeout": 150
+      }
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2609.124002382396,
+        "measured_average": 2172.9535183381577,
+        "measured_percentile": 2609.124002382396,
+        "estimated_reservation": 3262,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:3af46b09495ecf4daa5db95b4c942ae18c3b116e2f4d40c359b0abea877a3521",
+            "held_out": 2068.023828722497,
+            "estimate": 3262,
+            "signed_error": 1193.976171277503,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f4280f1c3865fce8c07c8f4c97303ff8eed573952012f162a97d04b183e94361",
+            "held_out": 2010.1605126436727,
+            "estimate": 3262,
+            "signed_error": 1251.8394873563273,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8cd2ccd5c42ae1d517c4236907a04d9613ebca9f18c65d3c618c15eef6360383",
+            "held_out": 1969.5057484296522,
+            "estimate": 3262,
+            "signed_error": 1292.4942515703478,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:56bc7af4e51ea4b15736c0d9a77cd5f4ac2ef1a626080ca63881af9a1d274554",
+            "held_out": 2609.124002382396,
+            "estimate": 2760,
+            "signed_error": 150.87599761760384,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:ae2eb9555421302cd7fa9f8038fdbbe2c4609a915a024f8f9ae8d390ca46265b",
+            "held_out": 2207.9534995125696,
+            "estimate": 3262,
+            "signed_error": 1054.0465004874304,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 877297664,
+        "measured_average": 876224512,
+        "measured_percentile": 877297664,
+        "estimated_reservation": 1096622080,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:3af46b09495ecf4daa5db95b4c942ae18c3b116e2f4d40c359b0abea877a3521",
+            "held_out": 875237376,
+            "estimate": 1096622080,
+            "signed_error": 221384704,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f4280f1c3865fce8c07c8f4c97303ff8eed573952012f162a97d04b183e94361",
+            "held_out": 874160128,
+            "estimate": 1096622080,
+            "signed_error": 222461952,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8cd2ccd5c42ae1d517c4236907a04d9613ebca9f18c65d3c618c15eef6360383",
+            "held_out": 877146112,
+            "estimate": 1096622080,
+            "signed_error": 219475968,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:56bc7af4e51ea4b15736c0d9a77cd5f4ac2ef1a626080ca63881af9a1d274554",
+            "held_out": 877297664,
+            "estimate": 1096601600,
+            "signed_error": 219303936,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:ae2eb9555421302cd7fa9f8038fdbbe2c4609a915a024f8f9ae8d390ca46265b",
+            "held_out": 877281280,
+            "estimate": 1096622080,
+            "signed_error": 219340800,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:3af46b09495ecf4daa5db95b4c942ae18c3b116e2f4d40c359b0abea877a3521",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f4280f1c3865fce8c07c8f4c97303ff8eed573952012f162a97d04b183e94361",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:8cd2ccd5c42ae1d517c4236907a04d9613ebca9f18c65d3c618c15eef6360383",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:56bc7af4e51ea4b15736c0d9a77cd5f4ac2ef1a626080ca63881af9a1d274554",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:ae2eb9555421302cd7fa9f8038fdbbe2c4609a915a024f8f9ae8d390ca46265b",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:286a87df2d0ef875d3e8974ff0d765ee488fb62364edf0b84371212cd842033d",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:08f5692255eee2485d428f7b0d518197786b797906249137ffb30e86c5820ba1"
+    },
+    "experiment": "C",
+    "condition": "cpu_only_increment",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:290b53ecde6cf7f8ee5bcd1a47d472ae36bee9e50734019ce4e20f225e2019da",
+      "sha256:2bb5115c26142268925bbcf6e0dc3851a0a8b88d70b954c4b6252f4a6ca14fcf",
+      "sha256:cfb0305d3ce84b7382872b06b786d2439841c90c29c5e5d3bcafcb46f730cdb5",
+      "sha256:9360699daa16e161e84489cc5bc40b3da2c7230e650c8f3e0a750aea62865475",
+      "sha256:cdfed842a1d0de72ec207e0a1ed069244cb8d3d9971fd5efe15229a5dbc4728b"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ram_mib": 0,
+        "cpu_threads": 6,
+        "minimum_mib": 896,
+        "maximum_mib": 352,
+        "timeout": 150
+      }
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2659.113623756846,
+        "measured_average": 2431.522069797666,
+        "measured_percentile": 2659.113623756846,
+        "estimated_reservation": 3324,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:290b53ecde6cf7f8ee5bcd1a47d472ae36bee9e50734019ce4e20f225e2019da",
+            "held_out": 2481.9566266274273,
+            "estimate": 3324,
+            "signed_error": 842.0433733725727,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2bb5115c26142268925bbcf6e0dc3851a0a8b88d70b954c4b6252f4a6ca14fcf",
+            "held_out": 2549.7072373905694,
+            "estimate": 3324,
+            "signed_error": 774.2927626094306,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cfb0305d3ce84b7382872b06b786d2439841c90c29c5e5d3bcafcb46f730cdb5",
+            "held_out": 2066.727180386013,
+            "estimate": 3324,
+            "signed_error": 1257.272819613987,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9360699daa16e161e84489cc5bc40b3da2c7230e650c8f3e0a750aea62865475",
+            "held_out": 2659.113623756846,
+            "estimate": 3188,
+            "signed_error": 528.8863762431538,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cdfed842a1d0de72ec207e0a1ed069244cb8d3d9971fd5efe15229a5dbc4728b",
+            "held_out": 2400.1056808274743,
+            "estimate": 3324,
+            "signed_error": 923.8943191725257,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 855134208,
+        "measured_average": 852051558.4,
+        "measured_percentile": 855134208,
+        "estimated_reservation": 1068917760,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:290b53ecde6cf7f8ee5bcd1a47d472ae36bee9e50734019ce4e20f225e2019da",
+            "held_out": 849477632,
+            "estimate": 1068917760,
+            "signed_error": 219440128,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2bb5115c26142268925bbcf6e0dc3851a0a8b88d70b954c4b6252f4a6ca14fcf",
+            "held_out": 855134208,
+            "estimate": 1068661760,
+            "signed_error": 213527552,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cfb0305d3ce84b7382872b06b786d2439841c90c29c5e5d3bcafcb46f730cdb5",
+            "held_out": 854929408,
+            "estimate": 1068917760,
+            "signed_error": 213988352,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9360699daa16e161e84489cc5bc40b3da2c7230e650c8f3e0a750aea62865475",
+            "held_out": 852484096,
+            "estimate": 1068917760,
+            "signed_error": 216433664,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cdfed842a1d0de72ec207e0a1ed069244cb8d3d9971fd5efe15229a5dbc4728b",
+            "held_out": 848232448,
+            "estimate": 1068917760,
+            "signed_error": 220685312,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:290b53ecde6cf7f8ee5bcd1a47d472ae36bee9e50734019ce4e20f225e2019da",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2bb5115c26142268925bbcf6e0dc3851a0a8b88d70b954c4b6252f4a6ca14fcf",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cfb0305d3ce84b7382872b06b786d2439841c90c29c5e5d3bcafcb46f730cdb5",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:9360699daa16e161e84489cc5bc40b3da2c7230e650c8f3e0a750aea62865475",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:cdfed842a1d0de72ec207e0a1ed069244cb8d3d9971fd5efe15229a5dbc4728b",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:1fac2d77bedc1e59ebfae044c2a5594e9c0f69ab84e811481279b610c8768d18"
+    },
+    "experiment": "C",
+    "condition": "gpu_only_reference",
+    "model": "resnet18_cifar",
+    "repeat_ids": [
+      "sha256:64ae6df4265d0fb9b33a63c550a61ba1164c171422cd061fc132ca61fb57f149",
+      "sha256:e20701d7932bbaddc586ba1f7c32b39cfdaf2df1b55f8a5bb18afefac9d7806c",
+      "sha256:f6f72f97591a7c66b5301c721149d4de9c5bff8b6ca818be73dc984c4102aa44",
+      "sha256:be29b86135c6f924aa41ab36217fb3f6d3247dad06ed8bd20a90c84f97a0b3b6",
+      "sha256:7c899320f023cb7e7a1fe39381dd3ff300cec91e81ed3a6c43ccef86a0a31e7e"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ram_mib": 0,
+        "cpu_threads": 0,
+        "minimum_mib": 896,
+        "maximum_mib": 352,
+        "timeout": 150
+      }
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 2834.013771114343,
+        "measured_average": 2678.044099840533,
+        "measured_percentile": 2834.013771114343,
+        "estimated_reservation": 3543,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:64ae6df4265d0fb9b33a63c550a61ba1164c171422cd061fc132ca61fb57f149",
+            "held_out": 2571.999525622664,
+            "estimate": 3543,
+            "signed_error": 971.0004743773361,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e20701d7932bbaddc586ba1f7c32b39cfdaf2df1b55f8a5bb18afefac9d7806c",
+            "held_out": 2752.9202982962383,
+            "estimate": 3543,
+            "signed_error": 790.0797017037617,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f6f72f97591a7c66b5301c721149d4de9c5bff8b6ca818be73dc984c4102aa44",
+            "held_out": 2834.013771114343,
+            "estimate": 3442,
+            "signed_error": 607.986228885657,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:be29b86135c6f924aa41ab36217fb3f6d3247dad06ed8bd20a90c84f97a0b3b6",
+            "held_out": 2718.5947930790917,
+            "estimate": 3543,
+            "signed_error": 824.4052069209083,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7c899320f023cb7e7a1fe39381dd3ff300cec91e81ed3a6c43ccef86a0a31e7e",
+            "held_out": 2512.6921110903277,
+            "estimate": 3543,
+            "signed_error": 1030.3078889096723,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 878002176,
+        "measured_average": 875910758.4,
+        "measured_percentile": 878002176,
+        "estimated_reservation": 1097502720,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:64ae6df4265d0fb9b33a63c550a61ba1164c171422cd061fc132ca61fb57f149",
+            "held_out": 878002176,
+            "estimate": 1096483840,
+            "signed_error": 218481664,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e20701d7932bbaddc586ba1f7c32b39cfdaf2df1b55f8a5bb18afefac9d7806c",
+            "held_out": 875900928,
+            "estimate": 1097502720,
+            "signed_error": 221601792,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f6f72f97591a7c66b5301c721149d4de9c5bff8b6ca818be73dc984c4102aa44",
+            "held_out": 874274816,
+            "estimate": 1097502720,
+            "signed_error": 223227904,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:be29b86135c6f924aa41ab36217fb3f6d3247dad06ed8bd20a90c84f97a0b3b6",
+            "held_out": 877187072,
+            "estimate": 1097502720,
+            "signed_error": 220315648,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7c899320f023cb7e7a1fe39381dd3ff300cec91e81ed3a6c43ccef86a0a31e7e",
+            "held_out": 874188800,
+            "estimate": 1097502720,
+            "signed_error": 223313920,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 272629760,
+        "measured_average": 272629760,
+        "measured_percentile": 272629760,
+        "estimated_reservation": 340787200,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:64ae6df4265d0fb9b33a63c550a61ba1164c171422cd061fc132ca61fb57f149",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:e20701d7932bbaddc586ba1f7c32b39cfdaf2df1b55f8a5bb18afefac9d7806c",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:f6f72f97591a7c66b5301c721149d4de9c5bff8b6ca818be73dc984c4102aa44",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:be29b86135c6f924aa41ab36217fb3f6d3247dad06ed8bd20a90c84f97a0b3b6",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7c899320f023cb7e7a1fe39381dd3ff300cec91e81ed3a6c43ccef86a0a31e7e",
+            "held_out": 272629760,
+            "estimate": 340787200,
+            "signed_error": 68157440,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "binding": {
+      "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "plan_id": "sha256:286a87df2d0ef875d3e8974ff0d765ee488fb62364edf0b84371212cd842033d",
+      "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+      "placement_id": "sha256:1fac2d77bedc1e59ebfae044c2a5594e9c0f69ab84e811481279b610c8768d18"
+    },
+    "experiment": "C",
+    "condition": "gpu_only_reference",
+    "model": "mobilenet_v2_cifar",
+    "repeat_ids": [
+      "sha256:47b942e1718d56aba7c3df998703b3b13c13a3ef170ebaf770fbe64d9ed15352",
+      "sha256:665b0379badc95577c789e6ea27e8c76a56d24522e68e665109b23be936be620",
+      "sha256:7d7ee725f9804497f581741aec35bf6c3fb7440c0795b1a3747ea6a207c94d9a",
+      "sha256:35ea4917aef91ec1e43c056b2237111e8bfb3a18241943555886c05c146886a4",
+      "sha256:2132bb32e0ba9efee0d4daa3d0442c6c92185f1bbcbb96abf42ac7693dfa395c"
+    ],
+    "resource_control": {
+      "cpu_value": 4000,
+      "cpu_unit": "windows_job_cycle_basis_points",
+      "memory_limit_bytes": 4294967296,
+      "memory_kind": "windows_job_commit_limit"
+    },
+    "exposure": {
+      "trainer_ballast_bytes": 0,
+      "companion_control": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "ram_mib": 0,
+        "cpu_threads": 0,
+        "minimum_mib": 896,
+        "maximum_mib": 352,
+        "timeout": 150
+      }
+    },
+    "software_version": {
+      "os": "Windows",
+      "os_version": "10.0.26300",
+      "python": "3.13.9",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118",
+      "cuda": "11.8",
+      "cudnn": 90100,
+      "numpy": "2.3.4",
+      "psutil": "7.1.3"
+    },
+    "configured_allocator_limit": 1610612736,
+    "demand": {
+      "cpu_peak_cores_sampled": {
+        "unit": "millicores",
+        "observed_peak": 3119.9353044126815,
+        "measured_average": 2983.4135808718156,
+        "measured_percentile": 3119.9353044126815,
+        "estimated_reservation": 3900,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:47b942e1718d56aba7c3df998703b3b13c13a3ef170ebaf770fbe64d9ed15352",
+            "held_out": 3021.016607997507,
+            "estimate": 3900,
+            "signed_error": 878.983392002493,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:665b0379badc95577c789e6ea27e8c76a56d24522e68e665109b23be936be620",
+            "held_out": 3045.2598703394247,
+            "estimate": 3900,
+            "signed_error": 854.7401296605753,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7d7ee725f9804497f581741aec35bf6c3fb7440c0795b1a3747ea6a207c94d9a",
+            "held_out": 2733.637539301924,
+            "estimate": 3900,
+            "signed_error": 1166.3624606980761,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:35ea4917aef91ec1e43c056b2237111e8bfb3a18241943555886c05c146886a4",
+            "held_out": 3119.9353044126815,
+            "estimate": 3807,
+            "signed_error": 687.0646955873185,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2132bb32e0ba9efee0d4daa3d0442c6c92185f1bbcbb96abf42ac7693dfa395c",
+            "held_out": 2997.218582307542,
+            "estimate": 3900,
+            "signed_error": 902.781417692458,
+            "undercovers": false
+          }
+        ]
+      },
+      "tree_rss_peak_bytes": {
+        "unit": "bytes",
+        "observed_peak": 856289280,
+        "measured_average": 854301900.8,
+        "measured_percentile": 856289280,
+        "estimated_reservation": 1070361600,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:47b942e1718d56aba7c3df998703b3b13c13a3ef170ebaf770fbe64d9ed15352",
+            "held_out": 855130112,
+            "estimate": 1070361600,
+            "signed_error": 215231488,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:665b0379badc95577c789e6ea27e8c76a56d24522e68e665109b23be936be620",
+            "held_out": 856289280,
+            "estimate": 1068912640,
+            "signed_error": 212623360,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7d7ee725f9804497f581741aec35bf6c3fb7440c0795b1a3747ea6a207c94d9a",
+            "held_out": 851718144,
+            "estimate": 1070361600,
+            "signed_error": 218643456,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:35ea4917aef91ec1e43c056b2237111e8bfb3a18241943555886c05c146886a4",
+            "held_out": 854130688,
+            "estimate": 1070361600,
+            "signed_error": 216230912,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2132bb32e0ba9efee0d4daa3d0442c6c92185f1bbcbb96abf42ac7693dfa395c",
+            "held_out": 854241280,
+            "estimate": 1070361600,
+            "signed_error": 216120320,
+            "undercovers": false
+          }
+        ]
+      },
+      "vram_reserved_bytes": {
+        "unit": "bytes",
+        "observed_peak": 169869312,
+        "measured_average": 169869312,
+        "measured_percentile": 169869312,
+        "estimated_reservation": 212336640,
+        "estimated_status": "ESTIMATED",
+        "certified_upper_bound": null,
+        "certification": "UNKNOWN",
+        "leave_one_repeat_out": [
+          {
+            "repeat_id": "sha256:47b942e1718d56aba7c3df998703b3b13c13a3ef170ebaf770fbe64d9ed15352",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:665b0379badc95577c789e6ea27e8c76a56d24522e68e665109b23be936be620",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:7d7ee725f9804497f581741aec35bf6c3fb7440c0795b1a3747ea6a207c94d9a",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:35ea4917aef91ec1e43c056b2237111e8bfb3a18241943555886c05c146886a4",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          },
+          {
+            "repeat_id": "sha256:2132bb32e0ba9efee0d4daa3d0442c6c92185f1bbcbb96abf42ac7693dfa395c",
+            "held_out": 169869312,
+            "estimate": 212336640,
+            "signed_error": 42467328,
+            "undercovers": false
+          }
+        ]
+      }
+    }
+  }
+]

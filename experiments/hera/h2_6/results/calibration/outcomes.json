@@ -1,0 +1,33 @@
+{
+  "A": {
+    "attempted": 60,
+    "statuses": {
+      "COMPLETE": 60
+    },
+    "outcomes": {
+      "COMPLETE": 60
+    }
+  },
+  "B": {
+    "attempted": 15,
+    "statuses": {
+      "COMPLETE": 11,
+      "FAILED": 4
+    },
+    "outcomes": {
+      "COMPLETE": 11,
+      "RAM_SAFETY_GUARD": 4
+    }
+  },
+  "C": {
+    "attempted": 40,
+    "statuses": {
+      "COMPLETE": 20,
+      "FAILED": 20
+    },
+    "outcomes": {
+      "COMPLETE": 20,
+      "RAM_SAFETY_GUARD": 20
+    }
+  }
+}

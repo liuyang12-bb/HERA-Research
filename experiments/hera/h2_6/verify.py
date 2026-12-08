@@ -46,13 +46,19 @@ def verify(results,write=False):
             raw=list(map(json.loads,f))
         if len({r["trial"]["id"] for r in raw})!=len(raw):
             raise ValueError(f"Duplicate measured {phase} run")
-        ids={r["trial"]["id"] for r in attempts}
+        by_id={event["trial"]["id"]:event for event in attempts}
+        captured={"COMPLETE","EXPOSURE_UNVERIFIED"}
+        if {row["trial"]["id"] for row in raw}!={key for key,event in by_id.items() if event["status"] in captured}:
+            raise ValueError(f"Raw capture does not match attempt journal for {phase}")
         for row in raw:
             profile=row["profile"]
             checker.validate(profile)
             validate(profile)
-            if profile["evidence"]["collector_sha256"]!=source or row["trial"]["id"] not in ids:
-                raise ValueError(f"Trace {phase} is not bound to the archived collector")
+            event=by_id[row["trial"]["id"]]
+            if profile["evidence"]["collector_sha256"]!=source or row["trial"]!=event["trial"]:
+                raise ValueError(f"Trace {phase} is not bound to the archived collector and trial")
+            if phase=="C" and bool(row.get("exposure_verified"))!=(event["status"]=="COMPLETE"):
+                raise ValueError("C exposure status does not match the attempt journal")
             if len(row["raw_steps"])!=d["measured_steps"]:
                 raise ValueError(f"Missing raw steps in {phase}")
             ballast=row["ballast"]
@@ -60,6 +66,26 @@ def verify(results,write=False):
             if touched!=ballast["requested_bytes"] or touched>d["max_ballast_mib"]*2**20:
                 raise ValueError("Invalid recorded active working set")
         print(f"{phase}: {len(raw)} raw GPU profiles and {len(attempts)} attempts; schema and source verified")
+    supplemental=results/"C-shared-context"/"cohorts.jsonl"
+    if supplemental.is_file():
+        from .shared_context import SCOPE,SUPPLEMENT
+        spec=json.loads(SUPPLEMENT.read_text(encoding="utf-8"))
+        observed=list(map(json.loads,supplemental.read_text(encoding="utf-8").splitlines()))
+        keys={(row["repeat"],row["condition"]["name"]) for row in observed}
+        planned={(repeat,condition["name"]) for repeat in range(spec["repeats"]) for condition in spec["conditions"]}
+        if len(observed)!=len(planned) or keys!=planned:
+            raise ValueError("Supplemental case attempts do not match the frozen matrix")
+        supplemental_source=_sha(HERE/"shared_context.py")
+        for row in observed:
+            if row["source_class"]!=SCOPE or row["pilot"]:
+                raise ValueError("Invalid shared-context evidence scope")
+            if row["status"]=="NOT_CAPTURED":
+                continue
+            if row["collector_sha256"]!=supplemental_source or set(row["models"])!=set(d["models"]):
+                raise ValueError("Supplemental profile identity mismatch")
+            if row["status"]=="COMPLETE" and any(len(model["steps"])!=d["measured_steps"] for model in row["models"].values()):
+                raise ValueError("Supplemental complete case missed measured steps")
+        print(f"Supplement: {len(observed)} shared-context cohort attempts verified")
     hashed=manifest(results)
     path=results/SUM_NAME
     if write:

@@ -1,0 +1,16 @@
+{
+  "platform": "Windows 11 x86_64",
+  "linux_probe": "Ubuntu-22.04 was registered but WSL mount failed with HCS_ERROR_FILE_NOT_FOUND; no usable Linux GPU/cgroup v2",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "gpu_driver": "546.30",
+  "driver_model": "WDDM",
+  "gpu_memory_mib": 6144,
+  "logical_cpus": 16,
+  "python": "3.13.9",
+  "torch": "2.7.1+cu118",
+  "torchvision": "0.22.1+cu118",
+  "cuda": "11.8",
+  "pillow": "12.0.0",
+  "initial_observed_available_mib": 2186,
+  "environment": "New H2.6 Python venv with an independent copy of the previously verified CUDA package versions"
+}

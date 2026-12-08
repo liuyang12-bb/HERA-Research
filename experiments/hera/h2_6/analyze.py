@@ -2,6 +2,7 @@
 
 import argparse
 from collections import Counter,defaultdict
+from datetime import datetime
 import gzip
 import json
 from math import ceil
@@ -34,11 +35,14 @@ def signals(row):
     raw=row["raw_steps"]
     memory=row["memory_samples"]
     ballast=row["ballast"]
+    evidence=row["profile"]["evidence"]
+    elapsed=(datetime.fromisoformat(evidence["finished_at_utc"])-datetime.fromisoformat(evidence["started_at_utc"])).total_seconds()
     return {
         "step_mean_seconds":scalar(row,"performance","optimizer_step","mean"),
         "step_p50_seconds":scalar(row,"performance","optimizer_step","p50"),
         "step_p95_seconds":scalar(row,"performance","optimizer_step","p95"),
         "wall_seconds":scalar(row,"performance","wall"),
+        "worker_elapsed_seconds":elapsed,
         "loader_wait_seconds_per_step":stat([s["loader_wait_seconds"] for s in raw])["mean"],
         "loader_wait_p95_seconds":stat([s["loader_wait_seconds"] for s in raw])["p95"],
         "cpu_time_seconds":scalar(row,"cpu","time"),
@@ -68,6 +72,21 @@ def signals(row):
     }
 
 
+def outcome(event):
+    status=event["status"]
+    if status in ("COMPLETE","EXPOSURE_UNVERIFIED"):
+        return status
+    log="\n".join(event.get(key) or "" for key in
+                  ("collector_failure","worker_output","pressure_worker_output")).lower()
+    if "available_memory_reserve" in log or "reserve" in log and "memoryerror:" in log:
+        return "RAM_SAFETY_GUARD"
+    if "torch.outofmemoryerror" in log or "cuda out of memory" in log:
+        return "CUDA_ALLOCATION_FAILURE"
+    if "guarded allocator budget" in log:
+        return "GPU_SAFETY_GUARD"
+    return "ACQUISITION_FAILURE"
+
+
 def summaries(archive, logs):
     totals=defaultdict(list)
     records=defaultdict(list)
@@ -79,7 +98,8 @@ def summaries(archive, logs):
         records[key(row["trial"])].append(row)
     all_groups=[]
     for k,attempts in sorted(totals.items()):
-        good=records.get(k,[])
+        captured=records.get(k,[])
+        good=[row for row in captured if row["trial"]["experiment"]!="C" or row.get("exposure_verified",False)]
         metrics=defaultdict(list)
         for row in good:
             for name,value in signals(row).items():
@@ -90,8 +110,9 @@ def summaries(archive, logs):
                for name,values in metrics.items()}
         j=attempts[0]["trial"]
         all_groups.append({"design":{k:v for k,v in j.items() if k not in ("id","repeat")},
-                           "attempts":len(attempts),"completed":len(good),"failed":len(attempts)-len(good),
-                           "statistics":stats})
+                           "attempts":len(attempts),"raw_captured":len(captured),
+                           "completed":len(good),"failed":len(attempts)-len(good),
+                           "outcomes":dict(Counter(outcome(event) for event in attempts)),"statistics":stats})
     return all_groups
 
 
@@ -132,16 +153,19 @@ def paired_contrasts(archive, design):
             reference=ram[0,rep]
             ram_pairs.append({"level_mib":level,"repeat":rep,"base":reference["trial"]["id"],"pressure":rid["trial"]["id"],
                               "delta":_diff(signals(reference),signals(rid))})
+    def controlled_identity(row):
+        p=row["profile"]
+        environment={k:v for k,v in p["environment"].items() if k!="cohost"}
+        return tuple(p["binding"][k] for k in ("plan_id","workload_id","gpu_configuration_id")), p["device"], environment
+
     pairs=[]
     for (condition,rep,model),row in sorted(cohorts.items()):
         single=singles.get((model,rep))
         reference=cohorts.get(("gpu_only_reference",rep,model))
-        if single and any(row["profile"]["binding"][k]!=single["profile"]["binding"][k]
-                          for k in ("plan_id","workload_id","gpu_configuration_id")):
-            raise ValueError("C/solo comparison has differing exact plan configurations")
-        if reference and any(row["profile"]["binding"][k]!=reference["profile"]["binding"][k]
-                             for k in ("plan_id","workload_id","gpu_configuration_id")):
-            raise ValueError("C effect compared different plans")
+        if single and controlled_identity(row)!=controlled_identity(single):
+            raise ValueError("C/solo comparison has differing plan or physical placement")
+        if reference and controlled_identity(row)!=controlled_identity(reference):
+            raise ValueError("C contrast compared different plans or physical placements")
         pairs.append({"condition":condition,"repeat":rep,"model":model,"trial":row["trial"]["id"],
                       "matched_solo":single["trial"]["id"] if single else None,
                       "matched_gpu_only":reference["trial"]["id"] if reference else None,
@@ -161,19 +185,42 @@ def paired_contrasts(archive, design):
         starts=[p["steady_start_unix_ns"] for p in profiles]
         ends=[p["steady_end_unix_ns"] for p in profiles]
         observed=[row["companion"] for row in by_model.values()]
+        wall_starts=[datetime.fromisoformat(p["evidence"]["started_at_utc"]) for p in profiles]
+        wall_ends=[datetime.fromisoformat(p["evidence"]["finished_at_utc"]) for p in profiles]
         timing.append({"condition":condition,"repeat":rep,"overlap_seconds":max(0,min(ends)-max(starts))/1e9,
                        "makespan_seconds":(max(ends)-min(starts))/1e9,
+                       "worker_cohort_elapsed_seconds":(max(wall_ends)-min(wall_starts)).total_seconds(),
                        "inferred_serial_solo_seconds":sum(wall0) if len(wall0)==len(by_model) else None,
                        "companion":observed[0]})
+    interaction=[]
+    for condition,rep,model in sorted(cohorts):
+        if condition!="combined_increment":
+            continue
+        levels=("gpu_only_reference","cpu_only_increment","ram_only_increment","combined_increment")
+        matched=[cohorts.get((level,rep,model)) for level in levels]
+        if any(row is None for row in matched):
+            continue
+        base,cpu,ram,both=map(signals,matched)
+        measures=("step_mean_seconds","loader_wait_seconds_per_step","wall_seconds","cpu_time_seconds")
+        interaction.append({
+            "repeat":rep,"model":model,
+            "combined_minus_additive_delta":{key:both[key]-cpu[key]-ram[key]+base[key] for key in measures
+                                             if all(part[key] is not None for part in (base,cpu,ram,both))},
+        })
     return {"cpu_quota_paired":quota_pairs,"loader_workers_paired":worker_pairs,
-            "ram_paired":ram_pairs,"cohost_individual_paired":pairs,"cohost_pair_timing":timing}
+            "ram_paired":ram_pairs,"cohost_individual_paired":pairs,"cohost_pair_timing":timing,
+            "cohost_factorial_interaction":interaction}
 
 
 def demand_calibration(archive,design):
     profiles=defaultdict(list)
     for row in archive:
         t=row["trial"]
-        tag=(*row["profile"]["binding"].values(),t["experiment"],t["condition"])
+        if t["experiment"]=="C" and not row.get("exposure_verified",False):
+            continue
+        binding=row["profile"]["binding"]
+        tag=(*(binding[key] for key in ("workload_id","plan_id","gpu_configuration_id","placement_id")),
+             t["experiment"],t["condition"])
         profiles[tag].append(row)
     result=[]
     for group in profiles.values():
@@ -202,7 +249,10 @@ def demand_calibration(archive,design):
         result.append({"binding":binding,"experiment":one["trial"]["experiment"],"condition":one["trial"]["condition"],
                        "model":one["trial"]["model"],"repeat_ids":[x["profile"]["repeat_id"] for x in group],
                        "resource_control":one["profile"]["plan"]["controls"],
-                       "software_version":one["profile"]["environment"]["torch"],
+                       "exposure":{"trainer_ballast_bytes":one["ballast"]["requested_bytes"],
+                                   "companion_control":one["companion"]["control"] if one.get("companion") else None},
+                       "software_version":{key:one["profile"]["environment"][key] for key in
+                                           ("os","os_version","python","torch","torchvision","cuda","cudnn","numpy","psutil")},
                        "configured_allocator_limit":one["profile"]["plan"]["allocator_limit_bytes"],
                        "demand":demands})
     return result
@@ -222,6 +272,82 @@ def demand_error_summary(calibrated):
             "relative_absolute_error":stat([abs(row["signed_error"])/row["held_out"] for row in rows if row["held_out"]>0]),
         }
     return output
+
+
+def shared_context_summary(path):
+    """Summarize the supplemental design separately from the process-isolated matrix."""
+    rows=[json.loads(line) for line in path.read_text(encoding="utf-8").splitlines()]
+    by_condition=defaultdict(list)
+    measured={}
+    cohort={}
+    for row in rows:
+        name=row["condition"]["name"]
+        by_condition[name].append(row)
+        if row["status"]!="COMPLETE":
+            continue
+        per_job={}
+        for model,fields in row["models"].items():
+            steps=fields["steps"]
+            per_job[model]={
+                "step_mean_seconds":stat([s["step_seconds"] for s in steps])["mean"],
+                "step_p50_seconds":stat([s["step_seconds"] for s in steps])["p50"],
+                "step_p95_seconds":stat([s["step_seconds"] for s in steps])["p95"],
+                "loader_wait_seconds":stat([s["loader_wait_seconds"] for s in steps])["mean"],
+                "gpu_stream_seconds":stat([s["gpu_training_seconds"] for s in steps])["mean"],
+                "h2d_seconds":stat([s["h2d_seconds"] for s in steps])["mean"],
+                "wall_seconds":fields["steady_wall_seconds"],
+                "trainer_thread_cpu_seconds":fields["trainer_thread_cpu_seconds"],
+            }
+            measured[name,row["repeat"],model]=per_job[model]
+        starts=[x["steady_start_unix_ns"] for x in row["models"].values()]
+        ends=[x["steady_end_unix_ns"] for x in row["models"].values()]
+        shared=row["shared"]
+        dev=shared["device_samples"]
+        busy=[s["device_gpu_busy_percent"] for s in dev if s["device_gpu_busy_percent"] is not None]
+        cohort[name,row["repeat"]]={
+            "makespan_seconds":(max(ends)-min(starts))/1e9,
+            "overlap_seconds":max(0,min(ends)-max(starts))/1e9,
+            "worker_wall_seconds":(datetime.fromisoformat(row["ended_at"])-datetime.fromisoformat(row["began_at"])).total_seconds(),
+            "scope_cpu_seconds":row["job_accounting_after"]["cpu_seconds"]-row["job_accounting_before"]["cpu_seconds"],
+            "scope_job_peak_commit_bytes":row["job_accounting_after"]["limit_memory_peak"],
+            "process_tree_rss_peak_bytes":max(s["process_tree_rss_bytes"] for s in dev if s["process_tree_rss_bytes"] is not None),
+            "scope_gpu_busy_percent":stat(busy)["mean"] if busy else None,
+            "companion_cpu_seconds":row["companion"]["cpu_seconds"],
+            "system_available_min_bytes":row["companion"]["min_available_bytes"],
+        }
+
+    def summarize(entries):
+        return {key:stat([m[key] for m in entries if m[key] is not None]) for key in entries[0]} if entries else {}
+
+    results={}
+    deltas=[]
+    for name,runs in by_condition.items():
+        model_repeats=defaultdict(list)
+        for (key,rep,model),delay in measured.items():
+            if key==name:
+                model_repeats[model].append(delay)
+                comparison=measured.get(("gpu_only_reference",rep,model))
+                if comparison is not None and name!="gpu_only_reference":
+                    deltas.append({"condition":name,"repeat":rep,"model":model,"delta":_diff(comparison,delay)})
+        results[name]={"attempts_captured":len(runs),"status":dict(Counter(row["status"] for row in runs)),
+                       "model_statistics":{key:summarize(data) for key,data in model_repeats.items()},
+                       "cohort_statistics":summarize([value for (key,_),value in cohort.items() if key==name])}
+    controls=("gpu_only_reference","cpu_only_increment","ram_only_increment","combined_increment")
+    interactions=[]
+    for condition,rep,model in measured:
+        if condition!="combined_increment":
+            continue
+        values=[measured.get((key,rep,model)) for key in controls]
+        if all(value is not None for value in values):
+            base,cpu,ram,both=(value["step_mean_seconds"] for value in values)
+            interactions.append({"repeat":rep,"model":model,"combined_minus_additive_delta_seconds":both-cpu-ram+base,
+                                 "combined_minus_cpu_delta_seconds":both-cpu})
+    reference="gpu_only_reference"
+    cohort_deltas=[{"condition":key,"repeat":rep,"delta":_diff(cohort[reference,rep],row)}
+                   for (key,rep),row in cohort.items() if key!=reference and (reference,rep) in cohort]
+    return {"scope":"MEASURED_TRAINING_SHARED_CUDA_CONTEXT","conditions":results,
+            "paired_model_deltas":deltas,"paired_cohort_deltas":cohort_deltas,"factorial_interactions":interactions,
+            "cohorts":[{"condition":k,"repeat":r,**v} for (k,r),v in cohort.items()]}
 
 
 def main(argv=None):
@@ -246,13 +372,17 @@ def main(argv=None):
     counts={}
     for phase in ("A","B","C"):
         events=[x for x in logs if x["trial"]["experiment"]==phase]
-        counts[phase]={"attempted":len(events),"outcomes":dict(Counter(x["status"] for x in events))}
+        counts[phase]={"attempted":len(events),"statuses":dict(Counter(x["status"] for x in events)),
+                       "outcomes":dict(Counter(outcome(x) for x in events))}
     write_json(a.out/"outcomes.json",counts)
     with gzip.open(a.out/"h25_adapter_solo_projection.jsonl.gz","wt",encoding="utf-8",newline="\n") as f:
         for row in archive:
             if row["trial"]["experiment"]=="A":
                 f.write(json.dumps(row["profile"],separators=(",",":"),allow_nan=False)+"\n")
-    print(f"Analyzed {len(archive)} measured profiles and {len(logs)} attempts")
+    supplement=a.raw/"C-shared-context"/"cohorts.jsonl"
+    if supplement.is_file():
+        write_json(a.out/"shared_context_stats.json",shared_context_summary(supplement))
+    print(f"Analyzed {len(archive)} measured primary profiles and {len(logs)} primary attempts")
 
 
 if __name__=="__main__":

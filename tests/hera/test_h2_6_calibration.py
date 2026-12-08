@@ -9,10 +9,11 @@ import unittest
 from unittest.mock import patch
 
 from experiments.hera.h2_5.real_adapter import RealProfileAdapter
-from experiments.hera.h2_6.analyze import paired_contrasts,percentile
+from experiments.hera.h2_6.analyze import outcome,paired_contrasts,percentile
 from experiments.hera.h2_6.collect import DESIGN,specs
 from experiments.hera.h2_6.pressure import MIB,active_ballast
 from experiments.hera.h2_6.run_replay import ESTIMATE_KEYS,_key,empirical,trace_case,validations
+from experiments.hera.h2_6.shared_context import SUPPLEMENT,schedule
 from hera.models import EvidenceStatus,Unit
 from test_h2_5_real_profile import profile
 
@@ -30,6 +31,15 @@ class CalibrationTests(unittest.TestCase):
             self.assertEqual(len(rows),len({trial["id"] for trial in rows}))
             actual[name]=len(rows)
         self.assertEqual(actual,{"A":60,"B":15,"C":40})
+
+    def test_supplement_retains_primary_pressure_floor_in_all_conditions(self):
+        spec=json.loads(SUPPLEMENT.read_text(encoding="utf-8"))
+        self.assertEqual(spec["minimum_available_mib"],self.design["host_minimum_available_mib"])
+        self.assertEqual(spec["repeats"],5)
+        cases={(x["cpu_threads"],x["ram_mib"]) for x in spec["conditions"]}
+        self.assertEqual(cases,{(0,0),(6,0),(0,64),(6,64)})
+        for n in range(spec["repeats"]):
+            self.assertEqual({x["name"] for x in schedule(spec,n)},{x["name"] for x in spec["conditions"]})
 
     def test_physical_guard_rejects_ballast_before_allocation(self):
         memory=Namespace(available=1300*MIB)
@@ -51,7 +61,14 @@ class CalibrationTests(unittest.TestCase):
         self.assertEqual(percentile([12,1,5,6,0], .95),12)
         self.assertEqual(paired_contrasts([],self.design),
                          {"cpu_quota_paired":[],"loader_workers_paired":[],"ram_paired":[],
-                          "cohost_individual_paired":[],"cohost_pair_timing":[]})
+                          "cohost_individual_paired":[],"cohost_pair_timing":[],"cohost_factorial_interaction":[]})
+
+    def test_failure_outcomes_keep_cuda_and_host_causes_distinct(self):
+        self.assertEqual(outcome({"status":"FAILED","worker_output":
+                                  "MemoryError: OS safety reserve reached during measured steps"}),"RAM_SAFETY_GUARD")
+        self.assertEqual(outcome({"status":"FAILED","worker_output":
+                                  "torch.OutOfMemoryError: CUDA out of memory"}),"CUDA_ALLOCATION_FAILURE")
+        self.assertEqual(outcome({"status":"SUPERVISOR_FAILED","worker_output":"import error"}),"ACQUISITION_FAILURE")
 
     def test_untrusted_estimate_never_creates_a_bound(self):
         e=empirical(Unit.MILLICORES,1000,"uncertified_empirical")

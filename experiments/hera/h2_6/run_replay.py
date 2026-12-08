@@ -58,9 +58,9 @@ def _record(group,mode,estimate):
     return PlacementEvidence(measured.plan.source.system,r,observations.prediction,group.sources)
 
 
-def capacity(unit,value,known):
-    return (ResourceEvidence(unit,EvidenceStatus.EXACT,ORIGIN,value=value,certified_lower=value,certified_upper=value)
-            if known else ResourceEvidence.unknown(unit,ORIGIN,"No certified deployment capacity in this evidence arm"))
+def capacity(unit,value):
+    # The offline node limits are held constant across evidence arms to isolate demand evidence.
+    return ResourceEvidence(unit,EvidenceStatus.EXACT,ORIGIN,value=value,certified_lower=value,certified_upper=value)
 
 
 def _key(binding):
@@ -84,11 +84,10 @@ def trace_case(groups,data,design,scenario,order,rep,mode):
         records.append(_record(group,mode,data[key]))
     if any(len(values)!=1 for values in available.values()):
         raise ValueError("Exact model workloads and batch definitions must not change within the replay")
-    fixture=mode.startswith("fixture_")
     node_id=place.nodes[0].node_id
-    node=NodeResources(node_id,(GPUDevice(device["uuid"],device["sku"],capacity(Unit.VRAM_BYTES,device["vram_capacity_bytes"],fixture)),),
-                       capacity(Unit.MILLICORES,scenario["cpu_millicores"],fixture),
-                       capacity(Unit.RAM_BYTES,scenario["ram_mib"]*MIB,fixture),(),ORIGIN)
+    node=NodeResources(node_id,(GPUDevice(device["uuid"],device["sku"],capacity(Unit.VRAM_BYTES,device["vram_capacity_bytes"])),),
+                       capacity(Unit.MILLICORES,scenario["cpu_millicores"]),
+                       capacity(Unit.RAM_BYTES,scenario["ram_mib"]*MIB),(),ORIGIN)
     snapshot=ResourceSnapshot(0,place.topology_revision,(node,),())
     evidence=EvidenceCatalog(records)
     generator=CandidateGenerator(**design["search"])
@@ -159,13 +158,20 @@ def main(argv=None):
     args.out.mkdir(parents=True,exist_ok=True)
     per_trace,per_job,comparisons,audits=[],[],[],[]
     config=policies()["HeraJoint"]
+    shared_plans={}
     with gzip.open(args.out/"decisions.jsonl.gz","wb") as archive:
         for mode in MODES:
             for scenario in d["scenarios"]:
                 for num,order in enumerate(d["orders"]):
                     trace=trace_case(groups,data,d,scenario,order,num,mode)
                     expected,audit=validations(trace)
+                    plan_signature={job:tuple((entry["plan_id"],entry["placement_id"],entry["seconds_per_step"])
+                                              for entry in options) for job,options in audit.items()}
+                    case_key=(scenario["id"],num)
+                    if shared_plans.setdefault(case_key,plan_signature)!=plan_signature:
+                        raise ValueError("Evidence arms did not preserve the shared plans and measured timing")
                     audits.append({"mode":mode,"budget":scenario,"trace_id":trace.trace_id,"candidates":audit})
+                    selection={(job,entry["candidate"]):entry for job,entries in audit.items() for entry in entries}
                     by_policy={}
                     for policy in POLICIES:
                         run=run_policy(trace,policy,config,expected)
@@ -177,7 +183,11 @@ def main(argv=None):
                         by_policy[policy]=run
                         base={k:run[k] for k in ("data_class","scenario","trace_id","policy","termination","evidence_mode")}
                         per_trace.append({**base,**run["metrics"]})
-                        per_job.extend({**base,**job} for job in run["jobs"])
+                        for job in run["jobs"]:
+                            chosen=selection.get((job["job"],job["selected_candidate_id"]),{})
+                            per_job.append({**base,**job,"selected_configuration":chosen.get("configuration"),
+                                            "selected_plan_id":chosen.get("plan_id"),
+                                            "selected_placement_id":chosen.get("placement_id")})
                     comparisons.extend(paired(by_policy))
     write_csv(args.out/"trace_metrics.csv",per_trace)
     write_csv(args.out/"jobs.csv",per_job)

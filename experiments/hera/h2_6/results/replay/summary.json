@@ -1,0 +1,785 @@
+{
+  "data_class": "MEASURED_PROFILE_SIMULATION",
+  "runs": 128,
+  "means": {
+    "certified_only/roomy": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1955300
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1772700
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1982000
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1434500
+      }
+    },
+    "certified_only/cpu_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1824950
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1924050
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1698900
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1391700
+      }
+    },
+    "certified_only/ram_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1760950
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1290200
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1860300
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1411450
+      }
+    },
+    "certified_only/mixed": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2051650
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1645800
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1582350
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1487600
+      }
+    },
+    "uncertified_empirical/roomy": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2127450
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1465800
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2096550
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1261450
+      }
+    },
+    "uncertified_empirical/cpu_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1980500
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1319350
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1314150
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1403650
+      }
+    },
+    "uncertified_empirical/ram_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2664550
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1275450
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1615700
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1407300
+      }
+    },
+    "uncertified_empirical/mixed": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2192400
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1230400
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1257000
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1603850
+      }
+    },
+    "fixture_configured/roomy": {
+      "Sequential": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.8994062986409828,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 6097100
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": 14.697754285797211,
+        "complete_mean_wait_seconds": 7.348877142898606,
+        "complete_makespan_seconds": 22.046631428695818,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.4,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 31867600
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.8994062986409828,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 35343000
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.8994062986409828,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 35179300
+      }
+    },
+    "fixture_configured/cpu_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": 20.580731999943964,
+        "complete_mean_wait_seconds": 10.290365999971982,
+        "complete_makespan_seconds": 30.871097999915946,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.8,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 4926800
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": 20.580731999943964,
+        "complete_mean_wait_seconds": 10.290365999971982,
+        "complete_makespan_seconds": 30.871097999915946,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.8,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 16034000
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": 20.580731999943964,
+        "complete_mean_wait_seconds": 10.290365999971982,
+        "complete_makespan_seconds": 30.871097999915946,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.8,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 12592300
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": 20.580731999943964,
+        "complete_mean_wait_seconds": 10.290365999971982,
+        "complete_makespan_seconds": 30.871097999915946,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.8,
+        "ram_reserved_fraction": 1.0,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 11577600
+      }
+    },
+    "fixture_configured/ram_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1717400
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1729250
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2036900
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2668100
+      }
+    },
+    "fixture_configured/mixed": {
+      "Sequential": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 1990550
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2283250
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2615500
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": null,
+        "complete_mean_wait_seconds": null,
+        "complete_makespan_seconds": null,
+        "started_jobs": 0,
+        "completed_jobs": 0,
+        "cpu_reserved_fraction": null,
+        "ram_reserved_fraction": null,
+        "gpu_reserved_fraction": null,
+        "scheduler_wall_ns": 2073500
+      }
+    },
+    "fixture_empirical/roomy": {
+      "Sequential": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.25237551149280824,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 5523850
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.25237551149280824,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 31052350
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.25237551149280824,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 35151700
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.25237551149280824,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 36253450
+      }
+    },
+    "fixture_empirical/cpu_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.24993743845456784,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 5696750
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.24993743845456784,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 14143750
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.24993743845456784,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 12437900
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.24993743845456784,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 12036100
+      }
+    },
+    "fixture_empirical/ram_tight": {
+      "Sequential": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.7951769962111865,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 5222800
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.7951769962111865,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 32600900
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.7951769962111865,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 32784700
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": 14.351041285429218,
+        "complete_mean_wait_seconds": 7.175520642714609,
+        "complete_makespan_seconds": 21.526561928143828,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.45496278065650125,
+        "ram_reserved_fraction": 0.7951769962111865,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 31950050
+      }
+    },
+    "fixture_empirical/mixed": {
+      "Sequential": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.7874951906999308,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 5035550
+      },
+      "StaticCost": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.7874951906999308,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 12483950
+      },
+      "PressureGated": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.7874951906999308,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 11327200
+      },
+      "OpportunityAware": {
+        "complete_mean_jct_seconds": 31.441268142703585,
+        "complete_mean_wait_seconds": 15.720634071351792,
+        "complete_makespan_seconds": 47.16190221405538,
+        "started_jobs": 3,
+        "completed_jobs": 3,
+        "cpu_reserved_fraction": 0.9407666924285377,
+        "ram_reserved_fraction": 0.7874951906999308,
+        "gpu_reserved_fraction": 1.0,
+        "scheduler_wall_ns": 12114750
+      }
+    }
+  },
+  "design": {
+    "step_budget": 30,
+    "horizon_seconds": 100,
+    "search": {
+      "top_k": 16,
+      "placements_per_plan": 4,
+      "search_budget": 16
+    },
+    "scenarios": [
+      {
+        "id": "roomy",
+        "cpu_millicores": 8000,
+        "ram_mib": 4096
+      },
+      {
+        "id": "cpu_tight",
+        "cpu_millicores": 2000,
+        "ram_mib": 4096
+      },
+      {
+        "id": "ram_tight",
+        "cpu_millicores": 8000,
+        "ram_mib": 1300
+      },
+      {
+        "id": "mixed",
+        "cpu_millicores": 2000,
+        "ram_mib": 1300
+      }
+    ],
+    "orders": [
+      [
+        "resnet18_cifar",
+        "mobilenet_v2_cifar",
+        "resnet18_cifar"
+      ],
+      [
+        "mobilenet_v2_cifar",
+        "resnet18_cifar",
+        "mobilenet_v2_cifar"
+      ]
+    ]
+  }
+}
