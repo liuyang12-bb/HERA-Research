@@ -1,0 +1,694 @@
+{
+  "data_class": "SYNTHETIC_FIXTURE",
+  "means": {
+    "loose": {
+      "Sequential": {
+        "submitted_jobs": 4.7,
+        "cohort_jobs": 4.7,
+        "started_jobs": 4.7,
+        "completed_jobs": 4.7,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.39,
+        "complete_mean_jct_seconds": 3.7475,
+        "complete_makespan_seconds": 8.25,
+        "completed_subset_mean_jct_seconds": 3.7475,
+        "gpu_reserved_fraction": 0.318232543486627,
+        "cpu_reserved_fraction": 0.17895803488251183,
+        "ram_reserved_fraction": 0.13985096630676097,
+        "demand_blocking_score": 0.6737857907367889,
+        "scheduler_wall_ns": 5561530,
+        "candidate_generation_ns": 5378150,
+        "replay_wall_ns": 19683720,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "StaticCost": {
+        "submitted_jobs": 4.7,
+        "cohort_jobs": 4.7,
+        "started_jobs": 4.7,
+        "completed_jobs": 4.7,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.42000000000000004,
+        "complete_mean_jct_seconds": 3.8375,
+        "complete_makespan_seconds": 8.45,
+        "completed_subset_mean_jct_seconds": 3.8375,
+        "gpu_reserved_fraction": 0.31590450115858465,
+        "cpu_reserved_fraction": 0.16160342008061623,
+        "ram_reserved_fraction": 0.13236797310948206,
+        "demand_blocking_score": 0.6676606740234369,
+        "scheduler_wall_ns": 19523220,
+        "candidate_generation_ns": 5797560,
+        "replay_wall_ns": 33968820,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "PressureGated": {
+        "submitted_jobs": 4.7,
+        "cohort_jobs": 4.7,
+        "started_jobs": 4.7,
+        "completed_jobs": 4.7,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.39,
+        "complete_mean_jct_seconds": 3.7475,
+        "complete_makespan_seconds": 8.25,
+        "completed_subset_mean_jct_seconds": 3.7475,
+        "gpu_reserved_fraction": 0.318232543486627,
+        "cpu_reserved_fraction": 0.17895803488251183,
+        "ram_reserved_fraction": 0.13985096630676097,
+        "demand_blocking_score": 0.6737857907367889,
+        "scheduler_wall_ns": 20419140,
+        "candidate_generation_ns": 5899590,
+        "replay_wall_ns": 35245630,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "OpportunityAware": {
+        "submitted_jobs": 4.7,
+        "cohort_jobs": 4.7,
+        "started_jobs": 4.7,
+        "completed_jobs": 4.7,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.39,
+        "complete_mean_jct_seconds": 3.7475,
+        "complete_makespan_seconds": 8.25,
+        "completed_subset_mean_jct_seconds": 3.7475,
+        "gpu_reserved_fraction": 0.318232543486627,
+        "cpu_reserved_fraction": 0.17895803488251183,
+        "ram_reserved_fraction": 0.13985096630676097,
+        "demand_blocking_score": 0.6737857907367889,
+        "scheduler_wall_ns": 19822090,
+        "candidate_generation_ns": 5728670,
+        "replay_wall_ns": 34548030,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      }
+    },
+    "cpu_tight": {
+      "Sequential": {
+        "submitted_jobs": 4.6,
+        "cohort_jobs": 4.6,
+        "started_jobs": 4.6,
+        "completed_jobs": 4.6,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 1.045,
+        "complete_mean_jct_seconds": 4.7875,
+        "complete_makespan_seconds": 10.65,
+        "completed_subset_mean_jct_seconds": 4.7875,
+        "gpu_reserved_fraction": 0.27287722401937087,
+        "cpu_reserved_fraction": 0.14711058784722753,
+        "ram_reserved_fraction": 0.0819671567024089,
+        "demand_blocking_score": 0.6407142900095416,
+        "scheduler_wall_ns": 5833180,
+        "candidate_generation_ns": 5565790,
+        "replay_wall_ns": 19608130,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "StaticCost": {
+        "submitted_jobs": 4.6,
+        "cohort_jobs": 4.6,
+        "started_jobs": 4.6,
+        "completed_jobs": 4.6,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.74625,
+        "complete_mean_jct_seconds": 4.64875,
+        "complete_makespan_seconds": 10.05,
+        "completed_subset_mean_jct_seconds": 4.64875,
+        "gpu_reserved_fraction": 0.3053258675705452,
+        "cpu_reserved_fraction": 0.12960606699871235,
+        "ram_reserved_fraction": 0.07801663087052906,
+        "demand_blocking_score": 0.6786642948382074,
+        "scheduler_wall_ns": 20183460,
+        "candidate_generation_ns": 5412750,
+        "replay_wall_ns": 33663100,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "PressureGated": {
+        "submitted_jobs": 4.6,
+        "cohort_jobs": 4.6,
+        "started_jobs": 4.6,
+        "completed_jobs": 4.6,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.74625,
+        "complete_mean_jct_seconds": 4.63875,
+        "complete_makespan_seconds": 10.05,
+        "completed_subset_mean_jct_seconds": 4.63875,
+        "gpu_reserved_fraction": 0.30456829181296946,
+        "cpu_reserved_fraction": 0.13132323871588408,
+        "ram_reserved_fraction": 0.07899065684455503,
+        "demand_blocking_score": 0.6854824766563893,
+        "scheduler_wall_ns": 22116660,
+        "candidate_generation_ns": 5528300,
+        "replay_wall_ns": 35681280,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "OpportunityAware": {
+        "submitted_jobs": 4.6,
+        "cohort_jobs": 4.6,
+        "started_jobs": 4.6,
+        "completed_jobs": 4.6,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.74625,
+        "complete_mean_jct_seconds": 4.63875,
+        "complete_makespan_seconds": 10.05,
+        "completed_subset_mean_jct_seconds": 4.63875,
+        "gpu_reserved_fraction": 0.30456829181296946,
+        "cpu_reserved_fraction": 0.13132323871588408,
+        "ram_reserved_fraction": 0.07899065684455503,
+        "demand_blocking_score": 0.6854824766563893,
+        "scheduler_wall_ns": 22439410,
+        "candidate_generation_ns": 5254690,
+        "replay_wall_ns": 35745040,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      }
+    },
+    "ram_tight": {
+      "Sequential": {
+        "submitted_jobs": 4.3,
+        "cohort_jobs": 4.3,
+        "started_jobs": 4.3,
+        "completed_jobs": 4.3,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 1.3425,
+        "complete_mean_jct_seconds": 4.3825,
+        "complete_makespan_seconds": 9.025,
+        "completed_subset_mean_jct_seconds": 4.3825,
+        "gpu_reserved_fraction": 0.2539365815250547,
+        "cpu_reserved_fraction": 0.10028994373522389,
+        "ram_reserved_fraction": 0.13698171495536257,
+        "demand_blocking_score": 0.6528399499986962,
+        "scheduler_wall_ns": 6615760,
+        "candidate_generation_ns": 5119020,
+        "replay_wall_ns": 19286900,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "StaticCost": {
+        "submitted_jobs": 4.3,
+        "cohort_jobs": 4.3,
+        "started_jobs": 4.3,
+        "completed_jobs": 4.3,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.7112499999999999,
+        "complete_mean_jct_seconds": 4.05625,
+        "complete_makespan_seconds": 8.125,
+        "completed_subset_mean_jct_seconds": 4.05625,
+        "gpu_reserved_fraction": 0.3038613918997551,
+        "cpu_reserved_fraction": 0.10145935179202563,
+        "ram_reserved_fraction": 0.10488213243136517,
+        "demand_blocking_score": 0.6481161486992689,
+        "scheduler_wall_ns": 18773570,
+        "candidate_generation_ns": 5187610,
+        "replay_wall_ns": 30920370,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "PressureGated": {
+        "submitted_jobs": 4.3,
+        "cohort_jobs": 4.3,
+        "started_jobs": 4.3,
+        "completed_jobs": 4.3,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.69875,
+        "complete_mean_jct_seconds": 4.03125,
+        "complete_makespan_seconds": 8.075,
+        "completed_subset_mean_jct_seconds": 4.03125,
+        "gpu_reserved_fraction": 0.3060836141219773,
+        "cpu_reserved_fraction": 0.1078018771911548,
+        "ram_reserved_fraction": 0.11026674781598056,
+        "demand_blocking_score": 0.6542699948531151,
+        "scheduler_wall_ns": 20576760,
+        "candidate_generation_ns": 5282550,
+        "replay_wall_ns": 33134050,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "OpportunityAware": {
+        "submitted_jobs": 4.3,
+        "cohort_jobs": 4.3,
+        "started_jobs": 4.3,
+        "completed_jobs": 4.3,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.69875,
+        "complete_mean_jct_seconds": 4.03125,
+        "complete_makespan_seconds": 8.075,
+        "completed_subset_mean_jct_seconds": 4.03125,
+        "gpu_reserved_fraction": 0.3060836141219773,
+        "cpu_reserved_fraction": 0.1078018771911548,
+        "ram_reserved_fraction": 0.11026674781598056,
+        "demand_blocking_score": 0.6542699948531151,
+        "scheduler_wall_ns": 20592710,
+        "candidate_generation_ns": 5601080,
+        "replay_wall_ns": 33795820,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      }
+    },
+    "mixed": {
+      "Sequential": {
+        "submitted_jobs": 4.5,
+        "cohort_jobs": 4.5,
+        "started_jobs": 4.5,
+        "completed_jobs": 4.5,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 1.16125,
+        "complete_mean_jct_seconds": 4.3825,
+        "complete_makespan_seconds": 10.05,
+        "completed_subset_mean_jct_seconds": 4.3825,
+        "gpu_reserved_fraction": 0.24850183288730848,
+        "cpu_reserved_fraction": 0.13545959010563474,
+        "ram_reserved_fraction": 0.10634499705063252,
+        "demand_blocking_score": 0.6177151468213175,
+        "scheduler_wall_ns": 6834030,
+        "candidate_generation_ns": 5374830,
+        "replay_wall_ns": 20995340,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "StaticCost": {
+        "submitted_jobs": 4.5,
+        "cohort_jobs": 4.5,
+        "started_jobs": 4.5,
+        "completed_jobs": 4.5,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.7412500000000001,
+        "complete_mean_jct_seconds": 4.1975,
+        "complete_makespan_seconds": 9.5,
+        "completed_subset_mean_jct_seconds": 4.1975,
+        "gpu_reserved_fraction": 0.2764707684963852,
+        "cpu_reserved_fraction": 0.11077488299879192,
+        "ram_reserved_fraction": 0.08629710944582861,
+        "demand_blocking_score": 0.5327361825748923,
+        "scheduler_wall_ns": 20123210,
+        "candidate_generation_ns": 5590600,
+        "replay_wall_ns": 34387200,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "PressureGated": {
+        "submitted_jobs": 4.5,
+        "cohort_jobs": 4.5,
+        "started_jobs": 4.5,
+        "completed_jobs": 4.5,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.70625,
+        "complete_mean_jct_seconds": 4.105,
+        "complete_makespan_seconds": 9.3,
+        "completed_subset_mean_jct_seconds": 4.105,
+        "gpu_reserved_fraction": 0.2788424693761506,
+        "cpu_reserved_fraction": 0.12681724833954436,
+        "ram_reserved_fraction": 0.09758731453643693,
+        "demand_blocking_score": 0.5651307235178203,
+        "scheduler_wall_ns": 21946980,
+        "candidate_generation_ns": 5944600,
+        "replay_wall_ns": 36847830,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      },
+      "OpportunityAware": {
+        "submitted_jobs": 4.5,
+        "cohort_jobs": 4.5,
+        "started_jobs": 4.5,
+        "completed_jobs": 4.5,
+        "unfinished_jobs": 0,
+        "complete_mean_wait_seconds": 0.70625,
+        "complete_mean_jct_seconds": 4.105,
+        "complete_makespan_seconds": 9.3,
+        "completed_subset_mean_jct_seconds": 4.105,
+        "gpu_reserved_fraction": 0.2788424693761506,
+        "cpu_reserved_fraction": 0.12681724833954436,
+        "ram_reserved_fraction": 0.09758731453643693,
+        "demand_blocking_score": 0.5651307235178203,
+        "scheduler_wall_ns": 21517200,
+        "candidate_generation_ns": 5836880,
+        "replay_wall_ns": 35301500,
+        "terminations": {
+          "COMPLETE": 10
+        }
+      }
+    }
+  },
+  "paired_outcomes": {
+    "loose": {
+      "Sequential": {
+        "StaticCost": {
+          "complete_mean_jct_seconds": {
+            "tie": 6,
+            "regressed": 4
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 8,
+            "regressed": 2
+          },
+          "complete_makespan_seconds": {
+            "tie": 8,
+            "regressed": 2
+          }
+        },
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 10
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 10
+          },
+          "complete_makespan_seconds": {
+            "tie": 10
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 10
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 10
+          },
+          "complete_makespan_seconds": {
+            "tie": 10
+          }
+        }
+      },
+      "StaticCost": {
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 6,
+            "improved": 4
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 8,
+            "improved": 2
+          },
+          "complete_makespan_seconds": {
+            "tie": 8,
+            "improved": 2
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 6,
+            "improved": 4
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 8,
+            "improved": 2
+          },
+          "complete_makespan_seconds": {
+            "tie": 8,
+            "improved": 2
+          }
+        }
+      }
+    },
+    "cpu_tight": {
+      "Sequential": {
+        "StaticCost": {
+          "complete_mean_jct_seconds": {
+            "tie": 3,
+            "regressed": 3,
+            "improved": 4
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 5,
+            "regressed": 1,
+            "improved": 4
+          },
+          "complete_makespan_seconds": {
+            "tie": 6,
+            "improved": 4
+          }
+        },
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 3,
+            "regressed": 3,
+            "improved": 4
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 5,
+            "regressed": 1,
+            "improved": 4
+          },
+          "complete_makespan_seconds": {
+            "tie": 6,
+            "improved": 4
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 3,
+            "regressed": 3,
+            "improved": 4
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 5,
+            "regressed": 1,
+            "improved": 4
+          },
+          "complete_makespan_seconds": {
+            "tie": 6,
+            "improved": 4
+          }
+        }
+      },
+      "StaticCost": {
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 9,
+            "improved": 1
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 10
+          },
+          "complete_makespan_seconds": {
+            "tie": 10
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 9,
+            "improved": 1
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 10
+          },
+          "complete_makespan_seconds": {
+            "tie": 10
+          }
+        }
+      }
+    },
+    "ram_tight": {
+      "Sequential": {
+        "StaticCost": {
+          "complete_mean_jct_seconds": {
+            "tie": 2,
+            "regressed": 1,
+            "improved": 7
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 2,
+            "regressed": 1,
+            "improved": 7
+          },
+          "complete_makespan_seconds": {
+            "tie": 4,
+            "regressed": 1,
+            "improved": 5
+          }
+        },
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 2,
+            "regressed": 1,
+            "improved": 7
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 2,
+            "regressed": 1,
+            "improved": 7
+          },
+          "complete_makespan_seconds": {
+            "tie": 4,
+            "regressed": 1,
+            "improved": 5
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 2,
+            "regressed": 1,
+            "improved": 7
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 2,
+            "regressed": 1,
+            "improved": 7
+          },
+          "complete_makespan_seconds": {
+            "tie": 4,
+            "regressed": 1,
+            "improved": 5
+          }
+        }
+      },
+      "StaticCost": {
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 9,
+            "improved": 1
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 9,
+            "improved": 1
+          },
+          "complete_makespan_seconds": {
+            "tie": 9,
+            "improved": 1
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 9,
+            "improved": 1
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 9,
+            "improved": 1
+          },
+          "complete_makespan_seconds": {
+            "tie": 9,
+            "improved": 1
+          }
+        }
+      }
+    },
+    "mixed": {
+      "Sequential": {
+        "StaticCost": {
+          "complete_mean_jct_seconds": {
+            "tie": 4,
+            "improved": 4,
+            "regressed": 2
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 3,
+            "improved": 5,
+            "regressed": 2
+          },
+          "complete_makespan_seconds": {
+            "tie": 4,
+            "improved": 4,
+            "regressed": 2
+          }
+        },
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 5,
+            "improved": 4,
+            "regressed": 1
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 5,
+            "improved": 5
+          },
+          "complete_makespan_seconds": {
+            "tie": 6,
+            "improved": 4
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 5,
+            "improved": 4,
+            "regressed": 1
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 5,
+            "improved": 5
+          },
+          "complete_makespan_seconds": {
+            "tie": 6,
+            "improved": 4
+          }
+        }
+      },
+      "StaticCost": {
+        "PressureGated": {
+          "complete_mean_jct_seconds": {
+            "tie": 7,
+            "improved": 3
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 8,
+            "improved": 2
+          },
+          "complete_makespan_seconds": {
+            "tie": 8,
+            "improved": 2
+          }
+        },
+        "OpportunityAware": {
+          "complete_mean_jct_seconds": {
+            "tie": 7,
+            "improved": 3
+          },
+          "complete_mean_wait_seconds": {
+            "tie": 8,
+            "improved": 2
+          },
+          "complete_makespan_seconds": {
+            "tie": 8,
+            "improved": 2
+          }
+        }
+      }
+    }
+  },
+  "design": {
+    "schema_version": 1,
+    "h2_3_commit": "4ea144f57cfe60f25e639207744e61a94909fa66",
+    "archived_inputs": "experiments/hera/h2_3/results/inputs.jsonl.gz",
+    "archive_trace_count": 40,
+    "data_class": "SYNTHETIC_FIXTURE",
+    "inherited_weights": "experiments/hera/h2_2/policy_weights.json",
+    "pressure_gate_min_free_gpus": 2,
+    "maximum_extra_service_seconds": "INHERIT_SCORING_HORIZON",
+    "opportunity_pool_policy": "MAX_KNOWN_QUEUED_OR_FIXED_PROBE_LOSS_BY_RESOURCE",
+    "scenarios": [
+      "loose",
+      "cpu_tight",
+      "ram_tight",
+      "mixed"
+    ],
+    "validation_goal": "Improve loose full-cohort JCT without increasing mean JCT, mean wait, or mean makespan versus H2.3 in any of the three contention groups."
+  },
+  "base_score": {
+    "horizon_seconds": 4,
+    "weights": {
+      "cpu": 0.15,
+      "ram": 0.2,
+      "bandwidth": 0.05,
+      "fragmentation": 0.75,
+      "reconfiguration": 0
+    }
+  },
+  "runs": 160
+}
