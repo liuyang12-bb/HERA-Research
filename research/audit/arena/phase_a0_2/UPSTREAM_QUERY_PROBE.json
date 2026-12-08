@@ -1,0 +1,103 @@
+{
+  "device": "2_a40_2_n_2_d",
+  "model": "wide_resnet_1B_512",
+  "published_search_max": {
+    "feasible": true,
+    "plans": null,
+    "samples_per_s": 20.309
+  },
+  "published_sections": [
+    "optimal"
+  ],
+  "raw_estimate_search_max_error": "KeyError: 'optimal'",
+  "string_key_only_dp": {
+    "feasible": true,
+    "plans": [
+      {
+        "comp_time": 19.964314196000004,
+        "e2e_iter_time": 24.14549665217826,
+        "inter_stages_comm_time": 0.0,
+        "intra_stage_comm_time": 4.181182456178256,
+        "parallel_degrees": [
+          1,
+          4,
+          1
+        ]
+      }
+    ],
+    "samples_per_s": 21.205
+  },
+  "string_key_search_max": {
+    "feasible": true,
+    "plans": [
+      {
+        "comp_time": 16.41407166399998,
+        "e2e_iter_time": 76.48195017778392,
+        "inter_stages_comm_time": 0.0,
+        "intra_stage_comm_time": 60.06787851378394,
+        "parallel_degrees": [
+          1,
+          1,
+          4
+        ]
+      },
+      {
+        "comp_time": 16.460723017000003,
+        "e2e_iter_time": 23.091986241514835,
+        "inter_stages_comm_time": 0.0,
+        "intra_stage_comm_time": 6.631263224514832,
+        "parallel_degrees": [
+          1,
+          2,
+          2
+        ]
+      },
+      {
+        "comp_time": 19.964314196000004,
+        "e2e_iter_time": 24.14549665217826,
+        "inter_stages_comm_time": 0.0,
+        "intra_stage_comm_time": 4.181182456178256,
+        "parallel_degrees": [
+          1,
+          4,
+          1
+        ]
+      },
+      {
+        "comp_time": 17.528906746999972,
+        "e2e_iter_time": 24.346459821225018,
+        "inter_stages_comm_time": 1.1156798556447036,
+        "intra_stage_comm_time": 5.701873218580342,
+        "parallel_degrees": [
+          2,
+          1,
+          2
+        ]
+      },
+      {
+        "comp_time": 21.031002685000015,
+        "e2e_iter_time": 22.55922238893383,
+        "inter_stages_comm_time": 0.8372463591396802,
+        "intra_stage_comm_time": 0.6909733447941342,
+        "parallel_degrees": [
+          2,
+          2,
+          1
+        ]
+      },
+      {
+        "comp_time": 24.659723367999995,
+        "e2e_iter_time": 25.879510527562104,
+        "inter_stages_comm_time": 1.2197871595621095,
+        "intra_stage_comm_time": 0.0,
+        "parallel_degrees": [
+          4,
+          1,
+          1
+        ]
+      }
+    ],
+    "samples_per_s": 22.696
+  },
+  "tuple_key_search_max_error": "AttributeError: 'tuple' object has no attribute 'replace'"
+}

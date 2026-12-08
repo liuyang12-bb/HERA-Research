@@ -1,0 +1,4453 @@
+{
+  "database/dp_mem.json": {
+    "bytes": 2557,
+    "sha256": "11ff7e73c79b9fe2f7957387305a4f88c42f3ba8f8f5ec30148a6d1dd4031ff6"
+  },
+  "database/prof_database.pkl": {
+    "bytes": 9417,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_1.3B_128.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "5065b1353981e1d708ab68a50333f8a11256f973146d3c5a8c19f441055be342"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_1.3B_256.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "e0f00c9c3674a92b73f8a99cb0efc166dc6cc9c1c7c727a6fa395f188ec44dea"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_1.3B_512.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "d84e56c8d58d147886400fa756ba0ac609eb0fb8b88e9f6a21e6a202cdd77c65"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_15B_128.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_15B_256.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_15B_512.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_2.6B_128.pkl": {
+    "bytes": 111,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cf0e508716e52ccea64e1864d80ebe576f1d09074dec40c469f7eb64bc5204b0"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_2.6B_256.pkl": {
+    "bytes": 111,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cf0e508716e52ccea64e1864d80ebe576f1d09074dec40c469f7eb64bc5204b0"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_2.6B_512.pkl": {
+    "bytes": 111,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cf0e508716e52ccea64e1864d80ebe576f1d09074dec40c469f7eb64bc5204b0"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_6.7B_128.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_6.7B_256.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_6.7B_512.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_760M_128.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "117dbc0e79a18903f86719214bdcaf291be660b3f8e0022a7033ba1f9a237a9a"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_760M_256.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "3867e404e33b4d40364bb495009b0491ed6881afb7b87c7ab676406793d68a7a"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/bert_760M_512.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "33df08dca3c813f445941a7fd192baa2fb1550faf41e357a926c7c8ba4e694bb"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_1.3B_1024.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "e5052f232cfd85ddf850e54c41f616179b354a2c86b027d23bb0b46e008c3839"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_1.3B_256.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "15e6276371e8f264c60934059016f9a4573a6e8e276f32cbd478764349a35eee"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_1.3B_512.pkl": {
+    "bytes": 1134,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "f794f3223a2695418bde3bbea6bc3c5bccd27c371256463f200c2cbe0d0a4605"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_10B_1024.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_10B_256.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_10B_512.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_2.4B_1024.pkl": {
+    "bytes": 1672,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "cca622c8e6c807d2bc8faf26a046a8e917bfeacbe7ae276c8c8e81c48715310a"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_2.4B_256.pkl": {
+    "bytes": 2001,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "cd50424a048f5cfee52eba0f8a3a54957d29be10068b5b145c8950f849b98f8d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_2.4B_512.pkl": {
+    "bytes": 2001,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "ac8afd754448f27c15717da59ce928d8ad625fd264bc2df28860edc36d03fc3b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_27B_1024.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_27B_256.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_27B_512.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_690M_1024.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "265f971db616612606642461afc9420b7587c1e8ffcde7e3134652a6214236c1"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_690M_256.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "7cb896e9cc2ffb280c57f3dc43c0b5692743e22e42736168360385689fbf227d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/moe_690M_512.pkl": {
+    "bytes": 150,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "4183f85dc10963344a02612e63452796196b755ea17e59aa12e57e5639048da5"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/prof_database_est.pkl": {
+    "bytes": 117251,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "1ab2b4067b52f246d1afd6b9b139993e02b4bae22362244f5019429a19cd43da"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_1.3B_128.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "5065b1353981e1d708ab68a50333f8a11256f973146d3c5a8c19f441055be342"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_1.3B_256.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "e0f00c9c3674a92b73f8a99cb0efc166dc6cc9c1c7c727a6fa395f188ec44dea"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_1.3B_512.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "d84e56c8d58d147886400fa756ba0ac609eb0fb8b88e9f6a21e6a202cdd77c65"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_15B_128.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_15B_256.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_15B_512.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_2.6B_128.pkl": {
+    "bytes": 111,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cf0e508716e52ccea64e1864d80ebe576f1d09074dec40c469f7eb64bc5204b0"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_2.6B_256.pkl": {
+    "bytes": 111,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cf0e508716e52ccea64e1864d80ebe576f1d09074dec40c469f7eb64bc5204b0"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_2.6B_512.pkl": {
+    "bytes": 111,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cf0e508716e52ccea64e1864d80ebe576f1d09074dec40c469f7eb64bc5204b0"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_6.7B_128.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_6.7B_256.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_6.7B_512.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_760M_128.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "117dbc0e79a18903f86719214bdcaf291be660b3f8e0022a7033ba1f9a237a9a"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_760M_256.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "3867e404e33b4d40364bb495009b0491ed6881afb7b87c7ab676406793d68a7a"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/bert_760M_512.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "33df08dca3c813f445941a7fd192baa2fb1550faf41e357a926c7c8ba4e694bb"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_1.3B_1024.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "e5052f232cfd85ddf850e54c41f616179b354a2c86b027d23bb0b46e008c3839"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_1.3B_256.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "15e6276371e8f264c60934059016f9a4573a6e8e276f32cbd478764349a35eee"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_1.3B_512.pkl": {
+    "bytes": 993,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "21a72acd56089a6894cac8887045afdc5f8dab0d2092304e332f53693b41caa7"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_10B_1024.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_10B_256.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_10B_512.pkl": {
+    "bytes": 92,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d588327fcfb657dc033604635d540a209f44fe6eed708c1160860486eb370d5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_2.4B_1024.pkl": {
+    "bytes": 1343,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "dc81c88a3310184843b3dbad8bb4339856ed91171c5d4de5a13c10df5002e02e"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_2.4B_256.pkl": {
+    "bytes": 1437,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "91bb83a91ac3f267d2cce01198e0fe6c4bcbdbdbd53b6d939730936e536b3ad8"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_2.4B_512.pkl": {
+    "bytes": 1437,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "434fc3f4da206158910e613bc6520157d4e25f315a13fcd4d4c59173a3eaa808"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_27B_1024.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_27B_256.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_27B_512.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_690M_1024.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "265f971db616612606642461afc9420b7587c1e8ffcde7e3134652a6214236c1"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_690M_256.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "7cb896e9cc2ffb280c57f3dc43c0b5692743e22e42736168360385689fbf227d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/moe_690M_512.pkl": {
+    "bytes": 244,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "2809e801adb2dfe37dc4652d831d98a758169f42816d9b3441f1a1e7cdac7d2b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_1B_1024.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "ec6f7665ff4f7095077e3f07819c97f2a929c167fefa7e363ec43453b83bfcf9"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_1B_256.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "c32ccaf613f7203bd70f72085cbf66c79e4f0c0750614b53d45f27df6213a2be"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_1B_512.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "42c050a53b49705c91cd11ff7341ed3d0ae033d3361701ccbb81022491f2e054"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_2B_1024.pkl": {
+    "bytes": 1578,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "2dc9aa13cbe1933e0103b9b455664cfe6cd05fcf74d335e0784bcb4be05a035b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_2B_256.pkl": {
+    "bytes": 1578,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "7f7f0b1db46e348f40a3ee89400c4ae5f5735b80682afc5172e70391f45cc133"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_2B_512.pkl": {
+    "bytes": 1578,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "908d52098967acaf75ba629f870a463fd8b0b1d6c11c02591a82aa71e3bd7129"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_4B_1024.pkl": {
+    "bytes": 1416,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "b0b7c557da0ca1ec2167a97326ba63dd4b5ded3dc60e519d7aabc0ac77dfe5fe"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_4B_256.pkl": {
+    "bytes": 1416,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "8ef9c780c191650de3a6bd43fae88f12d59b69163024d7b7ed3367dafa3db83d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_4B_512.pkl": {
+    "bytes": 1416,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "71bbb6b3925970869ad551faf3fe700228c1693565796d106b4d415f1b864147"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_500M_1024.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "193b687c7396fef80237ba7b1a4c0c92772430ecfa5988f2bf5f853d6bcc432c"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_500M_256.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "b3c0f48202f6d5f40804dbc52c9f77d845d00852c292a737081fd260f11c39c8"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_500M_512.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "4e8dd853ec7bc26f7068f983978c226f527a79803f34139078d6d6e962df4e71"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_6.8B_1024.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_6.8B_256.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a100/wide_resnet_6.8B_512.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_1.3B_128.pkl": {
+    "bytes": 1824,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "558a350ce410ee0baafcc1309a58e90bbe2cdfb767ac0f250b6ed0623d490238"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_1.3B_256.pkl": {
+    "bytes": 1747,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "b1c18fc5f6b4a3306b0a714ae4b51ef19232d481f08c4e71af58d9b47b746a7e"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_1.3B_512.pkl": {
+    "bytes": 1747,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "37d842b3b13f5978957176d3d35e4bd12f3bd01f33b9773b64506d9f9f3e430f"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_15B_128.pkl": {
+    "bytes": 129,
+    "opcodes": [
+      "APPENDS",
+      "BININT",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "105736f0cd65cf7c27752fe0fd0a614679565ac7f2ff384d94e64cca5708e1ba"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_15B_256.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_15B_512.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_2.6B_128.pkl": {
+    "bytes": 386,
+    "opcodes": [
+      "APPENDS",
+      "BININT",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "84b171e6daa10ea4d852eb36cfcb7c0a25ad88f18182bbe8a849a5fcd9936e06"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_2.6B_256.pkl": {
+    "bytes": 232,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "4f08d797ecc7eee17d7a94c9057598256b3f2396b7c4c655b83d435771051f2f"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_2.6B_512.pkl": {
+    "bytes": 232,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "4f08d797ecc7eee17d7a94c9057598256b3f2396b7c4c655b83d435771051f2f"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_39B_128.pkl": {
+    "bytes": 110,
+    "opcodes": [
+      "APPENDS",
+      "BININT",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6b659a5633bddfdb3ab9b92a6a423720df22ae3b9ede288eb31eff1f06b4415f"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_39B_256.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_39B_512.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_6.7B_128.pkl": {
+    "bytes": 278,
+    "opcodes": [
+      "APPENDS",
+      "BININT",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "480767b89c27855d4614a0ec00683d42265faf6eb9422a13dc886dcd0dcb9a4d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_6.7B_256.pkl": {
+    "bytes": 124,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "50ffd770c99c7a31b4a9d31f703ee980c277d949c1d8faafe3c10ad56ce51978"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_6.7B_512.pkl": {
+    "bytes": 124,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "50ffd770c99c7a31b4a9d31f703ee980c277d949c1d8faafe3c10ad56ce51978"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_760M_128.pkl": {
+    "bytes": 2726,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "b550c0a932cd922817cc9d0ccf123fbada309543072845d15ee0f04418673a02"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_760M_256.pkl": {
+    "bytes": 3309,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "2f57a20db499b8e6a550c1633b28585d8ed714333449d3e84933c12a49442679"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/bert_760M_512.pkl": {
+    "bytes": 3309,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "877901891fcad2c05814d5cceee4550d6c8494fab74e099ca259ba5df0eb0a3b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_1.3B_1024.pkl": {
+    "bytes": 3733,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "ab12cba9d41c1e67604b357852624cd9ecf8e4cdab6395292d1796a8e3db03a0"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_1.3B_256.pkl": {
+    "bytes": 3216,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "83cb327afea91d3b0e6ba093a9fd8ab726b8a4bf3db361c9e85e3b5ef39e16a5"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_1.3B_512.pkl": {
+    "bytes": 3544,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "e8786db80a02b8050cf3c32c3dc8573e97c13579b2ba1e69af434dc8edda30fb"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_10B_1024.pkl": {
+    "bytes": 124,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "50ffd770c99c7a31b4a9d31f703ee980c277d949c1d8faafe3c10ad56ce51978"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_10B_256.pkl": {
+    "bytes": 124,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "50ffd770c99c7a31b4a9d31f703ee980c277d949c1d8faafe3c10ad56ce51978"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_10B_512.pkl": {
+    "bytes": 124,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "50ffd770c99c7a31b4a9d31f703ee980c277d949c1d8faafe3c10ad56ce51978"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_2.4B_1024.pkl": {
+    "bytes": 4579,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "d3ca8331f37caa30d65dfa80ff69d5d8b0bacd81583b29addcc9e9318237d82f"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_2.4B_256.pkl": {
+    "bytes": 3029,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "ead1e3a9da8eb7ebf26d9e4562b1481243725f26c1c150c22d11f843b06bad5b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_2.4B_512.pkl": {
+    "bytes": 4345,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "effdebbc7c9ff2427d81d340664e0830c3b4c6f20b70199f5c97a51b8295b715"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_27B_1024.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_27B_256.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_27B_512.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_690M_1024.pkl": {
+    "bytes": 3309,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "b29692913456142dd063a5460f204260fd86076070edeb24c416fcc6df8916af"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_690M_256.pkl": {
+    "bytes": 2745,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "d201542739a979dbe7f1c12f3735b2e34ff6daf818c7df93cf9df6b533b373ea"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_690M_512.pkl": {
+    "bytes": 3119,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "89624faa5a52535f73ecc93ae416a1c0dc930cd0fc7542e969deac376732c6cb"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_70B_1024.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_70B_256.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/moe_70B_512.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_13B_1024.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_13B_256.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_13B_512.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0bbbdcddf20b03d8547fbe023e9ffc6e36e52823c4031ae80299ef2b8bb9917d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_1B_1024.pkl": {
+    "bytes": 3780,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "901802040d191c50fa082110bb7606aa9f1acfde2a6fea48fd8adffae4ddef76"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_1B_256.pkl": {
+    "bytes": 4391,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "9ce9f1425a65d57081df605f23ca51723f1b11ed3cd31734b1941aa3f031c949"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_1B_512.pkl": {
+    "bytes": 3780,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "5b34731dcad1550ab6d0d501832653dd513498ea239f875b9a0d1f3446b17bb2"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_2B_1024.pkl": {
+    "bytes": 4439,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "3e07b1e8430ba430de58d377d7fe202e91a69fd154d49c8eff783664e6293661"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_2B_256.pkl": {
+    "bytes": 5003,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "0517e741b61d5dc312ccafdc431ec3b99c170b4780df35b363edb84b2c7beb18"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_2B_512.pkl": {
+    "bytes": 4439,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "2de4f13f4c8123b58bd31cde8f1d036e86a249f9794d06f807944a7856cff8bb"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_4B_1024.pkl": {
+    "bytes": 2012,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "95db0a15694dc82c8c20eb01ca03dcb3f97a84ff120395f2da9d7729272fc122"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_4B_256.pkl": {
+    "bytes": 1965,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "bf16b0c9e463544d9203fd4362a2ef14640a8faf807f9bc5708a149b61b0936c"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_4B_512.pkl": {
+    "bytes": 2012,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "0fed944848df2ed904354130a986da7750e85d58b0ee2bec029bb777347827f3"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_500M_1024.pkl": {
+    "bytes": 3356,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "867e2da78a357e08baacf5d77ddb64157ef0c2ece901774a9d778d98a5cc1349"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_500M_256.pkl": {
+    "bytes": 3873,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "aef2e498165baac1c424a61cd4a6bf7e09edd41f970f546ec287e2ee1326c2f6"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_500M_512.pkl": {
+    "bytes": 3356,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "bda865818ecc4b7fde296db9986cbc4f8794b1c26eca45ddbedcd2431ce8cf37"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_6.8B_1024.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_6.8B_256.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/raw_data/a10_a40/wide_resnet_6.8B_512.pkl": {
+    "bytes": 52,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e3bb388ad185c454116efb7cc7c2be536a160782596e260bed91a24d0a6f9e78"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_1B_1024.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "ec6f7665ff4f7095077e3f07819c97f2a929c167fefa7e363ec43453b83bfcf9"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_1B_256.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "c32ccaf613f7203bd70f72085cbf66c79e4f0c0750614b53d45f27df6213a2be"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_1B_512.pkl": {
+    "bytes": 1087,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "42c050a53b49705c91cd11ff7341ed3d0ae033d3361701ccbb81022491f2e054"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_2B_1024.pkl": {
+    "bytes": 1578,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "2dc9aa13cbe1933e0103b9b455664cfe6cd05fcf74d335e0784bcb4be05a035b"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_2B_256.pkl": {
+    "bytes": 1578,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "7f7f0b1db46e348f40a3ee89400c4ae5f5735b80682afc5172e70391f45cc133"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_2B_512.pkl": {
+    "bytes": 1578,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "908d52098967acaf75ba629f870a463fd8b0b1d6c11c02591a82aa71e3bd7129"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_4B_1024.pkl": {
+    "bytes": 1416,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "b0b7c557da0ca1ec2167a97326ba63dd4b5ded3dc60e519d7aabc0ac77dfe5fe"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_4B_256.pkl": {
+    "bytes": 1416,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "8ef9c780c191650de3a6bd43fae88f12d59b69163024d7b7ed3367dafa3db83d"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_4B_512.pkl": {
+    "bytes": 1416,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "71bbb6b3925970869ad551faf3fe700228c1693565796d106b4d415f1b864147"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_500M_1024.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "193b687c7396fef80237ba7b1a4c0c92772430ecfa5988f2bf5f853d6bcc432c"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_500M_256.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "b3c0f48202f6d5f40804dbc52c9f77d845d00852c292a737081fd260f11c39c8"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_500M_512.pkl": {
+    "bytes": 245,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE",
+      "TUPLE3"
+    ],
+    "sha256": "4e8dd853ec7bc26f7068f983978c226f527a79803f34139078d6d6e962df4e71"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_6.8B_1024.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_6.8B_256.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/estimate_all/wide_resnet_6.8B_512.pkl": {
+    "bytes": 34,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6ce07b7b64f1168afe6d08b51cf93e0c572e13a775c5edf5d6521acc7003b634"
+  },
+  "runtime/jaxpr/prof_log/ground_truth/wide_resnet_1B_256.pkl": {
+    "bytes": 227,
+    "opcodes": [
+      "APPENDS",
+      "BINFLOAT",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP",
+      "TUPLE2",
+      "TUPLE3"
+    ],
+    "sha256": "ca029b5a3acd15248b2c9ce93db79a2ae739e344cd023b6f8ae0fbd09df27e28"
+  },
+  "runtime/jaxpr/prof_log/ground_truth/wide_resnet_500M_256.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "7a1b5620202efe575be5cbeff1c53d55a809b9723f652da807277c10a5ef3a17"
+  },
+  "runtime/jaxpr/prof_log/ground_truth/wide_resnet_500M_512.pkl": {
+    "bytes": 33,
+    "opcodes": [
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "7a1b5620202efe575be5cbeff1c53d55a809b9723f652da807277c10a5ef3a17"
+  },
+  "runtime/jaxpr/prof_log/inspect_dp/wide_resnet_500M_256.pkl": {
+    "bytes": 318,
+    "opcodes": [
+      "BINGET",
+      "BININT",
+      "BININT1",
+      "BUILD",
+      "EMPTY_DICT",
+      "EMPTY_TUPLE",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "NEWFALSE",
+      "NEWTRUE",
+      "NONE",
+      "PROTO",
+      "REDUCE",
+      "SETITEMS",
+      "SHORT_BINBYTES",
+      "SHORT_BINUNICODE",
+      "STACK_GLOBAL",
+      "STOP",
+      "TUPLE",
+      "TUPLE1",
+      "TUPLE3"
+    ],
+    "sha256": "2dc464cfd50118a68f7f0b89e1c20d8ec83c701faf9f4373ddb1e71fb328b128"
+  },
+  "runtime/jaxpr/prof_log/optimal/prof_database_opt.pkl": {
+    "bytes": 9404,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "9483b4baa739adca9b1676af6c78482d89c67ef8f6c5bc37d7e594fdb90fbece"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_1.3B_128.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "9a9d8940b2ca3d05a1c0890f97a27754306230a1591e273cebc39eb023c91213"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_1.3B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "ea055f916c9a188726e41943963d897d0a9dbaa457563fe163f073ed04d837a4"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_1.3B_512.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "618cb1027827fadeb0dcbabe3431d28ae4439619580dceda60d5b82d4641b729"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_2.6B_128.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "8f8c52b5520d288e6c236886046edb5d4953f54158807637c9ce239bfc7c908c"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_2.6B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "eb7e7e4e61469782cf06ff54c22ded34e474d928fe47f83f9cb4af0c2394caa6"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_2.6B_512.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "a4d2e6f06f11c98407e6306e3648463ec5ea44637561da6809f5955cc650bb0d"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_6.7B_128.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "c8760fa696f32a504cd1151d305e88b110bd99c8805b231a24f31d0f6706db80"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_6.7B_256.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d0f750a3142c0550e70f254d52e9586e38542fc28bcfe7aaa7f6196dc90bf936"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_6.7B_512.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6a53690ce276d786c5b3782a8016d9d021747e089e84aab6259638dcc2134dfc"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_760M_128.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "9897e2b47e3bac11e44ee15a7d704290306baf0066560de20b28bf8bee74ac8f"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_760M_256.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "910c3ec36af74fb0238b3c5e51e4fb63df6e5a0aa7951f5b6705d1c8e7de9260"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/bert_760M_512.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "7412b56cd19b4d42496c73809ee47f3f2a564475650c4252f3216ab1f12356a4"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_1.3B_1024.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "9620ebbe7cc1ddfbcf9016d799225080dfd343bbe2709222b4eec8d3abb26dd6"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_1.3B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "71ebc52ba76110d4e2106d75a04dd90dd7d2917f329040a68391a4dbecf46b3a"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_1.3B_512.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "126a6a7359cdb6bd060886a4e21e0bb00bb60022d8163fb6e0a05d46aaea04eb"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_10B_1024.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "905afd169b0382ad11979e00aef087280969ef86fe6a1c61c5afe48be0fe4705"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_10B_256.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "19ee8cb24a1c1d57c4e988908a203828193fcd4fa66ed377a84abc08d65b961d"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_10B_512.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "4f6669263cdc5882e31492c33debc4da5ade2dc508c3d41b67fb38bf02f4bfbf"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_2.4B_1024.pkl": {
+    "bytes": 120,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "1137300681000e6bcea78e00ea18ea17c0321874d3fa99df0f58da52bdded0d6"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_2.4B_256.pkl": {
+    "bytes": 120,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "68b6929faab517e7df5937e59db95084ed945185fba308654fd98feb76a961a3"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_2.4B_512.pkl": {
+    "bytes": 120,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e69f74dadf96e4d9a926d655f5f3624c9330d9626d93cb29ec3b387147a6e404"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_690M_1024.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "b81620c52c061c7f6332b535d38216f0034cbf7c7d1564a6b10be1c2a44d9f8e"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_690M_256.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "323c2895661eb325e76d3a98013f8b4c0ce1b800c2473500f5833e9d25a1ec2d"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/moe_690M_512.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0e025e20dbe0fea228d8d8122d0f416eca18c1786f2fcb7621b054a6d1723693"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_1B_1024.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_1B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "88fec1a550d65646f5487d602bb46cd1e75f7a876238c699ae03b6233f1f0bd3"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_1B_512.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "8d459a4d479e71f60e694fb55e68cb821f45453f9aa411a15bec9ba55230339d"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_2B_1024.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "a729e0b91cd64a6a142ad8b2b507d12814f66a1c07d94680b6546a823c62c3ee"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_2B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "8db80df1335fa8136ac06c01e13259262a7234be05648a80fe04139e274a2929"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_2B_512.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "9887b048c3001ef965894529b25cc77ec28c6d0ed8e501aa745e681e9de73556"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_4B_1024.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "609c109eef82a4eb6dd20666f847922bd8f4bea11210056bc25ab695d8b0bb5f"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_4B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "eef4cfd9f5ecf15fb72bf5663364c1e4617cc80f40f4815b7f4ef647bbd5b4f2"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_4B_512.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_500M_256.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "3569e492b12ff1a119dd428377ead986b2c20b0daa1b8f3c2ee12dc0e99f8d2e"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_6.8B_256.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "dda1fcb11f6b30f84421157f01a29f7669d2f33a5404896e7e33901c09d8ae83"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a100/wide_resnet_6.8B_512.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "dd65754a40329f1b0b18e6d0dac441e3de1a5a4ca7bd50da4d8e555993b48884"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_1.3B_128.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "885b8ea61a69256ee0feaf99974a250117cc9aaad5d250a9512aaf4a9c433ea1"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_1.3B_256.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cac7d7f8d4e7099419f855463bc0fb52e57535f39dd9d90401f51794ee03726a"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_1.3B_512.pkl": {
+    "bytes": 141,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "c64752ec8f65fb2057568de4e08a16d08cb1b22af1c9efc4f41c92460d74103b"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_15B_128.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_2.6B_128.pkl": {
+    "bytes": 91,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "1891250914e607de01552f3b1e8c32cb5cd0c2340435b3997344204496fb5aa4"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_2.6B_256.pkl": {
+    "bytes": 116,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "b277c16287036cc4a8df0fc762fd8643400347321599ebaeb49140e353675276"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_2.6B_512.pkl": {
+    "bytes": 116,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6c6f06e95c3c1518dcb5b3d72401567b3dd1637e4498b010b2c81c9d227c9bb2"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_39B_128.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_6.7B_128.pkl": {
+    "bytes": 40,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "4a5c5d3a09ad13b4ffc848bbbf66507636dc1201aa02ed7b8b9073eb7a00218f"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_6.7B_256.pkl": {
+    "bytes": 66,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "f06b49ee2894dc10978ff34d51a241b8b72a1ae445b03307e4297f3c51acc6bb"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_6.7B_512.pkl": {
+    "bytes": 40,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "975e239cb709c429edff2cd2b9c8c574304d73f25bcb451df111bdfeeb8d1648"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_760M_128.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "a920b7ced7c6dfe10aa00fe08a19e146bfb6aef382a0565722d0a9be20641941"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_760M_256.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0373f3b37910dd81a06cf92e856805a7f3f568561f85e0ec43eeb069da6ea785"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/bert_760M_512.pkl": {
+    "bytes": 116,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "f2a0a541a4f515ec5e045089c72790b3d3c2953e29e65dddc9398db799b0f8dd"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_1.3B_1024.pkl": {
+    "bytes": 141,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "25141e9f2354bd49a89d92a72e2ab35e7dee95cd9661a7f46f77881de11059cd"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_1.3B_256.pkl": {
+    "bytes": 216,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "0a8816b0e4b7a8dc5af6ff96d532de99af3e62787cda2c62b6146e1c0dd12187"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_1.3B_512.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "a99b61519000eecaed9e6e49695c33baa9dea486ee943a8e63c3ebf47e667971"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_10B_1024.pkl": {
+    "bytes": 91,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "c9f7a9c9308b955961196092520cee865dafb91e69656afb0f5960fb6fad6866"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_10B_256.pkl": {
+    "bytes": 91,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "60b921b21403949e9c5454c053742742a2a7e39750f55ee7ffc16a4a36ec59c2"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_10B_512.pkl": {
+    "bytes": 91,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "087446c15a588079f36f66b96d049f58e24ad129cecb39b0324c95a960795538"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_2.4B_1024.pkl": {
+    "bytes": 141,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6585e01331a928e8e4fc54276859da38ecef06959076dfa74a984fa4ce4335a8"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_2.4B_256.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "800ff27f3e44e41b7437249093e5e3b01034b8026eac5fc84b693315fb4f417c"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_2.4B_512.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "002cdf4bc1e42e1d095b8f19d3e0d43331906418b4272ee560eb68497a2f17a1"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_690M_1024.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "8840adef8fa59c68abad95324589d40c9d147c3a97decdf91868a6032e1b95ce"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_690M_256.pkl": {
+    "bytes": 216,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6552220dc1579cb23b5b3924df346919b79bebd7b6db360e02f025de2b9494f8"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/moe_690M_512.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6f4a20defb27136b3bd0ec7d1924b0459d160954cd5ecfa9b80dba06d1ed645f"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_1B_1024.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_1B_256.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6fd57b6a3d8029a5b1afbd9de7cf59190d87a8c7918c1c937b8c5f5d1c7a1886"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_1B_512.pkl": {
+    "bytes": 91,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "27e010c3fa6b237b865b535848407c0d8878a95f785a0064c831e03b7c1cec1c"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_2B_1024.pkl": {
+    "bytes": 40,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "f6670e1f1e7dd70794eb0371d55f8671634f9060fabaac8f062fb595896c9886"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_2B_256.pkl": {
+    "bytes": 191,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "ba8b874914c41bd73500f7b92f0fb826bf84543fff82d809a42a6e2c8e69d39c"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_2B_512.pkl": {
+    "bytes": 91,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "b73531c91d5ce653b9019d556cffd94fdb5586a5d06bb74b9fc8706a289c23ef"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_4B_256.pkl": {
+    "bytes": 116,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "5554587e220e9947ee55c3ebb84d49055a92f28b06f2ded9852b87be1026fc8a"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_4B_512.pkl": {
+    "bytes": 40,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "95b41f58698b9891aaf8646391730eb430ecf77fcd56f1f2b1415093fc429bba"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_500M_1024.pkl": {
+    "bytes": 40,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "dea60447718e0cd7b989e332e5a991646a782e79bd039c3263ff3c2e3c0b6843"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_500M_256.pkl": {
+    "bytes": 216,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "5e05d4c99b0c0d9078c44a17bc449dec965f48917fedf8656ffa972f89a28b2c"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_500M_512.pkl": {
+    "bytes": 116,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "48ad8db08c07609b8133ce5393788b623b44562a74448e1da8f9d48aea408af7"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_6.8B_1024.pkl": {
+    "bytes": 40,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "cd4356a4302c4a138e2980017ed491485523ffafe3ecdaa3f1813ee971969be1"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_6.8B_256.pkl": {
+    "bytes": 66,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "55a3a0f72d8effab3483fe6ad4b9b1642388b8d90171e1df1851a68ab5c1910b"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/a10_a40/wide_resnet_6.8B_512.pkl": {
+    "bytes": 66,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d0f57f96801b9b0e8d682bfda12ddbe2d0352e9a28b6c325827077c39def5ed6"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_1.3B_128.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6e5a0f473a66444298d388df3e070ae2614070b315d94baa4647fb0a954167ea"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_1.3B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "808be93cfe8e6a5e82e4cc3fa08b76d811e59110bdc2be177b9a24db47f7b8d2"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_1.3B_512.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "e354cb6eab26f8f28c661a99d263951b8b011d5d861893d52343964f174da3ec"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_15B_128.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_15B_256.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "63c2985813472397d1b08ecd32dce095890efa64850227f4d8fcf6a2accc777a"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_15B_512.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "63c2985813472397d1b08ecd32dce095890efa64850227f4d8fcf6a2accc777a"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_2.6B_128.pkl": {
+    "bytes": 95,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "44a519794014c85f2a5d6931461c0c1f4f2a262a706509a6d549be3ad14355ed"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_2.6B_256.pkl": {
+    "bytes": 121,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "be5c7ade7903676f5b5f547923cabe2e31ac958b8d2e0eb18a7bc35cd44cfb33"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_2.6B_512.pkl": {
+    "bytes": 95,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "47810d7af353bb2672557976def4e85bd4b22a022ed15ec2c6dc9acdd291bac6"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_6.7B_128.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "eec34553d7debb662c774c74fb101baf877eb05b4c5f739e2d1414c78eab0ad6"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_6.7B_256.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "394be06dadc56e6df50fddf65f2d596d761fce82c78708a94e1a878ac9c113d7"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_6.7B_512.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "07a8f060736cabba1b9169b4afc2a992785ab288f975177bf5b757207760c758"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_128.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "b74776f19dbaae23b5eba93b719ff57181d723412149468c49155b1c5d96a329"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_256.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "370b65eb95d03d6efdf207f4857225fb464f280388d28e8c275c0d62f2b5510e"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_512.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "5a10994627dbd773bf79f4f0da3e4d68ab162c8cd3c96c6b8ab39df86c720450"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_1.3B_1024.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "77fc3d5564ebc7bed143f859b592dfcc7004112216def3777974af0498ff7428"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_1.3B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "190ef3c524fd702f9cbdeb5b94c9b4f08026ba78d940c483713738ed47ebd9b4"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_1.3B_512.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d16e4ae671abde85822c9d16fe7cc4e11dc9e20ae08ae4bc5d971a045e8e85e0"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_10B_1024.pkl": {
+    "bytes": 69,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "f89ee52254808ed52840c2e791e99116425c67a9c7bc7b40401800a1d976a7e3"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_10B_256.pkl": {
+    "bytes": 69,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "9e30ba1362b72f22a36c0984d4b41e5a83363240d872d4d8afffbdd31707211d"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_10B_512.pkl": {
+    "bytes": 69,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "ca1ce9456695b6950dc385bd487f0e5544e98c508a7b6a6c3797ac1f637de363"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_2.4B_1024.pkl": {
+    "bytes": 95,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "891dcbf64eb78e9d9643741daca5183a9fc17d03b7d487033f8b29b91bdd7f73"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_2.4B_256.pkl": {
+    "bytes": 95,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "a8171777fa79470078b650cba91387b9b74006df87b686ee9527cf01797b34c0"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_2.4B_512.pkl": {
+    "bytes": 95,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "484b18e720828cb6f2b32a1cb59a7a3ec51008f5e8945a379aa590ea74340a1f"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_27B_1024.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "b28f21e10c5e1e1728b6cddcc371996c67fb49f47af0af3b2331596b040c6fe8"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_27B_256.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "63c2985813472397d1b08ecd32dce095890efa64850227f4d8fcf6a2accc777a"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_27B_512.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "2b58b3b3fd24f7636d701dbf4b9f68814b2efbb877e7c01a5b10e7213d7eb44f"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_690M_1024.pkl": {
+    "bytes": 68,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "37384fa57a85e15abf3e16868df3af784112c443f2756260e2dafe531994fe67"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_690M_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "ec489ea58aa0d75066580b72c315f051540cc56000cbff42cc5a9ff0ce261c79"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/moe_690M_512.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "41098c989d28a4f5e00bf3bbd1ee7626a159fab7361ecdca2463a69a651ad8e3"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_1B_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "295c8137d551d5082820e98cef399dd8c9d4c3e6834892da70adcc9f6ae5646c"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_1B_512.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "3c55a7fddbd6f2c2f2fab72be1f85741d00ca1bd54dcbbb5d74f63c37f165f8a"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_2B_1024.pkl": {
+    "bytes": 69,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "858cfbeedf03cf17e1e2f6040e2d0aea723183c0fa25ace90c42d1a6b181f767"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_2B_256.pkl": {
+    "bytes": 121,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "d2e33aeabc50b319b35f8b050e49efcc38dabf59f3f3e596ca8a80fe66216191"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_2B_512.pkl": {
+    "bytes": 95,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "18b40b1236b1d97d221a8f5303bd975e56a56d7bc2829a4214a004e4f9081972"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_4B_1024.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_4B_256.pkl": {
+    "bytes": 69,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "01bb4484d5cf65dff83a59a85ec1060e3984607b036e7f8c5eeb01927ef6edd0"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_4B_512.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "4e2861e085947764d55d4a06fd70ffa60acad6765b60aff97db5b3ff454e9a1c"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_500M_256.pkl": {
+    "bytes": 94,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "6e430bfb4f4828722be7bb45b259a96367da8360bd5373dfc69028637faf3431"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_500M_512.pkl": {
+    "bytes": 41,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "4191dea15c65200f8b3c982eb86f54d526ba13eadc61dada55072af409ec8b93"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_6.8B_1024.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_6.8B_256.pkl": {
+    "bytes": 42,
+    "opcodes": [
+      "BINFLOAT",
+      "EMPTY_DICT",
+      "FRAME",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "dca0182c5a350e38fcd323fdbaf31771485446b6c18fb6d7c1ad9a0112d8645b"
+  },
+  "runtime/jaxpr/prof_log/optimal/raw_data/v100/wide_resnet_6.8B_512.pkl": {
+    "bytes": 5,
+    "opcodes": [
+      "EMPTY_DICT",
+      "MEMOIZE",
+      "PROTO",
+      "STOP"
+    ],
+    "sha256": "926248e52d1fa532c317e37da24ed652ae64110f8219cb5e061668bd3091f048"
+  },
+  "runtime/jaxpr/tuning_database/tuning_database.pkl": {
+    "bytes": 7471,
+    "opcodes": [
+      "APPEND",
+      "APPENDS",
+      "BININT1",
+      "EMPTY_DICT",
+      "EMPTY_LIST",
+      "FRAME",
+      "MARK",
+      "MEMOIZE",
+      "PROTO",
+      "SETITEM",
+      "SETITEMS",
+      "SHORT_BINUNICODE",
+      "STOP"
+    ],
+    "sha256": "883f023fb376a2f5654c69b63fba811f0218ef3bf5248c775354a6467d0563c2"
+  }
+}

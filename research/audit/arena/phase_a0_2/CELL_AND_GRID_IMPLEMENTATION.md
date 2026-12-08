@@ -1,0 +1,17 @@
+# Grid 与 Cell 的实际实现
+
+Arena 论文按作业、GPU 资源与 PP 切分 Grid。固定提交的 Runtime 没有单独的调度 Grid 类实现这项抽象。它把外层形状与 PP 的组合落实为 `ProfileConfigs → Cell`。脚本按单次传入的 `devices_name/num_hosts/num_devices_per_host` 枚举 PP，固定 GPU 数必须为二次幂，每个 Cell 的 PP 取 `1,2,4,…,N`。更换 GPU 型号和布局依赖外层多次配置。[crius_cell_profile.py:34](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/jaxpr/crius_cell_profile.py#L34-L73) [cell.py:28](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/cell/cell.py#L28-L77) [Arena 论文 `3.2](https://arxiv.org/html/2403.16125v2#S3.SS2)
+
+## 从 GPU 配额到 plan shape
+
+1. `Cell.gen_submesh_physical_shapes()` 允许预设物理 mesh，否则读取 `PipelinePlan.gpu_sharding`。按阶段配额顺序打包，能在同节点容纳就用 `(1, quota)`，整节点用 `(quota/per_host, per_host)`，部分跨节点只允许剩余槽与下一个片段对称的情况。返回 `[(hosts, devices_per_host), ...]`。[cell.py:393](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/cell/cell.py#L393-L414) [cell.py:1075](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/cell/cell.py#L1075-L1118)
+2. 均匀画像的 `_enumerate_all_parallel_degrees(N)` 枚举所有互补指数 `2^p, 2^d, 2^m`，乘积为 N。固定 Cell 的 `uniform` 以对称 GPU 配额枚举每阶段形状，`minimal` 剪减逻辑形状空间，`auto` 从理论通信 hints 或强制哈希选计划。对于非均匀配额，`(DP, MP)` 是逐阶段数组。[crius_uniform_profile.py:31](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/jaxpr/crius_uniform_profile.py#L31-L42) [cell.py:228](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/cell/cell.py#L228-L372) [cell.py:1053](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/cell/cell.py#L1053-L1074)
+3. `_parse_parallel_degrees()` 为均匀输入构造重复的 logical shape 和基于节点的 physical shapes。原脚本生成时要求精确 GPU 资源形状；配置可产生相同总卡数、不同拓扑和不同 E2E。[runtime_profiler.py:167](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/jaxpr/runtime_profiler.py#L167-L229)
+
+## 层划分
+
+- planner 从 Jaxpr/op shape 分析 FLOPs、运行时数据流、参数和访问量。GPU Roofline 给出 `min(peak_GFLOPS, intensity × gpu_memory_bandwidth)`，据此从 FLOPs/可达速率得到负载并分配每层理想 GPU 分数；源码存在模型和 op 类别的启发式修正。固定 Roofline 带宽/峰值表直接定义 A40，不能用 A10/A100 的已有最终时延替代其它 GPU 的分区标定。[planner.py:122](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/pipeline/planner.py#L122-L314) [planner.py:347](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/pipeline/planner.py#L347-L609) [roofline.py:32](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/pipeline/roofline.py#L32-L90)
+- 自动分区枚举连续层区间，由 `_enum_all_partition_plans_dp()` 的 `dp[i][j]` 记录前 i 层分成 j 段的候选；过滤最小层数、累积 GPU 分数阈值和可选对称约束。`_enum_cand_shardings()` 枚举满足总配额的阶段卡数，`_normalize_gpu_sharding()` 用理想/实际配额 L2 距离归一化。均匀模式走固定层切分，强制模式解码计划哈希。[planner.py:611](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/pipeline/planner.py#L611-L835) [planner.py:1585](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/pipeline/planner.py#L1585-L1729)
+- 生成 `stage_layer_ids`、`stage_to_mesh`、`gpu_sharding`，反向层按顺序镜像，hints 带理想分数、实际配额、负载与通信项。Auto 模式分别经历候选分区过滤和后续 `Cell` 候选选取，两个过程各有自己的通信目标。[planner.py:974](https://github.com/sjtu-epcc/arena/blob/87b09e9109158e351803a940ef089b75d581485a/runtime/pipeline/planner.py#L974-L1083)
+
+可在 CPU 表达 PP 枚举、区间分区和资源形状。要复现发布版本完整 Cell 仍需要模型图、输入配置与依赖表。配置初始化和存档解析不需要 GPU 测量。

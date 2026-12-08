@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "model_key": "<family>_<parameter_size_label>_<global_batch_samples>",
+  "device_key": "<raw_prefix>_<gpu_type>_<nodes>_n_<gpus_per_node>_d",
+  "device_identity": "Retain the complete device key. GPU count = nodes * gpus_per_node. Prefix need not equal nodes.",
+  "sources": {
+    "estimate": {
+      "path": "runtime/jaxpr/prof_log/estimate_all/prof_database_est.pkl",
+      "record": "model -> device -> list[((PP,DP,MP), compute_s, intra_s, inter_s, iteration_s) | -1]",
+      "provenance": "GPU operator measurements combined with communication and pipeline estimation; historical invocation unknown"
+    },
+    "optimal": {
+      "path": "database/prof_database.pkl",
+      "record": "optimal -> model -> device -> scalar iteration_s",
+      "provenance": "published Alpa optimized measurement format with scalar failures; per-row run provenance unavailable"
+    },
+    "ground_truth": {
+      "path": "runtime/jaxpr/prof_log/ground_truth/*.pkl",
+      "record": "model by filename -> device -> list[((PP,DP,MP), iteration_s)]",
+      "provenance": "historical direct Alpa measurement records"
+    },
+    "tuning": {
+      "path": "runtime/jaxpr/tuning_database/tuning_database.pkl",
+      "record": "plan_set -> encoded model/cell key -> list[partition::shapes]; selected_cell_num_stages -> key without PP -> PP",
+      "provenance": "planner output with no per-plan iteration time"
+    },
+    "dp_mem": {
+      "path": "database/dp_mem.json",
+      "record": "list[model -> per-GPU DP memory by GPU count (1,2,4,8,16)]",
+      "provenance": "GPU memory feasibility table"
+    }
+  },
+  "coverage_row_fields": {
+    "identity": [
+      "source",
+      "model_key",
+      "model",
+      "parameter_size",
+      "batch_size",
+      "device_key",
+      "device_prefix",
+      "gpu_type",
+      "nodes",
+      "gpus_per_node",
+      "gpu_count",
+      "pp",
+      "dp",
+      "mp",
+      "row_index"
+    ],
+    "provenance_and_validation": [
+      "status",
+      "reason",
+      "sentinel",
+      "invalid_components"
+    ],
+    "seconds": [
+      "compute_s",
+      "intra_s",
+      "inter_s",
+      "iteration_s"
+    ],
+    "throughput": "samples_per_s = batch_size / iteration_s, only when iteration_s is finite and > 0",
+    "missing_value": "null in JSON, blank in CSV. When missing/failed there is no throughput. Degree is null for unsigned failures and scalar results."
+  },
+  "statuses": {
+    "EXACT": "Direct lookup of a historical measured degree row or a published opaque scalar key. Reason distinguishes both. EXACT means identity of the published lookup, not a fresh measurement or exact prediction.",
+    "ESTIMATED": "Direct lookup of an estimate tuple with a finite positive E2E field. No interpolation.",
+    "MISSING": "Absent device or exact degree, empty list, degree cannot be assigned to a sentinel, or degree requested from scalar data.",
+    "FAILED": "Explicit untagged failure or tagged invalid E2E field (nonfinite, zero or negative)."
+  },
+  "missing_denominator": "Observed estimate model keys x observed raw device keys; for existing estimate device keys, audit the source's uniform power-of-two triple search. Empty device keys have a key marker plus one row per missing candidate degree.",
+  "duplicates": "Original row index disambiguates archive records. When E2E differs for a model/device/degree, retain evidence but omit the candidate key from unambiguous results.",
+  "missing_plan_dimensions": [
+    "layer partitions",
+    "per-stage logical and physical shapes",
+    "microbatch count",
+    "sharding options",
+    "optimizer/ZeRO/offload",
+    "hardware fabric",
+    "software provenance",
+    "CPU cores/CPU time",
+    "host capacity and memory bandwidth",
+    "transition cost"
+  ]
+}

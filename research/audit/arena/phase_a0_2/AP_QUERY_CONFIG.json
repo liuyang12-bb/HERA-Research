@@ -1,0 +1,110 @@
+{
+  "max_distinct_model_sizes": 3,
+  "queries": [
+    {
+      "source": "estimate",
+      "model": "wide_resnet_2B_512",
+      "device": "4_a40_4_n_2_d",
+      "degree": [
+        2,
+        2,
+        2
+      ],
+      "expect": [
+        "ESTIMATED"
+      ]
+    },
+    {
+      "source": "estimate",
+      "model": "wide_resnet_2B_512",
+      "device": "1_v100_1_n_4_d",
+      "expect": [
+        "MISSING"
+      ]
+    },
+    {
+      "source": "estimate",
+      "model": "bert_15B_128",
+      "device": "1_a100_1_n_4_d",
+      "expect": [
+        "MISSING"
+      ]
+    },
+    {
+      "source": "optimal",
+      "model": "wide_resnet_1B_256",
+      "device": "2_a40_2_n_2_d",
+      "expect": [
+        "EXACT"
+      ]
+    },
+    {
+      "source": "optimal",
+      "model": "wide_resnet_1B_256",
+      "device": "2_a40_2_n_2_d",
+      "degree": [
+        2,
+        2,
+        1
+      ],
+      "expect": [
+        "MISSING"
+      ]
+    },
+    {
+      "source": "ground_truth",
+      "model": "wide_resnet_1B_256",
+      "device": "2_a40_2_n_2_d",
+      "degree": [
+        2,
+        2,
+        1
+      ],
+      "expect": [
+        "EXACT"
+      ]
+    },
+    {
+      "source": "ground_truth",
+      "model": "wide_resnet_500M_256",
+      "device": "2_a40_2_n_2_d",
+      "expect": [
+        "MISSING"
+      ]
+    },
+    {
+      "source": "estimate",
+      "model": "bert_1.3B_128",
+      "device": "8_a10_8_n_2_d",
+      "expect": [
+        "FAILED"
+      ]
+    },
+    {
+      "source": "estimate",
+      "model": "bert_1.3B_128",
+      "device": "8_a10_8_n_2_d",
+      "degree": [
+        1,
+        16,
+        1
+      ],
+      "expect": [
+        "MISSING"
+      ]
+    },
+    {
+      "source": "estimate",
+      "model": "bert_1.3B_128",
+      "device": "1_a40_1_n_1_d",
+      "degree": [
+        1,
+        1,
+        1
+      ],
+      "expect": [
+        "FAILED"
+      ]
+    }
+  ]
+}
