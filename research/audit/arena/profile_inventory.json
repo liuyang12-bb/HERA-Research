@@ -1,0 +1,231 @@
+{
+  "path": "upstream/arena/database/prof_database.pkl",
+  "bytes": 9417,
+  "sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+  "pickle_protocol": 4,
+  "opcodes": {
+    "BINFLOAT": 329,
+    "EMPTY_DICT": 48,
+    "FRAME": 1,
+    "MARK": 36,
+    "MEMOIZE": 424,
+    "PROTO": 1,
+    "SETITEM": 9,
+    "SETITEMS": 36,
+    "SHORT_BINUNICODE": 376,
+    "STOP": 1
+  },
+  "root_type": "dict",
+  "sections": {
+    "optimal": {
+      "model_batch_key_count": 46,
+      "empty_model_batch_key_count": 3,
+      "record_count": 329,
+      "leaf_type": "float",
+      "leaf_quantity": "end-to-end iteration time in seconds (db_querier.py)"
+    }
+  },
+  "model_family_count": 3,
+  "model_families": {
+    "bert": [
+      "1.3B",
+      "15B",
+      "2.6B",
+      "39B",
+      "6.7B",
+      "760M"
+    ],
+    "moe": [
+      "1.3B",
+      "10B",
+      "2.4B",
+      "27B",
+      "690M"
+    ],
+    "wide_resnet": [
+      "1B",
+      "2B",
+      "4B",
+      "500M",
+      "6.8B"
+    ]
+  },
+  "model_variant_count": 16,
+  "records_by_model_family": {
+    "bert": 108,
+    "moe": 138,
+    "wide_resnet": 83
+  },
+  "records_by_gpu_type": {
+    "a10": 54,
+    "a100": 77,
+    "a40": 112,
+    "v100": 86
+  },
+  "records_by_total_gpu_count": {
+    "1": 19,
+    "2": 70,
+    "4": 101,
+    "8": 80,
+    "16": 59
+  },
+  "records_by_global_batch_size": {
+    "128": 37,
+    "256": 143,
+    "512": 101,
+    "1024": 48
+  },
+  "batch_sizes_in_model_keys": [
+    128,
+    256,
+    512,
+    1024
+  ],
+  "hardware_layouts": [
+    {
+      "gpu_type": "a10",
+      "nodes": 1,
+      "gpus_per_node": 1,
+      "total_gpus": 1
+    },
+    {
+      "gpu_type": "a10",
+      "nodes": 1,
+      "gpus_per_node": 2,
+      "total_gpus": 2
+    },
+    {
+      "gpu_type": "a10",
+      "nodes": 2,
+      "gpus_per_node": 2,
+      "total_gpus": 4
+    },
+    {
+      "gpu_type": "a10",
+      "nodes": 4,
+      "gpus_per_node": 2,
+      "total_gpus": 8
+    },
+    {
+      "gpu_type": "a10",
+      "nodes": 8,
+      "gpus_per_node": 2,
+      "total_gpus": 16
+    },
+    {
+      "gpu_type": "a100",
+      "nodes": 1,
+      "gpus_per_node": 1,
+      "total_gpus": 1
+    },
+    {
+      "gpu_type": "a100",
+      "nodes": 1,
+      "gpus_per_node": 2,
+      "total_gpus": 2
+    },
+    {
+      "gpu_type": "a100",
+      "nodes": 1,
+      "gpus_per_node": 4,
+      "total_gpus": 4
+    },
+    {
+      "gpu_type": "a100",
+      "nodes": 2,
+      "gpus_per_node": 2,
+      "total_gpus": 4
+    },
+    {
+      "gpu_type": "a100",
+      "nodes": 2,
+      "gpus_per_node": 4,
+      "total_gpus": 8
+    },
+    {
+      "gpu_type": "a40",
+      "nodes": 1,
+      "gpus_per_node": 1,
+      "total_gpus": 1
+    },
+    {
+      "gpu_type": "a40",
+      "nodes": 1,
+      "gpus_per_node": 2,
+      "total_gpus": 2
+    },
+    {
+      "gpu_type": "a40",
+      "nodes": 2,
+      "gpus_per_node": 1,
+      "total_gpus": 2
+    },
+    {
+      "gpu_type": "a40",
+      "nodes": 2,
+      "gpus_per_node": 2,
+      "total_gpus": 4
+    },
+    {
+      "gpu_type": "a40",
+      "nodes": 4,
+      "gpus_per_node": 1,
+      "total_gpus": 4
+    },
+    {
+      "gpu_type": "a40",
+      "nodes": 4,
+      "gpus_per_node": 2,
+      "total_gpus": 8
+    },
+    {
+      "gpu_type": "a40",
+      "nodes": 8,
+      "gpus_per_node": 2,
+      "total_gpus": 16
+    },
+    {
+      "gpu_type": "v100",
+      "nodes": 1,
+      "gpus_per_node": 1,
+      "total_gpus": 1
+    },
+    {
+      "gpu_type": "v100",
+      "nodes": 1,
+      "gpus_per_node": 2,
+      "total_gpus": 2
+    },
+    {
+      "gpu_type": "v100",
+      "nodes": 1,
+      "gpus_per_node": 4,
+      "total_gpus": 4
+    },
+    {
+      "gpu_type": "v100",
+      "nodes": 1,
+      "gpus_per_node": 8,
+      "total_gpus": 8
+    },
+    {
+      "gpu_type": "v100",
+      "nodes": 1,
+      "gpus_per_node": 16,
+      "total_gpus": 16
+    },
+    {
+      "gpu_type": "v100",
+      "nodes": 2,
+      "gpus_per_node": 8,
+      "total_gpus": 16
+    }
+  ],
+  "parallelism": {
+    "named_sections": [
+      "optimal"
+    ],
+    "explicit_pp_dp_mp_tuples": 0,
+    "basis": "The official querier treats these scalar leaves as optimal iteration times."
+  }
+}
