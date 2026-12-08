@@ -1,0 +1,324 @@
+{
+  "arena": {
+    "ambiguous_rows": 336,
+    "same_parallelism_different_skus": [
+      {
+        "cpu_quota": {
+          "status": "UNKNOWN",
+          "unit": "millicores",
+          "value": null
+        },
+        "cpu_threads_per_gpu": {
+          "status": "UNKNOWN",
+          "unit": "threads",
+          "value": null
+        },
+        "gpu_count": 4,
+        "gpu_sku": "a10",
+        "host_ram": {
+          "status": "UNKNOWN",
+          "unit": "host_ram_bytes",
+          "value": null
+        },
+        "iteration": {
+          "status": "ESTIMATED",
+          "unit": "seconds_per_step",
+          "value": 28.375585725830877
+        },
+        "link_reservation": {
+          "status": "UNKNOWN",
+          "unit": "bytes_per_second",
+          "value": null
+        },
+        "model": "wide_resnet_1B_512",
+        "parallelism": [
+          2,
+          2,
+          1
+        ],
+        "parallelism_kind": "ARENA_PP_DP_MP",
+        "placement": "2_a10_2_n_2_d",
+        "plan_id": null,
+        "raw_plan": null,
+        "record_status": "ESTIMATED",
+        "source": {
+          "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3588",
+          "query_key": {
+            "device_key": "2_a10_2_n_2_d",
+            "dp": "2",
+            "model_key": "wide_resnet_1B_512",
+            "mp": "1",
+            "pp": "2",
+            "reason": "uniform_profiler_estimate",
+            "row_index": "4",
+            "sentinel": "",
+            "source": "estimate"
+          },
+          "revision": "87b09e9109158e351803a940ef089b75d581485a",
+          "system": "arena"
+        },
+        "throughput": {
+          "status": "ESTIMATED",
+          "unit": "samples_per_second",
+          "value": 18.04368040001077
+        }
+      },
+      {
+        "cpu_quota": {
+          "status": "UNKNOWN",
+          "unit": "millicores",
+          "value": null
+        },
+        "cpu_threads_per_gpu": {
+          "status": "UNKNOWN",
+          "unit": "threads",
+          "value": null
+        },
+        "gpu_count": 4,
+        "gpu_sku": "a40",
+        "host_ram": {
+          "status": "UNKNOWN",
+          "unit": "host_ram_bytes",
+          "value": null
+        },
+        "iteration": {
+          "status": "ESTIMATED",
+          "unit": "seconds_per_step",
+          "value": 22.55922238893383
+        },
+        "link_reservation": {
+          "status": "UNKNOWN",
+          "unit": "bytes_per_second",
+          "value": null
+        },
+        "model": "wide_resnet_1B_512",
+        "parallelism": [
+          2,
+          2,
+          1
+        ],
+        "parallelism_kind": "ARENA_PP_DP_MP",
+        "placement": "2_a40_2_n_2_d",
+        "plan_id": null,
+        "raw_plan": null,
+        "record_status": "ESTIMATED",
+        "source": {
+          "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3597",
+          "query_key": {
+            "device_key": "2_a40_2_n_2_d",
+            "dp": "2",
+            "model_key": "wide_resnet_1B_512",
+            "mp": "1",
+            "pp": "2",
+            "reason": "uniform_profiler_estimate",
+            "row_index": "4",
+            "sentinel": "",
+            "source": "estimate"
+          },
+          "revision": "87b09e9109158e351803a940ef089b75d581485a",
+          "system": "arena"
+        },
+        "throughput": {
+          "status": "ESTIMATED",
+          "unit": "samples_per_second",
+          "value": 22.695817753503587
+        }
+      },
+      {
+        "cpu_quota": {
+          "status": "UNKNOWN",
+          "unit": "millicores",
+          "value": null
+        },
+        "cpu_threads_per_gpu": {
+          "status": "UNKNOWN",
+          "unit": "threads",
+          "value": null
+        },
+        "gpu_count": 4,
+        "gpu_sku": "a100",
+        "host_ram": {
+          "status": "UNKNOWN",
+          "unit": "host_ram_bytes",
+          "value": null
+        },
+        "iteration": {
+          "status": "ESTIMATED",
+          "unit": "seconds_per_step",
+          "value": 17.009309177378533
+        },
+        "link_reservation": {
+          "status": "UNKNOWN",
+          "unit": "bytes_per_second",
+          "value": null
+        },
+        "model": "wide_resnet_1B_512",
+        "parallelism": [
+          2,
+          2,
+          1
+        ],
+        "parallelism_kind": "ARENA_PP_DP_MP",
+        "placement": "2_a100_2_n_2_d",
+        "plan_id": null,
+        "raw_plan": null,
+        "record_status": "ESTIMATED",
+        "source": {
+          "locator": "research/audit/arena/phase_a0_2/AP_PROFILE_COVERAGE.csv:3578",
+          "query_key": {
+            "device_key": "2_a100_2_n_2_d",
+            "dp": "2",
+            "model_key": "wide_resnet_1B_512",
+            "mp": "1",
+            "pp": "2",
+            "reason": "uniform_profiler_estimate",
+            "row_index": "4",
+            "sentinel": "",
+            "source": "estimate"
+          },
+          "revision": "87b09e9109158e351803a940ef089b75d581485a",
+          "system": "arena"
+        },
+        "throughput": {
+          "status": "ESTIMATED",
+          "unit": "samples_per_second",
+          "value": 30.101163701635365
+        }
+      }
+    ],
+    "status_counts": {
+      "ESTIMATED": 2054,
+      "EXACT": 327,
+      "FAILED": 305,
+      "UNKNOWN": 2406
+    }
+  },
+  "rubick": {
+    "published_cpu_thread_options": [
+      {
+        "cpu_quota": {
+          "status": "UNKNOWN",
+          "unit": "millicores",
+          "value": null
+        },
+        "cpu_threads_per_gpu": {
+          "status": "EXACT",
+          "unit": "threads",
+          "value": 2
+        },
+        "gpu_count": 1,
+        "gpu_sku": null,
+        "host_ram": {
+          "status": "UNKNOWN",
+          "unit": "host_ram_bytes",
+          "value": null
+        },
+        "iteration": {
+          "status": "MEASURED",
+          "unit": "seconds_per_step",
+          "value": 66.0
+        },
+        "link_reservation": {
+          "status": "UNKNOWN",
+          "unit": "bytes_per_second",
+          "value": null
+        },
+        "model": "llama7b_bsz16",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "placement": "1",
+        "plan_id": null,
+        "raw_plan": "zero-offload+gc",
+        "record_status": "MEASURED",
+        "source": {
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+          "query_key": {
+            "cpu_threads_per_gpu": "2",
+            "evidence_kind": "PUBLISHED_PROFILE",
+            "global_or_profile_batch": "",
+            "gpu_sku": "",
+            "gpus": "1",
+            "model": "llama7b_bsz16",
+            "placement": "1",
+            "plan": "zero-offload+gc",
+            "raw_strategy_flags": "",
+            "source": "simulator/traces/llama7b_bsz16/placements.csv",
+            "source_line": "21",
+            "zero_type": ""
+          },
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "system": "rubick"
+        },
+        "throughput": {
+          "status": "UNKNOWN",
+          "unit": "samples_per_second",
+          "value": null
+        }
+      },
+      {
+        "cpu_quota": {
+          "status": "UNKNOWN",
+          "unit": "millicores",
+          "value": null
+        },
+        "cpu_threads_per_gpu": {
+          "status": "EXACT",
+          "unit": "threads",
+          "value": 4
+        },
+        "gpu_count": 1,
+        "gpu_sku": null,
+        "host_ram": {
+          "status": "UNKNOWN",
+          "unit": "host_ram_bytes",
+          "value": null
+        },
+        "iteration": {
+          "status": "MEASURED",
+          "unit": "seconds_per_step",
+          "value": 46.0
+        },
+        "link_reservation": {
+          "status": "UNKNOWN",
+          "unit": "bytes_per_second",
+          "value": null
+        },
+        "model": "llama7b_bsz16",
+        "parallelism": null,
+        "parallelism_kind": null,
+        "placement": "1",
+        "plan_id": null,
+        "raw_plan": "zero-offload+gc",
+        "record_status": "MEASURED",
+        "source": {
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+          "query_key": {
+            "cpu_threads_per_gpu": "4",
+            "evidence_kind": "PUBLISHED_PROFILE",
+            "global_or_profile_batch": "",
+            "gpu_sku": "",
+            "gpus": "1",
+            "model": "llama7b_bsz16",
+            "placement": "1",
+            "plan": "zero-offload+gc",
+            "raw_strategy_flags": "",
+            "source": "simulator/traces/llama7b_bsz16/placements.csv",
+            "source_line": "22",
+            "zero_type": ""
+          },
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "system": "rubick"
+        },
+        "throughput": {
+          "status": "UNKNOWN",
+          "unit": "samples_per_second",
+          "value": null
+        }
+      }
+    ],
+    "status_counts": {
+      "FAILED": 4,
+      "MEASURED": 572
+    }
+  }
+}
