@@ -87,19 +87,27 @@ def cuda_backend(cache):
 class Loader:
     """Deterministic order with one bounded prefetched batch and optional loader threads."""
 
-    def __init__(self, pixels, labels, variant, microbatch, workers):
+    def __init__(self, pixels, labels, variant, microbatch, workers, samples):
         import numpy as np
         self.np = np
         self.pixels = pixels.astype(np.float32) / 255 if variant == "host_ram" else pixels
         self.labels = labels
         self.variant = variant
-        self.scale = {"gpu_compute": 8, "h2d": 8, "dataloader": 4, "host_ram": 1}[variant]
+        self.scale = {"gpu_compute": 8, "gpu_compute_cached": 8, "h2d": 8, "dataloader": 4, "host_ram": 1}[variant]
         self.features = pixels.shape[1] * pixels.shape[2] * self.scale**2
+        self.cached = None
+        if variant == "gpu_compute_cached":
+            if samples > len(labels) or workers:
+                raise ValueError("Cached compute requires enough rows and no loader workers")
+            cached = pixels[:samples].repeat(self.scale, axis=1).repeat(self.scale, axis=2)
+            self.cached = cached.reshape(samples, self.features).astype(np.float32)
+            self.cached /= 255
+            self.cached /= np.sqrt(self.features, dtype=np.float32)
         self.microbatch = microbatch
         self.index = 0
         self.workers = workers
         self.pool = ThreadPoolExecutor(max_workers=workers) if workers else None
-        self.pending = self._prefetch()
+        self.pending = self._prefetch() if self.cached is None else None
 
     def _image(self, idx):
         x = self.pixels[idx].astype(self.np.float32)
@@ -124,6 +132,10 @@ class Loader:
         return samples, self.labels[start:stop]
 
     def batch(self):
+        if self.cached is not None:
+            start = self.index
+            self.index += self.microbatch
+            return self.cached[start:self.index], self.labels[start:self.index].astype(self.np.int32)
         samples, labels = self.pending
         images = self.np.stack(tuple(samples))
         self.pending = self._prefetch()

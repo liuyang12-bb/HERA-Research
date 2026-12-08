@@ -1,0 +1,38 @@
+{
+  "version": 1,
+  "dataset": {
+    "name": "MNIST-train",
+    "source": "https://storage.googleapis.com/cvdf-datasets/mnist/",
+    "sha256": {
+      "train-images-idx3-ubyte.gz": "440fcabf73cc546fa21475e81ea370265605f56be210a4024d2ca8f203523609",
+      "train-labels-idx1-ubyte.gz": "3552534a0a558bbed6aed32b30c495cca23d567ec52cac8be1a0730e8010255c"
+    }
+  },
+  "repeats": 3,
+  "seed": 24024,
+  "global_batch": 64,
+  "warmup_steps": 3,
+  "measured_steps": 20,
+  "sample_interval_seconds": 0.1,
+  "run_timeout_seconds": 180,
+  "cpu_controls": {
+    "windows_default_basis_points": 4000,
+    "linux_default_millicores": 4000
+  },
+  "configs": {
+    "cached-compute-micro32": {
+      "workload": "gpu_compute_cached",
+      "microbatch": 32,
+      "workers": 0,
+      "pin_memory": false
+    },
+    "cached-compute-micro16": {
+      "workload": "gpu_compute_cached",
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false
+    }
+  },
+  "concurrent_groups": [],
+  "training_backend": "CUPY_NVRTC_SOFTMAX_SGD"
+}

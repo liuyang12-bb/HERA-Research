@@ -215,7 +215,8 @@ def _train_cuda(args, matrix, config, controls, device, cp):
     accumulation = global_batch // microbatch
     generated_at = utc_timestamp()
     pixels, labels = load_mnist(args.data, matrix["dataset"])
-    loader = Loader(pixels, labels, config["workload"], microbatch, config["workers"])
+    samples = (matrix["warmup_steps"] + matrix["measured_steps"]) * global_batch
+    loader = Loader(pixels, labels, config["workload"], microbatch, config["workers"], samples)
     model = Trainer(cp, loader, global_batch, seed, config["pin_memory"])
     try:
         start_warmup = perf_counter()
