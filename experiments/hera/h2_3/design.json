@@ -1,0 +1,261 @@
+{
+  "version": 1,
+  "data_class": "SYNTHETIC_FIXTURE",
+  "baseline_config": "experiments/hera/h2_2/policy_weights.json",
+  "window_seconds": 12,
+  "drain_safety_seconds": 100,
+  "legacy_scenarios": [
+    "fragmentation",
+    "competition"
+  ],
+  "ablation_overrides": {
+    "NoFragmentation": {
+      "fragmentation": 0
+    },
+    "NoCpuRamCost": {
+      "cpu": 0,
+      "ram": 0
+    }
+  },
+  "target_node": "b-compact",
+  "conditions": {
+    "loose": {
+      "seed": 23001,
+      "cpu_millicores": 7200,
+      "host_ram_gib": 16,
+      "focus_pool": [
+        "cpu",
+        "ram",
+        "mixed"
+      ],
+      "peer_pool": [
+        "peer-cpu",
+        "peer-ram",
+        "peer-mixed"
+      ]
+    },
+    "cpu_tight": {
+      "seed": 23002,
+      "cpu_millicores": 4000,
+      "host_ram_gib": 16,
+      "focus_pool": [
+        "cpu",
+        "cpu",
+        "mixed"
+      ],
+      "peer_pool": [
+        "peer-cpu",
+        "peer-cpu",
+        "peer-mixed"
+      ]
+    },
+    "ram_tight": {
+      "seed": 23003,
+      "cpu_millicores": 7200,
+      "host_ram_gib": 8,
+      "focus_pool": [
+        "ram",
+        "ram",
+        "mixed"
+      ],
+      "peer_pool": [
+        "peer-ram",
+        "peer-ram",
+        "peer-mixed"
+      ]
+    },
+    "mixed": {
+      "seed": 23004,
+      "cpu_millicores": 4000,
+      "host_ram_gib": 8,
+      "focus_pool": [
+        "cpu",
+        "ram",
+        "mixed"
+      ],
+      "peer_pool": [
+        "peer-cpu",
+        "peer-ram",
+        "peer-mixed"
+      ]
+    }
+  },
+  "design": {
+    "traces_per_condition": 10,
+    "steps": [
+      1,
+      2,
+      2,
+      3
+    ],
+    "interarrival_seconds": [
+      0,
+      0.5,
+      1,
+      2
+    ],
+    "optional_second_peer_probability": 0.5,
+    "required_requests": [
+      "focus-a",
+      "focus-b",
+      "peer-a",
+      "background"
+    ],
+    "probe_pool": [
+      {
+        "kind": "probe-cpu",
+        "weight": 1
+      },
+      {
+        "kind": "probe-ram",
+        "weight": 1
+      },
+      {
+        "kind": "probe-mixed",
+        "weight": 1
+      }
+    ]
+  },
+  "fixtures": {
+    "cpu": [
+      [
+        "cpu-fast",
+        3400,
+        2,
+        1.75
+      ],
+      [
+        "cpu-light",
+        800,
+        2,
+        2.25
+      ]
+    ],
+    "ram": [
+      [
+        "ram-fast",
+        1000,
+        7,
+        1.75
+      ],
+      [
+        "ram-light",
+        1000,
+        2,
+        2.25
+      ]
+    ],
+    "mixed": [
+      [
+        "mixed-fast",
+        3100,
+        6,
+        1.75
+      ],
+      [
+        "mixed-light",
+        900,
+        2,
+        2.25
+      ]
+    ],
+    "peer-cpu": [
+      [
+        "peer-cpu",
+        1800,
+        2,
+        2
+      ]
+    ],
+    "peer-ram": [
+      [
+        "peer-ram",
+        1000,
+        4,
+        1.5
+      ]
+    ],
+    "peer-mixed": [
+      [
+        "peer-mixed",
+        1800,
+        4,
+        2
+      ]
+    ],
+    "probe-cpu": [
+      [
+        "probe-cpu",
+        2200,
+        1,
+        1
+      ]
+    ],
+    "probe-ram": [
+      [
+        "probe-ram",
+        900,
+        5,
+        1
+      ]
+    ],
+    "probe-mixed": [
+      [
+        "probe-mixed",
+        1700,
+        3,
+        1
+      ]
+    ],
+    "background": [
+      [
+        "background",
+        1500,
+        3,
+        1
+      ]
+    ]
+  },
+  "demos": {
+    "cpu_demo": [
+      [
+        "focus",
+        "cpu",
+        2,
+        0
+      ],
+      [
+        "peer",
+        "peer-cpu",
+        2,
+        0
+      ],
+      [
+        "background",
+        "background",
+        2,
+        0.5
+      ]
+    ],
+    "ram_demo": [
+      [
+        "focus",
+        "ram",
+        2,
+        0
+      ],
+      [
+        "peer",
+        "peer-ram",
+        3,
+        0
+      ],
+      [
+        "background",
+        "background",
+        2,
+        0.5
+      ]
+    ]
+  }
+}
