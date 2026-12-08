@@ -1,0 +1,2505 @@
+{
+  "bert_history_validation": {
+    "DP": {
+      "mean_absolute_percentage_error": 5.413061854494833,
+      "relative_errors": [
+        0.017778096764226647,
+        0.08119643415936047,
+        0.08488303278405135,
+        0.03266491047215486
+      ]
+    },
+    "GC": {
+      "mean_absolute_percentage_error": 4.994393423982697,
+      "relative_errors": [
+        0.025189211598863663,
+        0.028350724466042768,
+        0.07405475381110967,
+        0.07218104708329176
+      ]
+    },
+    "ZeRO-DP+GA": {
+      "mean_absolute_percentage_error": 3.8127397354550814,
+      "relative_errors": [
+        0.0027907719578048793,
+        0.03308036248211144,
+        0.07064883598391072,
+        0.04598961899437621
+      ]
+    },
+    "ZeRO-Offload": {
+      "mean_absolute_percentage_error": 6.379237959373383,
+      "relative_errors": [
+        0.07517259109703585,
+        0.08343112374017955,
+        0.01150272046461919,
+        0.08506308307310073
+      ]
+    }
+  },
+  "dependencies": {
+    "autograd": "1.8.0",
+    "numpy": "2.3.4",
+    "pandas": "2.3.3",
+    "scipy": "1.16.3"
+  },
+  "python": "3.13.9",
+  "replay": {
+    "bert": {
+      "equal_nonzero_bandwidth_pairs": 12,
+      "fixed_strategy": {
+        "DP": [
+          {
+            "iteration_ms": 247.19620440706484,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 3.2071862983703614e-06,
+            "threads_per_gpu": 1
+          },
+          {
+            "iteration_ms": 247.19620440706484,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 3.2071862983703614e-06,
+            "threads_per_gpu": 4
+          },
+          {
+            "iteration_ms": 247.19620440706484,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 3.2071862983703614e-06,
+            "threads_per_gpu": 8
+          }
+        ],
+        "zero-dp": [
+          {
+            "iteration_ms": 247.19620200167512,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 8.017965745925903e-07,
+            "threads_per_gpu": 1
+          },
+          {
+            "iteration_ms": 247.19620200167512,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 8.017965745925903e-07,
+            "threads_per_gpu": 4
+          },
+          {
+            "iteration_ms": 247.19620200167512,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 8.017965745925903e-07,
+            "threads_per_gpu": 8
+          }
+        ],
+        "zero-offload": [
+          {
+            "iteration_ms": 647.3465596787221,
+            "offload_transfer_ms": 5.01122859120369,
+            "optimizer_ms": 352.83891829638276,
+            "threads_per_gpu": 1
+          },
+          {
+            "iteration_ms": 382.71737095643493,
+            "offload_transfer_ms": 5.01122859120369,
+            "optimizer_ms": 88.20972957409569,
+            "threads_per_gpu": 4
+          },
+          {
+            "iteration_ms": 338.6125061693871,
+            "offload_transfer_ms": 5.01122859120369,
+            "optimizer_ms": 44.104864787047845,
+            "threads_per_gpu": 8
+          }
+        ]
+      },
+      "placement_probe": null,
+      "resource_grid": [
+        {
+          "bandwidth_input": 0,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 1,
+          "model": "bert",
+          "raw_samples_per_s": 48.03825544057324,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 81.08723861362776,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 81.08723861362776,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 81.08723861362776,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 81.08723861362776,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 81.08723861362776,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 81.08723861362776,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 2,
+          "model": "bert",
+          "raw_samples_per_s": 32.89900284496534,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 48.03825544057324,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 129.45182709475105,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 129.45182709475105,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 129.45182709475105,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 129.45182709475105,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 129.45182709475105,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 129.45182709475105,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 4,
+          "model": "bert",
+          "raw_samples_per_s": 27.692691086813348,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 27.692691086813348,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 196.66908469862335,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 196.66908469862335,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 196.66908469862335,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 196.66908469862335,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 196.66908469862335,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 196.66908469862335,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 8,
+          "model": "bert",
+          "raw_samples_per_s": 25.735354728227925,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 25.735354728227925,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        }
+      ]
+    },
+    "llama7": {
+      "equal_nonzero_bandwidth_pairs": 12,
+      "fixed_strategy": {
+        "zero-dp": [
+          {
+            "iteration_ms": 1799.310685552971,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 48.196962890624995,
+            "threads_per_gpu": 1
+          },
+          {
+            "iteration_ms": 1799.310685552971,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 48.196962890624995,
+            "threads_per_gpu": 4
+          },
+          {
+            "iteration_ms": 1799.310685552971,
+            "offload_transfer_ms": 0.0,
+            "optimizer_ms": 48.196962890624995,
+            "threads_per_gpu": 8
+          }
+        ],
+        "zero-offload": [
+          {
+            "iteration_ms": 15140.278192816664,
+            "offload_transfer_ms": 6694.022623697917,
+            "optimizer_ms": 1.6065654296875e-05,
+            "threads_per_gpu": 1
+          },
+          {
+            "iteration_ms": 15140.278180767424,
+            "offload_transfer_ms": 6694.022623697917,
+            "optimizer_ms": 4.01641357421875e-06,
+            "threads_per_gpu": 4
+          },
+          {
+            "iteration_ms": 15140.278178759216,
+            "offload_transfer_ms": 6694.022623697917,
+            "optimizer_ms": 2.008206787109375e-06,
+            "threads_per_gpu": 8
+          }
+        ]
+      },
+      "placement_probe": {
+        "allowed_strategy_count": 6,
+        "best_3d_plan": [
+          4,
+          1,
+          4
+        ],
+        "best_3d_samples_per_s": 1.8620492044838053,
+        "gpus": 16,
+        "nodes": 4,
+        "placement": "4444",
+        "returned_dp_calls": [
+          [
+            -1.0,
+            []
+          ],
+          [
+            -1.0,
+            []
+          ]
+        ]
+      },
+      "resource_grid": [
+        {
+          "bandwidth_input": 0,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905158261797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905158261797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905158261797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905158261797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905158261797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905158261797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905158261797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905158261797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905169901797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905169901797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905169901797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905169901797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905169901797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905169901797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905169901797,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905169901797,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905171841806,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905171841806,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905171841806,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905171841806,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905171841806,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905171841806,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 1,
+          "model": "llama7",
+          "raw_samples_per_s": 0.13899905171841806,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 1
+          },
+          "stored_samples_per_s": 0.13899905171841806,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.27324029058016763,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.27324029058016763,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.194501527179327,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.194501527179327,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.194501527179327,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.194501527179327,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.194501527179327,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.194501527179327,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.2732402908050675,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.2732402908050675,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.19450152729328532,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.19450152729328532,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.19450152729328532,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.19450152729328532,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.19450152729328532,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.19450152729328532,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.27324029084255075,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.27324029084255075,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.19450152731227832,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.19450152731227832,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.19450152731227832,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.19450152731227832,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 2,
+          "model": "llama7",
+          "raw_samples_per_s": 0.19450152731227832,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 2
+          },
+          "stored_samples_per_s": 0.19450152731227832,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-offload"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 4.446147107463773,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 4.446147107463773,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 4.446147107463773,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 4.446147107463773,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 4.446147107463773,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 4.446147107463773,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 4,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3887641070458525,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 4
+          },
+          "stored_samples_per_s": 0.3887641070458525,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 5.499873600407257,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 5.499873600407257,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 1,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 1
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 5.499873600407257,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 5.499873600407257,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 4,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 4
+        },
+        {
+          "bandwidth_input": 0,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 5.499873600407257,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 0,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 5.499873600407257,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 1,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 1,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 2,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 2,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        },
+        {
+          "bandwidth_input": 10,
+          "gpus": 8,
+          "model": "llama7",
+          "raw_samples_per_s": 0.3383799348851146,
+          "raw_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "status": "PREDICTED",
+          "stored_resources": {
+            "bandwidth": 10,
+            "cpu": 8,
+            "gpu": 8
+          },
+          "stored_samples_per_s": 0.3383799348851146,
+          "stored_strategy": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ],
+          "threads_per_gpu": 8
+        }
+      ]
+    }
+  },
+  "rubick_commit": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+  "trace_query": {
+    "exact_iter_time_s": 0.4407473684210526,
+    "exact_plan": "ga",
+    "fallback_iter_time_s": 0.4407473684210526,
+    "interpolation_example": {
+      "iteration_s": 0.46063092105263154,
+      "placement": "111",
+      "status": "INTERPOLATED"
+    },
+    "lookup_unchanged_with_num_cpus_8": true,
+    "missing_plan_falls_back_to_ga": "unrecorded-plan",
+    "model": "bert",
+    "placement": "11"
+  }
+}

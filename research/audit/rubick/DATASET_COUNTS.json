@@ -1,0 +1,93 @@
+{
+  "coverage_counts": {
+    "CALIBRATION_PROFILE": 37,
+    "PUBLISHED_PROFILE": 539,
+    "WORKLOAD_REQUEST": 1228
+  },
+  "history_coefficient_rows": 7,
+  "llama7b_vs_llama30b_identical_calibration_inputs": {
+    "config.csv": true,
+    "data.csv": true
+  },
+  "profile_bandwidth_observed_rows": 0,
+  "profile_gpu_sku_observed_rows": 0,
+  "published_profile_cpu_tagged_rows": 21,
+  "published_profile_gpu_counts": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8,
+    10,
+    12,
+    15,
+    16,
+    20,
+    24,
+    30,
+    32,
+    40,
+    48,
+    64
+  ],
+  "rows_by_model_and_evidence": {
+    "CALIBRATION_PROFILE": {
+      "bert": 7,
+      "gpt2": 4,
+      "llama30b": 3,
+      "llama7b": 3,
+      "roberta": 6,
+      "t5": 7,
+      "vit": 7
+    },
+    "PUBLISHED_PROFILE": {
+      "bert": 72,
+      "gpt2": 74,
+      "llama30": 11,
+      "llama7": 48,
+      "llama7b_bsz16": 21,
+      "roberta": 120,
+      "t5": 92,
+      "t5_3B": 6,
+      "vit": 95
+    },
+    "WORKLOAD_REQUEST": {
+      "bert": 193,
+      "gpt2": 209,
+      "llama30": 156,
+      "llama7": 163,
+      "roberta": 175,
+      "t5": 187,
+      "vit": 145
+    }
+  },
+  "rows_by_source": {
+    "artifact/71_performance_model/model/profile/bert/config.csv": 7,
+    "artifact/71_performance_model/model/profile/gpt2/config.csv": 4,
+    "artifact/71_performance_model/model/profile/llama30b/config.csv": 3,
+    "artifact/71_performance_model/model/profile/llama7b/config.csv": 3,
+    "artifact/71_performance_model/model/profile/roberta/config.csv": 6,
+    "artifact/71_performance_model/model/profile/t5/config.csv": 7,
+    "artifact/71_performance_model/model/profile/vit/config.csv": 7,
+    "simulator/traces/bert/placements.csv": 72,
+    "simulator/traces/gpt2/placements.csv": 74,
+    "simulator/traces/llama30/placements.csv": 11,
+    "simulator/traces/llama7/placements.csv": 48,
+    "simulator/traces/llama7b_bsz16/placements.csv": 21,
+    "simulator/traces/roberta/placements.csv": 120,
+    "simulator/traces/t5/placements.csv": 92,
+    "simulator/traces/t5_3B/placements.csv": 6,
+    "simulator/traces/vit/placements.csv": 95,
+    "simulator/workloads/naive.csv": 10,
+    "simulator/workloads/workload-base.csv": 406,
+    "simulator/workloads/workload-bp.csv": 406,
+    "simulator/workloads/workload-mt.csv": 406
+  },
+  "status_counts": {
+    "INVALID": 4,
+    "POSITIVE": 572,
+    "REQUEST": 1228
+  }
+}

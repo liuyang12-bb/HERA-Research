@@ -1,0 +1,7 @@
+# 资源敏感性曲线
+
+`gen_perf_curve()` 枚举 GPU 1–64。G≤8 时每 GPU threads 为 `1..⌊64/G⌋`，G>8 为 1–8。单卡 b=0，2–8 卡 b=0..10，大于 8 卡 b=1..10。默认调用没有 placement，故主要填 DP 分支。Llama7 与 Llama30 用预设 64 卡计划与 max-throughput 记录。[performance_model.py:144](https://github.com/AlibabaPAI/reconfigurable-dl-scheduler/blob/80e85248c65c1ae231e2cf8bbfe0918b7af45c98/sched/morphling_sched/performance_model.py#L144-L190)
+
+- `res_matrix[g][t][b]` 在资源点内比较可行策略。1% 规则按 GPU、CPU、带宽顺序检查前一档，用 deep copy 继承较省资源的条目，故返回的原始最优和条目中的有效 resource 坐标可以不同。[performance_model.py:112](https://github.com/AlibabaPAI/reconfigurable-dl-scheduler/blob/80e85248c65c1ae231e2cf8bbfe0918b7af45c98/sched/morphling_sched/performance_model.py#L112-L142)
+- GPU、CPU、bandwidth slope 字典在构造时初始化。主策略的 `job_res_slope()` 只查 `res_matrix[g][1][0][0]`。差分为 `|Δtp|/(origin_tpt·|Δg|)`，g+Δg 上限 8，age 超阈值用优先值。CPU 边际效应在 Offload 单点公式可计算，但这个队列未使用。[performance_model.py:45](https://github.com/AlibabaPAI/reconfigurable-dl-scheduler/blob/80e85248c65c1ae231e2cf8bbfe0918b7af45c98/sched/morphling_sched/performance_model.py#L45-L51) [morphling.py:339](https://github.com/AlibabaPAI/reconfigurable-dl-scheduler/blob/80e85248c65c1ae231e2cf8bbfe0918b7af45c98/sched/morphling_sched/policy/morphling.py#L339-L362)
+- 96 点的有限查询包含 24 对可行的 b=1 与 10，在两个模型上原始最优吞吐完全相同。b=0 可切换到 B_nvlink。Host RAM 无预测网格轴。[pred_throughput.py:178](https://github.com/AlibabaPAI/reconfigurable-dl-scheduler/blob/80e85248c65c1ae231e2cf8bbfe0918b7af45c98/sched/morphling_sched/pred_throughput.py#L178-L211) [查询数据](CPU_MODEL_PROBE.json)

@@ -1,0 +1,35 @@
+{
+  "models": [
+    "bert",
+    "llama7"
+  ],
+  "gpu_counts": [
+    1,
+    2,
+    4,
+    8
+  ],
+  "threads_per_gpu": [
+    1,
+    4,
+    8
+  ],
+  "bandwidth_inputs": [
+    0,
+    1,
+    2,
+    10
+  ],
+  "forced_gpu_count": 4,
+  "forced_bandwidth": 0,
+  "equal_nonzero_bandwidth_inputs": [
+    1,
+    10
+  ],
+  "three_d_model": "llama7",
+  "three_d_placement": "4444",
+  "trace_model": "bert",
+  "trace_placement": "11",
+  "trace_plan": "ga",
+  "trace_missing_plan": "unrecorded-plan"
+}
