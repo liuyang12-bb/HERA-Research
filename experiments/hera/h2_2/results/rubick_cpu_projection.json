@@ -1,0 +1,3030 @@
+{
+  "data_class": "PUBLIC_PROFILE_PROJECTION",
+  "source_csv": "research/audit/rubick/PROFILE_COVERAGE.csv",
+  "source_sha256": "d5d6b59e5ce335eb32eb6c6508af887c6241e2a53b0144ccf2ae6963c9e04993",
+  "objective": "min archive GPU count under a fixed observed seconds-per-step threshold",
+  "thread_unit": "configured threads/GPU",
+  "slo_seconds_per_step": 46.0,
+  "candidates": [
+    {
+      "candidate_id": "sha256:4dcae340613a6a9d9762a12571047c00e554aad3c78177ff18f2ff7b37500f6a",
+      "model": "llama7b_bsz16",
+      "gpu_sku": null,
+      "gpu_count": 1,
+      "raw_placement": "1",
+      "raw_plan": "zero-offload+gc",
+      "parallelism": null,
+      "parallelism_kind": null,
+      "batch_samples": null,
+      "batch_kind": null,
+      "cpu_threads_per_gpu": {
+        "unit": "threads",
+        "status": "EXACT",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "21"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": 2,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "",
+        "version": 1
+      },
+      "iteration_time": {
+        "unit": "seconds_per_step",
+        "status": "MEASURED",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "21"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": 66.0,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "",
+        "version": 1
+      },
+      "throughput": {
+        "unit": "samples_per_second",
+        "status": "UNKNOWN",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "21"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": null,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "Profile does not specify verified global optimizer-step samples",
+        "version": 1
+      },
+      "row_status": "MEASURED",
+      "ambiguous_latency": false,
+      "sources": [
+        {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:226",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "21"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        }
+      ],
+      "deployment": "UNKNOWN",
+      "unknown_resources": [
+        "BOUND_PLAN_AND_PLACEMENT",
+        "CPU_QUOTA",
+        "HOST_RAM_PEAK",
+        "VRAM_PEAK",
+        "LINK_RESERVATION",
+        "GPU_SKU"
+      ]
+    },
+    {
+      "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+      "model": "llama7b_bsz16",
+      "gpu_sku": null,
+      "gpu_count": 1,
+      "raw_placement": "1",
+      "raw_plan": "zero-offload+gc",
+      "parallelism": null,
+      "parallelism_kind": null,
+      "batch_samples": null,
+      "batch_kind": null,
+      "cpu_threads_per_gpu": {
+        "unit": "threads",
+        "status": "EXACT",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "22"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "4"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": 4,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "",
+        "version": 1
+      },
+      "iteration_time": {
+        "unit": "seconds_per_step",
+        "status": "MEASURED",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "22"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "4"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": 46.0,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "",
+        "version": 1
+      },
+      "throughput": {
+        "unit": "samples_per_second",
+        "status": "UNKNOWN",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "22"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "4"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": null,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "Profile does not specify verified global optimizer-step samples",
+        "version": 1
+      },
+      "row_status": "MEASURED",
+      "ambiguous_latency": false,
+      "sources": [
+        {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:227",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "22"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "1"
+            ],
+            [
+              "gpus",
+              "1"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "4"
+            ],
+            [
+              "plan",
+              "zero-offload+gc"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        }
+      ],
+      "deployment": "UNKNOWN",
+      "unknown_resources": [
+        "BOUND_PLAN_AND_PLACEMENT",
+        "CPU_QUOTA",
+        "HOST_RAM_PEAK",
+        "VRAM_PEAK",
+        "LINK_RESERVATION",
+        "GPU_SKU"
+      ]
+    },
+    {
+      "candidate_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+      "model": "llama7b_bsz16",
+      "gpu_sku": null,
+      "gpu_count": 4,
+      "raw_placement": "4",
+      "raw_plan": "221",
+      "parallelism": null,
+      "parallelism_kind": null,
+      "batch_samples": null,
+      "batch_kind": null,
+      "cpu_threads_per_gpu": {
+        "unit": "threads",
+        "status": "EXACT",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "10"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "4"
+            ],
+            [
+              "gpus",
+              "4"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "221"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": 2,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "",
+        "version": 1
+      },
+      "iteration_time": {
+        "unit": "seconds_per_step",
+        "status": "MEASURED",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "10"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "4"
+            ],
+            [
+              "gpus",
+              "4"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "221"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": 5.107,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "",
+        "version": 1
+      },
+      "throughput": {
+        "unit": "samples_per_second",
+        "status": "UNKNOWN",
+        "source": {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "10"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "4"
+            ],
+            [
+              "gpus",
+              "4"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "221"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        },
+        "value": null,
+        "certified_lower": null,
+        "certified_upper": null,
+        "reason": "Profile does not specify verified global optimizer-step samples",
+        "version": 1
+      },
+      "row_status": "MEASURED",
+      "ambiguous_latency": false,
+      "sources": [
+        {
+          "system": "rubick",
+          "revision": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+          "locator": "research/audit/rubick/PROFILE_COVERAGE.csv:215",
+          "query_key": [
+            [
+              "source",
+              "simulator/traces/llama7b_bsz16/placements.csv"
+            ],
+            [
+              "source_line",
+              "10"
+            ],
+            [
+              "evidence_kind",
+              "PUBLISHED_PROFILE"
+            ],
+            [
+              "model",
+              "llama7b_bsz16"
+            ],
+            [
+              "gpu_sku",
+              ""
+            ],
+            [
+              "placement",
+              "4"
+            ],
+            [
+              "gpus",
+              "4"
+            ],
+            [
+              "cpu_threads_per_gpu",
+              "2"
+            ],
+            [
+              "plan",
+              "221"
+            ],
+            [
+              "raw_strategy_flags",
+              ""
+            ],
+            [
+              "zero_type",
+              ""
+            ],
+            [
+              "global_or_profile_batch",
+              ""
+            ]
+          ],
+          "version": 1
+        }
+      ],
+      "deployment": "UNKNOWN",
+      "unknown_resources": [
+        "BOUND_PLAN_AND_PLACEMENT",
+        "CPU_QUOTA",
+        "HOST_RAM_PEAK",
+        "VRAM_PEAK",
+        "LINK_RESERVATION",
+        "GPU_SKU"
+      ]
+    }
+  ],
+  "runs": [
+    {
+      "run_id": 0,
+      "arrival_order": [
+        "tight-a",
+        "loose-b",
+        "loose-a",
+        "tight-b"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 15000
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 6500
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3600
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1500
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3200
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        }
+      ]
+    },
+    {
+      "run_id": 1,
+      "arrival_order": [
+        "tight-b",
+        "tight-a",
+        "loose-a",
+        "loose-b"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3100
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1500
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2800
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        }
+      ]
+    },
+    {
+      "run_id": 2,
+      "arrival_order": [
+        "tight-a",
+        "loose-a",
+        "tight-b",
+        "loose-b"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        }
+      ]
+    },
+    {
+      "run_id": 3,
+      "arrival_order": [
+        "loose-a",
+        "tight-b",
+        "loose-b",
+        "tight-a"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3400
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2100
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2800
+        }
+      ]
+    },
+    {
+      "run_id": 4,
+      "arrival_order": [
+        "tight-a",
+        "loose-a",
+        "loose-b",
+        "tight-b"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2800
+        }
+      ]
+    },
+    {
+      "run_id": 5,
+      "arrival_order": [
+        "loose-b",
+        "loose-a",
+        "tight-b",
+        "tight-a"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2900
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2100
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3000
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        }
+      ]
+    },
+    {
+      "run_id": 6,
+      "arrival_order": [
+        "tight-a",
+        "tight-b",
+        "loose-a",
+        "loose-b"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2000
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2000
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3300
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2100
+        }
+      ]
+    },
+    {
+      "run_id": 7,
+      "arrival_order": [
+        "tight-b",
+        "tight-a",
+        "loose-b",
+        "loose-a"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3200
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2800
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2000
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2000
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        }
+      ]
+    },
+    {
+      "run_id": 8,
+      "arrival_order": [
+        "tight-b",
+        "loose-a",
+        "loose-b",
+        "tight-a"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1600
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2300
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2000
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        }
+      ]
+    },
+    {
+      "run_id": 9,
+      "arrival_order": [
+        "loose-b",
+        "tight-a",
+        "tight-b",
+        "loose-a"
+      ],
+      "decisions": [
+        {
+          "mode": "CPU-aware",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2400
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2700
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2600
+        },
+        {
+          "mode": "CPU-aware",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2200
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1500
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1800
+        },
+        {
+          "mode": "GPUOnly",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1700
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2000
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2000
+        },
+        {
+          "mode": "Sequential",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "Sequential",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 1900
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-b",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 2500
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-a",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 3200
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "tight-b",
+          "cpu_threads_per_gpu_cap": 2,
+          "preference_id": "sha256:8e65c2e5d2dce6f3d28c934deefafcee2e85cb725a08109a1c86edc745ab62b1",
+          "diagnostic_seconds_per_step": 5.107,
+          "diagnostic_gpu_count": 4,
+          "rejected": [
+            {
+              "candidate_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+              "reason": "THREAD_SETTING_ABOVE_CAP"
+            }
+          ],
+          "deployment": "UNKNOWN",
+          "projection_ns": 5700
+        },
+        {
+          "mode": "HeraJoint",
+          "job": "loose-a",
+          "cpu_threads_per_gpu_cap": 4,
+          "preference_id": "sha256:74b8e86ed43a9af90e9921f7b3620a128f32944f7f98820570bf3b813bbbd514",
+          "diagnostic_seconds_per_step": 46.0,
+          "diagnostic_gpu_count": 1,
+          "rejected": [],
+          "deployment": "UNKNOWN",
+          "projection_ns": 6200
+        }
+      ]
+    }
+  ],
+  "metrics": {
+    "admission_rate": 0.0,
+    "completed_jobs": 0,
+    "mean_jct_seconds": null,
+    "total_goodput": null,
+    "gpu_utilization": null,
+    "cpu_utilization": null,
+    "ram_utilization": null,
+    "fragmentation": null,
+    "scheduling_latency_ns": null,
+    "unknown_rate": 1.0,
+    "rejection_reasons": {
+      "BOUND_PLAN_AND_PLACEMENT": 160,
+      "CPU_QUOTA": 160,
+      "HOST_RAM_PEAK": 160,
+      "VRAM_PEAK": 160,
+      "LINK_RESERVATION": 160,
+      "GPU_SKU": 160
+    }
+  }
+}

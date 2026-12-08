@@ -1,0 +1,202 @@
+{
+  "schema_version": 1,
+  "orders_per_scenario": 10,
+  "order_seeds": {
+    "fragmentation": 2202,
+    "competition": 2203,
+    "arena": 2204,
+    "rubick": 2205,
+    "public_cpu": 2206
+  },
+  "policy_config": {
+    "horizon_seconds": 4,
+    "weights": {
+      "cpu": 0.15,
+      "ram": 0.2,
+      "bandwidth": 0.05,
+      "fragmentation": 0.75,
+      "reconfiguration": 0
+    }
+  },
+  "public": {
+    "arena": {
+      "admission_rate": 0.0,
+      "completed_jobs": 0,
+      "unknown_rate": 1.0,
+      "mean_jct_seconds": null,
+      "total_goodput": null,
+      "gpu_utilization": null,
+      "cpu_utilization": null,
+      "ram_utilization": null,
+      "fragmentation": null,
+      "scheduling_latency_ns": null,
+      "rejection_reasons": {
+        "BOUND_PLAN_AND_PLACEMENT": 390,
+        "CPU_QUOTA": 390,
+        "HOST_RAM_PEAK": 390,
+        "LINK_RESERVATION": 390,
+        "VRAM_PEAK": 390
+      }
+    },
+    "rubick": {
+      "admission_rate": 0.0,
+      "completed_jobs": 0,
+      "unknown_rate": 1.0,
+      "mean_jct_seconds": null,
+      "total_goodput": null,
+      "gpu_utilization": null,
+      "cpu_utilization": null,
+      "ram_utilization": null,
+      "fragmentation": null,
+      "scheduling_latency_ns": null,
+      "rejection_reasons": {
+        "BOUND_PLAN_AND_PLACEMENT": 480,
+        "CPU_QUOTA": 480,
+        "GPU_SKU": 480,
+        "HOST_RAM_PEAK": 480,
+        "LINK_RESERVATION": 480,
+        "VRAM_PEAK": 480
+      }
+    },
+    "rubick_cpu_projection": {
+      "admission_rate": 0.0,
+      "completed_jobs": 0,
+      "mean_jct_seconds": null,
+      "total_goodput": null,
+      "gpu_utilization": null,
+      "cpu_utilization": null,
+      "ram_utilization": null,
+      "fragmentation": null,
+      "scheduling_latency_ns": null,
+      "unknown_rate": 1.0,
+      "rejection_reasons": {
+        "BOUND_PLAN_AND_PLACEMENT": 160,
+        "CPU_QUOTA": 160,
+        "HOST_RAM_PEAK": 160,
+        "VRAM_PEAK": 160,
+        "LINK_RESERVATION": 160,
+        "GPU_SKU": 160
+      }
+    }
+  },
+  "synthetic": {
+    "fragmentation": {
+      "GPUOnly": {
+        "admission_rate": 1.0,
+        "started_jobs": 4,
+        "completed_jobs": 3.2,
+        "unfinished_jobs": 0.8,
+        "mean_jct_seconds": 6.216666666666667,
+        "total_goodput": null,
+        "gpu_utilization": 0.325,
+        "cpu_utilization": 0.17222222222222222,
+        "ram_utilization": 0.13680555555555557,
+        "fragmentation": 0.5888888888888888,
+        "round_latency_median_ns": 807905.0,
+        "round_latency_p95_ns": 1963870,
+        "unknown_rate": 0.0,
+        "candidate_evaluations": 18.2,
+        "rejection_reasons": {
+          "CAPACITY_EXCEEDED": 167
+        }
+      },
+      "Sequential": {
+        "admission_rate": 1.0,
+        "started_jobs": 4,
+        "completed_jobs": 3.2,
+        "unfinished_jobs": 0.8,
+        "mean_jct_seconds": 6.216666666666667,
+        "total_goodput": null,
+        "gpu_utilization": 0.325,
+        "cpu_utilization": 0.17222222222222222,
+        "ram_utilization": 0.13680555555555557,
+        "fragmentation": 0.5888888888888888,
+        "round_latency_median_ns": 794430.0,
+        "round_latency_p95_ns": 1967160,
+        "unknown_rate": 0.0,
+        "candidate_evaluations": 18.2,
+        "rejection_reasons": {
+          "CAPACITY_EXCEEDED": 167
+        }
+      },
+      "HeraJoint": {
+        "admission_rate": 1.0,
+        "started_jobs": 4,
+        "completed_jobs": 3.7,
+        "unfinished_jobs": 0.3,
+        "mean_jct_seconds": 6.0375,
+        "total_goodput": null,
+        "gpu_utilization": 0.3527777777777778,
+        "cpu_utilization": 0.19999999999999998,
+        "ram_utilization": 0.16111111111111112,
+        "fragmentation": 0.4319444444444444,
+        "round_latency_median_ns": 3505615.0,
+        "round_latency_p95_ns": 13277220,
+        "unknown_rate": 0.0,
+        "candidate_evaluations": 14,
+        "rejection_reasons": {
+          "CAPACITY_EXCEEDED": 97
+        }
+      }
+    },
+    "competition": {
+      "GPUOnly": {
+        "admission_rate": 0.9400000000000001,
+        "started_jobs": 4.7,
+        "completed_jobs": 3.9,
+        "unfinished_jobs": 1.1,
+        "mean_jct_seconds": 6.178333333333334,
+        "total_goodput": null,
+        "gpu_utilization": 0.5222222222222223,
+        "cpu_utilization": 0.30166666666666664,
+        "ram_utilization": 0.2515625,
+        "fragmentation": 0.6416666666666666,
+        "round_latency_median_ns": 1987960.0,
+        "round_latency_p95_ns": 6810890,
+        "unknown_rate": 0.0,
+        "candidate_evaluations": 52.6,
+        "rejection_reasons": {
+          "CAPACITY_EXCEEDED": 602
+        }
+      },
+      "Sequential": {
+        "admission_rate": 0.98,
+        "started_jobs": 4.9,
+        "completed_jobs": 4.1,
+        "unfinished_jobs": 0.9,
+        "mean_jct_seconds": 5.995,
+        "total_goodput": null,
+        "gpu_utilization": 0.5402777777777777,
+        "cpu_utilization": 0.3076851851851852,
+        "ram_utilization": 0.2569444444444444,
+        "fragmentation": 0.6527777777777777,
+        "round_latency_median_ns": 1508510.0,
+        "round_latency_p95_ns": 5797230,
+        "unknown_rate": 0.0,
+        "candidate_evaluations": 40.8,
+        "rejection_reasons": {
+          "CAPACITY_EXCEEDED": 517
+        }
+      },
+      "HeraJoint": {
+        "admission_rate": 1.0,
+        "started_jobs": 5,
+        "completed_jobs": 4.2,
+        "unfinished_jobs": 0.8,
+        "mean_jct_seconds": 5.92,
+        "total_goodput": null,
+        "gpu_utilization": 0.5541666666666667,
+        "cpu_utilization": 0.32157407407407407,
+        "ram_utilization": 0.2690972222222222,
+        "fragmentation": 0.6388888888888888,
+        "round_latency_median_ns": 7075420.0,
+        "round_latency_p95_ns": 32602450,
+        "unknown_rate": 0.0,
+        "candidate_evaluations": 39.6,
+        "rejection_reasons": {
+          "CAPACITY_EXCEEDED": 517
+        }
+      }
+    }
+  }
+}
