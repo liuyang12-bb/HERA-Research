@@ -1,5 +1,6 @@
 {
   "version": 1,
+  "training_backend": "CUPY_NVRTC_SOFTMAX_SGD",
   "dataset": {
     "name": "MNIST-train",
     "source": "https://storage.googleapis.com/cvdf-datasets/mnist/",
