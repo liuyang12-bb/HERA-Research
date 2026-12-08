@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "seed": 25025,
+  "warmup_steps": 3,
+  "measured_steps": 10,
+  "repeats": 3,
+  "cpus": 4,
+  "sample_interval_seconds": 0.05,
+  "run_timeout_seconds": 120,
+  "dataset": {
+    "name": "CIFAR-10",
+    "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+    "split": "train",
+    "member": "cifar-10-batches-bin/data_batch_1.bin",
+    "rows": 10000
+  },
+  "smoke": {
+    "global_batch": 8,
+    "microbatch": 4,
+    "workers": 0,
+    "warmup_steps": 2,
+    "measured_steps": 3,
+    "allocator_limit_mib": 1024
+  },
+  "configs": {
+    "resnet-base": {
+      "model": "resnet18_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "resnet-micro8": {
+      "model": "resnet18_cifar",
+      "global_batch": 32,
+      "microbatch": 8,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "resnet-worker1": {
+      "model": "resnet18_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 1,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "resnet-pinned": {
+      "model": "resnet18_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": true,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "resnet-cpu10": {
+      "model": "resnet18_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 1000,
+      "linux_cpu_millicores": 1000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "resnet-ram3g": {
+      "model": "resnet18_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 3072,
+      "allocator_limit_mib": 1536
+    },
+    "mobile-base": {
+      "model": "mobilenet_v2_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "mobile-micro8": {
+      "model": "mobilenet_v2_cifar",
+      "global_batch": 32,
+      "microbatch": 8,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "mobile-worker1": {
+      "model": "mobilenet_v2_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 1,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "mobile-pinned": {
+      "model": "mobilenet_v2_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": true,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "mobile-cpu10": {
+      "model": "mobilenet_v2_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 1000,
+      "linux_cpu_millicores": 1000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536
+    },
+    "mobile-ram3g": {
+      "model": "mobilenet_v2_cifar",
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 3072,
+      "allocator_limit_mib": 1536
+    }
+  },
+  "pairs": [
+    {
+      "id": "cnn-cpu-ram-pair",
+      "configs": [
+        "resnet-worker1",
+        "mobile-micro8"
+      ],
+      "cohost_memory_limit_mib": 5120
+    }
+  ]
+}

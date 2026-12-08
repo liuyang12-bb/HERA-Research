@@ -1,0 +1,54 @@
+{
+  "version": 1,
+  "seed": 25025,
+  "warmup_steps": 3,
+  "measured_steps": 10,
+  "repeats": 3,
+  "cpus": 4,
+  "sample_interval_seconds": 0.05,
+  "run_timeout_seconds": 120,
+  "smoke": {
+    "global_batch": 8,
+    "microbatch": 4,
+    "workers": 0,
+    "warmup_steps": 2,
+    "measured_steps": 3,
+    "allocator_limit_mib": 1024
+  },
+  "configs": {
+    "transformer-base": {
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536,
+      "model": "tiny_transformer"
+    },
+    "transformer-micro8": {
+      "global_batch": 32,
+      "microbatch": 8,
+      "workers": 0,
+      "pin_memory": false,
+      "windows_cpu_basis_points": 4000,
+      "linux_cpu_millicores": 4000,
+      "memory_limit_mib": 4096,
+      "allocator_limit_mib": 1536,
+      "model": "tiny_transformer"
+    },
+    "transformer-loader": {
+      "global_batch": 32,
+      "microbatch": 16,
+      "workers": 1,
+      "pin_memory": true,
+      "windows_cpu_basis_points": 1000,
+      "linux_cpu_millicores": 1000,
+      "memory_limit_mib": 3072,
+      "allocator_limit_mib": 1536,
+      "model": "tiny_transformer"
+    }
+  },
+  "pairs": []
+}

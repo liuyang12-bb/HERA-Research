@@ -1,0 +1,70 @@
+{
+  "version": 1,
+  "data_class": "MEASURED_PROFILE_SIMULATION",
+  "step_budget": 30,
+  "horizon_seconds": 120,
+  "search": {
+    "top_k": 12,
+    "placements_per_plan": 4,
+    "search_budget": 16
+  },
+  "replay_resource_model": "H2_5_ONLY_RESERVATION_FIXTURE",
+  "scenarios": [
+    {
+      "id": "comfortable",
+      "cpu_millicores": 6400,
+      "ram_mib": 4096
+    },
+    {
+      "id": "cpu_budget",
+      "cpu_millicores": 2400,
+      "ram_mib": 4096
+    },
+    {
+      "id": "ram_budget",
+      "cpu_millicores": 6400,
+      "ram_mib": 3584
+    }
+  ],
+  "traces": [
+    {
+      "id": "resnet-mobile",
+      "arrivals": [
+        [
+          "resnet18_cifar",
+          0
+        ],
+        [
+          "mobilenet_v2_cifar",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "mobile-resnet",
+      "arrivals": [
+        [
+          "mobilenet_v2_cifar",
+          0
+        ],
+        [
+          "resnet18_cifar",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "staggered",
+      "arrivals": [
+        [
+          "resnet18_cifar",
+          0
+        ],
+        [
+          "mobilenet_v2_cifar",
+          0.05
+        ]
+      ]
+    }
+  ]
+}
