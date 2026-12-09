@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "input": "experiments/hera/h2_9_2/design.json",
+  "base_commit": "61e81a9b470fc71002245cd0deddc9dea952f4b9",
+  "conditions": [
+    "roomy",
+    "cpu-tight",
+    "ram-tight"
+  ],
+  "policies": [
+    "hera",
+    "rubick",
+    "rubick-fallback"
+  ],
+  "main_budget_mode": "deterministic_replay",
+  "smoke_budget_mode": "bounded",
+  "performance_diagnostics": "off",
+  "fallback": {
+    "max_candidates_per_job": 6,
+    "max_checks_per_round": 24,
+    "time_budget_ms": 8
+  },
+  "sampled": {
+    "seed": 210,
+    "max_jobs_per_snapshot": 2,
+    "max_plans_nodes_per_job": 4,
+    "max_records": 48,
+    "max_examined_jobs_per_snapshot": 12
+  },
+  "menu_controls": [
+    "cpu-tight",
+    "ram-tight"
+  ],
+  "diagnostic_condition": "cpu-tight"
+}

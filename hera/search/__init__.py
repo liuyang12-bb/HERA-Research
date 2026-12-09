@@ -165,7 +165,8 @@ class AnytimeSearch:
                     fragment_ns+=perf_counter_ns()-t
                     if loss is None:
                         fragment_limited+=1
-                        budget.reasons.add("FRAGMENTATION_ALTERNATIVES")
+                        budget.reasons.add(getattr(self.fragmentation,"last_loss_reason",None)
+                                           or "FRAGMENTATION_ALTERNATIVES")
                         loss=1. # Score a safe lower bound when the exact loss is unavailable.
                 t=perf_counter_ns()
                 rank=(-self._score(instance,report,fastest,loss),instance.iteration_seconds,

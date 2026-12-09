@@ -8,6 +8,7 @@ from time import perf_counter_ns
 
 from hera.models import LinkKind, NodePlacement, OffloadTarget, PlacedNode, RankPlacement, Unit
 from hera.resources import ResourceKey, ResourceKind
+from hera.resources.gpu_equivalence import gpu_shape
 
 
 @dataclass(frozen=True, slots=True)
@@ -48,8 +49,7 @@ def _groups(cards, count, exact):
         return
     buckets=defaultdict(list)
     for card in cards:
-        key=(card.numa_id,card.pcie_link_id,card.sku,card.vram_capacity.supply(Unit.VRAM_BYTES))
-        buckets[key].append(card)
+        buckets[gpu_shape(card)].append(card)
     choices=list(buckets.values())
     remaining=[0]*(len(choices)+1)
     for i in range(len(choices)-1,-1,-1):
@@ -144,7 +144,7 @@ def placements(profile,index,budget,audit,*,retry_offset=0):
                 continue
             available=_cards(index,node,gpu,envelope)
             if not exact and len(available)>gpu.count:
-                distinct={(g.numa_id,g.pcie_link_id,g.sku,g.vram_capacity.supply(Unit.VRAM_BYTES)) for g in available}
+                distinct={gpu_shape(g) for g in available}
                 if len(distinct)<len(available):
                     audit.truncation.add("GPU_ID_EQUIVALENCE")
             for cards in _groups(available,gpu.count,exact):

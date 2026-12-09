@@ -14,11 +14,17 @@ class ForecastDemand:
     label: str
     alternatives: tuple[GeneratedCandidate, ...]
     weight: float = 1.0
+    equivalent_candidate_ids: frozenset[str] = frozenset()
+    coverage_gaps: frozenset[str] = frozenset()
 
     def __post_init__(self):
         object.__setattr__(self, "alternatives", tuple(self.alternatives))
-        if not self.label or not self.alternatives or not isfinite(self.weight) or self.weight <= 0:
-            raise ValueError("Forecast demand needs a label, alternatives and positive weight")
+        object.__setattr__(self, "equivalent_candidate_ids", frozenset(self.equivalent_candidate_ids))
+        object.__setattr__(self, "coverage_gaps", frozenset(self.coverage_gaps))
+        if not self.label or not (self.alternatives or self.coverage_gaps) or not isfinite(self.weight) or self.weight <= 0:
+            raise ValueError("Forecast demand needs a label, alternatives or a coverage gap, and positive weight")
+        if not self.equivalent_candidate_ids <= {alt.candidate_id for alt in self.alternatives}:
+            raise ValueError("GPU equivalence must refer to a declared probe alternative")
 
 
 @dataclass(frozen=True, slots=True)
@@ -46,7 +52,7 @@ class FragmentationEstimator:
             if FeasibilityStatus.PASS in states:
                 available.append(demand.label)
                 known_weight += demand.weight
-            elif FeasibilityStatus.UNKNOWN in states:
+            elif FeasibilityStatus.UNKNOWN in states or demand.coverage_gaps or demand.equivalent_candidate_ids:
                 unknown.append(demand.label)
             else:
                 blocked.append(demand.label)

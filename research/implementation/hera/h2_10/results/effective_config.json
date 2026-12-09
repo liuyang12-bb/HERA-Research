@@ -1,0 +1,210 @@
+{
+  "comparison": {
+    "base_commit": "61e81a9b470fc71002245cd0deddc9dea952f4b9",
+    "conditions": [
+      "roomy",
+      "cpu-tight",
+      "ram-tight"
+    ],
+    "diagnostic_condition": "cpu-tight",
+    "fallback": {
+      "max_candidates_per_job": 6,
+      "max_checks_per_round": 24,
+      "time_budget_ms": 8
+    },
+    "input": "experiments/hera/h2_9_2/design.json",
+    "main_budget_mode": "deterministic_replay",
+    "menu_controls": [
+      "cpu-tight",
+      "ram-tight"
+    ],
+    "performance_diagnostics": "off",
+    "policies": [
+      "hera",
+      "rubick",
+      "rubick-fallback"
+    ],
+    "sampled": {
+      "max_examined_jobs_per_snapshot": 12,
+      "max_jobs_per_snapshot": 2,
+      "max_plans_nodes_per_job": 4,
+      "max_records": 48,
+      "seed": 210
+    },
+    "schema_version": 1,
+    "smoke_budget_mode": "bounded"
+  },
+  "frozen_input": {
+    "batch": 64,
+    "budget_mode": "deterministic_replay",
+    "capacities": {
+      "cpu-tight": {
+        "cpu_m": 9000,
+        "node_overrides": {
+          "n2": {
+            "cpu_m": 3500
+          },
+          "n3": {
+            "cpu_m": 3500
+          }
+        },
+        "ram_gib": 32
+      },
+      "ram-tight": {
+        "cpu_m": 9000,
+        "node_overrides": {
+          "n2": {
+            "ram_gib": 12
+          },
+          "n3": {
+            "ram_gib": 12
+          }
+        },
+        "ram_gib": 32
+      },
+      "roomy": {
+        "cpu_m": 9000,
+        "ram_gib": 32
+      }
+    },
+    "gpu_sku": "sim-h29-v100",
+    "gpus_per_node": 2,
+    "horizon_s": 2000,
+    "microbatch": 16,
+    "nodes": 4,
+    "profile_evidence": "SYNTHETIC_FIXTURE",
+    "rubick_cpu_m_per_accounting_unit": 500,
+    "rubick_host_gib_per_accounting_unit": 1,
+    "trace": [
+      [
+        0,
+        "cpu-heavier",
+        20
+      ],
+      [
+        0,
+        "ram-heavier",
+        23
+      ],
+      [
+        0,
+        "cpu-heavier",
+        18
+      ],
+      [
+        0,
+        "ram-heavier",
+        19
+      ],
+      [
+        5,
+        "cpu-heavier",
+        16
+      ],
+      [
+        5,
+        "cpu-heavier",
+        14
+      ],
+      [
+        5,
+        "ram-heavier",
+        16
+      ],
+      [
+        5,
+        "ram-heavier",
+        15
+      ],
+      [
+        9,
+        "cpu-heavier",
+        13
+      ],
+      [
+        9,
+        "ram-heavier",
+        16
+      ],
+      [
+        13,
+        "cpu-heavier",
+        18
+      ],
+      [
+        13,
+        "ram-heavier",
+        14
+      ]
+    ],
+    "vram_gib_per_gpu": 16,
+    "workloads": {
+      "cpu-heavier": {
+        "plans": [
+          {
+            "cpu_m_per_rank": 3500,
+            "gpu": 1,
+            "id": "cpu-fast",
+            "ram_gib_per_rank": 7,
+            "step_s": 4,
+            "vram_gib_per_rank": 10
+          },
+          {
+            "cpu_m_per_rank": 1500,
+            "gpu": 1,
+            "id": "cpu-lean",
+            "ram_gib_per_rank": 5,
+            "step_s": 5,
+            "vram_gib_per_rank": 9
+          },
+          {
+            "cpu_m_per_rank": 2000,
+            "gpu": 2,
+            "id": "cpu-wide",
+            "ram_gib_per_rank": 5,
+            "step_s": 3.5,
+            "vram_gib_per_rank": 7
+          }
+        ],
+        "rubick_visible_offer": [
+          "cpu-fast",
+          "cpu-wide"
+        ]
+      },
+      "ram-heavier": {
+        "plans": [
+          {
+            "cpu_m_per_rank": 2000,
+            "gpu": 1,
+            "id": "ram-fast",
+            "ram_gib_per_rank": 12,
+            "step_s": 5,
+            "vram_gib_per_rank": 10
+          },
+          {
+            "cpu_m_per_rank": 1500,
+            "gpu": 1,
+            "id": "ram-lean",
+            "ram_gib_per_rank": 4,
+            "step_s": 6,
+            "vram_gib_per_rank": 8
+          },
+          {
+            "cpu_m_per_rank": 2000,
+            "gpu": 2,
+            "id": "ram-wide",
+            "ram_gib_per_rank": 7,
+            "step_s": 4.5,
+            "vram_gib_per_rank": 7
+          }
+        ],
+        "rubick_visible_offer": [
+          "ram-fast",
+          "ram-wide"
+        ]
+      }
+    }
+  },
+  "frozen_input_sha256": "1d8226117eb96ff7deef5426a3d94be466a42d212d0df5c66781d1bf968c015f",
+  "h210_config_sha256": "61ca3bf83a928b83d5de8faf61c4e19a8bfae8776b3f22a056cbc08e95f95c44"
+}

@@ -1,0 +1,120 @@
+{
+  "case_files_sha256": {
+    "effective_config": "65e3554c1d7d961c7de97776e7de33892f46186114956d8bb0d1aa67b33d4d43",
+    "hera-bounded-smoke": "226d6031215d84f6a72d44dd79025903e9de523b1a805d7b23e7a756c22bf430",
+    "hera-cpu-tight": "89310c02e784ef315181b8d47959b638f4a74d01ea2a8aa31c6b3d620266c8a8",
+    "hera-cpu-tight-full": "9a49564c7286d11ae867317f667f2226a1af00189ccc700dc6a3cd8c8cd1f2c7",
+    "hera-cpu-tight-sampled": "bcaf28d4599404c3a10cb2d60b766f0c16c85728ee845502c29c22c418ff4a8b",
+    "hera-fast-wide-cpu-tight": "e2d0c082764f1620e86fb1491dd3ff06a8805792bcd051fe4f14b0b3fb3c4b89",
+    "hera-fast-wide-ram-tight": "f5e369063460e723323e2b6425d5f337e810054016d37e3e726acdb031681c1c",
+    "hera-ram-tight": "32d65a3b556945ca26a6feb6bc4e9361f0c10776f3db60c8679281a2acbc1cf4",
+    "hera-roomy": "3af5b18ed22aef46538806b5411c163ebb08c09747a3ea3917a129b367c22deb",
+    "metrics": "9daa7f69f8136b15638c6450a0fce7fb4303d2ae97dcb06a07b177394bee4039",
+    "probe_reference": "4459d2f5539b57446fa7ea8f48d7786eb8c1c4daee8e7a033f91deac2d51d882",
+    "rubick-cpu-tight": "7de597f48b92b447979db9ce9ba6564bf403f3df85c0a84ab3d64f01b4381dca",
+    "rubick-cpu-tight-full": "b47300b3a3453ec3c8463f12a33af2a257a1e9a4e0602bfaa8f27c5c8d1a358d",
+    "rubick-fallback-cpu-tight": "aca9c10c89de121ef979ada06242e7a900aacc2bd8ec1d7224dc4d794a23fe21",
+    "rubick-fallback-cpu-tight-full": "1cf94c33e6ad9fbbc5c99475d21916d379d809f9a89692bc1f8a194ea7c4e11c",
+    "rubick-fallback-ram-tight": "0bd0b340ec4424a84fafb8ec892ba93049ebb32e999a6d0015741a25efa61e65",
+    "rubick-fallback-roomy": "7c02ce44b2da0fb0f3b6a32f2d13b60b9d7b5b26b7c88f3493b5234ba18939d5",
+    "rubick-ram-tight": "4c971eeb484f2515a35d5ace5bf704911a2f126dff2b5568292e19f5dd2b03ae",
+    "rubick-roomy": "d64c7da13509f736bb100e2c77f64318207f2a1f9aa5d16268e264e9f959e59e"
+  },
+  "writes": {
+    "effective_config": {
+      "bytes": 4507,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 1754100
+    },
+    "hera-bounded-smoke": {
+      "bytes": 70410,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 2206500
+    },
+    "hera-cpu-tight": {
+      "bytes": 66452,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 1985800
+    },
+    "hera-cpu-tight-full": {
+      "bytes": 219658,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 3800800
+    },
+    "hera-cpu-tight-sampled": {
+      "bytes": 76878,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 2960800
+    },
+    "hera-fast-wide-cpu-tight": {
+      "bytes": 84846,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 4186200
+    },
+    "hera-fast-wide-ram-tight": {
+      "bytes": 84475,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 2905800
+    },
+    "hera-ram-tight": {
+      "bytes": 67688,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 2602700
+    },
+    "hera-roomy": {
+      "bytes": 70427,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 3745500
+    },
+    "metrics": {
+      "bytes": 91496,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 2881800
+    },
+    "probe_reference": {
+      "bytes": 21816,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 1405200
+    },
+    "rubick-cpu-tight": {
+      "bytes": 129781,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 2710600
+    },
+    "rubick-cpu-tight-full": {
+      "bytes": 448258,
+      "log_write_cpu_ns": 15625000,
+      "log_write_wall_ns": 9796300
+    },
+    "rubick-fallback-cpu-tight": {
+      "bytes": 227836,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 4134300
+    },
+    "rubick-fallback-cpu-tight-full": {
+      "bytes": 472715,
+      "log_write_cpu_ns": 15625000,
+      "log_write_wall_ns": 8762200
+    },
+    "rubick-fallback-ram-tight": {
+      "bytes": 201303,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 3556900
+    },
+    "rubick-fallback-roomy": {
+      "bytes": 187278,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 5554700
+    },
+    "rubick-ram-tight": {
+      "bytes": 146435,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 3225400
+    },
+    "rubick-roomy": {
+      "bytes": 157780,
+      "log_write_cpu_ns": 0,
+      "log_write_wall_ns": 3284600
+    }
+  }
+}

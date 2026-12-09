@@ -3,14 +3,18 @@ from collections import Counter
 from dataclasses import asdict, dataclass
 from itertools import groupby
 from math import floor
+from time import perf_counter_ns, process_time_ns
 
 from adapters.budget import search_settings
 from adapters.observations import measured
 from adapters.rubick import RubickPolicy, add_padding, feedback, job_info, projected_matrix
+from adapters.rubick_fallback import feasible_fallback
 from benchmark.fixture import GIB
 from benchmark.metrics import summarize
+from benchmark.replay_diagnostics import ReplayDiagnostics
 from experiments.hera.h2_8.fixture import probes
 from experiments.hera.h2_9_2.resource_fixture import build
+from hera.catalog import CandidateCatalog
 from hera.ledger import AdmissionRejected
 from hera.ledger.indexed import IndexedResourceLedger
 from hera.placement import JointPlacementOptimizer
@@ -20,6 +24,7 @@ from hera.search.placement import PlacementTemplate
 
 RESOURCES = (ResourceKind.GPU_SLOT, ResourceKind.CPU, ResourceKind.HOST_RAM)
 RUBICK_LABEL = "Rubick-artifact + shared admission"
+FALLBACK_LABEL = "Rubick-artifact + bounded feasible fallback"
 
 
 def instance_on(state, template, job, node):
@@ -58,16 +63,19 @@ class Active:
 class HeraEpisode:
     label = "HERA H2.8 ScalableScheduler"
 
-    def __init__(self, snapshot, catalog, works, spec):
+    def __init__(self, snapshot, catalog, works, spec, *, probe_catalog=None):
         mode = spec.get("budget_mode", "bounded")
         settings = search_settings(mode)
-        pool = probes(snapshot, catalog, settings, limit_per_plan=8, job_types=works.values())
+        pool = probes(snapshot, probe_catalog or catalog, settings, limit_per_plan=8, job_types=works.values())
         self.scheduler = ScalableScheduler(snapshot, catalog, pool, settings)
         self.ledger = self.scheduler.ledger
         self.metadata = {"budget_mode": mode, "search_settings": asdict(settings),
                          "timing_scope": {"total": "ScalableScheduler.schedule",
                                           "phases": "native per-search audit inside scheduler, never added"},
-                         "demand_pool": sorted(works), "demand_pool_source": "one fixed probe per catalog workload"}
+                         "demand_pool": sorted(works), "demand_pool_source": "one fixed probe per full catalog workload",
+                         "demand_probe_coverage_gaps": self.scheduler.demands.coverage,
+                         "demand_probe_signatures": len(self.scheduler.demands.signatures),
+                         "demand_probe_initial": asdict(self.scheduler.demands.observe())}
 
     def admit(self, at, arrivals, waiting, running):
         if arrivals:
@@ -89,8 +97,11 @@ class HeraEpisode:
 class RubickEpisode:
     label = RUBICK_LABEL
 
-    def __init__(self, snapshot, templates, spec):
+    def __init__(self, snapshot, templates, spec, *, fallback_config=None):
         self.official = RubickPolicy()
+        self.fallback_config = fallback_config
+        self.label = FALLBACK_LABEL if fallback_config else RUBICK_LABEL
+        self.node_ids = tuple(range(len(snapshot.nodes)))
         self.ledger = IndexedResourceLedger(snapshot)
         self.templates = templates
         self.batch = spec["batch"]
@@ -120,6 +131,9 @@ class RubickEpisode:
                          "plan_projection": {k: {g: row["id"] for g, row in offers.items()}
                                              for k, offers in self.offers.items()},
                          "running_resize_or_preemption": "UNSUPPORTED_IN_COMMON_EXECUTION"}
+        if fallback_config:
+            self.metadata["fallback_settings"] = asdict(fallback_config)
+            self.metadata["timing_scope"]["fallback"] = "nested fixed-order checks after all native proposals"
 
     def admit(self, at, arrivals, waiting, running):
         self.arrived.update((entry.job.job_id, entry) for entry in arrivals)
@@ -159,65 +173,94 @@ class RubickEpisode:
             elif len(set(nodes)) != 1 or nodes[0] not in range(4) or len(plan) != 1:
                 raise ValueError("Unsupported shape proposed by Rubick common projection")
             else:
-                template = self.templates[plan[0]]
-                if len(nodes) != template.plan.gpu.count or template.plan.workload != entry.job.workload:
-                    raise ValueError("Rubick proposal disagrees with its exact plan binding")
-                with self.ledger.read() as state:
-                    node = state.resource_maps[0][f"n{nodes[0]}"]
-                    candidate = instance_on(state, template, entry.job, node)
-                    if candidate is None:
-                        decision["status"] = "REJECTED_GPU_SLOTS"
-                    else:
-                        try:
-                            lease = self.ledger.reserve_and_commit(candidate.allocation, candidate.generation)
-                        except AdmissionRejected as error:
-                            decision.update(status="REJECTED_HARD_GATE", checks=[asdict(check) for check in
-                                            error.report.checks if check.status != "PASS"])
-                        else:
-                            row = reservation(candidate, lease)
-                            accepted[key] = row
-                            starts.append((entry.job, row))
-                            decision.update(status="STARTED", allocation=row)
+                outcome, allocation = self._attempt(entry, plan[0], nodes[0], gpu_count=len(nodes))
+                decision.update(outcome)
+                if allocation is not None:
+                    accepted[key] = allocation
+                    starts.append((entry.job, allocation))
             decisions.append(decision)
+        fallback = {}
+        if self.fallback_config:
+            (extra, details), clocks = measured(feasible_fallback, self.fallback_config, decisions, active,
+                                                accepted, self.offers, self.node_ids, self._attempt)
+            starts.extend(extra)
+            fallback["fallback"] = {"timing_role": "subphase", **clocks, **details}
         statuses = self.official.reconcile(active, accepted)
         return starts, {"decisions": decisions, "official_call": {"timing_role": "subphase", **call},
                         "next_previous": feedback(accepted, self.cpu_unit, self.ram_unit),
-                        "status_after_admission": statuses}
+                        "status_after_admission": statuses, **fallback}
+
+    def _attempt(self, entry, plan, node_id, *, gpu_count=None):
+        template = self.templates[plan]
+        if ((gpu_count is not None and gpu_count != template.plan.gpu.count)
+                or template.plan.workload != entry.job.workload):
+            raise ValueError("Rubick proposal disagrees with its exact plan binding")
+        with self.ledger.read() as state:
+            node = state.resource_maps[0][f"n{node_id}"]
+            candidate = instance_on(state, template, entry.job, node)
+            if candidate is None:
+                return {"status": "REJECTED_GPU_SLOTS"}, None
+            try:
+                lease = self.ledger.reserve_and_commit(candidate.allocation, candidate.generation)
+            except AdmissionRejected as error:
+                return {"status": "REJECTED_HARD_GATE",
+                        "checks": [asdict(check) for check in error.report.checks if check.status != "PASS"]}, None
+            row = reservation(candidate, lease)
+            return {"status": "STARTED", "allocation": row}, row
 
     def release(self, key):
         self.ledger.release(key)
+        self.arrived.pop(key)
 
     retry_needed = False
 
 
-def probe_pending(ledger, catalog, waiting):
-    """Untimed same-gate witnesses, independent of both policies' choices."""
-    diagnostics = []
+def probe_pending(ledger, catalog, waiting, diagnostics):
+    """Optional same-gate observations outside either policy's scheduling clock."""
+    records = []
     with ledger.read() as state:
-        for key, entry in waiting.items():
-            for template in catalog.for_job(entry.job, pareto=False):
-                for node in state.nodes:
-                    candidate = instance_on(state, template, entry.job, node)
-                    record = {"job": key, "plan": template.plan.strategy, "node": node.node_id}
-                    if candidate is None:
-                        record.update(status="FAIL", failed_resources=["GPU_SLOT"])
-                    else:
-                        report = JointPlacementOptimizer.evaluate(candidate.allocation, state)
-                        record.update(status=report.status,
-                                      failed_resources=sorted({check.subject.split("/", 1)[0] for check in report.checks
-                                                               if check.status == "FAIL"}))
-                    diagnostics.append(record)
-    return diagnostics
+        for key, entry, template, node in diagnostics.options(catalog, waiting, state.nodes):
+            candidate = instance_on(state, template, entry.job, node)
+            record = {"job": key, "plan": template.plan.strategy, "node": node.node_id}
+            if candidate is None:
+                record.update(status="FAIL", failed_resources=["GPU_SLOT"])
+            else:
+                report = JointPlacementOptimizer.evaluate(candidate.allocation, state)
+                record.update(status=report.status,
+                              failed_resources=sorted({check.subject.split("/", 1)[0] for check in report.checks
+                                                       if check.status == "FAIL"}))
+            records.append(record)
+    return records
 
 
-def run(spec, condition, policy):
+def change_occupancy(occupied, capacities, allocation, direction):
+    for kind, key in zip(RESOURCES, ("gpu_count", "cpu_m", "host_ram_bytes"), strict=True):
+        occupied[kind] += direction * allocation[key]
+        if not 0 <= occupied[kind] <= capacities[kind]:
+            raise RuntimeError(f"Invalid executor occupancy for {kind}")
+
+
+def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallback_config=None, menu="full"):
+    wall_started, cpu_started = perf_counter_ns(), process_time_ns()
+    observer = ReplayDiagnostics(diagnostics, sample_limits)
     snapshot, catalog, templates, works, trace = build(spec, condition)
+    if menu != "full" and (menu != "fast-wide" or policy != "hera"):
+        raise ValueError("The candidate menu control applies only to HERA")
+    if (policy == "rubick-fallback") != (fallback_config is not None):
+        raise ValueError("The Rubick fallback comparison requires explicit limits")
     if policy == "hera":
-        engine = HeraEpisode(snapshot, catalog, works, spec)
-    elif policy == "rubick":
-        engine = RubickEpisode(snapshot, templates, spec)
+        forecast_catalog = catalog
+        if menu == "fast-wide":
+            visible = {plan for family in spec["workloads"].values() for plan in family["rubick_visible_offer"]}
+            catalog = CandidateCatalog(tuple(template for name, template in templates.items() if name in visible))
+        engine = HeraEpisode(snapshot, catalog, works, spec, probe_catalog=forecast_catalog)
+        engine.metadata["candidate_menu"] = menu
+    elif policy in ("rubick", "rubick-fallback"):
+        engine = RubickEpisode(snapshot, templates, spec, fallback_config=fallback_config)
     else:
         raise ValueError(f"Unknown common resource policy: {policy}")
+    executor_init_wall = perf_counter_ns() - wall_started
+    executor_init_cpu = process_time_ns() - cpu_started
     by_time = {at: list(entries) for at, entries in groupby(trace, key=lambda entry: entry.arrival)}
     waiting, active = {}, {}
     jrows = {entry.job.job_id: {"job_id": entry.job.job_id, "arrival_s": entry.arrival,
@@ -227,6 +270,7 @@ def run(spec, condition, policy):
              for entry in trace}
     now = 0
     integrated = Counter()
+    occupied = Counter()
     capacities = Counter()
     rounds = []
     for key, amount in snapshot.capacity_limits().items():
@@ -241,40 +285,56 @@ def run(spec, condition, policy):
         tick = min(candidates)
         if tick > spec["horizon_s"]:
             break
-        inventory = engine.ledger.snapshot()
-        for key, value in inventory.usage().items():
-            if key.kind in RESOURCES and (key.kind == ResourceKind.GPU_SLOT or key.domain_id is None):
-                integrated[key.kind] += (tick - now) * value
+        for kind in RESOURCES:
+            integrated[kind] += (tick - now) * occupied[kind]
         now = tick
         finished = [key for key, job in active.items() if job.end <= now]
         for key in finished:
             engine.release(key)
-            del active[key]
+            change_occupancy(occupied, capacities, active.pop(key).allocation, -1)
             jrows[key].update(completion_s=now, post_start_pause_s=0.0)
         arrivals = by_time.pop(tick, [])
         waiting.update((entry.job.job_id, entry) for entry in arrivals)
-        if waiting or (active and policy == "rubick"):
-            before = probe_pending(engine.ledger, catalog, waiting)
+        if waiting or (active and policy != "hera"):
+            observations = {}
+            if diagnostics != "off":
+                before, clocks = measured(probe_pending, engine.ledger, catalog, waiting, observer)
+                observer.add_time(clocks)
+                observations["candidate_witnesses_before"] = before
             starts, row = engine.admit(now, arrivals, waiting, active)
             for job, allocation in starts:
                 key = job.job_id
                 del waiting[key]
                 end = now + job.remaining_optimizer_steps * allocation["step_s"]
                 active[key] = Active(now, end, job, allocation)
+                change_occupancy(occupied, capacities, allocation, 1)
                 jrows[key].update(start_s=now, allocation=allocation)
+            if diagnostics != "off":
+                after, clocks = measured(probe_pending, engine.ledger, catalog, waiting, observer)
+                observer.add_time(clocks)
+                observations["candidate_witnesses_after"] = after
             row.update(arrivals=[entry.job.job_id for entry in arrivals], completions=finished,
-                       waiting_after=list(waiting), running_after=sorted(active),
-                       candidate_witnesses_before=before,
-                       candidate_witnesses_after=probe_pending(engine.ledger, catalog, waiting))
+                       waiting_after=list(waiting), running_after=sorted(active), **observations)
             rounds.append(row)
         else:
             starts = ()
             rounds.append({"at": now, "arrivals": [], "completions": finished,
                            "waiting_after": [], "running_after": sorted(active)})
-        engine.ledger.validate()
+        if diagnostics == "full":
+            _, clocks = measured(engine.ledger.validate)
+            observer.add_time(clocks)
         retries = 0 if starts or arrivals or finished else retries + 1
 
+    engine.ledger.validate()
     end_state = engine.ledger.snapshot()
+    audited = Counter()
+    for key, amount in end_state.usage().items():
+        if key.kind in RESOURCES and (key.kind == ResourceKind.GPU_SLOT or key.domain_id is None):
+            audited[key.kind] += amount
+    if any(occupied[kind] != audited[kind] for kind in RESOURCES):
+        raise RuntimeError("Integrated executor occupancy diverges from the resource ledger")
+    if policy == "hera":
+        engine.metadata["demand_probe_final"] = asdict(engine.scheduler.demands.observe())
     jobs = list(jrows.values())
     live = {lease.owner_id for lease in end_state.allocations if lease.state.active}
     if live != set(active):
@@ -284,10 +344,18 @@ def run(spec, condition, policy):
     scopes = ("gpu", "cpu", "ram")
     reservations = {name: (ratios[kind], f"shared ledger {kind} integral / capacity-time")
                     for name, kind in zip(scopes, RESOURCES, strict=True)}
-    metrics = summarize(policy, jobs, rounds, reservations,
+    metrics = summarize("hera" if policy == "hera" else "rubick", jobs, rounds, reservations,
                         "HERA native scheduling" if policy == "hera" else "Rubick official policy + shared admission")
-    return {"policy": engine.label, "condition": condition, "data_class": "SYNTHETIC_FIXTURE",
+    timing = {"initialization_wall_ns": executor_init_wall, "initialization_cpu_ns": executor_init_cpu,
+              "scheduler_core_wall_ns": metrics["scheduler_wall_time"].value,
+              "scheduler_core_cpu_ns": metrics["scheduler_cpu_time"].value,
+              "diagnostics_wall_ns": observer.wall_ns, "diagnostics_cpu_ns": observer.cpu_ns}
+    if fallback_config:
+        timing["fallback_phase_wall_ns"] = sum(row.get("fallback", {}).get("scheduler_wall_ns", 0) for row in rounds)
+        timing["fallback_phase_cpu_ns"] = sum(row.get("fallback", {}).get("scheduler_cpu_ns", 0) for row in rounds)
+    result = {"policy": engine.label, "condition": condition, "data_class": "SYNTHETIC_FIXTURE",
             "metadata": engine.metadata, "jobs": jobs, "rounds": rounds,
+            "timing": timing, "diagnostics": observer.describe(),
             "metrics": {key: asdict(metric) for key, metric in metrics.items()},
             "raw_reservation_integrals": {str(kind): integrated[kind] for kind in RESOURCES},
             "integral_observation_end_s": now,
@@ -298,3 +366,5 @@ def run(spec, condition, policy):
                 entry.job.job_id for entries in by_time.values() for entry in entries),
             "waiting_at_end": list(waiting), "active_leases_at_end": sorted(live),
             "claims_at_end": {str(key): value for key, value in end_state.usage().items()}}
+    timing.update(end_to_end_wall_ns=perf_counter_ns()-wall_started, end_to_end_cpu_ns=process_time_ns()-cpu_started)
+    return result

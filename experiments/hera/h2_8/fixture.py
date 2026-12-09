@@ -119,14 +119,28 @@ def probes(snapshot,catalog,settings,*,limit_per_plan,job_types):
     for work in job_types:
         job=Job(f"probe-{work.key[-10:]}",work,1,SOURCE)
         alternatives=[]
+        exchangeable=set()
+        gaps=set()
         for template in catalog.for_job(job):
             if template.seconds is None:
+                gaps.add("PROBE_PERFORMANCE_UNKNOWN")
                 continue
-            search=placements(template,index,SearchBudgetManager(known).start_job(),PlacementAudit())
-            for proposed in search:
+            audit=PlacementAudit()
+            budget=SearchBudgetManager(known).start_job()
+            use_equivalence=not known.exact_gpu_sets and template.allowed_placements is None
+            for proposed in placements(template,index,budget,audit):
                 candidate=template.bind(job,proposed.bind(template,state),state)
                 if candidate:
-                    alternatives.append(GeneratedCandidate(candidate.allocation,candidate.prediction(),(SOURCE,)))
-        if alternatives:
-            pool.append(ForecastDemand(job.job_id,tuple(alternatives)))
+                    option=GeneratedCandidate(candidate.allocation,candidate.prediction(),(SOURCE,))
+                    alternatives.append(option)
+                    if use_equivalence:
+                        exchangeable.add(option.candidate_id)
+            gaps.update(audit.truncation - ({"GPU_ID_EQUIVALENCE"} if use_equivalence else set()))
+            gaps.update(budget.reasons)
+            if len(template.plan.gpu.groups)>1:
+                # The bounded topology search emits one route per placement.
+                gaps.add("NETWORK_ROUTE_COVERAGE")
+        if alternatives or gaps:
+            pool.append(ForecastDemand(job.job_id,tuple(alternatives),
+                                      equivalent_candidate_ids=frozenset(exchangeable),coverage_gaps=frozenset(gaps)))
     return tuple(pool)

@@ -1,0 +1,674 @@
+{
+  "hard_gate_after_ram_fast": {
+    "cpu-lean": {
+      "gpu": "n3/g1",
+      "status": "PASS"
+    },
+    "ram-lean": {
+      "gpu": "n3/g1",
+      "status": "PASS"
+    }
+  },
+  "loss": {
+    "complete_gpu_reference": {
+      "ram-fast": 0.0,
+      "ram-lean": 0.0,
+      "ram-wide": 1.0
+    },
+    "default_probe": {
+      "ram-fast": 0.0,
+      "ram-lean": 0.0,
+      "ram-wide": 1.0
+    }
+  },
+  "roomy": {
+    "complete_gpu_reference": {
+      "claims_at_end": {},
+      "completed_jobs": 12,
+      "double_gpu": 3,
+      "jobs": [
+        {
+          "allocation": {
+            "cpu_m": 4000,
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n0/g0",
+              "n0/g1"
+            ],
+            "host_ram_bytes": 10737418240,
+            "native_node": 0,
+            "node": "n0",
+            "placement_id": "sha256:b6beaa115ae137d14079dbcb2154b6aa0af9dd328cbd8380fbced63ce6732612",
+            "plan": "cpu-wide",
+            "plan_id": "sha256:71a9df4a9d1eef4c4439e4c30cfa299b70dfc26d6b795a34ee65051a55752aa7",
+            "step_s": 3.5,
+            "vram_bytes": 15032385536
+          },
+          "arrival_s": 0,
+          "completion_s": 70.0,
+          "jct_s": 70.0,
+          "job_id": "j00",
+          "optimizer_steps": 20,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 4000,
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n1/g0",
+              "n1/g1"
+            ],
+            "host_ram_bytes": 15032385536,
+            "native_node": 1,
+            "node": "n1",
+            "placement_id": "sha256:1e010429433f9c19c26c6ea712d0a575c9622abf3d856e3318fb91814a30ed12",
+            "plan": "ram-wide",
+            "plan_id": "sha256:6efb33e00810dadfb59efa1ef588cc0276d325fb5e7030d17959160f7e3d42e5",
+            "step_s": 4.5,
+            "vram_bytes": 15032385536
+          },
+          "arrival_s": 0,
+          "completion_s": 103.5,
+          "jct_s": 103.5,
+          "job_id": "j01",
+          "optimizer_steps": 23,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 4000,
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n2/g0",
+              "n2/g1"
+            ],
+            "host_ram_bytes": 10737418240,
+            "native_node": 2,
+            "node": "n2",
+            "placement_id": "sha256:a4732022c0960c2e8f0fac62e2c30d0caa5604801c132f223dd32279fa0e77b5",
+            "plan": "cpu-wide",
+            "plan_id": "sha256:71a9df4a9d1eef4c4439e4c30cfa299b70dfc26d6b795a34ee65051a55752aa7",
+            "step_s": 3.5,
+            "vram_bytes": 15032385536
+          },
+          "arrival_s": 0,
+          "completion_s": 63.0,
+          "jct_s": 63.0,
+          "job_id": "j02",
+          "optimizer_steps": 18,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g0"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:2c56812ca8ed164913873f0b4a117e6e1c2af249ba4e6e0a6ea822e94515d207",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 0,
+          "completion_s": 95,
+          "jct_s": 95,
+          "job_id": "j03",
+          "optimizer_steps": 19,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:44297cfae48fbd99cb93cc5b6806fc84f358ea43c47ba0466f7ddaf035de8754",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 69,
+          "jct_s": 64,
+          "job_id": "j04",
+          "optimizer_steps": 16,
+          "post_start_pause_s": 0.0,
+          "start_s": 5,
+          "waiting_s": 0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g0"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 2,
+            "node": "n2",
+            "placement_id": "sha256:d9343cbe75c7bdb1e708600183f3394a17a843fc8f24e6bafa89bf61ce08ebfe",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 119.0,
+          "jct_s": 114.0,
+          "job_id": "j05",
+          "optimizer_steps": 14,
+          "post_start_pause_s": 0.0,
+          "start_s": 63.0,
+          "waiting_s": 58.0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 2,
+            "node": "n2",
+            "placement_id": "sha256:131f6409114f6c494e06919542bb34549bbc05ba5a1601474a5b317cdbc1ff2c",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 143.0,
+          "jct_s": 138.0,
+          "job_id": "j06",
+          "optimizer_steps": 16,
+          "post_start_pause_s": 0.0,
+          "start_s": 63.0,
+          "waiting_s": 58.0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:44297cfae48fbd99cb93cc5b6806fc84f358ea43c47ba0466f7ddaf035de8754",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 144,
+          "jct_s": 139,
+          "job_id": "j07",
+          "optimizer_steps": 15,
+          "post_start_pause_s": 0.0,
+          "start_s": 69,
+          "waiting_s": 64,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g0"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 0,
+            "node": "n0",
+            "placement_id": "sha256:38c86821867c7aa9bf9267ab3aba368200e6ba30ac0c03abcddf7c6e6ac4bab6",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 9,
+          "completion_s": 122.0,
+          "jct_s": 113.0,
+          "job_id": "j08",
+          "optimizer_steps": 13,
+          "post_start_pause_s": 0.0,
+          "start_s": 70.0,
+          "waiting_s": 61.0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g1"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 0,
+            "node": "n0",
+            "placement_id": "sha256:cd96ecc8ec9e25876ef8bc35308d35aeda34a2dcce8ff226765c4e5cd1beaee4",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 9,
+          "completion_s": 150.0,
+          "jct_s": 141.0,
+          "job_id": "j09",
+          "optimizer_steps": 16,
+          "post_start_pause_s": 0.0,
+          "start_s": 70.0,
+          "waiting_s": 61.0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g0"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:2c56812ca8ed164913873f0b4a117e6e1c2af249ba4e6e0a6ea822e94515d207",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 13,
+          "completion_s": 167,
+          "jct_s": 154,
+          "job_id": "j10",
+          "optimizer_steps": 18,
+          "post_start_pause_s": 0.0,
+          "start_s": 95,
+          "waiting_s": 82,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n1/g0"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 1,
+            "node": "n1",
+            "placement_id": "sha256:51bb0897477d336bcf9274c40814bc3e1a7ae0d0a73e1d3846825d5eac176092",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 13,
+          "completion_s": 173.5,
+          "jct_s": 160.5,
+          "job_id": "j11",
+          "optimizer_steps": 14,
+          "post_start_pause_s": 0.0,
+          "start_s": 103.5,
+          "waiting_s": 90.5,
+          "workload": "ram-heavier"
+        }
+      ],
+      "makespan": 173.5,
+      "mean_jct": 112.91666666666667
+    },
+    "default_probe": {
+      "claims_at_end": {},
+      "completed_jobs": 12,
+      "double_gpu": 3,
+      "jobs": [
+        {
+          "allocation": {
+            "cpu_m": 4000,
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n0/g0",
+              "n0/g1"
+            ],
+            "host_ram_bytes": 10737418240,
+            "native_node": 0,
+            "node": "n0",
+            "placement_id": "sha256:b6beaa115ae137d14079dbcb2154b6aa0af9dd328cbd8380fbced63ce6732612",
+            "plan": "cpu-wide",
+            "plan_id": "sha256:71a9df4a9d1eef4c4439e4c30cfa299b70dfc26d6b795a34ee65051a55752aa7",
+            "step_s": 3.5,
+            "vram_bytes": 15032385536
+          },
+          "arrival_s": 0,
+          "completion_s": 70.0,
+          "jct_s": 70.0,
+          "job_id": "j00",
+          "optimizer_steps": 20,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 4000,
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n1/g0",
+              "n1/g1"
+            ],
+            "host_ram_bytes": 15032385536,
+            "native_node": 1,
+            "node": "n1",
+            "placement_id": "sha256:1e010429433f9c19c26c6ea712d0a575c9622abf3d856e3318fb91814a30ed12",
+            "plan": "ram-wide",
+            "plan_id": "sha256:6efb33e00810dadfb59efa1ef588cc0276d325fb5e7030d17959160f7e3d42e5",
+            "step_s": 4.5,
+            "vram_bytes": 15032385536
+          },
+          "arrival_s": 0,
+          "completion_s": 103.5,
+          "jct_s": 103.5,
+          "job_id": "j01",
+          "optimizer_steps": 23,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 4000,
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n2/g0",
+              "n2/g1"
+            ],
+            "host_ram_bytes": 10737418240,
+            "native_node": 2,
+            "node": "n2",
+            "placement_id": "sha256:a4732022c0960c2e8f0fac62e2c30d0caa5604801c132f223dd32279fa0e77b5",
+            "plan": "cpu-wide",
+            "plan_id": "sha256:71a9df4a9d1eef4c4439e4c30cfa299b70dfc26d6b795a34ee65051a55752aa7",
+            "step_s": 3.5,
+            "vram_bytes": 15032385536
+          },
+          "arrival_s": 0,
+          "completion_s": 63.0,
+          "jct_s": 63.0,
+          "job_id": "j02",
+          "optimizer_steps": 18,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g0"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:2c56812ca8ed164913873f0b4a117e6e1c2af249ba4e6e0a6ea822e94515d207",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 0,
+          "completion_s": 95,
+          "jct_s": 95,
+          "job_id": "j03",
+          "optimizer_steps": 19,
+          "post_start_pause_s": 0.0,
+          "start_s": 0,
+          "waiting_s": 0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:44297cfae48fbd99cb93cc5b6806fc84f358ea43c47ba0466f7ddaf035de8754",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 69,
+          "jct_s": 64,
+          "job_id": "j04",
+          "optimizer_steps": 16,
+          "post_start_pause_s": 0.0,
+          "start_s": 5,
+          "waiting_s": 0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g0"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 2,
+            "node": "n2",
+            "placement_id": "sha256:d9343cbe75c7bdb1e708600183f3394a17a843fc8f24e6bafa89bf61ce08ebfe",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 119.0,
+          "jct_s": 114.0,
+          "job_id": "j05",
+          "optimizer_steps": 14,
+          "post_start_pause_s": 0.0,
+          "start_s": 63.0,
+          "waiting_s": 58.0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 2,
+            "node": "n2",
+            "placement_id": "sha256:131f6409114f6c494e06919542bb34549bbc05ba5a1601474a5b317cdbc1ff2c",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 143.0,
+          "jct_s": 138.0,
+          "job_id": "j06",
+          "optimizer_steps": 16,
+          "post_start_pause_s": 0.0,
+          "start_s": 63.0,
+          "waiting_s": 58.0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:44297cfae48fbd99cb93cc5b6806fc84f358ea43c47ba0466f7ddaf035de8754",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 5,
+          "completion_s": 144,
+          "jct_s": 139,
+          "job_id": "j07",
+          "optimizer_steps": 15,
+          "post_start_pause_s": 0.0,
+          "start_s": 69,
+          "waiting_s": 64,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g0"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 0,
+            "node": "n0",
+            "placement_id": "sha256:38c86821867c7aa9bf9267ab3aba368200e6ba30ac0c03abcddf7c6e6ac4bab6",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 9,
+          "completion_s": 122.0,
+          "jct_s": 113.0,
+          "job_id": "j08",
+          "optimizer_steps": 13,
+          "post_start_pause_s": 0.0,
+          "start_s": 70.0,
+          "waiting_s": 61.0,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g1"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 0,
+            "node": "n0",
+            "placement_id": "sha256:cd96ecc8ec9e25876ef8bc35308d35aeda34a2dcce8ff226765c4e5cd1beaee4",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 9,
+          "completion_s": 150.0,
+          "jct_s": 141.0,
+          "job_id": "j09",
+          "optimizer_steps": 16,
+          "post_start_pause_s": 0.0,
+          "start_s": 70.0,
+          "waiting_s": 61.0,
+          "workload": "ram-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 3500,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g0"
+            ],
+            "host_ram_bytes": 7516192768,
+            "native_node": 3,
+            "node": "n3",
+            "placement_id": "sha256:2c56812ca8ed164913873f0b4a117e6e1c2af249ba4e6e0a6ea822e94515d207",
+            "plan": "cpu-fast",
+            "plan_id": "sha256:0594484de596a3ba32938c32a685d14ced5972905c3b6baee8a8515f10138ac5",
+            "step_s": 4,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 13,
+          "completion_s": 167,
+          "jct_s": 154,
+          "job_id": "j10",
+          "optimizer_steps": 18,
+          "post_start_pause_s": 0.0,
+          "start_s": 95,
+          "waiting_s": 82,
+          "workload": "cpu-heavier"
+        },
+        {
+          "allocation": {
+            "cpu_m": 2000,
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n1/g0"
+            ],
+            "host_ram_bytes": 12884901888,
+            "native_node": 1,
+            "node": "n1",
+            "placement_id": "sha256:51bb0897477d336bcf9274c40814bc3e1a7ae0d0a73e1d3846825d5eac176092",
+            "plan": "ram-fast",
+            "plan_id": "sha256:a145506fcf2492056f21b8547aab1b0c4365cba54c5fecfb8e755bd8558f7252",
+            "step_s": 5,
+            "vram_bytes": 10737418240
+          },
+          "arrival_s": 13,
+          "completion_s": 173.5,
+          "jct_s": 160.5,
+          "job_id": "j11",
+          "optimizer_steps": 14,
+          "post_start_pause_s": 0.0,
+          "start_s": 103.5,
+          "waiting_s": 90.5,
+          "workload": "ram-heavier"
+        }
+      ],
+      "makespan": 173.5,
+      "mean_jct": 112.91666666666667
+    }
+  }
+}
