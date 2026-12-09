@@ -16,7 +16,7 @@ from hera.scheduler.events import SimulatedExecution
 from hera.scheduler.opportunity import QueueScheduler
 
 from .model import Catalog, SIMULATION, snapshot
-from .policies import PlacementPolicy
+from .policies import PlacementPolicy, VisiblePlan
 
 
 POLICIES = ("FastestFeasible", "KneeBestFit", "HERA")
@@ -241,7 +241,9 @@ def _decision_record(decision, policy):
 
 
 def execute(inp, cfg, name, *, details=True):
-    policy = PlacementPolicy(name,inp.catalog,cfg)
+    visible = tuple(VisiblePlan(c.model,c.configuration,c.plan,c.seconds,c.cpu,c.ram)
+                    for c in inp.catalog.curves.values())
+    policy = PlacementPolicy(name,visible,cfg)
     ledger = NodeResourceLedger(inp.inventory)
     replay = TraceReplay(QueueScheduler(ledger,policy),lambda job:inp.pools[job.job_id],
                          execution_model=execution_oracle(inp.catalog))

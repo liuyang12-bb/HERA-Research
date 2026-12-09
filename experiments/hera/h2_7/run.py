@@ -80,8 +80,8 @@ def manifest_for(cfg, groups, out, all_cases):
             for (budget,nodes,cards,factor),curves in conditions.items()]
     for row in rows:
         expected = {"cpu_tight":{"CPU"},"ram_tight":{"HOST_RAM"},"mixed":{"CPU","HOST_RAM"}}.get(row["condition"],set())
-        if row["nodes"]==2 and not expected <= row["host_contention_witnesses"].keys():
-            raise ValueError(f"Frozen budget had no intended host-contention witness in {row['condition']}")
+        if row["nodes"]==2 and expected != row["host_contention_witnesses"].keys():
+            raise ValueError(f"Frozen budget does not isolate the intended host constraints in {row['condition']}")
     write_json(out/"preflight.json",{"structural":rows,"original_reference":strict_reference(cfg,groups)})
 
 

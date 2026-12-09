@@ -16,6 +16,16 @@ class Host:
     free_gpu: int
 
 
+@dataclass(frozen=True)
+class VisiblePlan:
+    model: str
+    configuration: str
+    plan: object
+    seconds: float
+    cpu: int
+    ram: int
+
+
 def host_state(snapshot):
     capacities = snapshot.capacity_limits()
     usage = snapshot.usage()
@@ -57,13 +67,12 @@ def knees(curves, relative):
 
 
 class PlacementPolicy:
-    def __init__(self, mode, catalog, cfg):
+    def __init__(self, mode, visible_plans, cfg):
         if mode not in ("FastestFeasible","KneeBestFit","HERA"):
             raise ValueError(f"Unsupported placement policy: {mode}")
         self.name = mode
-        self.curves = catalog.curves
-        self.scale = catalog.scale
-        self.knees = knees(tuple(catalog.curves.values()),cfg["knee_relative"])
+        self.curves = {choice.plan.plan_id:choice for choice in visible_plans}
+        self.knees = knees(tuple(self.curves.values()),cfg["knee_relative"])
         self.models_by_workload = {curve.plan.workload.key:curve.model for curve in self.curves.values()}
         self.settings = cfg["hera"]
         self.round_jobs = ()
