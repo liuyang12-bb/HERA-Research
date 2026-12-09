@@ -1,0 +1,1174 @@
+{
+  "data_class": "MEASURED_TRAINING_LONG_WINDOW",
+  "adoption": "within-configuration long-window check; compare to H2.6 without replacing its curve",
+  "collector_module": "experiments.hera.h2_7.long_window",
+  "source_hash_variants": {
+    "repository_lf": "fc03ce4e84ca060fb47b3ff8d64055cfb786fe48329395eed15036eefe118e4a",
+    "windows_final_crlf": "2bd91dffdc56e9ca671f5049114e492c4263aed4cc5c1a94487a032d3a798658"
+  },
+  "source_hash_samples": {
+    "2bd91dffdc56e9ca671f5049114e492c4263aed4cc5c1a94487a032d3a798658": 3,
+    "fc03ce4e84ca060fb47b3ff8d64055cfb786fe48329395eed15036eefe118e4a": 15
+  },
+  "counts": {
+    "COMPLETE": 18
+  },
+  "complete_by_plan": {
+    "mobilenet_v2_cifar-w2-q1000": {
+      "complete": 3,
+      "long_repeat_means_seconds": {
+        "n": 3,
+        "mean": 0.4004376726666563,
+        "p50": 0.4042537409999977,
+        "p95": 0.4161324840000225,
+        "min": 0.3809267929999487,
+        "max": 0.4161324840000225
+      },
+      "short_repeat_means_seconds": {
+        "n": 5,
+        "mean": 0.3520136857164159,
+        "p50": 0.3508635857184085,
+        "p95": 0.36142738571340616,
+        "min": 0.34307035714820294,
+        "max": 0.36142738571340616
+      },
+      "last20_minus_first20_pct": {
+        "n": 3,
+        "mean": -0.6203119729436374,
+        "p50": -1.711298156288038,
+        "p95": 2.6389703677287093,
+        "min": -2.7886081302715833,
+        "max": 2.6389703677287093
+      },
+      "long_minus_short_matching_seed_seconds": {
+        "n": 3,
+        "mean": 0.0508727726671521,
+        "p50": 0.05470509828661635,
+        "p95": 0.06118338385179478,
+        "min": 0.03672983586304518,
+        "max": 0.06118338385179478
+      },
+      "repeats": [
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q1000-r0",
+          "repeat": 0,
+          "seed": 26001,
+          "steps": 100,
+          "measured_seconds": 41.70056130000012,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.4161324840000225,
+            "p50": 0.45340280000004896,
+            "p95": 0.4888061999999991,
+            "min": 0.25921010000001843,
+            "max": 0.5112042999999176
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.4151082600000109,
+              "mean_loader_wait_seconds": 0.22908926000006885
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.42156178500006264,
+              "mean_loader_wait_seconds": 0.24549085500004822
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.4211160999999947,
+              "mean_loader_wait_seconds": 0.26020224999992936
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.41487175500001283,
+              "mean_loader_wait_seconds": 0.24000428999991072
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.40800452000003135,
+              "mean_loader_wait_seconds": 0.23293760000008207
+            }
+          ],
+          "first_recorded_block_seconds": 0.4151082600000109,
+          "last_recorded_block_seconds": 0.40800452000003135,
+          "last20_minus_first20_pct": -1.711298156288038
+        },
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q1000-r1",
+          "repeat": 1,
+          "seed": 26002,
+          "steps": 100,
+          "measured_seconds": 38.180144100000234,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.3809267929999487,
+            "p50": 0.42847314999994524,
+            "p95": 0.4697952000001351,
+            "min": 0.24004659999991418,
+            "max": 0.49118270000008124
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.38622421999996276,
+              "mean_loader_wait_seconds": 0.18947364999994534
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.38107348999990337,
+              "mean_loader_wait_seconds": 0.22504636000003303
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.3787934399999358,
+              "mean_loader_wait_seconds": 0.2333749100000432
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.3830888749999758,
+              "mean_loader_wait_seconds": 0.19612351000007494
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.3754539399999658,
+              "mean_loader_wait_seconds": 0.20613307499993425
+            }
+          ],
+          "first_recorded_block_seconds": 0.38622421999996276,
+          "last_recorded_block_seconds": 0.3754539399999658,
+          "last20_minus_first20_pct": -2.7886081302715833
+        },
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q1000-r2",
+          "repeat": 2,
+          "seed": 26003,
+          "steps": 100,
+          "measured_seconds": 40.513018999999986,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.4042537409999977,
+            "p50": 0.4509321999998974,
+            "p95": 0.48203749999993306,
+            "min": 0.23405090000005657,
+            "max": 0.5048678000002838
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.3901233650000222,
+              "mean_loader_wait_seconds": 0.17263367999996718
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.4084513199999947,
+              "mean_loader_wait_seconds": 0.208924289999959
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.4105164100000138,
+              "mean_loader_wait_seconds": 0.27014669500003946
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.41175900499999896,
+              "mean_loader_wait_seconds": 0.24043442999993658
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.4004186049999589,
+              "mean_loader_wait_seconds": 0.201930160000029
+            }
+          ],
+          "first_recorded_block_seconds": 0.3901233650000222,
+          "last_recorded_block_seconds": 0.4004186049999589,
+          "last20_minus_first20_pct": 2.6389703677287093
+        }
+      ]
+    },
+    "mobilenet_v2_cifar-w2-q2000": {
+      "complete": 3,
+      "long_repeat_means_seconds": {
+        "n": 3,
+        "mean": 0.29779015766666816,
+        "p50": 0.3028674839999803,
+        "p95": 0.30969724100003077,
+        "min": 0.2808057479999934,
+        "max": 0.30969724100003077
+      },
+      "short_repeat_means_seconds": {
+        "n": 5,
+        "mean": 0.24833872571387994,
+        "p50": 0.2421815142858707,
+        "p95": 0.2624194428540899,
+        "min": 0.2394234857097867,
+        "max": 0.2624194428540899
+      },
+      "last20_minus_first20_pct": {
+        "n": 3,
+        "mean": 0.9094548287736726,
+        "p50": 0.5420225064910785,
+        "p95": 1.8655529042839163,
+        "min": 0.3207890755460227,
+        "max": 1.8655529042839163
+      },
+      "long_minus_short_matching_seed_seconds": {
+        "n": 3,
+        "mean": 0.052092600523521805,
+        "p50": 0.061741498286038615,
+        "p95": 0.07027375529024407,
+        "min": 0.024262547994282735,
+        "max": 0.07027375529024407
+      },
+      "repeats": [
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q2000-r0",
+          "repeat": 0,
+          "seed": 26001,
+          "steps": 100,
+          "measured_seconds": 31.057131700000355,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.30969724100003077,
+            "p50": 0.309976300000244,
+            "p95": 0.3267596999999114,
+            "min": 0.24809649999997418,
+            "max": 0.3393002000002525
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.30795936500003335,
+              "mean_loader_wait_seconds": 0.1860812650000298
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.31164688500000465,
+              "mean_loader_wait_seconds": 0.18352157499996338
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.3084074600000122,
+              "mean_loader_wait_seconds": 0.18399979999999233
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.3115252300000293,
+              "mean_loader_wait_seconds": 0.18712654500004647
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.30894726500007436,
+              "mean_loader_wait_seconds": 0.18186947000003784
+            }
+          ],
+          "first_recorded_block_seconds": 0.30795936500003335,
+          "last_recorded_block_seconds": 0.30894726500007436,
+          "last20_minus_first20_pct": 0.3207890755460227
+        },
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q2000-r1",
+          "repeat": 1,
+          "seed": 26002,
+          "steps": 100,
+          "measured_seconds": 30.36905539999998,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.3028674839999803,
+            "p50": 0.30945600000018203,
+            "p95": 0.3271549999999479,
+            "min": 0.2316595000002053,
+            "max": 0.33677769999985685
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.3055780399999321,
+              "mean_loader_wait_seconds": 0.19675970500009043
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.2707103599999982,
+              "mean_loader_wait_seconds": 0.15291066999998293
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.31205311499995786,
+              "mean_loader_wait_seconds": 0.20175518499997908
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.3147171450000087,
+              "mean_loader_wait_seconds": 0.2012526249999155
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.3112787600000047,
+              "mean_loader_wait_seconds": 0.19735811999998987
+            }
+          ],
+          "first_recorded_block_seconds": 0.3055780399999321,
+          "last_recorded_block_seconds": 0.3112787600000047,
+          "last20_minus_first20_pct": 1.8655529042839163
+        },
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q2000-r2",
+          "repeat": 2,
+          "seed": 26003,
+          "steps": 100,
+          "measured_seconds": 28.165613199999825,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.2808057479999934,
+            "p50": 0.27781449999997676,
+            "p95": 0.31362769999986995,
+            "min": 0.22106710000025487,
+            "max": 0.3215884000001097
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.28002065999999104,
+              "mean_loader_wait_seconds": 0.18242318999996315
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.28038097999997263,
+              "mean_loader_wait_seconds": 0.17758170999991307
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.281938880000007,
+              "mean_loader_wait_seconds": 0.17620116999996754
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.2801497849999805,
+              "mean_loader_wait_seconds": 0.17722287500000675
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.28153843500001585,
+              "mean_loader_wait_seconds": 0.17658261999995375
+            }
+          ],
+          "first_recorded_block_seconds": 0.28002065999999104,
+          "last_recorded_block_seconds": 0.28153843500001585,
+          "last20_minus_first20_pct": 0.5420225064910785
+        }
+      ]
+    },
+    "mobilenet_v2_cifar-w2-q4000": {
+      "complete": 3,
+      "long_repeat_means_seconds": {
+        "n": 3,
+        "mean": 0.29297849866667247,
+        "p50": 0.2894034420000116,
+        "p95": 0.314724930000034,
+        "min": 0.27480712399997176,
+        "max": 0.314724930000034
+      },
+      "short_repeat_means_seconds": {
+        "n": 5,
+        "mean": 0.2410079914286533,
+        "p50": 0.24078155713920882,
+        "p95": 0.24795427143440715,
+        "min": 0.23375362857560894,
+        "max": 0.24795427143440715
+      },
+      "last20_minus_first20_pct": {
+        "n": 3,
+        "mean": 8.463465341476196,
+        "p50": 11.594916065609857,
+        "p95": 13.214473725197188,
+        "min": 0.5810062336215425,
+        "max": 13.214473725197188
+      },
+      "long_minus_short_matching_seed_seconds": {
+        "n": 3,
+        "mean": 0.05186781295558896,
+        "p50": 0.048621884860802794,
+        "p95": 0.07822785857806272,
+        "min": 0.028753695427901377,
+        "max": 0.07822785857806272
+      },
+      "repeats": [
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q4000-r0",
+          "repeat": 0,
+          "seed": 26001,
+          "steps": 100,
+          "measured_seconds": 31.55811619999986,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.314724930000034,
+            "p50": 0.3153559999998379,
+            "p95": 0.33562830000028043,
+            "min": 0.2681919999999991,
+            "max": 0.35559280000006765
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.31048376000003375,
+              "mean_loader_wait_seconds": 0.18769652499997846
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.31863741500001197,
+              "mean_loader_wait_seconds": 0.19773985999995602
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.3137648100000888,
+              "mean_loader_wait_seconds": 0.19177989499996784
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.31845097500001884,
+              "mean_loader_wait_seconds": 0.19535759999998845
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.3122876900000165,
+              "mean_loader_wait_seconds": 0.18922734499992658
+            }
+          ],
+          "first_recorded_block_seconds": 0.31048376000003375,
+          "last_recorded_block_seconds": 0.3122876900000165,
+          "last20_minus_first20_pct": 0.5810062336215425
+        },
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q4000-r1",
+          "repeat": 1,
+          "seed": 26002,
+          "steps": 100,
+          "measured_seconds": 29.040110099999765,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.2894034420000116,
+            "p50": 0.28414029999999,
+            "p95": 0.33181420000028083,
+            "min": 0.235232200000155,
+            "max": 0.35012219999998706
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.2757144149999931,
+              "mean_loader_wait_seconds": 0.16507757499996387
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.28674427500000094,
+              "mean_loader_wait_seconds": 0.172843045000036
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.2763070249999828,
+              "mean_loader_wait_seconds": 0.1576152500000262
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.3005682250000518,
+              "mean_loader_wait_seconds": 0.17434869000003345
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.30768327000002954,
+              "mean_loader_wait_seconds": 0.17261325499998748
+            }
+          ],
+          "first_recorded_block_seconds": 0.2757144149999931,
+          "last_recorded_block_seconds": 0.30768327000002954,
+          "last20_minus_first20_pct": 11.594916065609857
+        },
+        {
+          "id": "h27-mobilenet_v2_cifar-w2-q4000-r2",
+          "repeat": 2,
+          "seed": 26003,
+          "steps": 100,
+          "measured_seconds": 27.5749694000001,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.27480712399997176,
+            "p50": 0.2692565999998351,
+            "p95": 0.3207996999999523,
+            "min": 0.24079950000032113,
+            "max": 0.3773224999999911
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.2657709700000851,
+              "mean_loader_wait_seconds": 0.1649346250000235
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.26852862499988533,
+              "mean_loader_wait_seconds": 0.16215322000014112
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.2657363349999514,
+              "mean_loader_wait_seconds": 0.16288473999993586
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.27310848499998885,
+              "mean_loader_wait_seconds": 0.16849301499996727
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.30089120499994804,
+              "mean_loader_wait_seconds": 0.17421653000008064
+            }
+          ],
+          "first_recorded_block_seconds": 0.2657709700000851,
+          "last_recorded_block_seconds": 0.30089120499994804,
+          "last20_minus_first20_pct": 13.214473725197188
+        }
+      ]
+    },
+    "resnet18_cifar-w2-q1000": {
+      "complete": 3,
+      "long_repeat_means_seconds": {
+        "n": 3,
+        "mean": 0.36284969133333633,
+        "p50": 0.3603854719999981,
+        "p95": 0.3757221050000021,
+        "min": 0.3524414970000089,
+        "max": 0.3757221050000021
+      },
+      "short_repeat_means_seconds": {
+        "n": 5,
+        "mean": 0.33373648285466645,
+        "p50": 0.33516081427972366,
+        "p95": 0.3412131428527313,
+        "min": 0.3254838714284623,
+        "max": 0.3412131428527313
+      },
+      "last20_minus_first20_pct": {
+        "n": 3,
+        "mean": 4.455294997701621,
+        "p50": 0.32588302614388454,
+        "p95": 16.707640737656753,
+        "min": -3.6676387706957727,
+        "max": 16.707640737656753
+      },
+      "long_minus_short_matching_seed_seconds": {
+        "n": 3,
+        "mean": 0.03158788657356785,
+        "p50": 0.026957625571546573,
+        "p95": 0.04863370500189018,
+        "min": 0.019172329147266798,
+        "max": 0.04863370500189018
+      },
+      "repeats": [
+        {
+          "id": "h27-resnet18_cifar-w2-q1000-r0",
+          "repeat": 0,
+          "seed": 26001,
+          "steps": 100,
+          "measured_seconds": 37.645283399999926,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.3757221050000021,
+            "p50": 0.4037310499999194,
+            "p95": 0.4669033000000127,
+            "min": 0.2376368000000184,
+            "max": 0.49190569999996114
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.353314905000002,
+              "mean_loader_wait_seconds": 0.2744486549999806
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.37020488499997556,
+              "mean_loader_wait_seconds": 0.2545038449999993
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.35839904000002887,
+              "mean_loader_wait_seconds": 0.260463220000031
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.3843462050000085,
+              "mean_loader_wait_seconds": 0.2652382100000068
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.4123454899999956,
+              "mean_loader_wait_seconds": 0.3010260300000368
+            }
+          ],
+          "first_recorded_block_seconds": 0.353314905000002,
+          "last_recorded_block_seconds": 0.4123454899999956,
+          "last20_minus_first20_pct": 16.707640737656753
+        },
+        {
+          "id": "h27-resnet18_cifar-w2-q1000-r1",
+          "repeat": 1,
+          "seed": 26002,
+          "steps": 100,
+          "measured_seconds": 35.31378670000004,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.3524414970000089,
+            "p50": 0.3933145999999397,
+            "p95": 0.4396802999999636,
+            "min": 0.23714689999997063,
+            "max": 0.4500860000002831
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.3532402450000518,
+              "mean_loader_wait_seconds": 0.2765245749999622
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.35654230499999356,
+              "mean_loader_wait_seconds": 0.2552414499999941
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.3432213799999772,
+              "mean_loader_wait_seconds": 0.24943900000005215
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.35481216000000587,
+              "mean_loader_wait_seconds": 0.25826802000005955
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.35439139500001604,
+              "mean_loader_wait_seconds": 0.25558258500007014
+            }
+          ],
+          "first_recorded_block_seconds": 0.3532402450000518,
+          "last_recorded_block_seconds": 0.35439139500001604,
+          "last20_minus_first20_pct": 0.32588302614388454
+        },
+        {
+          "id": "h27-resnet18_cifar-w2-q1000-r2",
+          "repeat": 2,
+          "seed": 26003,
+          "steps": 100,
+          "measured_seconds": 36.10779820000016,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.3603854719999981,
+            "p50": 0.4018354499999077,
+            "p95": 0.4447947999997268,
+            "min": 0.23279279999997016,
+            "max": 0.4726917000002686
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.36786529000000884,
+              "mean_loader_wait_seconds": 0.29056936000010863
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.3600158899999769,
+              "mean_loader_wait_seconds": 0.2520348600000034
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.36778323500004717,
+              "mean_loader_wait_seconds": 0.2795769150000297
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.3518896249999216,
+              "mean_loader_wait_seconds": 0.23693752499998483
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.3543733200000361,
+              "mean_loader_wait_seconds": 0.24789075500009403
+            }
+          ],
+          "first_recorded_block_seconds": 0.36786529000000884,
+          "last_recorded_block_seconds": 0.3543733200000361,
+          "last20_minus_first20_pct": -3.6676387706957727
+        }
+      ]
+    },
+    "resnet18_cifar-w2-q2000": {
+      "complete": 3,
+      "long_repeat_means_seconds": {
+        "n": 3,
+        "mean": 0.29860473833333495,
+        "p50": 0.31417907100000775,
+        "p95": 0.31639854800001105,
+        "min": 0.2652365959999861,
+        "max": 0.31639854800001105
+      },
+      "short_repeat_means_seconds": {
+        "n": 5,
+        "mean": 0.24567298856979636,
+        "p50": 0.24774362857403634,
+        "p95": 0.2542983714208406,
+        "min": 0.229001985717332,
+        "max": 0.2542983714208406
+      },
+      "last20_minus_first20_pct": {
+        "n": 3,
+        "mean": 0.35249739456207835,
+        "p50": 1.4658158507079193,
+        "p95": 2.331381863403448,
+        "min": -2.7397055304251325,
+        "max": 2.331381863403448
+      },
+      "long_minus_short_matching_seed_seconds": {
+        "n": 3,
+        "mean": 0.05492340976259866,
+        "p50": 0.06210017657917044,
+        "p95": 0.08517708528267576,
+        "min": 0.017492967425949774,
+        "max": 0.08517708528267576
+      },
+      "repeats": [
+        {
+          "id": "h27-resnet18_cifar-w2-q2000-r0",
+          "repeat": 0,
+          "seed": 26001,
+          "steps": 100,
+          "measured_seconds": 31.492781399999785,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.31417907100000775,
+            "p50": 0.31485810000003767,
+            "p95": 0.3356254000000263,
+            "min": 0.25885969999990266,
+            "max": 0.3782144000001608
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.3127514250000331,
+              "mean_loader_wait_seconds": 0.2517348499999798
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.3125752150000153,
+              "mean_loader_wait_seconds": 0.23949929000004885
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.3133080399999244,
+              "mean_loader_wait_seconds": 0.2405886300001157
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.3122178200000462,
+              "mean_loader_wait_seconds": 0.23649203500001476
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.3200428550000197,
+              "mean_loader_wait_seconds": 0.24653090499998598
+            }
+          ],
+          "first_recorded_block_seconds": 0.3127514250000331,
+          "last_recorded_block_seconds": 0.3200428550000197,
+          "last20_minus_first20_pct": 2.331381863403448
+        },
+        {
+          "id": "h27-resnet18_cifar-w2-q2000-r1",
+          "repeat": 1,
+          "seed": 26002,
+          "steps": 100,
+          "measured_seconds": 31.713209900000038,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.31639854800001105,
+            "p50": 0.3184174499999699,
+            "p95": 0.33441920000041137,
+            "min": 0.27220230000011725,
+            "max": 0.34105060000001686
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.3142512750000151,
+              "mean_loader_wait_seconds": 0.26096692499993424
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.32096147999998265,
+              "mean_loader_wait_seconds": 0.2509573900000305
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.3141379049999614,
+              "mean_loader_wait_seconds": 0.24265061499995683
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.313784460000079,
+              "mean_loader_wait_seconds": 0.2414315100000522
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.31885762000001705,
+              "mean_loader_wait_seconds": 0.24857735000000503
+            }
+          ],
+          "first_recorded_block_seconds": 0.3142512750000151,
+          "last_recorded_block_seconds": 0.31885762000001705,
+          "last20_minus_first20_pct": 1.4658158507079193
+        },
+        {
+          "id": "h27-resnet18_cifar-w2-q2000-r2",
+          "repeat": 2,
+          "seed": 26003,
+          "steps": 100,
+          "measured_seconds": 26.593126799999936,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.2652365959999861,
+            "p50": 0.2652482999997119,
+            "p95": 0.2825140000004467,
+            "min": 0.23134540000000925,
+            "max": 0.30355610000015076
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.26866646500000113,
+              "mean_loader_wait_seconds": 0.21452533000001495
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.2693830799999432,
+              "mean_loader_wait_seconds": 0.20607995000004847
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.2678560700000389,
+              "mean_loader_wait_seconds": 0.19536783499995636
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.25897156999994875,
+              "mean_loader_wait_seconds": 0.19163446000000023
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.2613057949999984,
+              "mean_loader_wait_seconds": 0.19391085499992186
+            }
+          ],
+          "first_recorded_block_seconds": 0.26866646500000113,
+          "last_recorded_block_seconds": 0.2613057949999984,
+          "last20_minus_first20_pct": -2.7397055304251325
+        }
+      ]
+    },
+    "resnet18_cifar-w2-q4000": {
+      "complete": 3,
+      "long_repeat_means_seconds": {
+        "n": 3,
+        "mean": 0.27072070466667963,
+        "p50": 0.2694046329999901,
+        "p95": 0.27379371800004265,
+        "min": 0.26896376300000613,
+        "max": 0.27379371800004265
+      },
+      "short_repeat_means_seconds": {
+        "n": 5,
+        "mean": 0.24208688285517774,
+        "p50": 0.24397644285844372,
+        "p95": 0.24726364285535446,
+        "min": 0.23092648570725163,
+        "max": 0.24726364285535446
+      },
+      "last20_minus_first20_pct": {
+        "n": 3,
+        "mean": -0.8046712032993246,
+        "p50": -0.6663135019369176,
+        "p95": 0.252055429449004,
+        "min": -1.9997555374100602,
+        "max": 0.252055429449004
+      },
+      "long_minus_short_matching_seed_seconds": {
+        "n": 3,
+        "mean": 0.029400666575698526,
+        "p50": 0.0231937772896689,
+        "p95": 0.04286723229279102,
+        "min": 0.022140990144635664,
+        "max": 0.04286723229279102
+      },
+      "repeats": [
+        {
+          "id": "h27-resnet18_cifar-w2-q4000-r0",
+          "repeat": 0,
+          "seed": 26001,
+          "steps": 100,
+          "measured_seconds": 27.01111049999986,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.2694046329999901,
+            "p50": 0.2679472500000202,
+            "p95": 0.29469650000010006,
+            "min": 0.24326539999992747,
+            "max": 0.3171535000001313
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.2730831649999573,
+              "mean_loader_wait_seconds": 0.2180657450000126
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.26225541999996266,
+              "mean_loader_wait_seconds": 0.1987625049999906
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.2686783899999682,
+              "mean_loader_wait_seconds": 0.19990385999997215
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.2717426150000165,
+              "mean_loader_wait_seconds": 0.2012536450000198
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.2712635750000459,
+              "mean_loader_wait_seconds": 0.20199481500001185
+            }
+          ],
+          "first_recorded_block_seconds": 0.2730831649999573,
+          "last_recorded_block_seconds": 0.2712635750000459,
+          "last20_minus_first20_pct": -0.6663135019369176
+        },
+        {
+          "id": "h27-resnet18_cifar-w2-q4000-r1",
+          "repeat": 1,
+          "seed": 26002,
+          "steps": 100,
+          "measured_seconds": 27.449869100000342,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.27379371800004265,
+            "p50": 0.26892220000013367,
+            "p95": 0.314832000000024,
+            "min": 0.23727180000014414,
+            "max": 0.34057990000019345
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.2754771050000272,
+              "mean_loader_wait_seconds": 0.22219003999998677
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.2727776000000631,
+              "mean_loader_wait_seconds": 0.20613453999997092
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.2619909000000689,
+              "mean_loader_wait_seconds": 0.19519308999995247
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.2825515249999853,
+              "mean_loader_wait_seconds": 0.21489885500009223
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.2761714600000687,
+              "mean_loader_wait_seconds": 0.20800222500004112
+            }
+          ],
+          "first_recorded_block_seconds": 0.2754771050000272,
+          "last_recorded_block_seconds": 0.2761714600000687,
+          "last20_minus_first20_pct": 0.252055429449004
+        },
+        {
+          "id": "h27-resnet18_cifar-w2-q4000-r2",
+          "repeat": 2,
+          "seed": 26003,
+          "steps": 100,
+          "measured_seconds": 26.963987599999655,
+          "step_distribution": {
+            "n": 100,
+            "mean": 0.26896376300000613,
+            "p50": 0.26480655000000297,
+            "p95": 0.30983199999991484,
+            "min": 0.22015920000012557,
+            "max": 0.32947039999999106
+          },
+          "blocks": [
+            {
+              "first_step": 1,
+              "last_step": 20,
+              "mean_step_seconds": 0.2688346099999762,
+              "mean_loader_wait_seconds": 0.21587169500010078
+            },
+            {
+              "first_step": 21,
+              "last_step": 40,
+              "mean_step_seconds": 0.2617606949999981,
+              "mean_loader_wait_seconds": 0.19875556500005587
+            },
+            {
+              "first_step": 41,
+              "last_step": 60,
+              "mean_step_seconds": 0.2890753750000613,
+              "mean_loader_wait_seconds": 0.21921244500003922
+            },
+            {
+              "first_step": 61,
+              "last_step": 80,
+              "mean_step_seconds": 0.26168955999996796,
+              "mean_loader_wait_seconds": 0.1939823250000245
+            },
+            {
+              "first_step": 81,
+              "last_step": 100,
+              "mean_step_seconds": 0.26345857500002695,
+              "mean_loader_wait_seconds": 0.19605972500007737
+            }
+          ],
+          "first_recorded_block_seconds": 0.2688346099999762,
+          "last_recorded_block_seconds": 0.26345857500002695,
+          "last20_minus_first20_pct": -1.9997555374100602
+        }
+      ]
+    }
+  },
+  "paired_quota_contrasts": {
+    "resnet18_cifar-q2000-minus-q1000": {
+      "n": 3,
+      "mean": -0.06424495300000138,
+      "p50": -0.061543033999994334,
+      "p95": -0.036042948999997826,
+      "min": -0.09514887600001198,
+      "max": -0.036042948999997826
+    },
+    "resnet18_cifar-q4000-minus-q1000": {
+      "n": 3,
+      "mean": -0.09212898666665671,
+      "p50": -0.09142170899999197,
+      "p95": -0.07864777899996622,
+      "min": -0.10631747200001196,
+      "max": -0.07864777899996622
+    },
+    "mobilenet_v2_cifar-q2000-minus-q1000": {
+      "n": 3,
+      "mean": -0.10264751499998814,
+      "p50": -0.10643524299999174,
+      "p95": -0.07805930899996838,
+      "min": -0.12344799300000431,
+      "max": -0.07805930899996838
+    },
+    "mobilenet_v2_cifar-q4000-minus-q1000": {
+      "n": 3,
+      "mean": -0.10745917399998385,
+      "p50": -0.10140755399998852,
+      "p95": -0.09152335099993708,
+      "min": -0.12944661700002597,
+      "max": -0.09152335099993708
+    }
+  }
+}
