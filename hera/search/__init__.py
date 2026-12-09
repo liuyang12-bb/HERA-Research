@@ -1,6 +1,6 @@
 """Budgeted, accountable search over the indexed placement and hard admission paths."""
 
-from collections import OrderedDict
+from collections import Counter, OrderedDict
 from dataclasses import dataclass
 from time import perf_counter_ns
 
@@ -120,6 +120,7 @@ class AnytimeSearch:
         chosen=None
         best=None
         evaluations=[]
+        gate_rejections=Counter()
         audits=[]
         feasible=checked_unknown=0
         fragment_calls=fragment_limited=fragment_ns=feasible_ns=ranking_ns=0
@@ -151,6 +152,9 @@ class AnytimeSearch:
                 evaluations.append((plan.fingerprint,instance.allocation.placement.placement_id,report.status))
                 if report.status==FeasibilityStatus.UNKNOWN or instance.iteration_seconds is None:
                     checked_unknown+=1
+                if report.status!=FeasibilityStatus.PASS:
+                    gate_rejections.update(check.subject.split("/",1)[0] if check.code == "CAPACITY_EXCEEDED"
+                                           else check.code for check in report.checks if check.status != FeasibilityStatus.PASS)
                 if report.status!=FeasibilityStatus.PASS or fastest is None or instance.iteration_seconds is None:
                     continue
                 feasible+=1
@@ -188,7 +192,7 @@ class AnytimeSearch:
                 "UNKNOWN" if checked_unknown else "NO_FEASIBLE_PLACEMENT")
         return SearchResult(chosen,status,complete,{
             "plans_available":len(all_plans),"plans_omitted":omitted_plans,"feasible":feasible,
-            "feasibility_calls":calls,"node_candidates":sum(a.possible_nodes for a in audits),
+            "evaluated_gate_rejections":dict(sorted(gate_rejections.items())), "feasibility_calls":calls,"node_candidates":sum(a.possible_nodes for a in audits),
             "nodes_retained":sum(a.selected_nodes for a in audits),"nodes_unknown":sum(a.unknown_nodes for a in audits),
             "placement_branches":sum(a.explored_branches for a in audits),
             "branch_prunes":sum(a.pruned_branches for a in audits),"dropped_node_sample":[n for a in audits for n in a.dropped_shapes],

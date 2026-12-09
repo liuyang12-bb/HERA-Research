@@ -1,0 +1,882 @@
+D:\科研启航\ArenaRubick\upstream\arena\scheduler.py:1334: SyntaxWarning: invalid escape sequence '\e'
+  - Global migration num = \eta_g / \sum_i (gpu_num_i)
+
+[I] Scheduling Job alias 'j00' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0006191730499267578 s.
+
+[I] Scheduling Job alias 'j00' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0013310909271240234 s.
+
+[I] Scheduling Job alias 'j01' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j01' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.000263214111328125 s.
+
+[I] Scheduling Job alias 'j01' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j01' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002567768096923828 s.
+
+[I] Scheduling Job alias 'j02' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j02' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002834796905517578 s.
+
+[I] Scheduling Job alias 'j02' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j02' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00023102760314941406 s.
+
+[I] Scheduling Job alias 'j03' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j03' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00024390220642089844 s.
+
+[I] Scheduling Job alias 'j03' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j03' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002231597900390625 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00033664703369140625 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003185272216796875 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00030112266540527344 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0004665851593017578 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003788471221923828 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002989768981933594 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002894401550292969 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002913475036621094 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003597736358642578 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0005674362182617188 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0005648136138916016 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003085136413574219 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002961158752441406 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002944469451904297 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029850006103515625 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003108978271484375 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029277801513671875 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029277801513671875 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002894401550292969 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002911090850830078 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029468536376953125 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029921531677246094 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00028896331787109375 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00045037269592285156 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.000396728515625 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0004024505615234375 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003752708435058594 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003750324249267578 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003719329833984375 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003921985626220703 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003654956817626953 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003521442413330078 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003559589385986328 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003566741943359375 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00032830238342285156 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003743171691894531 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0005338191986083984 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00043511390686035156 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003490447998046875 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00031256675720214844 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00030922889709472656 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.000335693359375 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00033354759216308594 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003001689910888672 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002932548522949219 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029540061950683594 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003116130828857422 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002968311309814453 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003154277801513672 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003876686096191406 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0006115436553955078 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00030732154846191406 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00024080276489257812 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00022482872009277344 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003178119659423828 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003159046173095703 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002942085266113281 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00030612945556640625 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00028896331787109375 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002987384796142578 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002868175506591797 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00031447410583496094 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.000331878662109375 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0004794597625732422 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00040411949157714844 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003287792205810547 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002415180206298828 s.
+
+[I] Scheduling Job alias 'j06' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00022530555725097656 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003402233123779297 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.000316619873046875 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002925395965576172 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002980232238769531 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002884864807128906 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002930164337158203 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002892017364501953 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003209114074707031 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029778480529785156 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0008852481842041016 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002505779266357422 s.
+
+[I] Scheduling Job alias 'j07' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00036907196044921875 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003204345703125 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003018379211425781 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002932548522949219 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003113746643066406 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002930164337158203 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002951622009277344 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00028967857360839844 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002925395965576172 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00023365020751953125 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00022363662719726562 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00042939186096191406 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00031948089599609375 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002968311309814453 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00033354759216308594 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00029206275939941406 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002932548522949219 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00023484230041503906 s.
+
+[I] Scheduling Job alias 'j09' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002224445343017578 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003159046173095703 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00030159950256347656 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0002932548522949219 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0003790855407714844 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002334117889404297 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002372264862060547 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.0005810260772705078 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.00032639503479003906 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.000247955322265625 s.
+
+[I] Scheduling Job alias 'j11' | Model name: wide_resnet__500M | Batch size: 256 | Job GPU type: v100 | Job GPU num: 2
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0002448558807373047 s.

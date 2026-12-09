@@ -4,6 +4,7 @@ from dataclasses import dataclass, replace
 from hashlib import sha256
 
 from hera.ledger.indexed import ResourceStateSummary
+from hera.placement import JointPlacementOptimizer
 from hera.resources import FeasibilityStatus, ResourceKey, ResourceKind
 from hera.resources.feasibility import resolve_candidate_constraints
 from hera.resources.gpu_equivalence import gpu_class
@@ -98,7 +99,8 @@ class DemandIndex:
                 for sku in allocation.plan.gpu.skus:
                     self.by_sku[sku].add(probe.label)
                 flat = resolve_candidate_constraints(allocation, empty)
-                signature = DemandSignature(flat.result().status, flat.resource_claims())
+                static_status = JointPlacementOptimizer.evaluate(allocation, empty).status
+                signature = DemandSignature(static_status, flat.resource_claims())
                 if option.candidate_id in probe.equivalent_candidate_ids:
                     if signature.static_status == PASS:
                         signature = self._compress(signature)

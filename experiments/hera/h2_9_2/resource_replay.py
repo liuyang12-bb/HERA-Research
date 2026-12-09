@@ -2,7 +2,7 @@
 from collections import Counter
 from dataclasses import asdict, dataclass
 from itertools import groupby
-from math import floor
+from math import floor, isfinite
 from time import perf_counter_ns, process_time_ns
 
 from adapters.budget import search_settings
@@ -16,7 +16,7 @@ from experiments.hera.h2_8.fixture import probes
 from experiments.hera.h2_9_2.resource_fixture import build
 from hera.catalog import CandidateCatalog
 from hera.ledger import AdmissionRejected
-from hera.ledger.indexed import IndexedResourceLedger
+from hera.ledger.indexed import IndexedResourceLedger, ResourceStateSummary
 from hera.placement import JointPlacementOptimizer
 from hera.resources import ResourceKind
 from hera.scheduler.scalable import ScalableScheduler
@@ -97,20 +97,26 @@ class HeraEpisode:
 class RubickEpisode:
     label = RUBICK_LABEL
 
-    def __init__(self, snapshot, templates, spec, *, fallback_config=None):
+    def __init__(self, snapshot, templates, spec, *, fallback_config=None, profile_view=None):
         self.official = RubickPolicy()
         self.fallback_config = fallback_config
         self.label = FALLBACK_LABEL if fallback_config else RUBICK_LABEL
         self.node_ids = tuple(range(len(snapshot.nodes)))
         self.ledger = IndexedResourceLedger(snapshot)
         self.templates = templates
-        self.batch = spec["batch"]
+        self.plan_key = "plan_id" if profile_view else "plan"
         self.cpu_unit = spec["rubick_cpu_m_per_accounting_unit"]
         self.ram_unit = spec["rubick_host_gib_per_accounting_unit"] * GIB
-        self.offers = {kind: {row["gpu"]: row for row in family["plans"]
-                             if row["id"] in family["rubick_visible_offer"]}
-                       for kind, family in spec["workloads"].items()}
-        self.matrices = {kind: projected_matrix(offers, self.batch) for kind, offers in self.offers.items()}
+        if profile_view is None:
+            projections = {kind: (spec["batch"], {row["gpu"]: row for row in family["plans"]
+                                                   if row["id"] in family["rubick_visible_offer"]})
+                           for kind, family in spec["workloads"].items()}
+        else:
+            projections = profile_view.rubick_offers()
+        self.offers = {kind: offers for kind, (_, offers) in projections.items()}
+        self.batches = {kind: batch for kind, (batch, _) in projections.items()}
+        self.matrices = {kind: projected_matrix(offers, self.batches[kind])
+                         for kind, offers in self.offers.items()}
         module = self.official.job_module
         self.nodes = add_padding(module, {
             index: module.NodeInfo({"gpu": len(node.gpus),
@@ -131,6 +137,10 @@ class RubickEpisode:
                          "plan_projection": {k: {g: row["id"] for g, row in offers.items()}
                                              for k, offers in self.offers.items()},
                          "running_resize_or_preemption": "UNSUPPORTED_IN_COMMON_EXECUTION"}
+        if profile_view:
+            self.metadata.update(profile_view.describe())
+            self.metadata["solver_only_indices"] = {"-1": "infeasible sentinel", "0": "no allocation",
+                                                   "3..8": "slope probes aliased to the last supported two-card point"}
         if fallback_config:
             self.metadata["fallback_settings"] = asdict(fallback_config)
             self.metadata["timing_scope"]["fallback"] = "nested fixed-order checks after all native proposals"
@@ -147,13 +157,14 @@ class RubickEpisode:
         for key, entry in active.items():
             job = running.get(key)
             steps = job.attained(at) if job else 0
+            batch = self.batches[entry.kind]
             jobs[key] = job_info(self.official.job_module, entry.kind, self.matrices[entry.kind],
                                  self.matrices[entry.kind][1][1][0][0], age=at-entry.arrival,
-                                 batch=self.batch, steps=steps,
-                                 throughput=self.batch / job.allocation["step_s"] if job else 0)
+                                 batch=batch, steps=steps,
+                                 throughput=batch / job.allocation["step_s"] if job else 0)
             jobs[key].remaining_optimizer_steps = entry.job.remaining_optimizer_steps - steps
         accepted = {key: job.allocation for key, job in running.items()}
-        previous = feedback(accepted, self.cpu_unit, self.ram_unit)
+        previous = feedback(accepted, self.cpu_unit, self.ram_unit, plan_key=self.plan_key)
         self.official.reconcile(active, accepted)
         proposal, call = self.official.optimize(jobs, self.nodes, previous)
         for key, row in call["input_jobs"].items():
@@ -187,7 +198,7 @@ class RubickEpisode:
             fallback["fallback"] = {"timing_role": "subphase", **clocks, **details}
         statuses = self.official.reconcile(active, accepted)
         return starts, {"decisions": decisions, "official_call": {"timing_role": "subphase", **call},
-                        "next_previous": feedback(accepted, self.cpu_unit, self.ram_unit),
+                        "next_previous": feedback(accepted, self.cpu_unit, self.ram_unit, plan_key=self.plan_key),
                         "status_after_admission": statuses, **fallback}
 
     def _attempt(self, entry, plan, node_id, *, gpu_count=None):
@@ -240,9 +251,7 @@ def change_occupancy(occupied, capacities, allocation, direction):
             raise RuntimeError(f"Invalid executor occupancy for {kind}")
 
 
-def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallback_config=None, menu="full"):
-    wall_started, cpu_started = perf_counter_ns(), process_time_ns()
-    observer = ReplayDiagnostics(diagnostics, sample_limits)
+def _h292_episode(spec, condition, policy, fallback_config, menu):
     snapshot, catalog, templates, works, trace = build(spec, condition)
     if menu != "full" and (menu != "fast-wide" or policy != "hera"):
         raise ValueError("The candidate menu control applies only to HERA")
@@ -259,6 +268,21 @@ def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallb
         engine = RubickEpisode(snapshot, templates, spec, fallback_config=fallback_config)
     else:
         raise ValueError(f"Unknown common resource policy: {policy}")
+    return snapshot, catalog, trace, engine
+
+
+def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallback_config=None, menu="full"):
+    def prepare():
+        return _h292_episode(spec, condition, policy, fallback_config, menu)
+
+    return run_prepared(spec, condition, policy, prepare, diagnostics=diagnostics, sample_limits=sample_limits)
+
+
+def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_limits=None):
+    """Run the same event order, atomic gate and time model for prepared adapters."""
+    wall_started, cpu_started = perf_counter_ns(), process_time_ns()
+    observer = ReplayDiagnostics(diagnostics, sample_limits)
+    snapshot, catalog, trace, engine = prepare()
     executor_init_wall = perf_counter_ns() - wall_started
     executor_init_cpu = process_time_ns() - cpu_started
     by_time = {at: list(entries) for at, entries in groupby(trace, key=lambda entry: entry.arrival)}
@@ -278,13 +302,22 @@ def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallb
             capacities[key.kind] += amount
 
     retries = 0
-    while by_time or active or (waiting and engine.retry_needed and retries < 3):
+    retry_events = []
+    max_retries, retry_delay = spec.get("max_idle_retries", 3), spec.get("retry_delay_s", 1)
+    if type(max_retries) is not int or max_retries < 0 or not isfinite(retry_delay) or retry_delay <= 0:
+        raise ValueError("The shared executor needs a finite nonnegative retry count and positive delay")
+    stopped = "NO_FUTURE_EVENT"
+    while by_time or active or (waiting and engine.retry_needed and retries < max_retries):
         candidates = list(by_time) + [job.end for job in active.values()]
-        if waiting and engine.retry_needed and retries < 3:
-            candidates.append(now + 1)
+        retry_at = now + retry_delay if waiting and engine.retry_needed and retries < max_retries else None
+        if retry_at is not None:
+            candidates.append(retry_at)
         tick = min(candidates)
         if tick > spec["horizon_s"]:
+            stopped = "HORIZON_LIMIT"
             break
+        if tick == retry_at:
+            retry_events.append(tick)
         for kind in RESOURCES:
             integrated[kind] += (tick - now) * occupied[kind]
         now = tick
@@ -295,7 +328,7 @@ def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallb
             jrows[key].update(completion_s=now, post_start_pause_s=0.0)
         arrivals = by_time.pop(tick, [])
         waiting.update((entry.job.job_id, entry) for entry in arrivals)
-        if waiting or (active and policy != "hera"):
+        if waiting or (active and policy in ("rubick", "rubick-fallback")):
             observations = {}
             if diagnostics != "off":
                 before, clocks = measured(probe_pending, engine.ledger, catalog, waiting, observer)
@@ -344,16 +377,20 @@ def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallb
     scopes = ("gpu", "cpu", "ram")
     reservations = {name: (ratios[kind], f"shared ledger {kind} integral / capacity-time")
                     for name, kind in zip(scopes, RESOURCES, strict=True)}
-    metrics = summarize("hera" if policy == "hera" else "rubick", jobs, rounds, reservations,
-                        "HERA native scheduling" if policy == "hera" else "Rubick official policy + shared admission")
+    system = "rubick" if policy == "rubick-fallback" else policy
+    timing_scope = engine.metadata.get("timing_scope", {}).get("total", f"{system} scheduling")
+    metrics = summarize(system, jobs, rounds, reservations, timing_scope)
     timing = {"initialization_wall_ns": executor_init_wall, "initialization_cpu_ns": executor_init_cpu,
               "scheduler_core_wall_ns": metrics["scheduler_wall_time"].value,
               "scheduler_core_cpu_ns": metrics["scheduler_cpu_time"].value,
               "diagnostics_wall_ns": observer.wall_ns, "diagnostics_cpu_ns": observer.cpu_ns}
-    if fallback_config:
+    if policy == "rubick-fallback":
         timing["fallback_phase_wall_ns"] = sum(row.get("fallback", {}).get("scheduler_wall_ns", 0) for row in rounds)
         timing["fallback_phase_cpu_ns"] = sum(row.get("fallback", {}).get("scheduler_cpu_ns", 0) for row in rounds)
-    result = {"policy": engine.label, "condition": condition, "data_class": "SYNTHETIC_FIXTURE",
+    if waiting and engine.retry_needed and retries >= max_retries and stopped != "HORIZON_LIMIT":
+        stopped = "RETRY_LIMIT"
+    incomplete_reasons = explain_incomplete(snapshot, catalog, waiting, rounds, stopped)
+    result = {"policy": engine.label, "condition": condition, "data_class": spec.get("data_class", "SYNTHETIC_FIXTURE"),
             "metadata": engine.metadata, "jobs": jobs, "rounds": rounds,
             "timing": timing, "diagnostics": observer.describe(),
             "metrics": {key: asdict(metric) for key, metric in metrics.items()},
@@ -362,9 +399,43 @@ def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallb
             "scheduler_candidate_evaluations": (sum(row.get("round_evaluated", 0) for row in rounds)
                                                 if policy == "hera" else None),
             "termination": "COMPLETE" if not unscheduled else "INCOMPLETE",
+            "stop_reason": "ALL_JOBS_COMPLETE" if not unscheduled else stopped,
+            "retry_events_s": retry_events, "incomplete_waiting_reasons": incomplete_reasons,
             "uncompleted_jobs": unscheduled, "never_submitted_before_stop": sorted(
                 entry.job.job_id for entries in by_time.values() for entry in entries),
             "waiting_at_end": list(waiting), "active_leases_at_end": sorted(live),
             "claims_at_end": {str(key): value for key, value in end_state.usage().items()}}
     timing.update(end_to_end_wall_ns=perf_counter_ns()-wall_started, end_to_end_cpu_ns=process_time_ns()-cpu_started)
     return result
+
+
+def explain_incomplete(inventory, catalog, waiting, rounds, stopped):
+    """Only on an incomplete run, distinguish permanent capacity from a deferred choice."""
+    if not waiting:
+        return {}
+    latest = {}
+    for row in rounds:
+        latest.update((item["job"], item["status"]) for item in row.get("decisions", ()))
+    empty = ResourceStateSummary(inventory)
+    reasons = {}
+    for key, entry in waiting.items():
+        single_node_plans = [t for t in catalog.for_job(entry.job, pareto=False) if len(t.plan.gpu.groups) == 1]
+        all_plans_single_node = len(single_node_plans) == len(catalog.for_job(entry.job, pareto=False))
+        possible = set()
+        for template in single_node_plans:
+            for node in empty.nodes:
+                candidate = instance_on(empty, template, entry.job, node)
+                if candidate:
+                    possible.add(JointPlacementOptimizer.evaluate(candidate.allocation, empty).status)
+        last = latest.get(key)
+        if all_plans_single_node and possible <= {"FAIL"} and not any(t.allowed_placements is not None
+                                                                       for t in single_node_plans):
+            reason = "NO_PLAN_FITS_EMPTY_INVENTORY"
+        elif stopped == "RETRY_LIMIT" or last == "SEARCH_INCOMPLETE":
+            reason = "SEARCH_BUDGET_OR_RETRY_LIMIT"
+        elif "PASS" in possible:
+            reason = "NOT_ADMITTED_DESPITE_STATIC_FEASIBILITY"
+        else:
+            reason = "FEASIBILITY_UNRESOLVED"
+        reasons[key] = {"reason": reason, "last_decision": last}
+    return reasons

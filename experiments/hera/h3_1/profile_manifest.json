@@ -1,0 +1,160 @@
+{
+  "schema_version": 1,
+  "base": "9a511b0717254e0755314778fdb33396367a0539",
+  "source": {
+    "repository": "sjtu-epcc/arena",
+    "commit": "87b09e9109158e351803a940ef089b75d581485a",
+    "database": "upstream/arena/database/prof_database.pkl",
+    "raw_root": "upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100",
+    "layer": "optimal",
+    "framework": "JAX/Alpa artifact workflow",
+    "step_interpretation": "One Arena training iteration per common optimizer-step counter under its fixed global batch; accumulation identity unavailable"
+  },
+  "cluster": {
+    "nodes": 4,
+    "gpus_per_node": 2,
+    "sku": "v100",
+    "vram_gib_per_gpu": 16
+  },
+  "workloads": {
+    "bert_760M_128": {
+      "model": "bert",
+      "version": "760M",
+      "batch": 128,
+      "base_cpu_m": 1000,
+      "cpu_m_per_gpu": 2000,
+      "base_ram_gib": 4,
+      "ram_gib_per_gpu": 5,
+      "vram_gib_per_gpu": 9
+    },
+    "wide_resnet_500M_256": {
+      "model": "wide_resnet",
+      "version": "500M",
+      "batch": 256,
+      "base_cpu_m": 1000,
+      "cpu_m_per_gpu": 2500,
+      "base_ram_gib": 5,
+      "ram_gib_per_gpu": 7,
+      "vram_gib_per_gpu": 10
+    }
+  },
+  "model_contract": {
+    "cpu": "CPU millicores per node = base_cpu_m + allocated_GPU_count × cpu_m_per_gpu",
+    "ram": "Host RAM bytes per node = (base_ram_gib + allocated_GPU_count × ram_gib_per_gpu) × 2^30",
+    "vram": "VRAM bytes per GPU = workload.vram_gib_per_gpu × 2^30",
+    "lean": {
+      "gpu": 1,
+      "cpu_m": 1500,
+      "host_ram_gib": 5,
+      "step_multiplier": 1.25,
+      "applicability": "Synthetic single-GPU slow/low-host variant, without any measured offload or checkpoint setting"
+    }
+  },
+  "capacities": {
+    "roomy": {
+      "cpu_m": 9000,
+      "ram_gib": 32
+    },
+    "cpu-tight": {
+      "cpu_m": 9000,
+      "ram_gib": 32,
+      "node_overrides": {
+        "n2": {
+          "cpu_m": 4000
+        },
+        "n3": {
+          "cpu_m": 4000
+        }
+      }
+    },
+    "ram-tight": {
+      "cpu_m": 9000,
+      "ram_gib": 32,
+      "node_overrides": {
+        "n2": {
+          "ram_gib": 12
+        },
+        "n3": {
+          "ram_gib": 12
+        }
+      }
+    }
+  },
+  "trace": [
+    [
+      0,
+      "bert_760M_128",
+      10
+    ],
+    [
+      0,
+      "wide_resnet_500M_256",
+      12
+    ],
+    [
+      0,
+      "bert_760M_128",
+      9
+    ],
+    [
+      0,
+      "wide_resnet_500M_256",
+      11
+    ],
+    [
+      20,
+      "bert_760M_128",
+      8
+    ],
+    [
+      20,
+      "bert_760M_128",
+      9
+    ],
+    [
+      20,
+      "wide_resnet_500M_256",
+      8
+    ],
+    [
+      20,
+      "wide_resnet_500M_256",
+      8
+    ],
+    [
+      45,
+      "bert_760M_128",
+      7
+    ],
+    [
+      45,
+      "wide_resnet_500M_256",
+      9
+    ],
+    [
+      60,
+      "bert_760M_128",
+      11
+    ],
+    [
+      60,
+      "wide_resnet_500M_256",
+      10
+    ]
+  ],
+  "rubick_cpu_m_per_accounting_unit": 500,
+  "rubick_host_gib_per_accounting_unit": 1,
+  "fallback": {
+    "max_candidates_per_job": 6,
+    "max_checks_per_round": 24,
+    "time_budget_ms": 8
+  },
+  "execution": {
+    "horizon_s": 3600,
+    "retry_delay_s": 1,
+    "max_idle_retries": 3,
+    "diagnostics": "off",
+    "common_run_budget": "deterministic_replay",
+    "smoke_budget": "bounded"
+  }
+}

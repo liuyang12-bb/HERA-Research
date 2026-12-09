@@ -44,7 +44,7 @@ def add_padding(job_module, nodes):
     return {i: nodes.get(i) or job_module.NodeInfo(empty.copy(), False) for i in range(8)}
 
 
-def feedback(accepted, cpu_unit, ram_unit):
+def feedback(accepted, cpu_unit, ram_unit, *, plan_key="plan"):
     """Create fresh native list accounting from actual active ledger-backed allocations."""
     previous = {key: {} for key in NATIVE_KEYS}
     for key, row in accepted.items():
@@ -55,7 +55,7 @@ def feedback(accepted, cpu_unit, ram_unit):
         previous["gpu"][key] = [node] * row["gpu_count"]
         previous["cpu"][key] = [node] * (cpu // cpu_unit)
         previous["mem"][key] = [node] * (ram // ram_unit)
-        previous["exec_plan"][key] = (row["plan"],)
+        previous["exec_plan"][key] = (row[plan_key],)
     return previous
 
 
