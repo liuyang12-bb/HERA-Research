@@ -37,7 +37,7 @@ def fallback_options(original, fast_plan, node_ids):
 def feasible_fallback(config, decisions, active, accepted, offers, node_ids, admit, *,
                       checked=None, clock=perf_counter_ns):
     """Run after all native proposals were tried. Always keep the first feasible result."""
-    started_at = clock()
+    deadline = clock() + config.time_budget_ms * 1_000_000
     # Failed choices remain failures as reservations consume resources. An actual release
     # invalidates the remembered sweep in the episode, so newly feasible options can be revisited.
     checked = {} if checked is None else checked
@@ -49,7 +49,12 @@ def feasible_fallback(config, decisions, active, accepted, offers, node_ids, adm
 
     starts, attempts, per_job_limits = [], [], []
     exhaustion = None
+    visited_jobs = visited_candidates = seen_skips = 0
     for key in chain(rejected, unoffered):
+        visited_jobs += 1
+        if clock() >= deadline:
+            exhaustion = "ROUND_TIME"
+            break
         if key in accepted:
             continue
         entry = active[key]
@@ -57,13 +62,15 @@ def feasible_fallback(config, decisions, active, accepted, offers, node_ids, adm
         seen = checked.setdefault(key, set())
         job_checks = 0
         for plan, node in fallback_options(original[key], fast, node_ids):
+            visited_candidates += 1
+            if clock() >= deadline:
+                exhaustion = "ROUND_TIME"
+                break
             if (plan, node) in seen:
+                seen_skips += 1
                 continue
             if len(attempts) >= config.max_checks_per_round:
                 exhaustion = "ROUND_CHECKS"
-                break
-            if clock() - started_at >= config.time_budget_ms * 1_000_000:
-                exhaustion = "ROUND_TIME"
                 break
             if job_checks >= config.max_candidates_per_job:
                 per_job_limits.append(key)
@@ -81,4 +88,5 @@ def feasible_fallback(config, decisions, active, accepted, offers, node_ids, adm
             break
     return starts, {"checks": len(attempts), "successes": len(starts), "attempts": attempts,
                     "job_limit_hits": per_job_limits, "round_exhaustion": exhaustion,
+                    "visited_jobs": visited_jobs, "visited_candidates": visited_candidates, "seen_skips": seen_skips,
                     "retry_needed": bool(exhaustion or per_job_limits)}
