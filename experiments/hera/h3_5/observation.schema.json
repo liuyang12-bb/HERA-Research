@@ -1,0 +1,390 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "HERA H3.5 measured GPU training observation",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "source_class",
+    "group_id",
+    "worker_id",
+    "repeat",
+    "seed",
+    "plan_name",
+    "scope",
+    "host_label",
+    "config_sha256",
+    "collector_files",
+    "workload",
+    "dataset",
+    "device",
+    "runtime",
+    "control",
+    "semantics",
+    "steady_wall_s",
+    "cpu",
+    "ram",
+    "gpu",
+    "phases",
+    "warmup",
+    "steps",
+    "samples"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "source_class": {
+      "const": "MEASURED_TRAINING"
+    },
+    "group_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "worker_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "repeat": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "seed": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "plan_name": {
+      "enum": [
+        "normal",
+        "cpu-lean"
+      ]
+    },
+    "scope": {
+      "enum": [
+        "SOLO",
+        "DUAL_DISTINCT_GPU"
+      ]
+    },
+    "host_label": {
+      "type": "string",
+      "minLength": 1
+    },
+    "config_sha256": {
+      "$ref": "#/$defs/hash"
+    },
+    "collector_files": {
+      "type": "object",
+      "minProperties": 5,
+      "additionalProperties": {
+        "$ref": "#/$defs/hash"
+      }
+    },
+    "workload": {
+      "type": "object",
+      "required": [
+        "model",
+        "global_batch",
+        "microbatch",
+        "accumulation",
+        "precision",
+        "optimizer",
+        "workers",
+        "pin_memory",
+        "deterministic_cudnn",
+        "cublas_workspace_config"
+      ]
+    },
+    "dataset": {
+      "type": "object",
+      "required": [
+        "dataset",
+        "split",
+        "member",
+        "archive_sha256",
+        "content_sha256"
+      ],
+      "properties": {
+        "archive_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "content_sha256": {
+          "$ref": "#/$defs/hash"
+        }
+      }
+    },
+    "device": {
+      "type": "object",
+      "required": [
+        "uuid",
+        "pci_bus_id",
+        "sku",
+        "driver",
+        "count",
+        "vram_capacity_bytes",
+        "allocator_limit_bytes",
+        "cuda_visible_devices"
+      ],
+      "properties": {
+        "count": {
+          "const": 1
+        },
+        "vram_capacity_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "uuid": {
+          "type": "string",
+          "pattern": "^GPU-"
+        },
+        "sku": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "runtime": {
+      "type": "object",
+      "required": [
+        "python",
+        "torch",
+        "torchvision",
+        "cuda",
+        "cudnn",
+        "numpy",
+        "pillow",
+        "psutil"
+      ]
+    },
+    "control": {
+      "type": "object",
+      "required": [
+        "parent",
+        "child_requested_bp",
+        "child_readback_bp",
+        "unit",
+        "affinity",
+        "effective_system_bp",
+        "child_commit_limit_bytes"
+      ],
+      "properties": {
+        "unit": {
+          "const": "windows_job_cycle_basis_points"
+        },
+        "child_requested_bp": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "child_readback_bp": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 10000
+        },
+        "effective_system_bp": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 1
+        },
+        "child_commit_limit_bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "affinity": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "parent": {
+          "type": "object",
+          "required": [
+            "unit",
+            "requested_bp",
+            "readback_bp",
+            "basis",
+            "commit_limit_bytes",
+            "ambient_job_before_attach",
+            "ambient_immediate_cpu_rate",
+            "scope"
+          ]
+        }
+      }
+    },
+    "semantics": {
+      "type": "object",
+      "required": [
+        "sample_order",
+        "initial_state_sha256",
+        "first_global_batch_sha256",
+        "ordered_samples",
+        "parameter_delta_l2"
+      ],
+      "properties": {
+        "initial_state_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "first_global_batch_sha256": {
+          "$ref": "#/$defs/hash"
+        },
+        "ordered_samples": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "parameter_delta_l2": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        }
+      }
+    },
+    "steady_wall_s": {
+      "type": "number",
+      "exclusiveMinimum": 0
+    },
+    "cpu": {
+      "type": "object",
+      "required": [
+        "job_before",
+        "job_after",
+        "tree_cpu_seconds",
+        "cpu_seconds_per_wall_second",
+        "throttled_events",
+        "throttled_seconds"
+      ],
+      "properties": {
+        "tree_cpu_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "cpu_seconds_per_wall_second": {
+          "type": "number",
+          "minimum": 0
+        }
+      }
+    },
+    "ram": {
+      "type": "object",
+      "required": [
+        "job_commit_peak_bytes",
+        "pinned_input_bytes",
+        "pinned_total_bytes",
+        "numa",
+        "input_pipeline"
+      ]
+    },
+    "gpu": {
+      "type": "object",
+      "required": [
+        "allocated_peak_bytes",
+        "reserved_peak_bytes",
+        "per_process_device_vram_bytes"
+      ]
+    },
+    "phases": {
+      "type": "object",
+      "required": [
+        "initialization_start",
+        "warmup_start",
+        "ready",
+        "steady_start",
+        "steady_end",
+        "exit"
+      ],
+      "additionalProperties": {
+        "$ref": "#/$defs/clock"
+      }
+    },
+    "warmup": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/step"
+      }
+    },
+    "steps": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "$ref": "#/$defs/step"
+      }
+    },
+    "samples": {
+      "type": "array",
+      "minItems": 2,
+      "items": {
+        "type": "object",
+        "required": [
+          "offset_seconds",
+          "available_bytes",
+          "trainer_rss_bytes",
+          "process_tree_rss_bytes",
+          "interval_cpu_cores",
+          "device_gpu_busy_percent",
+          "child_rss_bytes"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "hash": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "clock": {
+      "type": "object",
+      "required": [
+        "unix_ns",
+        "monotonic_ns"
+      ],
+      "properties": {
+        "unix_ns": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "monotonic_ns": {
+          "type": "integer",
+          "minimum": 1
+        }
+      }
+    },
+    "step": {
+      "type": "object",
+      "required": [
+        "step_seconds",
+        "loss",
+        "loader_wait_seconds",
+        "h2d_seconds",
+        "gpu_training_seconds",
+        "pinned_microbatch_bytes"
+      ],
+      "properties": {
+        "step_seconds": {
+          "type": "number",
+          "exclusiveMinimum": 0
+        },
+        "loss": {
+          "type": "number",
+          "minimum": 0
+        },
+        "loader_wait_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "h2d_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "gpu_training_seconds": {
+          "type": "number",
+          "minimum": 0
+        },
+        "pinned_microbatch_bytes": {
+          "const": 0
+        }
+      }
+    }
+  }
+}

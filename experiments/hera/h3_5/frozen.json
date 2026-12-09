@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "base_sha": "1ebc8aec4b09350e07ff669d320616764315033c",
+  "experiment": "H3.5",
+  "strategy": "no-fragmentation",
+  "model": "resnet18_cifar",
+  "dataset_manifest": "experiments/hera/h2_6/results/input_dataset.json",
+  "global_batch": 32,
+  "microbatch": 16,
+  "accumulation": 2,
+  "precision": "float32",
+  "workers": 2,
+  "pin_memory": false,
+  "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+  "torch": "2.7.1+cu118",
+  "torchvision": "0.22.1+cu118",
+  "cuda": "11.8",
+  "numpy": "2.3.4",
+  "pillow": "12.0.0",
+  "deterministic_cudnn": true,
+  "cublas_workspace_config": ":4096:8",
+  "logical_cpu_count": 8,
+  "seeds": [
+    26001,
+    26002,
+    26003
+  ],
+  "warmup_steps": 2,
+  "steady_steps": 30,
+  "allocator_guard_mib": 1536,
+  "memory_guard": {
+    "before_group_mib": 1280,
+    "before_pair_mib": 2900,
+    "absolute_emergency_mib": 896,
+    "child_commit_mib": 4096,
+    "parent_commit_mib": 6144
+  },
+  "windows_control": {
+    "unit": "windows_job_cycle_basis_points",
+    "parent_basis_points": 4000,
+    "plans": {
+      "normal": {
+        "relative_child_basis_points": 10000,
+        "target_system_basis_points_if_no_ambient_cap": 4000
+      },
+      "cpu-lean": {
+        "relative_child_basis_points": 5000,
+        "target_system_basis_points_if_no_ambient_cap": 2000
+      }
+    }
+  },
+  "groups": {
+    "one_gpu": [
+      "normal-solo",
+      "cpu-lean-solo"
+    ],
+    "two_comparable_gpus": [
+      "normal-solo",
+      "cpu-lean-solo",
+      "cpu-lean-pair"
+    ],
+    "max_groups": 9,
+    "solo_orders_by_repeat": [
+      [
+        "normal-solo",
+        "cpu-lean-solo"
+      ],
+      [
+        "cpu-lean-solo",
+        "normal-solo"
+      ],
+      [
+        "normal-solo",
+        "cpu-lean-solo"
+      ]
+    ]
+  },
+  "poll_seconds": 0.05,
+  "timeout_seconds": 150,
+  "ram_lean": null
+}
