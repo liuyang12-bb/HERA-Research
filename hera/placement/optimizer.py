@@ -157,7 +157,9 @@ class JointPlacementOptimizer:
         bound_links = {item.link_id for item in candidate.requirements.bandwidth or ()
                        if item.kind == LinkKind.NETWORK and (item.rate.demand(Unit.BYTES_PER_SECOND) or 0) > 0}
         selected = bound_links & set(candidate.placement.link_ids)
-        domains = [set(link.node_ids) for link in snapshot.links
+        maps = getattr(snapshot, "resource_maps", None)
+        links = (maps[2][key] for key in selected if key in maps[2]) if maps is not None else snapshot.links
+        domains = [set(link.node_ids) for link in links
                    if link.link_id in selected and link.kind == LinkKind.NETWORK]
         connected = {min(required)}
         while True:

@@ -36,9 +36,12 @@ class _Assessment:
     def __init__(self, candidate, snapshot):
         self.candidate = candidate
         self.snapshot = snapshot
-        self.nodes = {node.node_id: node for node in snapshot.nodes}
-        self.devices = {gpu.gpu_id: (node.node_id, gpu) for node in snapshot.nodes for gpu in node.gpus}
-        self.links = {link.link_id: link for link in snapshot.links}
+        maps = getattr(snapshot, "resource_maps", None)
+        if maps is None:
+            maps = ({node.node_id: node for node in snapshot.nodes},
+                    {gpu.gpu_id: (node.node_id, gpu) for node in snapshot.nodes for gpu in node.gpus},
+                    {link.link_id: link for link in snapshot.links})
+        self.nodes, self.devices, self.links = maps
         self.placed_nodes = set()
         self.placed_ranks = {}
         self.placed_gpus = {}
@@ -66,7 +69,9 @@ class _Assessment:
             self.fail("TOPOLOGY_MISMATCH", placement.placement_id, "Placement is for a different topology revision")
         if len(plan.gpu.skus) != 1:
             self.fail("MIXED_SKU_UNSUPPORTED", plan.plan_id, "H2.1 admits only one GPU SKU per job")
-        for lease in self.snapshot.allocations:
+        indexed = getattr(self.snapshot, "leases_for", None)
+        leases = indexed(candidate.job.job_id) if indexed else self.snapshot.allocations
+        for lease in leases:
             if lease.owner_id != candidate.job.job_id:
                 continue
             if lease.state.active:
@@ -244,11 +249,14 @@ class _Assessment:
         for kind in sorted(required_kinds - kinds):
             self.unknown("LINK_KIND_REQUIRED", kind, "The plan has no bound requirement for this link type")
 
+    def resource_claims(self):
+        return tuple(ResourceClaim(key, amount) for key, amount in
+                     sorted(self.amounts.items(), key=lambda item: str(item[0])))
+
     def result(self):
         limits = self.snapshot.capacity_limits()
         usage = self.snapshot.usage()
-        claims = tuple(ResourceClaim(key, amount) for key, amount in
-                       sorted(self.amounts.items(), key=lambda item: str(item[0])))
+        claims = self.resource_claims()
         for claim in claims:
             limit = limits.get(claim.key)
             if limit is None:
@@ -268,8 +276,8 @@ class _Assessment:
         return FeasibilityResult(status, tuple(self.checks), claims if status == FeasibilityStatus.PASS else ())
 
 
-def check_candidate_feasibility(candidate: AllocationCandidate, snapshot: ResourceSnapshot) -> FeasibilityResult:
-    """Check explicit physical mappings and resolve certified demands, without modifying the snapshot."""
+def resolve_candidate_constraints(candidate: AllocationCandidate, snapshot: ResourceSnapshot):
+    """Resolve placement and evidence before comparing claims to current capacities."""
     assessment = _Assessment(candidate, snapshot)
     assessment.check_identity()
     assessment.resolve_placement()
@@ -281,4 +289,9 @@ def check_candidate_feasibility(candidate: AllocationCandidate, snapshot: Resour
     assessment.check_host(req.host_memory, ResourceKind.HOST_RAM, Unit.RAM_BYTES, "peak")
     assessment.check_vram()
     assessment.check_links()
-    return assessment.result()
+    return assessment
+
+
+def check_candidate_feasibility(candidate: AllocationCandidate, snapshot: ResourceSnapshot) -> FeasibilityResult:
+    """Check explicit physical mappings and resolve certified demands, without modifying the snapshot."""
+    return resolve_candidate_constraints(candidate, snapshot).result()

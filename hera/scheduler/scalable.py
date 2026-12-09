@@ -1,0 +1,212 @@
+"""CPU-only event replay of the bounded scheduler on the unchanged resource gate."""
+
+from collections import Counter
+from dataclasses import dataclass
+import heapq
+from itertools import count, islice
+from statistics import mean
+from time import perf_counter_ns, process_time_ns
+
+from hera.index import NodeResourceIndex
+from hera.ledger.indexed import IndexedResourceLedger
+from hera.ledger.ledger import LedgerError
+from hera.resources import ResourceKind
+from hera.scheduler.indexed_queue import IndexedJobQueue
+from hera.scheduler.incremental_fragmentation import DemandIndex
+from hera.search import AnytimeSearch
+from hera.search.budget import SearchBudgetManager
+
+
+@dataclass(frozen=True, slots=True)
+class Submission:
+    timestamp: float
+    job: object
+    priority: float = 0.
+
+
+class ScalableScheduler:
+    def __init__(self,initial,catalog,pool,settings,*,demand_factory=DemandIndex):
+        self.ledger=IndexedResourceLedger(initial)
+        self.config=settings
+        self.catalog=catalog
+        self.queue=IndexedJobQueue(catalog,settings.aging_units_per_second)
+        self.demand_factory=demand_factory
+        with self.ledger.read() as state:
+            profiles=tuple(t for workload in catalog.full.values() for t in workload)
+            self.nodes=NodeResourceIndex(state,profiles)
+            self.demands=demand_factory(state,pool,settings.cache_entries)
+        self.search=AnytimeSearch(catalog,self.nodes,self.demands,settings)
+        self._attempts=Counter()
+
+    def replace_idle_inventory(self,inventory,expected_generation,pool):
+        def prepare(state):
+            profiles=tuple(t for plans in self.catalog.full.values() for t in plans)
+            nodes=NodeResourceIndex(state,profiles)
+            demands=self.demand_factory(state,pool,self.config.cache_entries)
+            search=AnytimeSearch(self.catalog,nodes,demands,self.config)
+            return nodes,demands,search
+
+        with self.ledger.read():
+            self.nodes,self.demands,self.search=self.ledger.replace_idle_inventory(
+                inventory,expected_generation,prepare=prepare)
+            self.queue.wake_retries()
+            return self.queue.topology_changed()
+
+    def release(self,owner):
+        lease=self.ledger.release(owner)
+        with self.ledger.read() as state:
+            nodes,_,links=state.resource_maps
+            targets={c.key.node_id for c in lease.claims if c.key.node_id is not None}
+            for claim in lease.claims:
+                if claim.key.kind==ResourceKind.BANDWIDTH:
+                    targets.update(links[claim.key.domain_id].node_ids)
+            skus={g.sku for n in targets for g in nodes[n].gpus if g.sku is not None}
+        return lease,self.queue.wake_skus(skus)
+
+    def schedule(self,timestamp):
+        budget=SearchBudgetManager(self.config)
+        started,cpu=perf_counter_ns(),process_time_ns()
+        opened=[]
+        decisions=[]
+        reason=None
+        for entry in islice(self.queue.scan(),self.config.max_jobs_per_round):
+            reason=budget.reason()
+            if reason is not None:
+                self.queue.defer(entry,retry=True)
+                break
+            job=entry.job
+            with self.ledger.read():
+                result=self.search.search(job,budget,retry_offset=self._attempts[job.job_id])
+                lease=None
+                if result.selected is not None:
+                    try:
+                        lease=self.ledger.reserve_and_commit(result.selected.allocation,result.selected.generation)
+                    except LedgerError as error:
+                        result_status=type(error).__name__
+                    else:
+                        result_status="STARTED"
+                else:
+                    result_status=result.status
+            if lease is None:
+                transient=not result.complete or result.selected is not None
+                if transient:
+                    self._attempts[job.job_id]+=1
+                self.queue.defer(entry,retry=transient)
+            else:
+                self.queue.admitted(entry)
+                self._attempts.pop(job.job_id,None)
+                opened.append((entry,result.selected,lease))
+            decisions.append({"job":job.job_id,"status":result_status,"complete_search":result.complete,
+                              "priority_aged":self.queue.effective_priority(entry,timestamp),
+                              "chosen_plan":lease.plan_id if lease else None,
+                              "chosen_placement":lease.placement_id if lease else None,
+                              "nodes":tuple(n.node_id for n in result.selected.allocation.placement.nodes) if lease else (),
+                              **result.audit,"candidate_outcomes":result.evaluations})
+        return opened,{"at":timestamp,"scheduler_wall_ns":perf_counter_ns()-started,"scheduler_cpu_ns":process_time_ns()-cpu,
+                       "arrived_or_reactivated":len(decisions),"started":len(opened),"pending":len(self.queue),
+                       "round_exhaustion":reason,"round_evaluated":budget.round_evaluated,"decisions":decisions}
+
+
+def replay(scheduler,submissions,*,horizon_seconds,retry_seconds,max_idle_retries):
+    """All submissions participate in cohort metrics, even when the search cannot drain."""
+    if horizon_seconds<=0 or retry_seconds<=0 or max_idle_retries<0:
+        raise ValueError("Invalid replay bounds")
+    arrivals=tuple(submissions)
+    owners={s.job.job_id for s in arrivals}
+    if len(owners)!=len(arrivals):
+        raise ValueError("Duplicate owner in replay")
+    if owners & getattr(scheduler.demands,"owners",set()):
+        raise ValueError("Real submissions and demand probes need disjoint owner IDs")
+    events=[]
+    serial=count()
+    for submission in arrivals:
+        heapq.heappush(events,(submission.timestamp,1,next(serial),submission))
+    running={}
+    records={}
+    completed={}
+    rounds=[]
+    resource_kinds=(ResourceKind.GPU_SLOT,ResourceKind.CPU,ResourceKind.HOST_RAM)
+    used=Counter()
+    integrated=Counter()
+    with scheduler.ledger.read() as state:
+        capacity=Counter()
+        for key,value in state.capacity_limits().items():
+            if key.kind in resource_kinds and (key.kind==ResourceKind.GPU_SLOT or key.domain_id is None) and value is not None:
+                capacity[key.kind]+=value
+        for key,value in state.usage().items():
+            if key.kind in resource_kinds and (key.kind==ResourceKind.GPU_SLOT or key.domain_id is None):
+                used[key.kind]+=value
+
+    def reserve(lease,direction):
+        for claim in lease.claims:
+            if claim.key.kind in resource_kinds and (claim.key.kind==ResourceKind.GPU_SLOT or claim.key.domain_id is None):
+                used[claim.key.kind]+=direction*claim.amount
+                if not 0<=used[claim.key.kind]<=capacity[claim.key.kind]:
+                    raise RuntimeError("Reservation integral diverged from ledger capacities")
+
+    now=0.
+    retries=0
+    while events and events[0][0]<=horizon_seconds:
+        tick=events[0][0]
+        for kind in resource_kinds:
+            integrated[kind]+=(tick-now)*used[kind]
+        now=tick
+        batch=[]
+        trigger=False
+        while events and events[0][0]==tick:
+            _,kind,_,payload=heapq.heappop(events)
+            if kind==0:
+                job_id=payload
+                lease,_=scheduler.release(job_id)
+                reserve(lease,-1)
+                running.pop(job_id)
+                completed[job_id]=tick
+                trigger=True
+            elif kind==1:
+                batch.append((payload.job,payload.priority))
+                trigger=True
+            else:
+                trigger=True
+        if batch:
+            scheduler.queue.submit_batch(tick,batch)
+        if trigger:
+            scheduler.queue.wake_retries()
+        if not scheduler.queue.ready():
+            continue
+        starts,row=scheduler.schedule(tick)
+        rounds.append(row)
+        retries=0 if starts or batch else retries+1
+        for request,selected,lease in starts:
+            job=request.job
+            duration=selected.iteration_seconds*job.remaining_optimizer_steps
+            reserve(lease,1)
+            running[job.job_id]=lease
+            records[job.job_id]=(tick,lease.plan_id,lease.placement_id,
+                tuple((p.node_id,tuple(r.gpu_id for r in p.ranks)) for p in selected.allocation.placement.nodes))
+            heapq.heappush(events,(tick+duration,0,next(serial),job.job_id))
+        if (scheduler.queue.ready() or scheduler.queue.retry_ready) and retries<max_idle_retries:
+            planned=tick+retry_seconds
+            if not events or events[0][0]>planned:
+                heapq.heappush(events,(planned,2,next(serial),None))
+    scheduler.ledger.validate()
+    finished=len(completed)==len(arrivals)
+    jobs=[]
+    for submission in arrivals:
+        job=submission.job.job_id
+        placement=records.get(job)
+        jobs.append({"job":job,"arrival":submission.timestamp,"start":placement[0] if placement else None,
+                     "finished":completed.get(job),"plan":placement[1] if placement else None,
+                     "placement":placement[2] if placement else None,"nodes_and_gpus":placement[3] if placement else (),
+                     "jct":completed[job]-submission.timestamp if job in completed else None})
+    summary={"submitted":len(arrivals),"started":len(records),"completed":len(completed),
+             "admission_rate":len(records)/len(arrivals) if arrivals else None,
+             "mean_jct":mean(j["jct"] for j in jobs) if finished and jobs else None,
+             "makespan":max(completed.values())-min(s.timestamp for s in arrivals) if finished and jobs else None,
+             "termination":"COMPLETE" if finished else "SAFETY_LIMIT" if events else
+             "SEARCH_INCOMPLETE" if scheduler.queue.ready() or scheduler.queue.retry_ready else "BLOCKED",
+             "reservation":{str(k):integrated[k]/(now*capacity[k]) if now and capacity[k] else None for k in resource_kinds},
+             "cache":{"feasibility_hits":scheduler.search.cache.hits,"feasibility_misses":scheduler.search.cache.misses,
+                      "candidate_hits":scheduler.search.bound.hits,"candidate_misses":scheduler.search.bound.misses,
+                      "fragmentation_hits":scheduler.demands.cache.hits,"fragmentation_misses":scheduler.demands.cache.misses},
+             "rounds":len(rounds)}
+    return summary,rounds,jobs
