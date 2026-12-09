@@ -1,7 +1,7 @@
 """CPU-only event replay of the bounded scheduler on the unchanged resource gate."""
 
 from collections import Counter
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 import heapq
 from itertools import count, islice
 from statistics import mean
@@ -16,7 +16,13 @@ from hera.scheduler.indexed_queue import IndexedJobQueue
 from hera.scheduler.incremental_fragmentation import DemandIndex
 from hera.search import AnytimeSearch
 from hera.search.budget import SearchBudgetManager
-from hera.search.completion import CompletionObjective, ReleasePrediction
+from hera.search.completion import CompletionLimits, CompletionObjective, ReleasePrediction
+
+
+LEGACY = "legacy"
+NO_FRAGMENTATION = "no-fragmentation"
+COMPLETION_NO_FRAGMENTATION = "completion-no-fragmentation"
+LIGHTWEIGHT_POLICIES = frozenset((NO_FRAGMENTATION, COMPLETION_NO_FRAGMENTATION))
 
 
 @dataclass(frozen=True, slots=True)
@@ -28,32 +34,51 @@ class Submission:
 
 class ScalableScheduler:
     def __init__(self,initial,catalog,pool,settings,*,demand_factory=DemandIndex,decision_sample=None,
-                 completion_limits=None,retain_candidate_outcomes=True):
+                 completion_limits=None,retain_candidate_outcomes=True,policy=None,changed_prediction_limit=0):
+        if policy not in (None, LEGACY, *LIGHTWEIGHT_POLICIES):
+            raise ValueError(f"Unknown scalable policy: {policy}")
+        if policy == COMPLETION_NO_FRAGMENTATION:
+            completion_limits = completion_limits or CompletionLimits()
+        elif policy is not None and completion_limits is not None:
+            raise ValueError("This policy does not use completion prediction")
+        if type(changed_prediction_limit) is not int or not 0 <= changed_prediction_limit <= 4:
+            raise ValueError("Keep at most four changed prediction witnesses")
+        self.policy = policy or ("h3.2-completion" if completion_limits else LEGACY)
+        self.lightweight = policy in LIGHTWEIGHT_POLICIES
+        if self.lightweight:
+            settings = replace(settings, fragmentation_cost=0)
+        self.changed_prediction_limit = changed_prediction_limit
+        self.changed_predictions = 0
         self.ledger=IndexedResourceLedger(initial)
         self.config=settings
         self.catalog=catalog
         self.queue=IndexedJobQueue(catalog,settings.aging_units_per_second,forecast=completion_limits is not None)
-        self.completion = CompletionObjective(initial, catalog, completion_limits) if completion_limits else None
+        self.completion = self._completion(initial, completion_limits) if completion_limits else None
         self.releases = OrderedFrontier() if completion_limits else None
         self.retain_candidate_outcomes = retain_candidate_outcomes
         self.demand_factory=demand_factory
         with self.ledger.read() as state:
             profiles=tuple(t for workload in catalog.full.values() for t in workload)
             self.nodes=NodeResourceIndex(state,profiles)
-            self.demands=demand_factory(state,pool,settings.cache_entries)
-        self.search=AnytimeSearch(catalog,self.nodes,self.demands,settings)
+            self.demands=demand_factory(state,() if self.lightweight else pool,settings.cache_entries)
+        self.search=AnytimeSearch(catalog,self.nodes,None if self.lightweight else self.demands,settings)
         self._attempts=Counter()
         self.decision_sample = decision_sample
         self.sample_records = 0
         self.predicted_running = {} if decision_sample else None
 
+    def _completion(self, inventory, limits):
+        optimized = self.policy == COMPLETION_NO_FRAGMENTATION
+        return CompletionObjective(inventory, self.catalog, limits, deduplicate=optimized,
+                                   fallback_status="NO_FRAGMENTATION_FALLBACK" if optimized else "LEGACY_FALLBACK")
+
     def replace_idle_inventory(self,inventory,expected_generation,pool):
         def prepare(state):
             profiles=tuple(t for plans in self.catalog.full.values() for t in plans)
             nodes=NodeResourceIndex(state,profiles)
-            demands=self.demand_factory(state,pool,self.config.cache_entries)
-            search=AnytimeSearch(self.catalog,nodes,demands,self.config)
-            completion = CompletionObjective(state.inventory, self.catalog, self.completion.limits) if self.completion else None
+            demands=self.demand_factory(state,() if self.lightweight else pool,self.config.cache_entries)
+            search=AnytimeSearch(self.catalog,nodes,None if self.lightweight else demands,self.config)
+            completion = self._completion(state.inventory, self.completion.limits) if self.completion else None
             return nodes,demands,search,completion
 
         with self.ledger.read():
@@ -105,11 +130,13 @@ class ScalableScheduler:
                     waiting = self.queue.forecast_waiting(job.job_id, limits.waiting)
                     releases = tuple(self.releases.prefix(limits.known_releases + 1))
                     return self.completion.compare(job, finalists[:limits.candidates], job_budget, state,
-                                                   timestamp, waiting, releases, sample=sample)
+                                                   timestamp, waiting, releases, sample=sample,
+                                                   sample_changed=self.changed_predictions < self.changed_prediction_limit)
             with self.ledger.read():
                 result=self.search.search(job,budget,retry_offset=self._attempts[job.job_id],
                                           sample_limit=spec["options_per_job"] if sample else 0,compare=compare,
                                           retain_outcomes=self.retain_candidate_outcomes)
+                self.changed_predictions += "changed_prediction" in result.audit.get("completion", {})
                 lease=None
                 if result.selected is not None:
                     try:

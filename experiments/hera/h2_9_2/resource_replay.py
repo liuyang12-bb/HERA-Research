@@ -1,7 +1,7 @@
 """Joint CPU-only execution with one hard gate and two independent proposal paths."""
 from collections import Counter
 from dataclasses import asdict, dataclass, replace
-from itertools import groupby
+from itertools import groupby, islice
 from math import floor, isfinite
 from time import perf_counter_ns, process_time_ns
 
@@ -19,7 +19,7 @@ from hera.ledger import AdmissionRejected
 from hera.ledger.indexed import IndexedResourceLedger, ResourceStateSummary
 from hera.placement import JointPlacementOptimizer
 from hera.resources import ResourceKind
-from hera.scheduler.scalable import ScalableScheduler
+from hera.scheduler.scalable import LIGHTWEIGHT_POLICIES, ScalableScheduler
 from hera.search.placement import PlacementTemplate
 
 RESOURCES = (ResourceKind.GPU_SLOT, ResourceKind.CPU, ResourceKind.HOST_RAM)
@@ -64,20 +64,30 @@ class HeraEpisode:
     label = "HERA H2.8 ScalableScheduler"
 
     def __init__(self, snapshot, catalog, works, spec, *, probe_catalog=None, settings_overrides=None,
-                 decision_sample=None, completion_limits=None, retain_candidate_outcomes=True):
+                 decision_sample=None, completion_limits=None, retain_candidate_outcomes=True,
+                 policy=None, changed_prediction_limit=0):
         mode = spec.get("budget_mode", "bounded")
         settings = replace(search_settings(mode), **(settings_overrides or {}))
-        pool = probes(snapshot, probe_catalog or catalog, settings, limit_per_plan=8, job_types=works.values())
+        lightweight = policy in LIGHTWEIGHT_POLICIES
+        pool = () if lightweight else probes(snapshot, probe_catalog or catalog, settings,
+                                              limit_per_plan=8, job_types=works.values())
         self.scheduler = ScalableScheduler(snapshot, catalog, pool, settings, decision_sample=decision_sample,
-                                           completion_limits=completion_limits,
+                                           completion_limits=completion_limits, policy=policy,
+                                           changed_prediction_limit=changed_prediction_limit,
                                            retain_candidate_outcomes=retain_candidate_outcomes)
+        settings = self.scheduler.config
+        completion = self.scheduler.completion
         self.ledger = self.scheduler.ledger
         self.metadata = {"budget_mode": mode, "search_settings": asdict(settings),
-                         "objective": "completion_time" if completion_limits else "legacy",
-                         "completion_limits": asdict(completion_limits) if completion_limits else None,
+                         "objective": "completion_time" if completion else self.scheduler.policy,
+                         "policy_mode": self.scheduler.policy,
+                         "completion_limits": asdict(completion.limits) if completion else None,
+                         "completion_fallback": completion.fallback_status if completion else None,
+                         "shadow_deduplicated": completion.deduplicate if completion else False,
                          "timing_scope": {"total": "ScalableScheduler.schedule",
                                           "phases": "native per-search audit inside scheduler, never added"},
-                         "demand_pool": sorted(works), "demand_pool_source": "one fixed probe per full catalog workload",
+                         "demand_pool": [] if lightweight else sorted(works),
+                         "demand_pool_source": "disabled by policy" if lightweight else "one fixed probe per full catalog workload",
                          "demand_probe_coverage_gaps": self.scheduler.demands.coverage,
                          "demand_probe_signatures": len(self.scheduler.demands.signatures),
                          "demand_probe_initial": asdict(self.scheduler.demands.observe())}
@@ -286,8 +296,18 @@ def run(spec, condition, policy, *, diagnostics="off", sample_limits=None, fallb
     return run_prepared(spec, condition, policy, prepare, diagnostics=diagnostics, sample_limits=sample_limits)
 
 
-def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_limits=None):
+def round_population(waiting, active, mode, limit):
+    if mode == "full":
+        return {"waiting_after": list(waiting), "running_after": sorted(active)}
+    return {"waiting_count_after": len(waiting), "running_count_after": len(active),
+            "waiting_sample_after": list(islice(waiting, limit)), "running_sample_after": list(islice(active, limit))}
+
+
+def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_limits=None,
+                 round_log="full", round_sample_limit=8):
     """Run the same event order, atomic gate and time model for prepared adapters."""
+    if round_log not in ("bounded", "full") or type(round_sample_limit) is not int or not 0 <= round_sample_limit <= 8:
+        raise ValueError("Round logging requires bounded/full and a sample limit of 0 to 8")
     wall_started, cpu_started = perf_counter_ns(), process_time_ns()
     observer = ReplayDiagnostics(diagnostics, sample_limits)
     snapshot, catalog, trace, engine = prepare()
@@ -305,6 +325,7 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
     occupied = Counter()
     capacities = Counter()
     rounds = []
+    round_log_wall_ns = round_log_cpu_ns = 0
     for key, amount in snapshot.capacity_limits().items():
         if key.kind in RESOURCES and (key.kind == ResourceKind.GPU_SLOT or key.domain_id is None):
             capacities[key.kind] += amount
@@ -354,13 +375,15 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
                 after, clocks = measured(probe_pending, engine.ledger, catalog, waiting, observer)
                 observer.add_time(clocks)
                 observations["candidate_witnesses_after"] = after
-            row.update(arrivals=[entry.job.job_id for entry in arrivals], completions=finished,
-                       waiting_after=list(waiting), running_after=sorted(active), **observations)
-            rounds.append(row)
+            row.update(arrivals=[entry.job.job_id for entry in arrivals], completions=finished, **observations)
         else:
             starts = ()
-            rounds.append({"at": now, "arrivals": [], "completions": finished,
-                           "waiting_after": [], "running_after": sorted(active)})
+            row = {"at": now, "arrivals": [], "completions": finished}
+        wall_snapshot, cpu_snapshot = perf_counter_ns(), process_time_ns()
+        row.update(round_population(waiting, active, round_log, round_sample_limit))
+        round_log_wall_ns += perf_counter_ns() - wall_snapshot
+        round_log_cpu_ns += process_time_ns() - cpu_snapshot
+        rounds.append(row)
         if diagnostics == "full":
             _, clocks = measured(engine.ledger.validate)
             observer.add_time(clocks)
@@ -391,7 +414,8 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
     timing = {"initialization_wall_ns": executor_init_wall, "initialization_cpu_ns": executor_init_cpu,
               "scheduler_core_wall_ns": metrics["scheduler_wall_time"].value,
               "scheduler_core_cpu_ns": metrics["scheduler_cpu_time"].value,
-              "diagnostics_wall_ns": observer.wall_ns, "diagnostics_cpu_ns": observer.cpu_ns}
+              "diagnostics_wall_ns": observer.wall_ns, "diagnostics_cpu_ns": observer.cpu_ns,
+              "round_log_wall_ns": round_log_wall_ns, "round_log_cpu_ns": round_log_cpu_ns}
     if policy == "rubick-fallback":
         timing["fallback_phase_wall_ns"] = sum(row.get("fallback", {}).get("scheduler_wall_ns", 0) for row in rounds)
         timing["fallback_phase_cpu_ns"] = sum(row.get("fallback", {}).get("scheduler_cpu_ns", 0) for row in rounds)
@@ -401,6 +425,7 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
     result = {"policy": engine.label, "condition": condition, "data_class": spec.get("data_class", "SYNTHETIC_FIXTURE"),
             "metadata": engine.metadata, "jobs": jobs, "rounds": rounds,
             "timing": timing, "diagnostics": observer.describe(),
+            "round_log": {"mode": round_log, "sample_limit": round_sample_limit if round_log == "bounded" else None},
             "metrics": {key: asdict(metric) for key, metric in metrics.items()},
             "raw_reservation_integrals": {str(kind): integrated[kind] for kind in RESOURCES},
             "integral_observation_end_s": now,

@@ -83,18 +83,19 @@ def _plan_footprint(template):
 
 
 class CompletionObjective:
-    def __init__(self, inventory, catalog, limits, *, deduplicate=False):
+    def __init__(self, inventory, catalog, limits, *, deduplicate=False, fallback_status="LEGACY_FALLBACK"):
         self.catalog = catalog
         self.limits = limits
         self.deduplicate = deduplicate
+        self.fallback_status = fallback_status
         self.empty = ResourceStateSummary(replace(inventory, allocations=()))
         self.index = NodeResourceIndex(self.empty, (p for plans in catalog.full.values() for p in plans))
 
-    def compare(self, current, finalists, budget, state, now, waiting, releases, *, sample=False):
+    def compare(self, current, finalists, budget, state, now, waiting, releases, *, sample=False, sample_changed=False):
         checks = ForecastChecks(budget, self.limits.checks_per_job)
         costs = []
         reason = None
-        chosen = finalists[1]  # The verified legacy choice when a common comparison is incomplete.
+        base = chosen = finalists[1]  # Already feasible under the current state.
         unique = dict((item.key, item) for item in finalists)
         try:
             if not waiting:
@@ -108,24 +109,34 @@ class CompletionObjective:
                 options = [(job, self._options(job, checks, static)) for job in waiting]
                 for picked in unique.values():
                     duration = current.remaining_optimizer_steps * picked.instance.iteration_seconds
-                    forecasts = self._trial(picked.claims, duration, state, now, options, releases, checks)
-                    costs.append((duration + sum(forecasts.values()), picked, forecasts))
+                    forecasts, plans = self._trial(picked.claims, duration, state, now, options, releases, checks,
+                                                    record_plans=sample or sample_changed)
+                    costs.append((duration + sum(forecasts.values()), picked, forecasts, plans))
                 checks.guard()
-                _, chosen, _ = min(costs, key=lambda pair: (pair[0], pair[1].rank))
+                _, chosen, _, _ = min(costs, key=lambda pair: (pair[0], pair[1].rank))
                 status = "COMPARED"
         except ForecastLimit as error:
-            status, reason = "LEGACY_FALLBACK", str(error)
+            status, reason = self.fallback_status, str(error)
         audit = {"status": status, "reason": reason, "waiters": len(waiting),
                  "shortlist": len(unique), "scored_options": len(costs),
                  "known_releases": min(len(releases), self.limits.known_releases),
                  "release_view_truncated": len(releases) > self.limits.known_releases,
-                 "selected_plan": chosen.instance.template.plan.strategy}
+                 "selected_plan": chosen.instance.template.plan.strategy,
+                 "changed_from_base": chosen.key != base.key}
         if sample:
             audit["waiter_ids"] = [job.job_id for job in waiting]
             audit["options"] = [{"plan": item.instance.template.plan.strategy, "placement": item.key[0],
                                  "own_s": current.remaining_optimizer_steps * item.instance.iteration_seconds,
-                                 "score_s": value, "waiter_completion_s": forecasts}
-                                for value, item, forecasts in costs]
+                                 "score_s": value, "waiter_completion_s": forecasts, "waiter_plans": plans}
+                                for value, item, forecasts, plans in costs]
+        if sample_changed and status == "COMPARED" and audit["changed_from_base"]:
+            base_cost = next(value for value, candidate, _, _ in costs if candidate.key == base.key)
+            score, _, finishes, predicted = next(row for row in costs if row[1].key == chosen.key)
+            audit["changed_prediction"] = {
+                "base_plan": base.instance.template.plan.strategy, "base_placement": base.key[0], "base_score_s": base_cost,
+                "selected_plan": chosen.instance.template.plan.strategy, "selected_placement": chosen.key[0],
+                "score_s": score, "waiter_completion_s": finishes, "waiter_plans": predicted,
+            }
         return chosen, audit, checks
 
     def _options(self, job, checks, static):
@@ -180,7 +191,7 @@ class CompletionObjective:
             if report.status == FeasibilityStatus.PASS:
                 yield report.claims
 
-    def _trial(self, current_claims, duration, state, now, options, releases, checks):
+    def _trial(self, current_claims, duration, state, now, options, releases, checks, *, record_plans=False):
         limits = state.capacity_limits()
         used = state.usage()
         delta = defaultdict(int)
@@ -198,25 +209,27 @@ class CompletionObjective:
             for profile, cached, remaining in plans:
                 for claims in cached:
                     if fits(claims):
-                        return at + job.remaining_optimizer_steps * profile.seconds, claims
+                        return at + job.remaining_optimizer_steps * profile.seconds, claims, profile
                 for claims in remaining:
                     cached.append(claims)
                     if fits(claims):
-                        return at + job.remaining_optimizer_steps * profile.seconds, claims
+                        return at + job.remaining_optimizer_steps * profile.seconds, claims, profile
             return None
 
         def fits(claims):
-            checks.dynamic_visits += 1
             # Static PASS certified all bound domains and links. Only occupancy changes in a trial.
             if failed is None:
                 checks.check()
+                checks.dynamic_visits += 1
                 return all(used.get(c.key, 0) + delta[c.key] + c.amount <= limits[c.key] for c in claims)
             checks.guard()
             previous = failed.get(claims)
             if previous is not None and all(releases_by_key[k] == version for k, version in previous):
+                checks.dynamic_visits += 1
                 checks.dynamic_failure_hits += 1
                 return False
             checks.check()
+            checks.dynamic_visits += 1
             blocked = tuple((c.key, releases_by_key[c.key]) for c in claims
                             if used.get(c.key, 0) + delta[c.key] + c.amount > limits[c.key])
             if blocked:
@@ -233,6 +246,7 @@ class CompletionObjective:
         heapify(events)
         waiting = options
         completions = {}
+        selected_plans = {} if record_plans else None
         at = 0.
         processed = 0
         while waiting:
@@ -243,12 +257,15 @@ class CompletionObjective:
                 if found is None:
                     unresolved.append((job, plans))
                 else:
-                    done, claims = found
+                    done, claims, profile = found
                     completions[job.job_id] = done
+                    if selected_plans is not None:
+                        selected_plans[job.job_id] = {"plan": profile.plan.strategy, "plan_id": profile.plan.plan_id,
+                                                      "gpu_count": profile.plan.gpu.count, "start_s": at}
                     apply(claims, 1)
                     heappush(events, (done, next(serial), claims))
             if not unresolved:
-                return completions
+                return completions, selected_plans
             if not events or events[0][0] >= boundary:
                 raise ForecastLimit("RELEASE_VIEW_TRUNCATED" if boundary < inf else "WAITING_PLACEMENT_UNRESOLVED")
             at = events[0][0]
@@ -261,4 +278,4 @@ class CompletionObjective:
                 processed += 1
                 apply(claims, -1)
             waiting = unresolved
-        return completions
+        return completions, selected_plans
