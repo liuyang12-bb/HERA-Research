@@ -1,7 +1,9 @@
 """Arena-Crius-admission under a frozen-running-lease shared protocol."""
 from collections import defaultdict
+from dataclasses import asdict
 from hashlib import sha256
 import os
+from time import perf_counter_ns
 from unittest.mock import patch
 
 from adapters.arena import upstream_directory
@@ -11,13 +13,13 @@ from experiments.hera.h2_9_2.resource_replay import reservation
 from hera.ledger import AdmissionRejected
 from hera.ledger.indexed import IndexedResourceLedger
 from hera.search.placement import PlacementTemplate
-from dataclasses import asdict
 
 
 ARENA_SHA = "87b09e9109158e351803a940ef089b75d581485a"
 NATIVE_ROOT = ROOT / "upstream" / "arena"
 SCHEDULER_FILE = NATIVE_ROOT / "scheduler.py"
 LABEL = "Arena-Crius-admission"
+FALLBACK_LABEL = LABEL + " + bounded-node-fallback"
 
 
 class ScopedArenaDatabase:
@@ -51,8 +53,14 @@ class ArenaAdmissionEpisode:
     label = LABEL
     retry_needed = False
 
-    def __init__(self, snapshot, view):
+    def __init__(self, snapshot, view, *, fallback_config=None, fallback_clock=perf_counter_ns):
         self.view = view
+        self.fallback_config = fallback_config
+        self._fallback_clock = fallback_clock
+        self._failed_fallbacks = {}
+        self.node_ids = tuple(sorted(node.node_id for node in snapshot.nodes))
+        if fallback_config is not None:
+            self.label = FALLBACK_LABEL
         self.ledger = IndexedResourceLedger(snapshot)
         self.source_hash = sha256(SCHEDULER_FILE.read_bytes()).hexdigest()
         self.job_membership = {}
@@ -112,6 +120,10 @@ class ArenaAdmissionEpisode:
                          "ordering": "arrival FIFO; first shared-feasible native proposal",
                          "timing_scope": {"total": "Arena native fit plus shared proposal checks and admission",
                                           "phases": "individual fit calls are nested wall/CPU intervals"}}
+        if fallback_config is not None:
+            self.metadata["fallback_settings"] = asdict(fallback_config)
+            self.metadata["fallback_order"] = "after native admissions; FIFO jobs, native plan order, ascending other node ID"
+            self.metadata["timing_scope"]["fallback"] = "nested external same-plan node attempts"
 
     def _projection(self):
         table = self.scheduler.resource_interface.get_crs_table()
@@ -162,17 +174,22 @@ class ArenaAdmissionEpisode:
         if proposal["unsupported_changes"]:
             return {"status": "REJECTED_RUNNING_CHANGE"}, None
         placed = proposal["proposed_gpu_ids_by_node"]
-        template = record.template
         if len(placed) != 1:
             return {"status": "REJECTED_UNSUPPORTED_LAYOUT"}, None
         node, cards = next(iter(placed.items()))
-        group, = template.plan.gpu.groups
-        if len(cards) != group.count:
+        if len(cards) != record.template.plan.gpu.count:
             return {"status": "REJECTED_UNSUPPORTED_GPU_COUNT"}, None
+        return self._admit_cards(job, record, node, cards)
+
+    def _admit_cards(self, job, record, node, cards):
+        template = record.template
+        group, = template.plan.gpu.groups
         with self.ledger.read() as state:
             devices = tuple(state.resource_maps[1][card][1] for card in cards)
             concrete = PlacementTemplate(((group.role, node, devices),), ())
             candidate = template.bind(job, concrete.bind(template, state), state)
+            if candidate is None:
+                return {"status": "REJECTED_PLACEMENT_SCOPE"}, None
             try:
                 lease = self.ledger.reserve_and_commit(candidate.allocation, candidate.generation)
             except AdmissionRejected as error:
@@ -201,11 +218,90 @@ class ArenaAdmissionEpisode:
                         break
                 decisions.append({"job": key, "status": status, "native_proposals": proposals,
                                   "admission_attempts": attempts})
-        return starts, decisions
+        audit = {"decisions": decisions}
+        if self.fallback_config is not None:
+            (extra, result), timing = measured(self._bounded_fallback, waiting, decisions)
+            starts.extend(extra)
+            self.retry_needed = result["retry_needed"]
+            audit["fallback"] = {"timing_role": "subphase", **timing, **result}
+        return starts, audit
+
+    def _alternate_nodes(self, decision):
+        proposals = {row["plan_id"]: row for row in decision["native_proposals"]}
+        for attempt in decision["admission_attempts"]:
+            proposal = proposals[attempt["plan_id"]]
+            placed = proposal["proposed_gpu_ids_by_node"]
+            if len(placed) != 1 or proposal["unsupported_changes"]:
+                continue
+            record = self.view.execution(proposal["plan_id"])
+            (original,) = placed
+            if len(placed[original]) == record.template.plan.gpu.count:
+                for node in self.node_ids:
+                    if node != original:
+                        yield record, node
+
+    def _bounded_fallback(self, waiting, decisions):
+        cfg, clock = self.fallback_config, self._fallback_clock
+        deadline = cfg.expires_at(clock)
+        starts, attempts, job_limit_hits = [], [], []
+        visited_jobs = visited_candidates = seen_skips = 0
+        exhaustion = None
+        for decision in decisions:
+            key = decision["job"]
+            if decision["status"] == "STARTED":
+                self._failed_fallbacks.pop(key, None)
+                continue
+            if not decision["admission_attempts"]:
+                continue
+            visited_jobs += 1
+            if deadline is not None and clock() >= deadline:
+                exhaustion = "ROUND_TIME"
+                break
+            job, seen = waiting[key].job, self._failed_fallbacks.setdefault(key, set())
+            job_checks = 0
+            for record, node in self._alternate_nodes(decision):
+                visited_candidates += 1
+                if deadline is not None and clock() >= deadline:
+                    exhaustion = "ROUND_TIME"
+                    break
+                count = record.template.plan.gpu.count
+                with self.ledger.read() as state:
+                    cards = tuple(card.gpu_id for card in state.resource_maps[0][node].gpus
+                                  if state.gpu_owner(card.gpu_id) is None)[:count]
+                option = (record.plan_id, node, cards)
+                if option in seen:
+                    seen_skips += 1
+                    continue
+                if len(attempts) >= cfg.max_checks_per_round:
+                    exhaustion = "ROUND_CHECKS"
+                    break
+                if job_checks >= cfg.max_candidates_per_job:
+                    job_limit_hits.append(key)
+                    break
+                if len(cards) < count:
+                    outcome, allocation = {"status": "REJECTED_GPU_SLOTS"}, None
+                else:
+                    outcome, allocation = self._admit_cards(job, record, node, cards)
+                job_checks += 1
+                attempts.append({"job": key, "plan_id": record.plan_id, "node": node, "gpu_ids": cards, **outcome})
+                if allocation is None:
+                    seen.add(option)
+                    continue
+                self._failed_fallbacks.pop(key, None)
+                starts.append((job, allocation))
+                decision.update(native_status=decision["status"], status="STARTED", admission_path="bounded-node-fallback")
+                break
+            if exhaustion:
+                break
+        return starts, {"checks": len(attempts), "successes": len(starts), "attempts": attempts,
+                        "job_limit_hits": job_limit_hits, "round_exhaustion": exhaustion,
+                        "visited_jobs": visited_jobs, "visited_candidates": visited_candidates, "seen_skips": seen_skips,
+                        "retry_needed": bool(exhaustion or job_limit_hits)}
 
     def admit(self, at, arrivals, waiting, running):
-        (starts, decisions), clocks = measured(self._admit, at, waiting)
-        return starts, {"at": at, **clocks, "decisions": decisions}
+        (starts, audit), clocks = measured(self._admit, at, waiting)
+        return starts, {"at": at, **clocks, **audit}
 
     def release(self, key):
         self.ledger.release(key)
+        self._failed_fallbacks.clear()

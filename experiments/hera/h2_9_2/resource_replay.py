@@ -416,7 +416,7 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
               "scheduler_core_cpu_ns": metrics["scheduler_cpu_time"].value,
               "diagnostics_wall_ns": observer.wall_ns, "diagnostics_cpu_ns": observer.cpu_ns,
               "round_log_wall_ns": round_log_wall_ns, "round_log_cpu_ns": round_log_cpu_ns}
-    if policy == "rubick-fallback":
+    if policy == "rubick-fallback" or any("fallback" in row for row in rounds):
         timing["fallback_phase_wall_ns"] = sum(row.get("fallback", {}).get("scheduler_wall_ns", 0) for row in rounds)
         timing["fallback_phase_cpu_ns"] = sum(row.get("fallback", {}).get("scheduler_cpu_ns", 0) for row in rounds)
     if waiting and engine.retry_needed and retries >= max_retries and stopped != "HORIZON_LIMIT":

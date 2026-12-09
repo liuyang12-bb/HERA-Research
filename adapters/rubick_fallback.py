@@ -9,14 +9,18 @@ from time import perf_counter_ns
 class FallbackConfig:
     max_candidates_per_job: int
     max_checks_per_round: int
-    time_budget_ms: float
+    time_budget_ms: float | None
 
     def __post_init__(self):
         for value in (self.max_candidates_per_job, self.max_checks_per_round):
             if type(value) is not int or value < 1:
                 raise ValueError("Fallback count limits must be positive integers")
-        if type(self.time_budget_ms) not in (int, float) or not isfinite(self.time_budget_ms) or self.time_budget_ms < 0:
-            raise ValueError("Fallback time must be finite and nonnegative")
+        budget = self.time_budget_ms
+        if budget is not None and (type(budget) not in (int, float) or not isfinite(budget) or budget < 0):
+            raise ValueError("Fallback time must be finite and nonnegative or null")
+
+    def expires_at(self, clock):
+        return None if self.time_budget_ms is None else clock() + self.time_budget_ms * 1_000_000
 
 
 def fallback_options(original, fast_plan, node_ids):
@@ -37,7 +41,7 @@ def fallback_options(original, fast_plan, node_ids):
 def feasible_fallback(config, decisions, active, accepted, offers, node_ids, admit, *,
                       checked=None, clock=perf_counter_ns):
     """Run after all native proposals were tried. Always keep the first feasible result."""
-    deadline = clock() + config.time_budget_ms * 1_000_000
+    deadline = config.expires_at(clock)
     # Failed choices remain failures as reservations consume resources. An actual release
     # invalidates the remembered sweep in the episode, so newly feasible options can be revisited.
     checked = {} if checked is None else checked
@@ -52,7 +56,7 @@ def feasible_fallback(config, decisions, active, accepted, offers, node_ids, adm
     visited_jobs = visited_candidates = seen_skips = 0
     for key in chain(rejected, unoffered):
         visited_jobs += 1
-        if clock() >= deadline:
+        if deadline is not None and clock() >= deadline:
             exhaustion = "ROUND_TIME"
             break
         if key in accepted:
@@ -63,7 +67,7 @@ def feasible_fallback(config, decisions, active, accepted, offers, node_ids, adm
         job_checks = 0
         for plan, node in fallback_options(original[key], fast, node_ids):
             visited_candidates += 1
-            if clock() >= deadline:
+            if deadline is not None and clock() >= deadline:
                 exhaustion = "ROUND_TIME"
                 break
             if (plan, node) in seen:
