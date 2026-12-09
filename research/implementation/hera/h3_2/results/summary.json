@@ -1,0 +1,4930 @@
+{
+  "cases": {
+    "bounded--roomy--completion": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 220,
+      "comparison_budget_limits": {
+        "JOB_TIME": 4
+      },
+      "comparison_status": {
+        "COMPARED": 3,
+        "LEGACY_FALLBACK": 4,
+        "ONE_FEASIBLE_OPTION": 3,
+        "OWN_COMPLETION": 2
+      },
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 21,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 5,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 32,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 119.51003344853719,
+      "mean_jct_identity_error_s": 1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.4499429913222084
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.660963418198749
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 357.50214862823486
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 161.95430858929953
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 42.44427514076233
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 149.25732898712158
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 297.50214862823486
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 297.50214862823486
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.40204041266728185
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 46875000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 39744500
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 32,
+      "plans": {
+        "bert_760M_128/published-1gpu": 3,
+        "bert_760M_128/published-2gpu": 3,
+        "wide_resnet_500M_256/published-1gpu": 4,
+        "wide_resnet_500M_256/published-2gpu": 2
+      },
+      "prediction_events": 1,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "8bf25b827df46845b7336e7a94d498923889d8f0799444c0d525bf46acaf8ff9",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 8,
+        "JOB_TIME": 4
+      },
+      "shadow_checks": 188,
+      "single_gpu_jobs": 7,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 15785700,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 62500000,
+        "end_to_end_wall_ns": 62201100,
+        "enumeration_ns": 1420500,
+        "feasibility_ns": 7747000,
+        "fragmentation_ns": 3379700,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 19515100,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 2992200,
+        "profile_lookup_ns": 30300,
+        "ranking_ns": 882000,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 4446000,
+        "scheduler_core_cpu_ns": 46875000,
+        "scheduler_core_wall_ns": 39744500
+      },
+      "uncompleted_jobs": []
+    },
+    "common--cpu-tight--arena": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 5,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "REJECTED_HARD_GATE": 46,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 7,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {
+        "CPU": 51
+      },
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 110.57783627510071,
+      "mean_jct_identity_error_s": 1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.5194376356025324
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.5632191807047298
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 427.50771713256836
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 196.10068758328757
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 85.52285130818684
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 194.36416625976562
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 367.50771713256836
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 367.50771713256836
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.3309108556097296
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 31250000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; elapsed wall clock",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 73791600
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 116,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-1gpu": 3,
+        "bert_760M_128/published-2gpu": 3,
+        "wide_resnet_500M_256/published-1gpu": 2,
+        "wide_resnet_500M_256/published-2gpu": 4
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "d00ccd9b264ef2e75baf9edcda0430c0f119aa814a1107cc4868550c04df6b4d",
+      "reused_from_h3_1": true,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 5,
+      "source": "research/implementation/hera/h3_1/results/common--cpu-tight--arena.json",
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 953125000,
+        "end_to_end_wall_ns": 1331211200,
+        "enumeration_ns": 0,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 890625000,
+        "initialization_wall_ns": 1255499300,
+        "native_phase_cpu_ns": 15625000,
+        "native_phase_wall_ns": 52800200,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 7122500,
+        "scheduler_core_cpu_ns": 31250000,
+        "scheduler_core_wall_ns": 73791600
+      },
+      "uncompleted_jobs": []
+    },
+    "common--cpu-tight--completion": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 323,
+      "comparison_budget_limits": {
+        "SHADOW_CHECK_LIMIT": 2
+      },
+      "comparison_status": {
+        "COMPARED": 3,
+        "LEGACY_FALLBACK": 2,
+        "ONE_FEASIBLE_OPTION": 5,
+        "OWN_COMPLETION": 2
+      },
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 25,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 2,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 23,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 137.4432260195414,
+      "mean_jct_identity_error_s": 2.842170943040401e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5746737717680881
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5842968585840529
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 395.3141212463379
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 204.07197523117065
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 66.62874921162923
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 176.66518211364746
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 335.3141212463379
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 335.3141212463379
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.3770217309746599
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 46875000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 41714500
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 23,
+      "plans": {
+        "bert_760M_128/published-1gpu": 5,
+        "bert_760M_128/published-2gpu": 1,
+        "wide_resnet_500M_256/published-1gpu": 5,
+        "wide_resnet_500M_256/published-2gpu": 1
+      },
+      "prediction_events": 1,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "604348cc338d9fcd4fc3874ae5aaf8968de2f0afebef08975cd0cdd0c77cf82a",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 8
+      },
+      "shadow_checks": 300,
+      "single_gpu_jobs": 10,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 27523500,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 62500000,
+        "end_to_end_wall_ns": 59334700,
+        "enumeration_ns": 889200,
+        "feasibility_ns": 2236300,
+        "fragmentation_ns": 2160600,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 14653500,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 2643800,
+        "profile_lookup_ns": 26800,
+        "ranking_ns": 630300,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 3286900,
+        "scheduler_core_cpu_ns": 46875000,
+        "scheduler_core_wall_ns": 41714500
+      },
+      "uncompleted_jobs": []
+    },
+    "common--cpu-tight--legacy": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 23,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 25,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 2,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 23,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 137.4432260195414,
+      "mean_jct_identity_error_s": 2.842170943040401e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5746737717680881
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5842968585840529
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 395.3141212463379
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 204.07197523117065
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 66.62874921162923
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 176.66518211364746
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 335.3141212463379
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 335.3141212463379
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.3770217309746599
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 15625000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 18166300
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 23,
+      "plans": {
+        "bert_760M_128/published-1gpu": 5,
+        "bert_760M_128/published-2gpu": 1,
+        "wide_resnet_500M_256/published-1gpu": 5,
+        "wide_resnet_500M_256/published-2gpu": 1
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "09d11f3bff9f404f533b04462e6ebf061f4a8c5e338b2a6a50be82f1e97c661c",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 8
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 10,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 37177900,
+        "enumeration_ns": 915000,
+        "feasibility_ns": 2213800,
+        "fragmentation_ns": 2114600,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 16210800,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 3016500,
+        "profile_lookup_ns": 28800,
+        "ranking_ns": 321000,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 3552500,
+        "scheduler_core_cpu_ns": 15625000,
+        "scheduler_core_wall_ns": 18166300
+      },
+      "uncompleted_jobs": []
+    },
+    "common--cpu-tight--no-fragmentation": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 26,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 36,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 7,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 26,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 110.57783627510071,
+      "mean_jct_identity_error_s": 1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5194376356025324
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5632191807047298
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 427.50771713256836
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 196.10068758328757
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 85.52285130818684
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 194.36416625976562
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 367.50771713256836
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 367.50771713256836
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.3309108556097296
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 31250000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 22910600
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 26,
+      "plans": {
+        "bert_760M_128/published-1gpu": 3,
+        "bert_760M_128/published-2gpu": 3,
+        "wide_resnet_500M_256/published-1gpu": 2,
+        "wide_resnet_500M_256/published-2gpu": 4
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "4837cc27b2edb1a7682776bf40ca85b9cfbe89fdaef8caaccb1612b61b925e74",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 12
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 5,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 41146500,
+        "enumeration_ns": 1455400,
+        "feasibility_ns": 3250800,
+        "fragmentation_ns": 556700,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 15342600,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 8968100,
+        "profile_lookup_ns": 40600,
+        "ranking_ns": 518700,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 4268400,
+        "scheduler_core_cpu_ns": 31250000,
+        "scheduler_core_wall_ns": 22910600
+      },
+      "uncompleted_jobs": []
+    },
+    "common--cpu-tight--no-host-cost": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 23,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 25,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 2,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 23,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 137.4432260195414,
+      "mean_jct_identity_error_s": 2.842170943040401e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5746737717680881
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5842968585840529
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 395.3141212463379
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 204.07197523117065
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 66.62874921162923
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 176.66518211364746
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 335.3141212463379
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 335.3141212463379
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.3770217309746599
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 15625000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 13194400
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 23,
+      "plans": {
+        "bert_760M_128/published-1gpu": 5,
+        "bert_760M_128/published-2gpu": 1,
+        "wide_resnet_500M_256/published-1gpu": 5,
+        "wide_resnet_500M_256/published-2gpu": 1
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "529988af3e1a19af7e3daaf658f0e4a3a7b3938e606c080e9d7d9dfde2a22c76",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 8
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 10,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 31250000,
+        "end_to_end_wall_ns": 34354700,
+        "enumeration_ns": 852100,
+        "feasibility_ns": 2090600,
+        "fragmentation_ns": 1990400,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 15453400,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 2591500,
+        "profile_lookup_ns": 24300,
+        "ranking_ns": 300000,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 5002700,
+        "scheduler_core_cpu_ns": 15625000,
+        "scheduler_core_wall_ns": 13194400
+      },
+      "uncompleted_jobs": []
+    },
+    "common--cpu-tight--rubick": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "POLICY_NO_OFFER": 59,
+        "PRESERVED": 23,
+        "REJECTED_HARD_GATE": 5,
+        "RUNNING_CHANGE_UNSUPPORTED": 27,
+        "STARTED": 7
+      },
+      "double_gpu_jobs": 7,
+      "fallback_caps": {
+        "ROUND_CHECKS": 2
+      },
+      "fallback_checks": 164,
+      "fallback_successes": 5,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {
+        "CPU": 78
+      },
+      "holdover_retry_events": [
+        70.90918159484863,
+        120.63144874572754
+      ],
+      "lean_jobs": 0,
+      "mean_execution_s": 110.57783627510071,
+      "mean_jct_identity_error_s": 1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.5194376356025324
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.5632191807047298
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 427.50771713256836
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 196.10068758328757
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 85.52285130818684
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 194.36416625976562
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 367.50771713256836
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 367.50771713256836
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.3309108556097296
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 93750000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; elapsed wall clock",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 87313100
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 17,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-1gpu": 3,
+        "bert_760M_128/published-2gpu": 3,
+        "wide_resnet_500M_256/published-1gpu": 2,
+        "wide_resnet_500M_256/published-2gpu": 4
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "4752bd6db5f4ab101cf67814fd8b9ce520fc58464730fbd9f6dba41461daf585",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 5,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 109375000,
+        "end_to_end_wall_ns": 110363100,
+        "enumeration_ns": 0,
+        "fallback_phase_cpu_ns": 0,
+        "fallback_phase_wall_ns": 19055400,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 20777800,
+        "native_phase_cpu_ns": 78125000,
+        "native_phase_wall_ns": 49235400,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 9485700,
+        "scheduler_core_cpu_ns": 93750000,
+        "scheduler_core_wall_ns": 87313100
+      },
+      "uncompleted_jobs": []
+    },
+    "common--host-split--arena": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 2,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "REJECTED_HARD_GATE": 46,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 10,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {
+        "CPU": 41,
+        "HOST_RAM": 16
+      },
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 96.0987385114034,
+      "mean_jct_identity_error_s": 0.0,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.7025349180260577
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.7575522069743279
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 321.54624938964844
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 164.9584333896637
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 68.8596948782603
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 136.76387214660645
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 261.54624938964844
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 261.54624938964844
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.6053840849598532
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 62500000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; elapsed wall clock",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 61372900
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 116,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-2gpu": 6,
+        "wide_resnet_500M_256/published-1gpu": 2,
+        "wide_resnet_500M_256/published-2gpu": 4
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "61120ce0613bfb08b65daa91c124b1cb540ebb4d5fc8e529a2b341b3d3b08196",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 2,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 906250000,
+        "end_to_end_wall_ns": 1351910200,
+        "enumeration_ns": 0,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 843750000,
+        "initialization_wall_ns": 1288604500,
+        "native_phase_cpu_ns": 46875000,
+        "native_phase_wall_ns": 42853600,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 5565100,
+        "scheduler_core_cpu_ns": 62500000,
+        "scheduler_core_wall_ns": 61372900
+      },
+      "uncompleted_jobs": []
+    },
+    "common--host-split--completion": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 425,
+      "comparison_budget_limits": {
+        "SHADOW_CHECK_LIMIT": 3
+      },
+      "comparison_status": {
+        "COMPARED": 3,
+        "LEGACY_FALLBACK": 3,
+        "ONE_FEASIBLE_OPTION": 4,
+        "OWN_COMPLETION": 2
+      },
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 32,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 6,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 29,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 116.35674007733662,
+      "mean_jct_identity_error_s": -1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.6156380536909352
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.6330127451377736
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 376.48963928222656
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 178.40591231981912
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 62.049172242482506
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 169.54063034057617
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 331.48963928222656
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 331.48963928222656
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5402840387931107
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 62500000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 60248700
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 29,
+      "plans": {
+        "bert_760M_128/published-1gpu": 3,
+        "bert_760M_128/published-2gpu": 3,
+        "wide_resnet_500M_256/published-1gpu": 3,
+        "wide_resnet_500M_256/published-2gpu": 3
+      },
+      "prediction_events": 2,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "24dccbf8a0afac9002ca676e5265ac1d69d69b954b5239bb82734ec516a36604",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 10
+      },
+      "shadow_checks": 396,
+      "single_gpu_jobs": 6,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 39528200,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 78125000,
+        "end_to_end_wall_ns": 81499500,
+        "enumeration_ns": 1393400,
+        "feasibility_ns": 3859600,
+        "fragmentation_ns": 3382000,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 18611900,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 3690000,
+        "profile_lookup_ns": 32400,
+        "ranking_ns": 1036000,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 3066700,
+        "scheduler_core_cpu_ns": 62500000,
+        "scheduler_core_wall_ns": 60248700
+      },
+      "uncompleted_jobs": []
+    },
+    "common--host-split--legacy": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 29,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 32,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 6,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 29,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 116.35674007733662,
+      "mean_jct_identity_error_s": -1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.6156380536909352
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.6330127451377736
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 376.48963928222656
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 178.40591231981912
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 62.049172242482506
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 169.54063034057617
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 331.48963928222656
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 331.48963928222656
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5402840387931107
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 31250000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 20765300
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 29,
+      "plans": {
+        "bert_760M_128/published-1gpu": 3,
+        "bert_760M_128/published-2gpu": 3,
+        "wide_resnet_500M_256/published-1gpu": 3,
+        "wide_resnet_500M_256/published-2gpu": 3
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "82e0f7da5d41e4efc9aa210ea06111ae58fb227deab90e972112abf9116efa07",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 10
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 6,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 41426000,
+        "enumeration_ns": 1146300,
+        "feasibility_ns": 2935100,
+        "fragmentation_ns": 2815100,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 17781000,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 3377300,
+        "profile_lookup_ns": 34300,
+        "ranking_ns": 453500,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 4619900,
+        "scheduler_core_cpu_ns": 31250000,
+        "scheduler_core_wall_ns": 20765300
+      },
+      "uncompleted_jobs": []
+    },
+    "common--host-split--rubick": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "POLICY_NO_OFFER": 53,
+        "PRESERVED": 31,
+        "REJECTED_HARD_GATE": 2,
+        "RUNNING_CHANGE_UNSUPPORTED": 15,
+        "STARTED": 10
+      },
+      "double_gpu_jobs": 10,
+      "fallback_caps": {
+        "ROUND_CHECKS": 1
+      },
+      "fallback_checks": 152,
+      "fallback_successes": 2,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {
+        "CPU": 45,
+        "HOST_RAM": 16
+      },
+      "holdover_retry_events": [
+        63.91826343536377
+      ],
+      "lean_jobs": 0,
+      "mean_execution_s": 96.0987385114034,
+      "mean_jct_identity_error_s": 0.0,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.7025349180260577
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.7575522069743279
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 321.54624938964844
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 164.9584333896637
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 68.8596948782603
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 136.76387214660645
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 261.54624938964844
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 261.54624938964844
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.6053840849598532
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 78125000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; elapsed wall clock",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 76980800
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 16,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-2gpu": 6,
+        "wide_resnet_500M_256/published-1gpu": 2,
+        "wide_resnet_500M_256/published-2gpu": 4
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "0812508319f61428d1b8ce32b2e64035761dfc11eda5e7ed646fd6532491052c",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 2,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 93750000,
+        "end_to_end_wall_ns": 99874700,
+        "enumeration_ns": 0,
+        "fallback_phase_cpu_ns": 15625000,
+        "fallback_phase_wall_ns": 13350500,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 20822000,
+        "native_phase_cpu_ns": 62500000,
+        "native_phase_wall_ns": 45226700,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 5202600,
+        "scheduler_core_cpu_ns": 78125000,
+        "scheduler_core_wall_ns": 76980800
+      },
+      "uncompleted_jobs": []
+    },
+    "common--reverse-batches--arena": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "POLICY_NO_OFFER": 46,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 12,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 83.26380523045857,
+      "mean_jct_identity_error_s": 1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.5418086373034063
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.8673293830839883
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 288.0006380081177
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 146.51625641187033
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 63.25245118141174
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 135.65484809875488
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 228.00063800811768
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 228.00063800811768
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.4637739207727942
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 62500000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; elapsed wall clock",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 60415400
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 116,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-2gpu": 6,
+        "wide_resnet_500M_256/published-2gpu": 6
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "3189b97d66715965c2452f7bcc9c18342c747ee0baac5b60b70d427b39cd8192",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 0,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 1109375000,
+        "end_to_end_wall_ns": 1377417300,
+        "enumeration_ns": 0,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 1046875000,
+        "initialization_wall_ns": 1314717500,
+        "native_phase_cpu_ns": 46875000,
+        "native_phase_wall_ns": 50726100,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 5821800,
+        "scheduler_core_cpu_ns": 62500000,
+        "scheduler_core_wall_ns": 60415400
+      },
+      "uncompleted_jobs": []
+    },
+    "common--reverse-batches--completion": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 491,
+      "comparison_budget_limits": {
+        "SHADOW_CHECK_LIMIT": 3
+      },
+      "comparison_status": {
+        "COMPARED": 4,
+        "LEGACY_FALLBACK": 3,
+        "ONE_FEASIBLE_OPTION": 3,
+        "OWN_COMPLETION": 2
+      },
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 21,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 5,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 32,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 118.53114835421245,
+      "mean_jct_identity_error_s": -1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.502138440407841
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.7399660749089896
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 322.46446228027344
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 161.55800000826517
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 43.026851654052734
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 165.94697380065918
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 262.46446228027344
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 262.46446228027344
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.446133127929271
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 62500000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 59587500
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 32,
+      "plans": {
+        "bert_760M_128/published-1gpu": 4,
+        "bert_760M_128/published-2gpu": 2,
+        "wide_resnet_500M_256/published-1gpu": 3,
+        "wide_resnet_500M_256/published-2gpu": 3
+      },
+      "prediction_events": 3,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "86257dc438d4769af012cf8d1ced4abb311e91993de2be62063055435f3387fe",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 8
+      },
+      "shadow_checks": 459,
+      "single_gpu_jobs": 7,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 35655400,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 93750000,
+        "end_to_end_wall_ns": 81242600,
+        "enumeration_ns": 1341900,
+        "feasibility_ns": 7486100,
+        "fragmentation_ns": 3951000,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 18398100,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 3553600,
+        "profile_lookup_ns": 33500,
+        "ranking_ns": 903000,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 3406300,
+        "scheduler_core_cpu_ns": 62500000,
+        "scheduler_core_wall_ns": 59587500
+      },
+      "uncompleted_jobs": []
+    },
+    "common--reverse-batches--legacy": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 31,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 16,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 3,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 31,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 130.5375972588857,
+      "mean_jct_identity_error_s": 0.0,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5167119977590938
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.7400226323572076
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 316.86331939697266
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 170.6874256928762
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 40.14982843399048
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 162.5497121810913
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 256.86331939697266
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 256.86331939697266
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.46486946187568695
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 31250000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 20125800
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 31,
+      "plans": {
+        "bert_760M_128/published-1gpu": 5,
+        "bert_760M_128/published-2gpu": 1,
+        "wide_resnet_500M_256/published-1gpu": 4,
+        "wide_resnet_500M_256/published-2gpu": 2
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "600fefad4f423aa2b6b2ef6a5de9d8716495464ad21d69963660c1cbfd22bf25",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 7
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 9,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 46866800,
+        "enumeration_ns": 1041000,
+        "feasibility_ns": 3256800,
+        "fragmentation_ns": 3081500,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 24228200,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 2454500,
+        "profile_lookup_ns": 22100,
+        "ranking_ns": 416300,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 2308600,
+        "scheduler_core_cpu_ns": 31250000,
+        "scheduler_core_wall_ns": 20125800
+      },
+      "uncompleted_jobs": []
+    },
+    "common--reverse-batches--rubick": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "POLICY_NO_OFFER": 53,
+        "PRESERVED": 46,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 12,
+      "fallback_caps": {
+        "ROUND_CHECKS": 1
+      },
+      "fallback_checks": 144,
+      "fallback_successes": 0,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [
+        63.91826343536377
+      ],
+      "lean_jobs": 0,
+      "mean_execution_s": 83.26380523045857,
+      "mean_jct_identity_error_s": 1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.5418086373034063
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.8673293830839883
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 288.0006380081177
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 146.51625641187033
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 63.25245118141174
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 135.65484809875488
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 228.00063800811768
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 228.00063800811768
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.4637739207727942
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 62500000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; elapsed wall clock",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 58814100
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 16,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-2gpu": 6,
+        "wide_resnet_500M_256/published-2gpu": 6
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "72a3a57b42770f76005d0cafd597c5505f178af3a23cc8092534b3ed464c35aa",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 0,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 78125000,
+        "end_to_end_wall_ns": 81985900,
+        "enumeration_ns": 0,
+        "fallback_phase_cpu_ns": 15625000,
+        "fallback_phase_wall_ns": 1618100,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 21041000,
+        "native_phase_cpu_ns": 46875000,
+        "native_phase_wall_ns": 32904800,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 5878200,
+        "scheduler_core_cpu_ns": 62500000,
+        "scheduler_core_wall_ns": 58814100
+      },
+      "uncompleted_jobs": []
+    },
+    "common--roomy--arena": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "POLICY_NO_OFFER": 46,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 12,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 83.26380523045857,
+      "mean_jct_identity_error_s": -1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.5020178767693777
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.80363217818488
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 310.82804107666016
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 143.4488197962443
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 60.18501456578573
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 128.61849975585938
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 250.82804107666016
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "s",
+          "value": 250.82804107666016
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ratio",
+          "value": 0.42971407795588495
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 46875000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "Arena native fit plus shared proposal checks and admission; elapsed wall clock",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "ns",
+          "value": 53792000
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "arena"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 116,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-2gpu": 6,
+        "wide_resnet_500M_256/published-2gpu": 6
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "7341d963c300f578925f0ca6a815493a8d187d882fd54ca13b6938c7c593e05e",
+      "reused_from_h3_1": true,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 0,
+      "source": "research/implementation/hera/h3_1/results/common--roomy--arena.json",
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 875000000,
+        "end_to_end_wall_ns": 1388096800,
+        "enumeration_ns": 0,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 828125000,
+        "initialization_wall_ns": 1331919400,
+        "native_phase_cpu_ns": 31250000,
+        "native_phase_wall_ns": 45094900,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 6404100,
+        "scheduler_core_cpu_ns": 46875000,
+        "scheduler_core_wall_ns": 53792000
+      },
+      "uncompleted_jobs": []
+    },
+    "common--roomy--completion": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 486,
+      "comparison_budget_limits": {
+        "SHADOW_CHECK_LIMIT": 3
+      },
+      "comparison_status": {
+        "COMPARED": 4,
+        "LEGACY_FALLBACK": 3,
+        "ONE_FEASIBLE_OPTION": 3,
+        "OWN_COMPLETION": 2
+      },
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 21,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 5,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 32,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 119.51003344853719,
+      "mean_jct_identity_error_s": 1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.4499429913222084
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.660963418198749
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 357.50214862823486
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 161.95430858929953
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 42.44427514076233
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 149.25732898712158
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 297.50214862823486
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 297.50214862823486
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.40204041266728185
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 62500000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 57884900
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 32,
+      "plans": {
+        "bert_760M_128/published-1gpu": 3,
+        "bert_760M_128/published-2gpu": 3,
+        "wide_resnet_500M_256/published-1gpu": 4,
+        "wide_resnet_500M_256/published-2gpu": 2
+      },
+      "prediction_events": 3,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "bf431903cf60ee9217a07399f3f437ea4ebbdac66c2c9b4fac9706d24fc44639",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 8
+      },
+      "shadow_checks": 454,
+      "single_gpu_jobs": 7,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 35329200,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 93750000,
+        "end_to_end_wall_ns": 82736600,
+        "enumeration_ns": 1229300,
+        "feasibility_ns": 7152700,
+        "fragmentation_ns": 3280300,
+        "initialization_cpu_ns": 31250000,
+        "initialization_wall_ns": 22197900,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 3106600,
+        "profile_lookup_ns": 31400,
+        "ranking_ns": 879900,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 3135000,
+        "scheduler_core_cpu_ns": 62500000,
+        "scheduler_core_wall_ns": 57884900
+      },
+      "uncompleted_jobs": []
+    },
+    "common--roomy--legacy": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 31,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 17,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 3,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 31,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 132.71712724367777,
+      "mean_jct_identity_error_s": 0.0,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5139168229828888
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.7314082122374871
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 316.86331939697266
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 164.3197068373362
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 31.602579593658447
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 162.5497121810913
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 256.86331939697266
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 256.86331939697266
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.46553862206285773
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 31250000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 22086900
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 31,
+      "plans": {
+        "bert_760M_128/published-1gpu": 4,
+        "bert_760M_128/published-2gpu": 2,
+        "wide_resnet_500M_256/published-1gpu": 5,
+        "wide_resnet_500M_256/published-2gpu": 1
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "895d5c67481cd2835ad328454156e2f3c772c9581a49fbdd2922204d4ec975b0",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 7
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 9,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 44940900,
+        "enumeration_ns": 1083600,
+        "feasibility_ns": 3335800,
+        "fragmentation_ns": 3333100,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 20129100,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 2311200,
+        "profile_lookup_ns": 20100,
+        "ranking_ns": 457200,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 4089400,
+        "scheduler_core_cpu_ns": 31250000,
+        "scheduler_core_wall_ns": 22086900
+      },
+      "uncompleted_jobs": []
+    },
+    "common--roomy--no-fragmentation": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 36,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 36,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 12,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 36,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 83.26380523045857,
+      "mean_jct_identity_error_s": -1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5020178767693777
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.80363217818488
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 310.82804107666016
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 143.4488197962443
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 60.18501456578573
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 128.61849975585938
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 250.82804107666016
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 250.82804107666016
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.42971407795588495
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 15625000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 22841300
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 36,
+      "plans": {
+        "bert_760M_128/published-2gpu": 6,
+        "wide_resnet_500M_256/published-2gpu": 6
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "31824d4d9b8cbb6c8234157c3929677dedd04051945eb6ba4e6025312d649382",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 12
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 0,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 47665500,
+        "enumeration_ns": 5049200,
+        "feasibility_ns": 4758500,
+        "fragmentation_ns": 391800,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 21320900,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 4001100,
+        "profile_lookup_ns": 38100,
+        "ranking_ns": 582400,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 3875100,
+        "scheduler_core_cpu_ns": 15625000,
+        "scheduler_core_wall_ns": 22841300
+      },
+      "uncompleted_jobs": []
+    },
+    "common--roomy--no-host-cost": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 31,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 17,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 3,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 31,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 0,
+      "mean_execution_s": 132.71712724367777,
+      "mean_jct_identity_error_s": 0.0,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5139168229828888
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.7314082122374871
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 316.86331939697266
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 164.3197068373362
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 31.602579593658447
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 162.5497121810913
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 256.86331939697266
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 256.86331939697266
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.46553862206285773
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 31250000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 26295000
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 31,
+      "plans": {
+        "bert_760M_128/published-1gpu": 4,
+        "bert_760M_128/published-2gpu": 2,
+        "wide_resnet_500M_256/published-1gpu": 5,
+        "wide_resnet_500M_256/published-2gpu": 1
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "eb9fc642b5c15ef312ff89df7b41f912dfb5e4a613db7817a268174ea557f171",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 7
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 9,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 49760200,
+        "enumeration_ns": 1312600,
+        "feasibility_ns": 10527500,
+        "fragmentation_ns": 3535100,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 20556100,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 2930300,
+        "profile_lookup_ns": 32700,
+        "ranking_ns": 510000,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 3786400,
+        "scheduler_core_cpu_ns": 31250000,
+        "scheduler_core_wall_ns": 26295000
+      },
+      "uncompleted_jobs": []
+    },
+    "common--roomy--rubick": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": null,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "POLICY_NO_OFFER": 53,
+        "PRESERVED": 46,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 12,
+      "fallback_caps": {
+        "ROUND_CHECKS": 1
+      },
+      "fallback_checks": 144,
+      "fallback_successes": 0,
+      "feasibility_calls": 0,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [
+        63.91826343536377
+      ],
+      "lean_jobs": 0,
+      "mean_execution_s": 83.26380523045857,
+      "mean_jct_identity_error_s": -1.4210854715202004e-14,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.5020178767693777
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.80363217818488
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 310.82804107666016
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 143.4488197962443
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 60.18501456578573
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 128.61849975585938
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 250.82804107666016
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "s",
+          "value": 250.82804107666016
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ratio",
+          "value": 0.42971407795588495
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 62500000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "official optimize plus common placement validation and admission; elapsed wall clock",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "ns",
+          "value": 54599900
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "rubick"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 16,
+      "placement_branches": 0,
+      "plans": {
+        "bert_760M_128/published-2gpu": 6,
+        "wide_resnet_500M_256/published-2gpu": 6
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "result_sha256": "34424ecfcbc3a5b561e6e308c16e0c95b600fd56a2af0dc8d59c1b1a1a92fa7a",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {},
+      "shadow_checks": 0,
+      "single_gpu_jobs": 0,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 78125000,
+        "end_to_end_wall_ns": 78263800,
+        "enumeration_ns": 0,
+        "fallback_phase_cpu_ns": 31250000,
+        "fallback_phase_wall_ns": 1506300,
+        "feasibility_ns": 0,
+        "fragmentation_ns": 0,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 21186200,
+        "native_phase_cpu_ns": 31250000,
+        "native_phase_wall_ns": 32879800,
+        "node_search_ns": 0,
+        "profile_lookup_ns": 0,
+        "ranking_ns": 0,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 7202700,
+        "scheduler_core_cpu_ns": 62500000,
+        "scheduler_core_wall_ns": 54599900
+      },
+      "uncompleted_jobs": []
+    },
+    "full--cpu-tight--completion": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+        "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+        "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 724,
+      "comparison_budget_limits": {
+        "SHADOW_CHECK_LIMIT": 4
+      },
+      "comparison_status": {
+        "COMPARED": 5,
+        "LEGACY_FALLBACK": 4,
+        "ONE_FEASIBLE_OPTION": 1,
+        "OWN_COMPLETION": 2
+      },
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 21,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 2,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 40,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 2,
+      "mean_execution_s": 143.71805334091187,
+      "mean_jct_identity_error_s": 0.0,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.5515092630904853
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.6363215952119323
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 377.78544998168945
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 203.06031481424967
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 59.34226147333781
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 176.66518211364746
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 317.78544998168945
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 317.78544998168945
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.35870073309039263
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 78125000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 79115500
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 40,
+      "plans": {
+        "bert_760M_128/published-1gpu": 5,
+        "bert_760M_128/published-2gpu": 1,
+        "wide_resnet_500M_256/lean-simulated": 2,
+        "wide_resnet_500M_256/published-1gpu": 3,
+        "wide_resnet_500M_256/published-2gpu": 1
+      },
+      "prediction_events": 10,
+      "profile_view_hash": "89d364b5f0cb16725605ebde4da54bc3c6a04fdf9287364d0f0fc13ef50ac26f",
+      "result_sha256": "8933ddcf339039e5277988cee5358c84dfc8d49355b8cd6b17fafa6bfd45c936",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 7
+      },
+      "shadow_checks": 684,
+      "single_gpu_jobs": 10,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 50813400,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 93750000,
+        "end_to_end_wall_ns": 105858200,
+        "enumeration_ns": 1752500,
+        "feasibility_ns": 4506700,
+        "fragmentation_ns": 4436300,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 24238000,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 3794600,
+        "profile_lookup_ns": 34300,
+        "ranking_ns": 1240500,
+        "result_write_cpu_ns": 15625000,
+        "result_write_wall_ns": 3023600,
+        "scheduler_core_cpu_ns": 78125000,
+        "scheduler_core_wall_ns": 79115500
+      },
+      "uncompleted_jobs": []
+    },
+    "full--cpu-tight--legacy": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+        "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+        "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e"
+      ],
+      "arena_alternative_admissions": 0,
+      "candidate_evaluations": 39,
+      "comparison_budget_limits": {},
+      "comparison_status": {},
+      "decisions": {
+        "NO_FEASIBLE_PLACEMENT": 13,
+        "STARTED": 12
+      },
+      "double_gpu_jobs": 2,
+      "fallback_caps": {},
+      "fallback_checks": 0,
+      "fallback_successes": 0,
+      "feasibility_calls": 39,
+      "hard_gate_rejections": {},
+      "holdover_retry_events": [],
+      "lean_jobs": 6,
+      "mean_execution_s": 155.9251489241918,
+      "mean_jct_identity_error_s": 0.0,
+      "metrics": {
+        "admission_rate": {
+          "evidence_status": "SIMULATED",
+          "source": "first allocation / submitted",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 1.0
+        },
+        "completed_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "native completion events",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "cpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger CPU integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.4667052964486387
+        },
+        "gpu_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger GPU_SLOT integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.6663673059391925
+        },
+        "makespan": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 388.22985649108887
+        },
+        "mean_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 193.3850243886312
+        },
+        "mean_waiting": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 37.45987546443939
+        },
+        "p50_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 176.66518211364746
+        },
+        "p95_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 328.22985649108887
+        },
+        "p99_jct": {
+          "evidence_status": "SIMULATED",
+          "source": "complete submitted set; native simulated seconds",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "s",
+          "value": 328.22985649108887
+        },
+        "ram_reservation": {
+          "evidence_status": "SIMULATED",
+          "source": "shared ledger HOST_RAM integral / capacity-time",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ratio",
+          "value": 0.31094300075208153
+        },
+        "scheduler_cpu_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; Python process CPU time including native in-process solver",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 31250000
+        },
+        "scheduler_wall_time": {
+          "evidence_status": "MEASURED",
+          "source": "ScalableScheduler.schedule; elapsed wall clock",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "ns",
+          "value": 26771000
+        },
+        "started_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "first nonempty native allocations",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        },
+        "submitted_jobs": {
+          "evidence_status": "SIMULATED",
+          "source": "submitted envelope count",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "job",
+          "value": 12
+        }
+      },
+      "native_calls": 0,
+      "placement_branches": 39,
+      "plans": {
+        "bert_760M_128/lean-simulated": 4,
+        "bert_760M_128/published-1gpu": 1,
+        "bert_760M_128/published-2gpu": 1,
+        "wide_resnet_500M_256/lean-simulated": 2,
+        "wide_resnet_500M_256/published-1gpu": 3,
+        "wide_resnet_500M_256/published-2gpu": 1
+      },
+      "prediction_events": 0,
+      "profile_view_hash": "89d364b5f0cb16725605ebde4da54bc3c6a04fdf9287364d0f0fc13ef50ac26f",
+      "result_sha256": "218560e119ecb9c15f8efd5b674940f179260561ef64122f6eb4014817c24973",
+      "reused_from_h3_1": false,
+      "round_limits": {},
+      "search_limits": {
+        "GPU_ID_EQUIVALENCE": 7
+      },
+      "shadow_checks": 0,
+      "single_gpu_jobs": 10,
+      "stop_reason": "ALL_JOBS_COMPLETE",
+      "termination": "COMPLETE",
+      "timing": {
+        "completion_ns": 0,
+        "diagnostics_cpu_ns": 0,
+        "diagnostics_wall_ns": 0,
+        "end_to_end_cpu_ns": 46875000,
+        "end_to_end_wall_ns": 48913600,
+        "enumeration_ns": 1605800,
+        "feasibility_ns": 4069100,
+        "fragmentation_ns": 3630100,
+        "initialization_cpu_ns": 15625000,
+        "initialization_wall_ns": 19712300,
+        "native_phase_cpu_ns": 0,
+        "native_phase_wall_ns": 0,
+        "node_search_ns": 10367900,
+        "profile_lookup_ns": 20800,
+        "ranking_ns": 556000,
+        "result_write_cpu_ns": 0,
+        "result_write_wall_ns": 3195100,
+        "scheduler_core_cpu_ns": 31250000,
+        "scheduler_core_wall_ns": 26771000
+      },
+      "uncompleted_jobs": []
+    }
+  },
+  "executed_cases": 21,
+  "reused_cases": 2
+}

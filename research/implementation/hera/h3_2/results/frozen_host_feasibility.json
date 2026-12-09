@@ -1,0 +1,706 @@
+{
+  "data_class": "SYNTHETIC_FIXTURE",
+  "rows": [
+    {
+      "node": "n0",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n0",
+      "offered": [
+        [
+          "bert_760M_128",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-2gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n0",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n0",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-2gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n0",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n0",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "CPU/n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 3500,
+              "available": 3000
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n0",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "CPU/n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 3500,
+              "available": 2500
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n1",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n1",
+      "offered": [
+        [
+          "bert_760M_128",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-2gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n1",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n1",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-2gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n1",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n1",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "HOST_RAM/n1",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 12884901888,
+              "available": 11811160064
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n1",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "HOST_RAM/n1",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 12884901888,
+              "available": 8589934592
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n2",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n2",
+      "offered": [
+        [
+          "bert_760M_128",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-2gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n2",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n2",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-2gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "HOST_RAM/n2",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 20401094656,
+              "available": 15032385536
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n2",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "HOST_RAM/n2",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 9663676416,
+              "available": 5368709120
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n2",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "HOST_RAM/n2",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 12884901888,
+              "available": 5368709120
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n2",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "CPU/n2",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 3500,
+              "available": 3000
+            },
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "HOST_RAM/n2",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 12884901888,
+              "available": 2147483648
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n3",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n3",
+      "offered": [
+        [
+          "bert_760M_128",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-2gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n3",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        }
+      ],
+      "feasible": true
+    },
+    {
+      "node": "n3",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          2
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-2gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "CPU/n3",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 6000,
+              "available": 5000
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n3",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "bert_760M_128",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "CPU/n3",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 3000,
+              "available": 2000
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n3",
+      "offered": [
+        [
+          "bert_760M_128",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "bert_760M_128/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "CPU/n3",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 3500,
+              "available": 2000
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    },
+    {
+      "node": "n3",
+      "offered": [
+        [
+          "wide_resnet_500M_256",
+          1
+        ],
+        [
+          "wide_resnet_500M_256",
+          1
+        ]
+      ],
+      "checks": [
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "PASS",
+          "reasons": []
+        },
+        {
+          "plan": "wide_resnet_500M_256/published-1gpu",
+          "status": "FAIL",
+          "reasons": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "CPU/n3",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 3500,
+              "available": 1500
+            }
+          ]
+        }
+      ],
+      "feasible": false
+    }
+  ],
+  "test": "same H3.1 checker on one node, successively reserving first plan for pair tests"
+}

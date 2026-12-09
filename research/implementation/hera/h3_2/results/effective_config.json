@@ -1,0 +1,264 @@
+{
+  "frozen_h3_2_sha256": "cce55a6fd8df9e640a48f86290877e991ba6170f9130fec095f47dfa5763d07d",
+  "h3_1_manifest_sha256": "9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe",
+  "h3_1_profiles_and_execution": {
+    "base": "9a511b0717254e0755314778fdb33396367a0539",
+    "capacities": {
+      "cpu-tight": {
+        "cpu_m": 9000,
+        "node_overrides": {
+          "n2": {
+            "cpu_m": 4000
+          },
+          "n3": {
+            "cpu_m": 4000
+          }
+        },
+        "ram_gib": 32
+      },
+      "ram-tight": {
+        "cpu_m": 9000,
+        "node_overrides": {
+          "n2": {
+            "ram_gib": 12
+          },
+          "n3": {
+            "ram_gib": 12
+          }
+        },
+        "ram_gib": 32
+      },
+      "roomy": {
+        "cpu_m": 9000,
+        "ram_gib": 32
+      }
+    },
+    "cluster": {
+      "gpus_per_node": 2,
+      "nodes": 4,
+      "sku": "v100",
+      "vram_gib_per_gpu": 16
+    },
+    "execution": {
+      "common_run_budget": "deterministic_replay",
+      "diagnostics": "off",
+      "horizon_s": 3600,
+      "max_idle_retries": 3,
+      "retry_delay_s": 1,
+      "smoke_budget": "bounded"
+    },
+    "fallback": {
+      "max_candidates_per_job": 6,
+      "max_checks_per_round": 24,
+      "time_budget_ms": 8
+    },
+    "model_contract": {
+      "cpu": "CPU millicores per node = base_cpu_m + allocated_GPU_count \u00d7 cpu_m_per_gpu",
+      "lean": {
+        "applicability": "Synthetic single-GPU slow/low-host variant, without any measured offload or checkpoint setting",
+        "cpu_m": 1500,
+        "gpu": 1,
+        "host_ram_gib": 5,
+        "step_multiplier": 1.25
+      },
+      "ram": "Host RAM bytes per node = (base_ram_gib + allocated_GPU_count \u00d7 ram_gib_per_gpu) \u00d7 2^30",
+      "vram": "VRAM bytes per GPU = workload.vram_gib_per_gpu \u00d7 2^30"
+    },
+    "rubick_cpu_m_per_accounting_unit": 500,
+    "rubick_host_gib_per_accounting_unit": 1,
+    "schema_version": 1,
+    "source": {
+      "commit": "87b09e9109158e351803a940ef089b75d581485a",
+      "database": "upstream/arena/database/prof_database.pkl",
+      "framework": "JAX/Alpa artifact workflow",
+      "layer": "optimal",
+      "raw_root": "upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100",
+      "repository": "sjtu-epcc/arena",
+      "step_interpretation": "One Arena training iteration per common optimizer-step counter under its fixed global batch; accumulation identity unavailable"
+    },
+    "trace": [
+      [
+        0,
+        "bert_760M_128",
+        10
+      ],
+      [
+        0,
+        "wide_resnet_500M_256",
+        12
+      ],
+      [
+        0,
+        "bert_760M_128",
+        9
+      ],
+      [
+        0,
+        "wide_resnet_500M_256",
+        11
+      ],
+      [
+        20,
+        "bert_760M_128",
+        8
+      ],
+      [
+        20,
+        "bert_760M_128",
+        9
+      ],
+      [
+        20,
+        "wide_resnet_500M_256",
+        8
+      ],
+      [
+        20,
+        "wide_resnet_500M_256",
+        8
+      ],
+      [
+        45,
+        "bert_760M_128",
+        7
+      ],
+      [
+        45,
+        "wide_resnet_500M_256",
+        9
+      ],
+      [
+        60,
+        "bert_760M_128",
+        11
+      ],
+      [
+        60,
+        "wide_resnet_500M_256",
+        10
+      ]
+    ],
+    "workloads": {
+      "bert_760M_128": {
+        "base_cpu_m": 1000,
+        "base_ram_gib": 4,
+        "batch": 128,
+        "cpu_m_per_gpu": 2000,
+        "model": "bert",
+        "ram_gib_per_gpu": 5,
+        "version": "760M",
+        "vram_gib_per_gpu": 9
+      },
+      "wide_resnet_500M_256": {
+        "base_cpu_m": 1000,
+        "base_ram_gib": 5,
+        "batch": 256,
+        "cpu_m_per_gpu": 2500,
+        "model": "wide_resnet",
+        "ram_gib_per_gpu": 7,
+        "version": "500M",
+        "vram_gib_per_gpu": 10
+      }
+    }
+  },
+  "h3_1_search_config_sha256": "f63520829f6cc2e57d9a976938bd2092089536feffbd7798621a0b2d729cd184",
+  "h3_2": {
+    "ablation_overrides": {
+      "no-fragmentation": {
+        "fragmentation_cost": 0
+      },
+      "no-host-cost": {
+        "cpu_cost": 0,
+        "ram_cost": 0
+      }
+    },
+    "base": "4108f35edb1fbea3e0c6ced42240a92cc547c6e8",
+    "cases": {
+      "ablation": [
+        "common--roomy--no-fragmentation",
+        "common--roomy--no-host-cost",
+        "common--cpu-tight--no-fragmentation",
+        "common--cpu-tight--no-host-cost"
+      ],
+      "additional": [
+        "full--cpu-tight--legacy",
+        "full--cpu-tight--completion",
+        "bounded--roomy--completion"
+      ],
+      "comparison": [
+        "common--roomy--legacy",
+        "common--roomy--completion",
+        "common--roomy--rubick",
+        "common--cpu-tight--legacy",
+        "common--cpu-tight--completion",
+        "common--cpu-tight--rubick",
+        "common--host-split--legacy",
+        "common--host-split--completion",
+        "common--host-split--rubick",
+        "common--host-split--arena",
+        "common--reverse-batches--legacy",
+        "common--reverse-batches--completion",
+        "common--reverse-batches--rubick",
+        "common--reverse-batches--arena"
+      ],
+      "reuse_arena": [
+        "roomy",
+        "cpu-tight"
+      ]
+    },
+    "decision_sample_limits": {
+      "options_per_job": 8,
+      "records_per_episode": 8,
+      "running_per_record": 8,
+      "waiting_per_record": 8
+    },
+    "decision_samples": {
+      "cpu-tight": [
+        "j01",
+        "j03",
+        "j06",
+        "j11"
+      ],
+      "roomy": [
+        "j03",
+        "j11"
+      ]
+    },
+    "research_inputs": {
+      "host-split": {
+        "base": "roomy",
+        "classification": "SYNTHETIC_FIXTURE",
+        "node_overrides": {
+          "n0": {
+            "cpu_m": 6000,
+            "ram_gib": 32
+          },
+          "n1": {
+            "cpu_m": 7500,
+            "ram_gib": 20
+          },
+          "n2": {
+            "cpu_m": 6500,
+            "ram_gib": 14
+          },
+          "n3": {
+            "cpu_m": 5000,
+            "ram_gib": 24
+          }
+        }
+      },
+      "reverse-batches": {
+        "base": "roomy",
+        "order": "reverse equal-arrival groups; retain job IDs and work"
+      }
+    },
+    "shadow_limits": {
+      "candidates": 4,
+      "checks_per_job": 112,
+      "events_per_trial": 12,
+      "known_releases": 8,
+      "plans": 2,
+      "waiting": 8
+    }
+  }
+}

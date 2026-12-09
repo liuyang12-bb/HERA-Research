@@ -1,0 +1,237 @@
+[
+  {
+    "at_s": 69.90918159484863,
+    "case": "legacy",
+    "job": "j04",
+    "kind": "OFFLINE_RECONSTRUCTION_OF_ONE_RECORDED_DECISION",
+    "running_release_s": [
+      [
+        "j01",
+        128.61849975585938
+      ],
+      [
+        "j02",
+        119.63144874572754
+      ],
+      [
+        "j03",
+        207.0693016052246
+      ]
+    ],
+    "running_total": 3,
+    "score_sample": [
+      {
+        "cpu_term": 0.0,
+        "execution_s": 106.33906555175781,
+        "fragmentation_term": 0.0,
+        "legacy_score": 0.5259341426943206,
+        "performance_term": 0.5259341426943206,
+        "placement": [
+          [
+            "n0",
+            [
+              "n0/g0"
+            ]
+          ]
+        ],
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:306d89f8a06d9ffbdf65751a12ab90936c0f34f03c7193b1ca5a926e0dc3515d",
+        "probe_loss": 0.0,
+        "probe_status": "KNOWN",
+        "ram_term": 0.0,
+        "remaining_steps": 8,
+        "step_s": 13.292383193969727
+      },
+      {
+        "cpu_term": 0.08333333333333333,
+        "execution_s": 55.927345275878906,
+        "fragmentation_term": 0.75,
+        "legacy_score": 0.16666666666666663,
+        "performance_term": 1.0,
+        "placement": [
+          [
+            "n0",
+            [
+              "n0/g0",
+              "n0/g1"
+            ]
+          ]
+        ],
+        "plan": "bert_760M_128/published-2gpu",
+        "plan_id": "sha256:d416206f65288f12504da4666c54c051306e0a7284e4cfd7630a53657b8f1479",
+        "probe_loss": 1.0,
+        "probe_status": "KNOWN",
+        "ram_term": 0.0,
+        "remaining_steps": 8,
+        "step_s": 6.990918159484863
+      }
+    ],
+    "search_settings": {
+      "aging_units_per_second": 0.05,
+      "cache_entries": 4096,
+      "cpu_cost": 0.15,
+      "exact_gpu_sets": false,
+      "fragmentation_cost": 0.75,
+      "indexed_nodes": true,
+      "max_branches_per_plan": 256,
+      "max_candidate_evaluations_per_round": 20000,
+      "max_candidates_per_job": 128,
+      "max_demands_per_evaluation": 64,
+      "max_fragmentation_alternatives_per_round": 20000,
+      "max_jobs_per_round": 256,
+      "max_nodes_per_candidate": 16,
+      "max_placements_per_plan": 8,
+      "max_plans_per_workload": 16,
+      "pareto": true,
+      "per_job_search_budget_ms": null,
+      "ram_cost": 0.2,
+      "scheduling_round_budget_ms": null,
+      "strategy": "combined",
+      "use_feasibility_cache": true
+    },
+    "selected": {
+      "cpu_m": 3000,
+      "gpu_count": 1,
+      "gpu_ids": [
+        "n0/g0"
+      ],
+      "host_ram_bytes": 9663676416,
+      "native_node": 0,
+      "node": "n0",
+      "placement_id": "sha256:dc27e57ae31d1ae0f92890e21b12e7a4ba2a7b0aea82ce205aaee50449bf65fa",
+      "plan": "bert_760M_128/published-1gpu",
+      "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+      "step_s": 13.292383193969727,
+      "vram_bytes": 9663676416
+    },
+    "waiting": [
+      "j04",
+      "j05",
+      "j06",
+      "j07",
+      "j08",
+      "j09",
+      "j10",
+      "j11"
+    ],
+    "waiting_total": 8
+  },
+  {
+    "at_s": 69.90918159484863,
+    "case": "no-fragmentation",
+    "job": "j04",
+    "kind": "OFFLINE_RECONSTRUCTION_OF_ONE_RECORDED_DECISION",
+    "running_release_s": [
+      [
+        "j01",
+        128.61849975585938
+      ],
+      [
+        "j02",
+        119.63144874572754
+      ],
+      [
+        "j03",
+        207.0693016052246
+      ]
+    ],
+    "running_total": 3,
+    "score_sample": [
+      {
+        "cpu_term": 0.08333333333333333,
+        "execution_s": 55.927345275878906,
+        "fragmentation_term": 0.0,
+        "legacy_score": 0.9166666666666666,
+        "performance_term": 1.0,
+        "placement": [
+          [
+            "n0",
+            [
+              "n0/g0",
+              "n0/g1"
+            ]
+          ]
+        ],
+        "plan": "bert_760M_128/published-2gpu",
+        "plan_id": "sha256:d416206f65288f12504da4666c54c051306e0a7284e4cfd7630a53657b8f1479",
+        "probe_loss": 1.0,
+        "probe_status": "KNOWN",
+        "ram_term": 0.0,
+        "remaining_steps": 8,
+        "step_s": 6.990918159484863
+      },
+      {
+        "cpu_term": 0.0,
+        "execution_s": 106.33906555175781,
+        "fragmentation_term": 0.0,
+        "legacy_score": 0.5259341426943206,
+        "performance_term": 0.5259341426943206,
+        "placement": [
+          [
+            "n0",
+            [
+              "n0/g0"
+            ]
+          ]
+        ],
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:306d89f8a06d9ffbdf65751a12ab90936c0f34f03c7193b1ca5a926e0dc3515d",
+        "probe_loss": 0.0,
+        "probe_status": "KNOWN",
+        "ram_term": 0.0,
+        "remaining_steps": 8,
+        "step_s": 13.292383193969727
+      }
+    ],
+    "search_settings": {
+      "aging_units_per_second": 0.05,
+      "cache_entries": 4096,
+      "cpu_cost": 0.15,
+      "exact_gpu_sets": false,
+      "fragmentation_cost": 0,
+      "indexed_nodes": true,
+      "max_branches_per_plan": 256,
+      "max_candidate_evaluations_per_round": 20000,
+      "max_candidates_per_job": 128,
+      "max_demands_per_evaluation": 64,
+      "max_fragmentation_alternatives_per_round": 20000,
+      "max_jobs_per_round": 256,
+      "max_nodes_per_candidate": 16,
+      "max_placements_per_plan": 8,
+      "max_plans_per_workload": 16,
+      "pareto": true,
+      "per_job_search_budget_ms": null,
+      "ram_cost": 0.2,
+      "scheduling_round_budget_ms": null,
+      "strategy": "combined",
+      "use_feasibility_cache": true
+    },
+    "selected": {
+      "cpu_m": 5000,
+      "gpu_count": 2,
+      "gpu_ids": [
+        "n0/g0",
+        "n0/g1"
+      ],
+      "host_ram_bytes": 15032385536,
+      "native_node": 0,
+      "node": "n0",
+      "placement_id": "sha256:93c7ba3a513eb063b34465b08c0c1527ebeb6fca0b8a14ae8fa3a46b45c5d77e",
+      "plan": "bert_760M_128/published-2gpu",
+      "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+      "step_s": 6.990918159484863,
+      "vram_bytes": 19327352832
+    },
+    "waiting": [
+      "j04",
+      "j05",
+      "j06",
+      "j07",
+      "j08",
+      "j09",
+      "j10",
+      "j11"
+    ],
+    "waiting_total": 8
+  }
+]

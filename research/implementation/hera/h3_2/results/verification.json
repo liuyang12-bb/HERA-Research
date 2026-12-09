@@ -1,0 +1,44 @@
+{
+  "case_count": 23,
+  "frozen_profiles_and_work": "PASS",
+  "historical_check": {
+    "common--cpu-tight--legacy": {
+      "archive": "research/implementation/hera/h3_1/results/common--cpu-tight--hera.json",
+      "jobs_equal": true,
+      "new_fallback_checks": 0,
+      "new_retry_events_s": [],
+      "old_fallback_checks": 0,
+      "old_retry_events_s": []
+    },
+    "common--cpu-tight--rubick": {
+      "archive": "research/implementation/hera/h3_1/results/common--cpu-tight--rubick-fallback.json",
+      "jobs_equal": true,
+      "new_fallback_checks": 164,
+      "new_retry_events_s": [
+        70.90918159484863,
+        120.63144874572754
+      ],
+      "old_fallback_checks": 188,
+      "old_retry_events_s": []
+    },
+    "common--roomy--legacy": {
+      "archive": "research/implementation/hera/h3_1/results/common--roomy--hera.json",
+      "jobs_equal": true,
+      "new_fallback_checks": 0,
+      "new_retry_events_s": [],
+      "old_fallback_checks": 0,
+      "old_retry_events_s": []
+    },
+    "common--roomy--rubick": {
+      "archive": "research/implementation/hera/h3_1/results/common--roomy--rubick-fallback.json",
+      "jobs_equal": true,
+      "new_fallback_checks": 144,
+      "new_retry_events_s": [
+        63.91826343536377
+      ],
+      "old_fallback_checks": 172,
+      "old_retry_events_s": []
+    }
+  },
+  "ledger_and_budget_caps": "PASS"
+}

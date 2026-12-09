@@ -1,0 +1,99 @@
+{
+  "base": "4108f35edb1fbea3e0c6ced42240a92cc547c6e8",
+  "research_inputs": {
+    "host-split": {
+      "base": "roomy",
+      "node_overrides": {
+        "n0": {
+          "cpu_m": 6000,
+          "ram_gib": 32
+        },
+        "n1": {
+          "cpu_m": 7500,
+          "ram_gib": 20
+        },
+        "n2": {
+          "cpu_m": 6500,
+          "ram_gib": 14
+        },
+        "n3": {
+          "cpu_m": 5000,
+          "ram_gib": 24
+        }
+      },
+      "classification": "SYNTHETIC_FIXTURE"
+    },
+    "reverse-batches": {
+      "base": "roomy",
+      "order": "reverse equal-arrival groups; retain job IDs and work"
+    }
+  },
+  "ablation_overrides": {
+    "no-fragmentation": {
+      "fragmentation_cost": 0
+    },
+    "no-host-cost": {
+      "cpu_cost": 0,
+      "ram_cost": 0
+    }
+  },
+  "decision_samples": {
+    "roomy": [
+      "j03",
+      "j11"
+    ],
+    "cpu-tight": [
+      "j01",
+      "j03",
+      "j06",
+      "j11"
+    ]
+  },
+  "decision_sample_limits": {
+    "records_per_episode": 8,
+    "options_per_job": 8,
+    "waiting_per_record": 8,
+    "running_per_record": 8
+  },
+  "shadow_limits": {
+    "candidates": 4,
+    "waiting": 8,
+    "plans": 2,
+    "known_releases": 8,
+    "events_per_trial": 12,
+    "checks_per_job": 112
+  },
+  "cases": {
+    "ablation": [
+      "common--roomy--no-fragmentation",
+      "common--roomy--no-host-cost",
+      "common--cpu-tight--no-fragmentation",
+      "common--cpu-tight--no-host-cost"
+    ],
+    "comparison": [
+      "common--roomy--legacy",
+      "common--roomy--completion",
+      "common--roomy--rubick",
+      "common--cpu-tight--legacy",
+      "common--cpu-tight--completion",
+      "common--cpu-tight--rubick",
+      "common--host-split--legacy",
+      "common--host-split--completion",
+      "common--host-split--rubick",
+      "common--host-split--arena",
+      "common--reverse-batches--legacy",
+      "common--reverse-batches--completion",
+      "common--reverse-batches--rubick",
+      "common--reverse-batches--arena"
+    ],
+    "additional": [
+      "full--cpu-tight--legacy",
+      "full--cpu-tight--completion",
+      "bounded--roomy--completion"
+    ],
+    "reuse_arena": [
+      "roomy",
+      "cpu-tight"
+    ]
+  }
+}
