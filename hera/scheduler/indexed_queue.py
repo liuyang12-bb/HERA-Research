@@ -7,6 +7,7 @@ from itertools import count
 from math import isfinite
 
 from hera.models import Job, Unit
+from hera.scheduler.frontier import OrderedFrontier
 
 
 @dataclass(frozen=True, slots=True)
@@ -29,12 +30,13 @@ class QueuedJob:
 class IndexedJobQueue:
     """Keep blocked jobs in their own SKU classes until a relevant change."""
 
-    def __init__(self,catalog,aging):
+    def __init__(self,catalog,aging,*,forecast=False):
         self.catalog=catalog
         self.aging=aging
         self._serial=count()
         self._arrived={}
         self._pending={}
+        self._forecast = OrderedFrontier() if forecast else None
         self._ready=defaultdict(list)
         self._blocked=defaultdict(list)
         self._waiting_by_sku=defaultdict(set)
@@ -48,6 +50,12 @@ class IndexedJobQueue:
     @property
     def pending_ids(self):
         return tuple(self._pending)
+
+    def iter_pending_ids(self):
+        return iter(self._pending)
+
+    def forecast_waiting(self, current, limit):
+        return tuple(entry.job for entry in self._forecast.prefix(limit + 1) if entry.job.job_id != current)[:limit]
 
     def classification(self, job):
         key=job.workload.key
@@ -75,7 +83,10 @@ class IndexedJobQueue:
             self._arrived[job.job_id]=entry
             self._pending[job.job_id]=entry
             # At any common time T, priority + aging*(T-arrival) orders by this fixed intercept.
-            heapq.heappush(self._ready[family],self._key(entry))
+            key = self._key(entry)
+            heapq.heappush(self._ready[family], key)
+            if self._forecast is not None:
+                self._forecast.add(key[:2], job.job_id, entry)
 
     def _key(self,entry):
         return self.aging*entry.arrival-entry.priority,entry.sequence,entry
@@ -112,6 +123,8 @@ class IndexedJobQueue:
 
     def admitted(self,entry):
         self._pending.pop(entry.job.job_id)
+        if self._forecast is not None:
+            self._forecast.discard(entry.job.job_id)
 
     def _wake(self,families):
         count=0

@@ -1,6 +1,7 @@
 """Budgeted, accountable search over the indexed placement and hard admission paths."""
 
 from collections import Counter, OrderedDict
+from bisect import insort
 from dataclasses import dataclass
 from time import perf_counter_ns
 
@@ -9,6 +10,7 @@ from hera.models import AllocationCandidate
 from hera.placement import JointPlacementOptimizer
 from hera.resources import FeasibilityStatus, ResourceKind
 
+from .completion import footprint
 from .placement import PlacementAudit, placements
 
 
@@ -79,6 +81,17 @@ class SearchResult:
     evaluations: tuple
 
 
+@dataclass(frozen=True, slots=True)
+class Finalist:
+    instance: CandidateInstance
+    claims: tuple
+    rank: tuple
+
+    @property
+    def key(self):
+        return self.rank[2:]
+
+
 class AnytimeSearch:
     def __init__(self,catalog,nodes,fragmentation,settings):
         self.catalog=catalog
@@ -89,8 +102,10 @@ class AnytimeSearch:
         self.cache=FeasibilityCache(entries)
         self.bound=CandidateCache(entries)
 
-    def _score(self,instance,report,fastest,placement_loss):
-        result=fastest/instance.iteration_seconds
+    def _score_terms(self, instance, report, fastest, placement_loss):
+        progress = fastest / instance.iteration_seconds
+        result = progress
+        costs = {ResourceKind.CPU: 0., ResourceKind.HOST_RAM: 0.}
         state=self.nodes.state
         for claim in report.claims:
             kind=claim.key.kind
@@ -100,10 +115,16 @@ class AnytimeSearch:
                 continue
             cap=state.capacity_limits()[claim.key]
             if cap and state.free(claim.key)<2*claim.amount:
-                result-=claim.amount/cap*(self.config.cpu_cost if kind==ResourceKind.CPU else self.config.ram_cost)
-        return result-self.config.fragmentation_cost*placement_loss
+                cost = claim.amount / cap * (self.config.cpu_cost if kind == ResourceKind.CPU else self.config.ram_cost)
+                result -= cost
+                costs[kind] += cost
+        fragment = self.config.fragmentation_cost * placement_loss
+        return result - fragment, progress, costs[ResourceKind.CPU], costs[ResourceKind.HOST_RAM], fragment
 
-    def search(self,job,manager,*,retry_offset=0):
+    def _score(self, instance, report, fastest, placement_loss):
+        return self._score_terms(instance, report, fastest, placement_loss)[0]
+
+    def search(self,job,manager,*,retry_offset=0,sample_limit=0,compare=None,retain_outcomes=True):
         budget=manager.start_job()
         cfg=self.config
         state=self.nodes.state
@@ -120,6 +141,12 @@ class AnytimeSearch:
         chosen=None
         best=None
         evaluations=[]
+        sample = []
+        sample_order = 0
+        by_time = []
+        legacy_finalist = cheap_finalist = None
+        cheapest = None
+        comparison = {}
         gate_rejections=Counter()
         audits=[]
         feasible=checked_unknown=0
@@ -149,7 +176,8 @@ class AnytimeSearch:
                 report=self.cache.evaluate(instance,state)
                 feasible_ns+=perf_counter_ns()-t
                 calls+=1
-                evaluations.append((plan.fingerprint,instance.allocation.placement.placement_id,report.status))
+                if retain_outcomes:
+                    evaluations.append((plan.fingerprint,instance.allocation.placement.placement_id,report.status))
                 if report.status==FeasibilityStatus.UNKNOWN or instance.iteration_seconds is None:
                     checked_unknown+=1
                 if report.status!=FeasibilityStatus.PASS:
@@ -161,26 +189,62 @@ class AnytimeSearch:
                 if first_ready is None:
                     first_ready=perf_counter_ns()-start_time
                 loss=0.
-                if self.fragmentation is not None and cfg.fragmentation_cost:
+                raw_loss = None
+                probe_status = 'NOT_EVALUATED'
+                if self.fragmentation is not None and (cfg.fragmentation_cost or sample_limit):
                     t=perf_counter_ns()
                     loss,n=self.fragmentation.marginal_loss(instance,report.claims,manager.fragmentation_remaining())
                     manager.fragmentation_checked+=n
                     fragment_calls+=1
                     fragment_ns+=perf_counter_ns()-t
-                    if loss is None:
+                    raw_loss = loss
+                    probe_status = 'KNOWN' if loss is not None else (
+                        getattr(self.fragmentation, "last_loss_reason", None) or 'UNRESOLVED')
+                    if loss is None and cfg.fragmentation_cost:
                         fragment_limited+=1
                         budget.reasons.add(getattr(self.fragmentation,"last_loss_reason",None)
                                            or "FRAGMENTATION_ALTERNATIVES")
-                        loss=1. # Score a safe lower bound when the exact loss is unavailable.
+                    if loss is None or not cfg.fragmentation_cost:
+                        loss=1. if cfg.fragmentation_cost else 0. # Legacy conservative bound.
                 t=perf_counter_ns()
-                rank=(-self._score(instance,report,fastest,loss),instance.iteration_seconds,
+                score, progress, cpu, ram, fragment = self._score_terms(instance, report, fastest, loss)
+                rank=(-score,instance.iteration_seconds,
                       tuple((n.node_id,tuple(r.gpu_id for r in n.ranks)) for n in instance.allocation.placement.nodes),
                       instance.template.fingerprint)
-                if best is None or rank<best:
-                    best=rank
-                    chosen=instance
+                improves_legacy = best is None or rank < best
+                if improves_legacy:
+                    best, chosen = rank, instance
+                if compare is not None:
+                    finalist = Finalist(instance, report.claims, rank)
+                    insort(by_time, finalist, key=lambda item: (item.instance.iteration_seconds, item.rank))
+                    if len(by_time) > 2:
+                        by_time.pop()
+                    if improves_legacy:
+                        legacy_finalist = finalist
+                    resource_rank = (footprint(report.claims), instance.iteration_seconds, rank)
+                    if cheapest is None or resource_rank < cheapest:
+                        cheapest, cheap_finalist = resource_rank, finalist
+                if sample_limit:
+                    row = {"plan_id": instance.template.fingerprint, "plan": instance.template.plan.strategy,
+                           "placement": rank[2], "step_s": instance.iteration_seconds,
+                           "execution_s": instance.iteration_seconds * job.remaining_optimizer_steps,
+                           "remaining_steps": job.remaining_optimizer_steps, "performance_term": progress,
+                           "cpu_term": cpu, "ram_term": ram, "fragmentation_term": fragment,
+                           "probe_loss": raw_loss, "probe_status": probe_status, "legacy_score": score}
+                    insort(sample, (rank, sample_order, row))
+                    sample_order += 1
+                    if len(sample) > sample_limit:
+                        sample.pop()
                 ranking_ns+=perf_counter_ns()-t
             streams=following
+        if compare is not None and legacy_finalist is not None:
+            t = perf_counter_ns()
+            finalists = (by_time[0], legacy_finalist, cheap_finalist, *by_time[1:])
+            finalist, details, work = compare(finalists, budget, state)
+            chosen = finalist.instance
+            comparison = {"completion": details, "shadow_checks": work.static + work.dynamic,
+                          "shadow_static_checks": work.static, "shadow_capacity_checks": work.dynamic,
+                          "prediction_events": work.events, "completion_ns": perf_counter_ns() - t}
         for row in audits:
             budget.reasons.update(row.truncation)
         complete=not budget.reasons and not streams
@@ -199,7 +263,8 @@ class AnytimeSearch:
             "unknown":checked_unknown,"fragmentation_calls":fragment_calls,"fragmentation_limited":fragment_limited,
             "limits":sorted(budget.reasons),"concrete_unexplored_upper_bound":left,
             "first_feasible_ns":first_ready,"generation":state.generation,"score_lower_bound":None if best is None else -best[0],
-            "profile_lookup_ns":lookup_ns,"node_search_ns":sum(a.filtering_ns for a in audits),
+            **({"score_sample": [row for _, _, row in sample], "sample_total_pass": feasible} if sample_limit else {}),
+            **comparison, "profile_lookup_ns":lookup_ns,"node_search_ns":sum(a.filtering_ns for a in audits),
             "enumeration_ns":sum(a.enumeration_ns for a in audits),"feasibility_ns":feasible_ns,
             "fragmentation_ns":fragment_ns,"ranking_ns":ranking_ns
         },tuple(evaluations))

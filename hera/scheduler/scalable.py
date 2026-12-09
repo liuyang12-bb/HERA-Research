@@ -11,10 +11,12 @@ from hera.index import NodeResourceIndex
 from hera.ledger.indexed import IndexedResourceLedger
 from hera.ledger.ledger import LedgerError
 from hera.resources import ResourceKind
+from hera.scheduler.frontier import OrderedFrontier
 from hera.scheduler.indexed_queue import IndexedJobQueue
 from hera.scheduler.incremental_fragmentation import DemandIndex
 from hera.search import AnytimeSearch
 from hera.search.budget import SearchBudgetManager
+from hera.search.completion import CompletionObjective, ReleasePrediction
 
 
 @dataclass(frozen=True, slots=True)
@@ -25,11 +27,15 @@ class Submission:
 
 
 class ScalableScheduler:
-    def __init__(self,initial,catalog,pool,settings,*,demand_factory=DemandIndex):
+    def __init__(self,initial,catalog,pool,settings,*,demand_factory=DemandIndex,decision_sample=None,
+                 completion_limits=None,retain_candidate_outcomes=True):
         self.ledger=IndexedResourceLedger(initial)
         self.config=settings
         self.catalog=catalog
-        self.queue=IndexedJobQueue(catalog,settings.aging_units_per_second)
+        self.queue=IndexedJobQueue(catalog,settings.aging_units_per_second,forecast=completion_limits is not None)
+        self.completion = CompletionObjective(initial, catalog, completion_limits) if completion_limits else None
+        self.releases = OrderedFrontier() if completion_limits else None
+        self.retain_candidate_outcomes = retain_candidate_outcomes
         self.demand_factory=demand_factory
         with self.ledger.read() as state:
             profiles=tuple(t for workload in catalog.full.values() for t in workload)
@@ -37,6 +43,9 @@ class ScalableScheduler:
             self.demands=demand_factory(state,pool,settings.cache_entries)
         self.search=AnytimeSearch(catalog,self.nodes,self.demands,settings)
         self._attempts=Counter()
+        self.decision_sample = decision_sample
+        self.sample_records = 0
+        self.predicted_running = {} if decision_sample else None
 
     def replace_idle_inventory(self,inventory,expected_generation,pool):
         def prepare(state):
@@ -44,16 +53,21 @@ class ScalableScheduler:
             nodes=NodeResourceIndex(state,profiles)
             demands=self.demand_factory(state,pool,self.config.cache_entries)
             search=AnytimeSearch(self.catalog,nodes,demands,self.config)
-            return nodes,demands,search
+            completion = CompletionObjective(state.inventory, self.catalog, self.completion.limits) if self.completion else None
+            return nodes,demands,search,completion
 
         with self.ledger.read():
-            self.nodes,self.demands,self.search=self.ledger.replace_idle_inventory(
+            self.nodes,self.demands,self.search,self.completion=self.ledger.replace_idle_inventory(
                 inventory,expected_generation,prepare=prepare)
             self.queue.wake_retries()
             return self.queue.topology_changed()
 
     def release(self,owner):
         lease=self.ledger.release(owner)
+        if self.releases is not None:
+            self.releases.discard(owner)
+        if self.predicted_running is not None:
+            self.predicted_running.pop(owner, None)
         with self.ledger.read() as state:
             nodes,_,links=state.resource_maps
             targets={c.key.node_id for c in lease.claims if c.key.node_id is not None}
@@ -75,8 +89,27 @@ class ScalableScheduler:
                 self.queue.defer(entry,retry=True)
                 break
             job=entry.job
+            spec = self.decision_sample
+            sample = (spec and job.job_id in spec["jobs"] and self.sample_records < spec["records_per_episode"])
+            context = {}
+            if sample:
+                self.sample_records += 1
+                context = {"waiting_sample": tuple(islice(self.queue.iter_pending_ids(), spec["waiting_per_record"])),
+                           "waiting_total": len(self.queue),
+                           "running_release_sample": tuple(islice(self.predicted_running.items(), spec["running_per_record"])),
+                           "running_total": len(self.predicted_running)}
+            compare = None
+            if self.completion is not None:
+                def compare(finalists, job_budget, state):
+                    limits = self.completion.limits
+                    waiting = self.queue.forecast_waiting(job.job_id, limits.waiting)
+                    releases = tuple(self.releases.prefix(limits.known_releases + 1))
+                    return self.completion.compare(job, finalists[:limits.candidates], job_budget, state,
+                                                   timestamp, waiting, releases, sample=sample)
             with self.ledger.read():
-                result=self.search.search(job,budget,retry_offset=self._attempts[job.job_id])
+                result=self.search.search(job,budget,retry_offset=self._attempts[job.job_id],
+                                          sample_limit=spec["options_per_job"] if sample else 0,compare=compare,
+                                          retain_outcomes=self.retain_candidate_outcomes)
                 lease=None
                 if result.selected is not None:
                     try:
@@ -96,12 +129,18 @@ class ScalableScheduler:
                 self.queue.admitted(entry)
                 self._attempts.pop(job.job_id,None)
                 opened.append((entry,result.selected,lease))
+                if self.releases is not None or self.predicted_running is not None:
+                    end = timestamp + job.remaining_optimizer_steps * result.selected.iteration_seconds
+                    if self.releases is not None:
+                        self.releases.add(end, job.job_id, ReleasePrediction(job.job_id, end, lease.claims))
+                    if self.predicted_running is not None:
+                        self.predicted_running[job.job_id] = end
             decisions.append({"job":job.job_id,"status":result_status,"complete_search":result.complete,
                               "priority_aged":self.queue.effective_priority(entry,timestamp),
                               "chosen_plan":lease.plan_id if lease else None,
                               "chosen_placement":lease.placement_id if lease else None,
                               "nodes":tuple(n.node_id for n in result.selected.allocation.placement.nodes) if lease else (),
-                              **result.audit,"candidate_outcomes":result.evaluations})
+                              **context,**result.audit,**({"candidate_outcomes": result.evaluations} if self.retain_candidate_outcomes else {})})
         return opened,{"at":timestamp,"scheduler_wall_ns":perf_counter_ns()-started,"scheduler_cpu_ns":process_time_ns()-cpu,
                        "arrived_or_reactivated":len(decisions),"started":len(opened),"pending":len(self.queue),
                        "round_exhaustion":reason,"round_evaluated":budget.round_evaluated,"decisions":decisions}

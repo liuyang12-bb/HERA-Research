@@ -1,6 +1,6 @@
 """Joint CPU-only execution with one hard gate and two independent proposal paths."""
 from collections import Counter
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
 from itertools import groupby
 from math import floor, isfinite
 from time import perf_counter_ns, process_time_ns
@@ -63,13 +63,18 @@ class Active:
 class HeraEpisode:
     label = "HERA H2.8 ScalableScheduler"
 
-    def __init__(self, snapshot, catalog, works, spec, *, probe_catalog=None):
+    def __init__(self, snapshot, catalog, works, spec, *, probe_catalog=None, settings_overrides=None,
+                 decision_sample=None, completion_limits=None, retain_candidate_outcomes=True):
         mode = spec.get("budget_mode", "bounded")
-        settings = search_settings(mode)
+        settings = replace(search_settings(mode), **(settings_overrides or {}))
         pool = probes(snapshot, probe_catalog or catalog, settings, limit_per_plan=8, job_types=works.values())
-        self.scheduler = ScalableScheduler(snapshot, catalog, pool, settings)
+        self.scheduler = ScalableScheduler(snapshot, catalog, pool, settings, decision_sample=decision_sample,
+                                           completion_limits=completion_limits,
+                                           retain_candidate_outcomes=retain_candidate_outcomes)
         self.ledger = self.scheduler.ledger
         self.metadata = {"budget_mode": mode, "search_settings": asdict(settings),
+                         "objective": "completion_time" if completion_limits else "legacy",
+                         "completion_limits": asdict(completion_limits) if completion_limits else None,
                          "timing_scope": {"total": "ScalableScheduler.schedule",
                                           "phases": "native per-search audit inside scheduler, never added"},
                          "demand_pool": sorted(works), "demand_pool_source": "one fixed probe per full catalog workload",

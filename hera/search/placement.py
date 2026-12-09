@@ -91,14 +91,14 @@ def _network(index,node_ids,rate):
     return tuple(selected),True
 
 
-def placements(profile,index,budget,audit,*,retry_offset=0):
+def placements(profile,index,budget,audit,*,retry_offset=0,exact_gpu_sets=None,node_limit=None):
     cfg=budget.manager.config
     start=perf_counter_ns()
     choices=[]
     bounds=[]
     for ri,(group,envelope) in enumerate(zip(profile.plan.gpu.groups,profile.ranks,strict=True)):
         matter=index.query_candidate_nodes(profile,index.state,role_index=ri,
-                                            limit=cfg.max_nodes_per_candidate,strategy=cfg.strategy,
+                                            limit=cfg.max_nodes_per_candidate if node_limit is None else node_limit,strategy=cfg.strategy,
                                             indexed=cfg.indexed_nodes,retry_offset=retry_offset)
         audit.all_nodes+=matter.all_nodes
         audit.possible_nodes+=matter.filtered_count
@@ -115,7 +115,7 @@ def placements(profile,index,budget,audit,*,retry_offset=0):
     audit.filtering_ns+=perf_counter_ns()-start
     audit.upper_bound=prod(bounds)
     choices.sort(key=lambda value:(len(value[2]),-value[0].count,value[0].role))
-    exact=cfg.exact_gpu_sets or profile.allowed_placements is not None
+    exact = (cfg.exact_gpu_sets if exact_gpu_sets is None else exact_gpu_sets) or profile.allowed_placements is not None
     need_pcie=(profile.plan.offload_target==OffloadTarget.HOST or LinkKind.PCIE in profile.plan.required_link_kinds
                or any(role.pcie_per_rank is not None for role in profile.ranks))
     rate=profile.network.demand(Unit.BYTES_PER_SECOND) if profile.network is not None else None
