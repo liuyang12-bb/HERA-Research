@@ -1,0 +1,49 @@
+D:\科研启航\ArenaRubick\upstream\arena\scheduler.py:1334: SyntaxWarning: invalid escape sequence '\e'
+  - Global migration num = \eta_g / \sum_i (gpu_num_i)
+D:\科研启航\ArenaRubick\upstream\arena\baselines\sia_sched.py:216: SyntaxWarning: invalid escape sequence '\l'
+  max sum_{job} ( sum_{config} (A_{ij} x goodput_{ij}) + \lambda x (1 - ||A_{i}||) )
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 320, 'a40': 320, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#        Handling with New Job(s) Arrival       #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+
+[I] Scheduling Job alias 'stock-j00' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'stock-j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.004943370819091797 s.
+[I] Begin Running Jobs Upgrade Trial...
+[I][UPGD] The upgrading plans are sequentially presented as follows:
+ - Plan 1: Job alias: stock-j00 | Prev GPU type: v100 | Prev GPU num: 1 | Prev locality: [1] | New GPU type: a100 | New GPU num: 1 | New locality: [1]
+ - Plan 2: Job alias: stock-j00 | Prev GPU type: a100 | Prev GPU num: 1 | Prev locality: [1] | New GPU type: a100 | New GPU num: 2 | New locality: [2]
+ - Plan 3: Job alias: stock-j00 | Prev GPU type: a100 | Prev GPU num: 2 | Prev locality: [2] | New GPU type: a100 | New GPU num: 4 | New locality: [4]
+ - Plan 4: Job alias: stock-j00 | Prev GPU type: a100 | Prev GPU num: 4 | Prev locality: [4] | New GPU type: a100 | New GPU num: 8 | New locality: [4, 4]
+[I] There are 1 jobs in running status...
+[I] There are 0 jobs in pending status...
+[I] Idle GPU num in cluster: {'a100': 312, 'v100': 320, 'a40': 320, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: ['stock-j00']
+
+#################################################
+#    Handling with Running Jobs Optimization    #
+#################################################
+
+[I] Totally 1 jobs are ended...
+
+[I] Clearing occupied resources of ended jobs...
+[I] Begin Introspective Bubble Migration search among all cross-nodes jobs...
+[I][IMGRT] Cross-nodes job queue:
+[I][IMGRT] No cross-nodes job exists.
+[I] Begin Pending Jobs Restart Trial...
+[I][REST] No blocker or vanilla pending job exists.
+[I] Begin Running Jobs Upgrade Trial...
+[I][UPGD] Currently no running job exists.
+[I] There are 0 jobs in running status...
+[I] There are 0 jobs in pending status...

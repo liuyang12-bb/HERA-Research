@@ -1,0 +1,677 @@
+{
+  "arena-native": {
+    "metrics": {
+      "admission_rate": {
+        "evidence_status": "SIMULATED",
+        "source": "first allocation / submitted",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "ratio",
+        "value": 1.0
+      },
+      "completed_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "native completion events",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "job",
+        "value": 12
+      },
+      "cpu_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "gpu_reservation": {
+        "evidence_status": "SIMULATED",
+        "source": "Arena GPU owner snapshots integrated over native rounds",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "ratio",
+        "value": 0.9166666666666666
+      },
+      "makespan": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "s",
+        "value": 900
+      },
+      "mean_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "s",
+        "value": 550
+      },
+      "mean_waiting": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "s",
+        "value": 75
+      },
+      "p50_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "s",
+        "value": 600
+      },
+      "p95_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "s",
+        "value": 600
+      },
+      "p99_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "s",
+        "value": 600
+      },
+      "ram_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "scheduler_cpu_time": {
+        "evidence_status": "MEASURED",
+        "source": "Arena Scheduler.schedule, including completion/progress accounting; Python process CPU time including native in-process solver",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "ns",
+        "value": 31250000
+      },
+      "scheduler_wall_time": {
+        "evidence_status": "MEASURED",
+        "source": "Arena Scheduler.schedule, including completion/progress accounting; elapsed wall clock",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "ns",
+        "value": 31075100
+      },
+      "submitted_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "submitted envelope count",
+        "supported_systems": [
+          "arena"
+        ],
+        "unit": "job",
+        "value": 12
+      }
+    },
+    "primary_sha256": "55f94982cd3f8d6d13fa7f15fd3db860f038b2ad9c643a8f92144a4515386f89",
+    "repeat_sha256": "78456ff6f7a576a9fe55da03658962a2e5bd97eb15b3cdcce0f0e929a1cdb439",
+    "repeated_semantics_equal": true,
+    "termination": "COMPLETE"
+  },
+  "arena-stock": {
+    "primary_sha256": "7fdff72ea320544d64ed80aaf57c933f72ab25d72bc49d7b8b3baf05efa3e187",
+    "repeat_sha256": "04422307b7cf8c81f22109f921ac9237ce9b75da4c4d0d0cf2b553038bb1af18",
+    "repeated_semantics_equal": true
+  },
+  "gavel-common": {
+    "metrics": {
+      "admission_rate": {
+        "evidence_status": "SIMULATED",
+        "source": "first allocation / submitted",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": 1.0
+      },
+      "completed_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "native completion events",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "job",
+        "value": 12
+      },
+      "cpu_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "gpu_reservation": {
+        "evidence_status": "SIMULATED",
+        "source": "Gavel native micro-task GPU engagement duration / full GPU-time budget through simulator stop",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": 0.3114224137931034
+      },
+      "makespan": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 928.0
+      },
+      "mean_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 254.66666666666666
+      },
+      "mean_waiting": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 55.0
+      },
+      "p50_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 244.0
+      },
+      "p95_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 564.0
+      },
+      "p99_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 564.0
+      },
+      "ram_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "scheduler_cpu_time": {
+        "evidence_status": "MEASURED",
+        "source": "Gavel Scheduler._compute_allocation and _schedule_jobs_on_workers; Python process CPU time including native in-process solver",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ns",
+        "value": 93750000
+      },
+      "scheduler_wall_time": {
+        "evidence_status": "MEASURED",
+        "source": "Gavel Scheduler._compute_allocation and _schedule_jobs_on_workers; elapsed wall clock",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ns",
+        "value": 91474700
+      },
+      "submitted_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "submitted envelope count",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "job",
+        "value": 12
+      }
+    },
+    "primary_sha256": "892bd6ad0e4c5da1e04fa36b97174be94a0ecc99d3ac84acb64e49e77d9e5aab",
+    "repeat_sha256": "7895670167c4e66d74341b4d0357c0e71f92d17200724bda52a895245ee86a4f",
+    "repeated_semantics_equal": true,
+    "termination": "COMPLETE"
+  },
+  "gavel-native": {
+    "metrics": {
+      "admission_rate": {
+        "evidence_status": "SIMULATED",
+        "source": "first allocation / submitted",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": 1.0
+      },
+      "completed_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "native completion events",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "job",
+        "value": 12
+      },
+      "cpu_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "gpu_reservation": {
+        "evidence_status": "SIMULATED",
+        "source": "Gavel native micro-task GPU engagement duration / full GPU-time budget through simulator stop",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": 0.01908348578272995
+      },
+      "makespan": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 616.0207271163208
+      },
+      "mean_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 59.23902881453892
+      },
+      "mean_waiting": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 51.40181362267806
+      },
+      "p50_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 12.01554533724057
+      },
+      "p95_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 312.8165816930566
+      },
+      "p99_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "s",
+        "value": 312.8165816930566
+      },
+      "ram_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "scheduler_cpu_time": {
+        "evidence_status": "MEASURED",
+        "source": "Gavel Scheduler._compute_allocation and _schedule_jobs_on_workers; Python process CPU time including native in-process solver",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ns",
+        "value": 62500000
+      },
+      "scheduler_wall_time": {
+        "evidence_status": "MEASURED",
+        "source": "Gavel Scheduler._compute_allocation and _schedule_jobs_on_workers; elapsed wall clock",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "ns",
+        "value": 93154600
+      },
+      "submitted_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "submitted envelope count",
+        "supported_systems": [
+          "gavel"
+        ],
+        "unit": "job",
+        "value": 12
+      }
+    },
+    "primary_sha256": "efeb3eaa79ad8aaa42a362aac2173dd7c98a6e68fcfbd1abdaff7712907819b8",
+    "repeat_sha256": "487e1d87b1d21c419cc603942828d5cd997a1b072dd233c78189f8ccc153ef8e",
+    "repeated_semantics_equal": true,
+    "termination": "COMPLETE"
+  },
+  "hera-common": {
+    "metrics": {
+      "admission_rate": {
+        "evidence_status": "SIMULATED",
+        "source": "first allocation / submitted",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "ratio",
+        "value": 1.0
+      },
+      "completed_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "native completion events",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "job",
+        "value": 12
+      },
+      "cpu_reservation": {
+        "evidence_status": "SIMULATED",
+        "source": "H2.8 reserved millicore-seconds / capacity-seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "ratio",
+        "value": 0.15706521739130436
+      },
+      "gpu_reservation": {
+        "evidence_status": "SIMULATED",
+        "source": "H2.8 ledger GPU slot-seconds / capacity-seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "ratio",
+        "value": 0.3141304347826087
+      },
+      "makespan": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "s",
+        "value": 920.0
+      },
+      "mean_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "s",
+        "value": 199.33333333333334
+      },
+      "mean_waiting": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "s",
+        "value": 6.666666666666667
+      },
+      "p50_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "s",
+        "value": 168.0
+      },
+      "p95_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "s",
+        "value": 336.0
+      },
+      "p99_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "s",
+        "value": 336.0
+      },
+      "ram_reservation": {
+        "evidence_status": "SIMULATED",
+        "source": "H2.8 reserved host-byte-seconds / capacity-seconds",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "ratio",
+        "value": 0.07853260869565218
+      },
+      "scheduler_cpu_time": {
+        "evidence_status": "MEASURED",
+        "source": "H2.8 ScalableScheduler.schedule including demand observation; Python process CPU time including native in-process solver",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "ns",
+        "value": 15625000
+      },
+      "scheduler_wall_time": {
+        "evidence_status": "MEASURED",
+        "source": "H2.8 ScalableScheduler.schedule including demand observation; elapsed wall clock",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "ns",
+        "value": 10164200
+      },
+      "submitted_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "submitted envelope count",
+        "supported_systems": [
+          "hera"
+        ],
+        "unit": "job",
+        "value": 12
+      }
+    },
+    "primary_sha256": "6f6ea8e411e7fdff9180e0e586bf29da1aef413e10615c9c873ed5592459d1fb",
+    "repeat_sha256": "a0767e5566de7de7eebef46b82e947e5729ab47196009aba0fc6497015945ccf",
+    "repeated_semantics_equal": true,
+    "termination": "COMPLETE"
+  },
+  "sia-native": {
+    "metrics": {
+      "admission_rate": {
+        "evidence_status": "SIMULATED",
+        "source": "first allocation / submitted",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "ratio",
+        "value": 1.0
+      },
+      "completed_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "native completion events",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "job",
+        "value": 12
+      },
+      "cpu_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "gpu_reservation": {
+        "evidence_status": "SIMULATED",
+        "source": "Sia GPU allocation held over native scheduling rounds, through final boundary",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "ratio",
+        "value": 0.7817982456140351
+      },
+      "makespan": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "s",
+        "value": 6801
+      },
+      "mean_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "s",
+        "value": 3944.3333333333335
+      },
+      "mean_waiting": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "s",
+        "value": 740
+      },
+      "p50_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "s",
+        "value": 3621
+      },
+      "p95_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "s",
+        "value": 6501
+      },
+      "p99_jct": {
+        "evidence_status": "SIMULATED",
+        "source": "complete submitted set; native simulated seconds",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "s",
+        "value": 6501
+      },
+      "ram_reservation": {
+        "evidence_status": "UNKNOWN",
+        "source": "native simulator has no corresponding capacity or reservation",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "ratio",
+        "value": null
+      },
+      "scheduler_cpu_time": {
+        "evidence_status": "MEASURED",
+        "source": "Sia Cluster.optimize_policy including adapter-independent placement application; Python process CPU time including native in-process solver",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "ns",
+        "value": 3703125000
+      },
+      "scheduler_wall_time": {
+        "evidence_status": "MEASURED",
+        "source": "Sia Cluster.optimize_policy including adapter-independent placement application; elapsed wall clock",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "ns",
+        "value": 3749855900
+      },
+      "submitted_jobs": {
+        "evidence_status": "SIMULATED",
+        "source": "submitted envelope count",
+        "supported_systems": [
+          "sia"
+        ],
+        "unit": "job",
+        "value": 12
+      }
+    },
+    "primary_sha256": "b7cb0244c6c9f4d1df557fd8c7885881ed28b23e150f00fcd45c922de66f4ef1",
+    "repeat_sha256": "18d480ab4ea9acf789b6c43f4df5d8601ede3624edafc6cdb3d5917f3642b810",
+    "repeated_semantics_equal": true,
+    "termination": "COMPLETE"
+  }
+}

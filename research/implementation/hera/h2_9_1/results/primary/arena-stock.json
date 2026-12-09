@@ -1,0 +1,33 @@
+{
+  "ap": true,
+  "configuration": "upstream/arena/resources/sim_cluster_spec.json",
+  "gpu_inventory": {
+    "a10": 320,
+    "a100": 320,
+    "a40": 320,
+    "v100": 320
+  },
+  "policy": "crius",
+  "profile": "upstream/arena/database/prof_database.pkl",
+  "round_s": 300,
+  "rounds": [
+    {
+      "at_s": 0,
+      "native_completion_jct_s": [],
+      "running": [
+        "stock-j00"
+      ],
+      "scheduler_cpu_ns": 156250000,
+      "scheduler_wall_ns": 155391400
+    },
+    {
+      "at_s": 300,
+      "native_completion_jct_s": [
+        300
+      ],
+      "running": [],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 8081800
+    }
+  ]
+}

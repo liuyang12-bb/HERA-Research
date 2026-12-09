@@ -1,0 +1,202 @@
+D:\科研启航\ArenaRubick\upstream\arena\scheduler.py:1334: SyntaxWarning: invalid escape sequence '\e'
+  - Global migration num = \eta_g / \sum_i (gpu_num_i)
+D:\科研启航\ArenaRubick\upstream\arena\baselines\sia_sched.py:216: SyntaxWarning: invalid escape sequence '\l'
+  max sum_{job} ( sum_{config} (A_{ij} x goodput_{ij}) + \lambda x (1 - ||A_{i}||) )
+[I] Idle GPU num in cluster: {'v100': 8}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#        Handling with New Job(s) Arrival       #
+#################################################
+
+[I] Totally 9 new jobs to be fitted...
+
+[I] Scheduling Job alias 'j00' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0004229545593261719 s.
+
+[I] Scheduling Job alias 'j01' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j01' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00037932395935058594 s.
+
+[I] Scheduling Job alias 'j02' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j02' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00044536590576171875 s.
+
+[I] Scheduling Job alias 'j03' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j03' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0004782676696777344 s.
+
+[I] Scheduling Job alias 'j04' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0005698204040527344 s.
+
+[I] Scheduling Job alias 'j05' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.000396728515625 s.
+
+[I] Scheduling Job alias 'j06' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0005767345428466797 s.
+
+[I] Scheduling Job alias 'j07' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0005202293395996094 s.
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.004329681396484375 s.
+[I] Job 'j08' (alias) has been pending as a vanilla pending job.
+[I] Begin Running Jobs Upgrade Trial...
+[I][UPGD] No upgrading plan is found among running jobs.
+[I] There are 8 jobs in running status...
+[I] There are 1 jobs in pending status...
+[I] Idle GPU num in cluster: {'v100': 0}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: ['j02']
+
+#################################################
+#    Handling with Running Jobs Optimization    #
+#################################################
+
+[I] Totally 1 jobs are ended...
+
+[I] Clearing occupied resources of ended jobs...
+[I] Begin Introspective Bubble Migration search among all cross-nodes jobs...
+[I][IMGRT] Cross-nodes job queue:
+[I][IMGRT] No cross-nodes job exists.
+[I] Begin Pending Jobs Restart Trial...
+
+[I] Scheduling Job alias 'j08' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00033974647521972656 s.
+[I][REST] The Restarting plans are sequentially presented as follows:
+ - Plan 1: Job alias: j08 | GPU type: v100 | GPU num: 1 | Locality: [1] | Suspended jobs: [] | Untagged jobs: []
+[I] There are 8 jobs in running status...
+[I] There are 0 jobs in pending status...
+
+#################################################
+#        Handling with New Job(s) Arrival       #
+#################################################
+
+[I] Totally 2 new jobs to be fitted...
+
+[I] Scheduling Job alias 'j09' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.003056764602661133 s.
+[I] Job 'j09' (alias) has been pending as a vanilla pending job.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 0.003394603729248047 s.
+[I] Job 'j10' (alias) has been pending as a vanilla pending job.
+[I] Begin Running Jobs Upgrade Trial...
+[I][UPGD] No upgrading plan is found among running jobs.
+[I] There are 8 jobs in running status...
+[I] There are 2 jobs in pending status...
+[I] Idle GPU num in cluster: {'v100': 0}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: ['j00', 'j01', 'j03', 'j04', 'j05', 'j06', 'j07', 'j08']
+
+#################################################
+#    Handling with Running Jobs Optimization    #
+#################################################
+
+[I] Totally 8 jobs are ended...
+
+[I] Clearing occupied resources of ended jobs...
+[I] Begin Introspective Bubble Migration search among all cross-nodes jobs...
+[I][IMGRT] Cross-nodes job queue:
+[I][IMGRT] No cross-nodes job exists.
+[I] Begin Pending Jobs Restart Trial...
+
+[I] Scheduling Job alias 'j09' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00031495094299316406 s.
+
+[I] Scheduling Job alias 'j10' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00031256675720214844 s.
+[I][REST] The Restarting plans are sequentially presented as follows:
+ - Plan 1: Job alias: j09 | GPU type: v100 | GPU num: 1 | Locality: [1] | Suspended jobs: [] | Untagged jobs: []
+ - Plan 2: Job alias: j10 | GPU type: v100 | GPU num: 1 | Locality: [1] | Suspended jobs: [] | Untagged jobs: []
+[I] There are 2 jobs in running status...
+[I] There are 0 jobs in pending status...
+
+#################################################
+#        Handling with New Job(s) Arrival       #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+
+[I] Scheduling Job alias 'j11' | Model name: bert__760M | Batch size: 128 | Job GPU type: v100 | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0004172325134277344 s.
+[I] Begin Running Jobs Upgrade Trial...
+[I][UPGD] The upgrading plans are sequentially presented as follows:
+ - Plan 1: Job alias: j09 | Prev GPU type: v100 | Prev GPU num: 1 | Prev locality: [1] | New GPU type: v100 | New GPU num: 2 | New locality: [2]
+ - Plan 2: Job alias: j10 | Prev GPU type: v100 | Prev GPU num: 1 | Prev locality: [1] | New GPU type: v100 | New GPU num: 2 | New locality: [2]
+ - Plan 3: Job alias: j11 | Prev GPU type: v100 | Prev GPU num: 1 | Prev locality: [1] | New GPU type: v100 | New GPU num: 2 | New locality: [2]
+[I] There are 3 jobs in running status...
+[I] There are 0 jobs in pending status...
+[I] Idle GPU num in cluster: {'v100': 2}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: ['j09', 'j10', 'j11']
+
+#################################################
+#    Handling with Running Jobs Optimization    #
+#################################################
+
+[I] Totally 3 jobs are ended...
+
+[I] Clearing occupied resources of ended jobs...
+[I] Begin Introspective Bubble Migration search among all cross-nodes jobs...
+[I][IMGRT] Cross-nodes job queue:
+[I][IMGRT] No cross-nodes job exists.
+[I] Begin Pending Jobs Restart Trial...
+[I][REST] No blocker or vanilla pending job exists.
+[I] Begin Running Jobs Upgrade Trial...
+[I][UPGD] Currently no running job exists.
+[I] There are 0 jobs in running status...
+[I] There are 0 jobs in pending status...

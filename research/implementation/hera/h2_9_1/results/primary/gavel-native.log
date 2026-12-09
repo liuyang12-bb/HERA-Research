@@ -1,0 +1,89 @@
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:189: SyntaxWarning: invalid escape sequence '\d'
+  res = re.search('(\d+) +(\d+) +(\w+) +(.+) +(\d+)MiB', line)
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:383: SyntaxWarning: invalid escape sequence '\('
+  match = re.match('(.*) \(scale factor (\d+)\)', job_type)
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:391: SyntaxWarning: invalid escape sequence '\('
+  match = re.match('\(\'(.*)\', (\d+)\)', job_type)
+scheduler:INFO [0] Running scheduler in simulation with the following args: policy=MaxMinFairness_Perf, seed=23, time_per_iteration=60, profiling_percentage=1.0, num_reference_models=26
+scheduler:INFO [0] [Job dispatched]	Job ID: 0
+scheduler:INFO [0] [Job dispatched]	Job ID: 1
+scheduler:INFO [0] [Job dispatched]	Job ID: 2
+scheduler:INFO [0] [Job dispatched]	Job ID: 3
+scheduler:INFO [0] [Job dispatched]	Job ID: 4
+scheduler:INFO [0] [Job dispatched]	Job ID: 5
+scheduler:INFO [0] [Job dispatched]	Job ID: 6
+scheduler:INFO [0] [Job dispatched]	Job ID: 7
+scheduler:INFO [0] [Job dispatched]	Job ID: 8
+scheduler:DEBUG [0] Resetting time run so far
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 8	Worker type: v100	Worker ID(s): 0	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 0	Worker type: v100	Worker ID(s): 1	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 2	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 2	Worker type: v100	Worker ID(s): 3	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 3	Worker type: v100	Worker ID(s): 4	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 4	Worker type: v100	Worker ID(s): 5	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 5	Worker type: v100	Worker ID(s): 6	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 6	Worker type: v100	Worker ID(s): 7	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 5	Worker type: v100	Worker ID(s): [6]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 5	Start timestamp: 0.00	End timestamp: 16.82	Duration: 16.82
+scheduler:INFO [16.821763472136794] Remaining active jobs: 8
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [2]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 1	Start timestamp: 0.00	End timestamp: 14.42	Duration: 14.42
+scheduler:INFO [16.821763472136794] Remaining active jobs: 7
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 3	Worker type: v100	Worker ID(s): [4]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 3	Start timestamp: 0.00	End timestamp: 12.02	Duration: 12.02
+scheduler:INFO [16.821763472136794] Remaining active jobs: 6
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 6	Worker type: v100	Worker ID(s): [7]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 6	Start timestamp: 0.00	End timestamp: 1.56	Duration: 1.56
+scheduler:INFO [16.821763472136794] Remaining active jobs: 5
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 4	Worker type: v100	Worker ID(s): [5]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 4	Start timestamp: 0.00	End timestamp: 1.44	Duration: 1.44
+scheduler:INFO [16.821763472136794] Remaining active jobs: 4
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 0	Worker type: v100	Worker ID(s): [1]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 0	Start timestamp: 0.00	End timestamp: 1.33	Duration: 1.33
+scheduler:INFO [16.821763472136794] Remaining active jobs: 3
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 8	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 8	Start timestamp: 0.00	End timestamp: 1.22	Duration: 1.22
+scheduler:INFO [16.821763472136794] Remaining active jobs: 2
+scheduler:DEBUG [16.821763472136794] Current active completion events: dict_keys([])
+scheduler:INFO [16.821763472136794] [Micro-task succeeded]	Job ID: 2	Worker type: v100	Worker ID(s): [3]
+scheduler:INFO [16.821763472136794] [Job succeeded]	Job ID: 2	Start timestamp: 0.00	End timestamp: 1.11	Duration: 1.11
+scheduler:INFO [16.821763472136794] Remaining active jobs: 1
+scheduler:DEBUG [16.821763472136794] Resetting time run so far
+scheduler:INFO [16.821763472136794] [Micro-task scheduled]	Job ID: 7	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 14.95	Allocation:  [v100 1.00]
+scheduler:WARNING [16.821763472136794] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [30.439381521009437] Current active completion events: dict_keys([])
+scheduler:INFO [30.439381521009437] [Micro-task succeeded]	Job ID: 7	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [30.439381521009437] [Job succeeded]	Job ID: 7	Start timestamp: 0.00	End timestamp: 30.44	Duration: 30.44
+scheduler:INFO [30.439381521009437] Remaining active jobs: 0
+scheduler:WARNING [30.439381521009437] 8 GPUs of type v100 left unused. Number of active jobs: 0
+scheduler:INFO [300] [Job dispatched]	Job ID: 9
+scheduler:INFO [300] [Job dispatched]	Job ID: 10
+scheduler:WARNING [300] 8 GPUs of type v100 left unused. Number of active jobs: 2
+scheduler:INFO [600] [Job dispatched]	Job ID: 11
+scheduler:WARNING [600] 8 GPUs of type v100 left unused. Number of active jobs: 3
+scheduler:DEBUG [600] Resetting time run so far
+scheduler:INFO [600] [Micro-task scheduled]	Job ID: 9	Worker type: v100	Worker ID(s): 0	Priority: 3.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:INFO [600] [Micro-task scheduled]	Job ID: 10	Worker type: v100	Worker ID(s): 1	Priority: 3.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:INFO [600] [Micro-task scheduled]	Job ID: 11	Worker type: v100	Worker ID(s): 2	Priority: 3.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [600] 5 GPUs of type v100 left unused. Number of active jobs: 3
+scheduler:DEBUG [616.0207271163208] Current active completion events: dict_keys([])
+scheduler:INFO [616.0207271163208] [Micro-task succeeded]	Job ID: 11	Worker type: v100	Worker ID(s): [2]
+scheduler:INFO [616.0207271163208] [Job succeeded]	Job ID: 11	Start timestamp: 600.00	End timestamp: 616.02	Duration: 16.02
+scheduler:INFO [616.0207271163208] Remaining active jobs: 2
+scheduler:DEBUG [616.0207271163208] Current active completion events: dict_keys([])
+scheduler:INFO [616.0207271163208] [Micro-task succeeded]	Job ID: 9	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [616.0207271163208] [Job succeeded]	Job ID: 9	Start timestamp: 300.00	End timestamp: 612.82	Duration: 312.82
+scheduler:INFO [616.0207271163208] Remaining active jobs: 1
+scheduler:DEBUG [616.0207271163208] Current active completion events: dict_keys([])
+scheduler:INFO [616.0207271163208] [Micro-task succeeded]	Job ID: 10	Worker type: v100	Worker ID(s): [1]
+scheduler:INFO [616.0207271163208] [Job succeeded]	Job ID: 10	Start timestamp: 300.00	End timestamp: 601.67	Duration: 301.67
+scheduler:INFO [616.0207271163208] Remaining active jobs: 0
+scheduler:WARNING [616.0207271163208] 8 GPUs of type v100 left unused. Number of active jobs: 0
+Total duration: 616.021 seconds (0.17 hours)

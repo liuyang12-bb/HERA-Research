@@ -1,0 +1,1387 @@
+D:\科研启航\ArenaRubick\upstream\sia\sia-simulator\utils_gavel.py:395: SyntaxWarning: invalid escape sequence '\('
+  match = re.match('\(\'(.*)\', (\d+)\)', job_type)
+Solver params: p=-0.5, lambda_a=0.01, lambda_n=1.1
+Unique configs:
+Configs: {0: ('azure', np.int64(1), np.int64(1)), 1: ('azure', np.int64(1), np.int64(2)), 2: ('azure', np.int64(2), np.int64(4)), 3: ('azure', np.int64(3), np.int64(6)), 4: ('azure', np.int64(4), np.int64(8))}
+Cluster total gpus: {'azure': 8}
+Simulated cluster config: 
+nnodes: {'azure': 4}, ngpus_per_node:{'azure': 2}
+Initialized job state for 12 jobs
+Scaling only GPU count (scale-gpu): []
+Scaling bsz, GPU count (adaptive): ['cifar10-j00', 'cifar10-j01', 'cifar10-j02', 'cifar10-j03', 'cifar10-j04', 'cifar10-j05', 'cifar10-j06', 'cifar10-j07', 'cifar10-j08', 'cifar10-j09', 'cifar10-j10', 'cifar10-j11']
+Fixed bsz, GPU count (rigid): []
+Job Step time: 0.017881393432617188ms
+Realloc factor: cifar10-j00 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j01 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j02 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j03 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j04 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j05 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j07 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j08 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 36.02ms = 7.29ms (setup) + 28.73ms (solve)
+Optimization metrics: optimal objective value = 9.1000, effective ngpus = 8.0
+Policy optimization took 37.85ms, reallocating+migrating jobs took 13.53ms
+Job Step time: 457.11827278137207ms
+Realloc factor: cifar10-j00 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j01 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j02 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j03 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j04 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j05 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j07 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j08 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.80ms = 2.29ms (setup) + 19.51ms (solve)
+Optimization metrics: optimal objective value = 9.1000, effective ngpus = 8.0
+SUSPEND: job: cifar10-j00
+Policy optimization took 30.51ms, reallocating+migrating jobs took 2.84ms
+Job Step time: 72.38984107971191ms
+Realloc factor: cifar10-j00 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j01 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j02 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j03 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j04 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j05 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j07 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j08 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.60ms = 2.09ms (setup) + 21.51ms (solve)
+Optimization metrics: optimal objective value = 9.0700, effective ngpus = 7.333904266357422
+SUSPEND: job: cifar10-j02
+SUSPEND: job: cifar10-j08
+Policy optimization took 32.48ms, reallocating+migrating jobs took 2.66ms
+Job Step time: 141.0982608795166ms
+Realloc factor: cifar10-j00 --> 0.7777777777777778, age: 240, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j01 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j02 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j03 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j04 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j05 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j07 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j08 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.78ms = 2.81ms (setup) + 19.98ms (solve)
+Optimization metrics: optimal objective value = 9.0400, effective ngpus = 6.667808532714844
+SUSPEND: job: cifar10-j00
+SUSPEND: job: cifar10-j01
+SUSPEND: job: cifar10-j03
+Policy optimization took 29.60ms, reallocating+migrating jobs took 7.17ms
+Job Step time: 407.85956382751465ms
+Realloc factor: cifar10-j00 --> 0.8181818181818182, age: 300, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j01 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j02 --> 0.8181818181818182, age: 300, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j03 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j04 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j05 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j07 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j08 --> 0.8181818181818182, age: 300, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j09 --> 0.0, age: 0, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.0, age: 0, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.54ms = 2.13ms (setup) + 18.41ms (solve)
+Optimization metrics: optimal objective value = 11.2400, effective ngpus = 6.667808532714844
+SUSPEND: job: cifar10-j02
+SUSPEND: job: cifar10-j08
+Policy optimization took 28.48ms, reallocating+migrating jobs took 5.44ms
+Job Step time: 661.4928245544434ms
+Realloc factor: cifar10-j00 --> 0.8461538461538461, age: 360, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j01 --> 0.8461538461538461, age: 360, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j02 --> 0.8461538461538461, age: 360, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j03 --> 0.8461538461538461, age: 360, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j04 --> 0.9230769230769231, age: 360, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j05 --> 0.9230769230769231, age: 360, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.9230769230769231, age: 360, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j07 --> 0.9230769230769231, age: 360, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j08 --> 0.8461538461538461, age: 360, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j09 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.72ms = 3.10ms (setup) + 16.62ms (solve)
+Optimization metrics: optimal objective value = 11.3000, effective ngpus = 6.667808532714844
+SUSPEND: job: cifar10-j01
+SUSPEND: job: cifar10-j03
+SUSPEND: job: cifar10-j07
+Policy optimization took 27.66ms, reallocating+migrating jobs took 13.34ms
+Job Step time: 320.4939365386963ms
+Realloc factor: cifar10-j00 --> 0.8, age: 420, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j01 --> 0.8666666666666667, age: 420, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j02 --> 0.8, age: 420, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j03 --> 0.8666666666666667, age: 420, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j04 --> 0.8666666666666667, age: 420, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j05 --> 0.9333333333333333, age: 420, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.8666666666666667, age: 420, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j07 --> 0.9333333333333333, age: 420, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j08 --> 0.8, age: 420, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j09 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.15ms = 1.73ms (setup) + 20.42ms (solve)
+Optimization metrics: optimal objective value = 10.9500, effective ngpus = 6.664758205413818
+SUSPEND: job: cifar10-j00
+SUSPEND: job: cifar10-j02
+SUSPEND: job: cifar10-j05
+SUSPEND: job: cifar10-j08
+Policy optimization took 29.73ms, reallocating+migrating jobs took 8.73ms
+Job Step time: 348.6917018890381ms
+Realloc factor: cifar10-j00 --> 0.8235294117647058, age: 480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j01 --> 0.8235294117647058, age: 480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8235294117647058, age: 480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j03 --> 0.8235294117647058, age: 480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.8823529411764706, age: 480, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j05 --> 0.9411764705882353, age: 480, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j06 --> 0.8823529411764706, age: 480, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j07 --> 0.8823529411764706, age: 480, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j08 --> 0.8235294117647058, age: 480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j09 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.33ms = 3.43ms (setup) + 18.90ms (solve)
+Optimization metrics: optimal objective value = 11.0400, effective ngpus = 7.1505842208862305
+SUSPEND: job: cifar10-j04
+SUSPEND: job: cifar10-j06
+Policy optimization took 32.50ms, reallocating+migrating jobs took 7.04ms
+Job Step time: 204.69379425048828ms
+Realloc factor: cifar10-j00 --> 0.8421052631578947, age: 540, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j01 --> 0.8421052631578947, age: 540, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.7894736842105263, age: 540, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.8421052631578947, age: 540, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.8947368421052632, age: 540, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j05 --> 0.8947368421052632, age: 540, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j06 --> 0.8947368421052632, age: 540, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j07 --> 0.8947368421052632, age: 540, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j08 --> 0.7894736842105263, age: 540, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.08ms = 1.82ms (setup) + 18.26ms (solve)
+Optimization metrics: optimal objective value = 10.9700, effective ngpus = 8.268096923828125
+SUSPEND: job: cifar10-j07
+Policy optimization took 28.86ms, reallocating+migrating jobs took 5.33ms
+Job Step time: 301.39923095703125ms
+Realloc factor: cifar10-j00 --> 0.8571428571428571, age: 600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j01 --> 0.8571428571428571, age: 600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8095238095238095, age: 600, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.8571428571428571, age: 600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.8571428571428571, age: 600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9047619047619048, age: 600, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j06 --> 0.8571428571428571, age: 600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9047619047619048, age: 600, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j08 --> 0.8095238095238095, age: 600, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.0, age: 0, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.44ms = 2.51ms (setup) + 18.93ms (solve)
+Optimization metrics: optimal objective value = 12.2600, effective ngpus = 8.302505493164062
+SUSPEND: job: cifar10-j05
+Policy optimization took 29.50ms, reallocating+migrating jobs took 5.43ms
+Job Step time: 30.18331527709961ms
+Realloc factor: cifar10-j00 --> 0.8260869565217391, age: 660, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.8695652173913043, age: 660, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8260869565217391, age: 660, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.8695652173913043, age: 660, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.8695652173913043, age: 660, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9130434782608695, age: 660, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j06 --> 0.8695652173913043, age: 660, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.8695652173913043, age: 660, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8260869565217391, age: 660, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9230769230769231, age: 360, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9230769230769231, age: 360, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.6666666666666666, age: 60, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.04ms = 2.07ms (setup) + 19.97ms (solve)
+Optimization metrics: optimal objective value = 12.2600, effective ngpus = 8.302505493164062
+SUSPEND: job: cifar10-j00
+Policy optimization took 29.93ms, reallocating+migrating jobs took 3.42ms
+Job Step time: 92.8647518157959ms
+Realloc factor: cifar10-j00 --> 0.84, age: 720, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.88, age: 720, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.84, age: 720, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.88, age: 720, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.88, age: 720, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.88, age: 720, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.88, age: 720, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.88, age: 720, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.84, age: 720, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9333333333333333, age: 420, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9333333333333333, age: 420, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.8, age: 120, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.11ms = 2.31ms (setup) + 18.80ms (solve)
+Optimization metrics: optimal objective value = 12.1700, effective ngpus = 8.516081809997559
+Policy optimization took 29.98ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 218.1260585784912ms
+Realloc factor: cifar10-j00 --> 0.8518518518518519, age: 780, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.8888888888888888, age: 780, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8518518518518519, age: 780, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.8888888888888888, age: 780, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.8888888888888888, age: 780, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.8888888888888888, age: 780, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.8888888888888888, age: 780, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.8888888888888888, age: 780, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8518518518518519, age: 780, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9411764705882353, age: 480, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9411764705882353, age: 480, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.8571428571428571, age: 180, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.87ms = 1.83ms (setup) + 20.04ms (solve)
+Optimization metrics: optimal objective value = 12.0600, effective ngpus = 8.856670379638672
+Policy optimization took 32.42ms, reallocating+migrating jobs took 0.05ms
+Job Step time: 316.3914680480957ms
+Realloc factor: cifar10-j00 --> 0.8620689655172413, age: 840, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.896551724137931, age: 840, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8620689655172413, age: 840, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.896551724137931, age: 840, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.896551724137931, age: 840, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.896551724137931, age: 840, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.896551724137931, age: 840, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.896551724137931, age: 840, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8620689655172413, age: 840, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9473684210526315, age: 540, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9473684210526315, age: 540, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.8888888888888888, age: 240, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.44ms = 1.63ms (setup) + 20.81ms (solve)
+Optimization metrics: optimal objective value = 12.2600, effective ngpus = 8.302505493164062
+Policy optimization took 30.31ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 552.884578704834ms
+Realloc factor: cifar10-j00 --> 0.8709677419354839, age: 900, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9032258064516129, age: 900, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8709677419354839, age: 900, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9032258064516129, age: 900, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9032258064516129, age: 900, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9032258064516129, age: 900, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9032258064516129, age: 900, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9032258064516129, age: 900, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8709677419354839, age: 900, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9523809523809523, age: 600, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9523809523809523, age: 600, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9090909090909091, age: 300, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.22ms = 2.08ms (setup) + 18.14ms (solve)
+Optimization metrics: optimal objective value = 12.4000, effective ngpus = 8.0
+Policy optimization took 28.74ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 382.1587562561035ms
+Realloc factor: cifar10-j00 --> 0.8787878787878788, age: 960, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9090909090909091, age: 960, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8787878787878788, age: 960, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9090909090909091, age: 960, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9090909090909091, age: 960, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9090909090909091, age: 960, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9090909090909091, age: 960, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9090909090909091, age: 960, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8787878787878788, age: 960, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9565217391304348, age: 660, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9565217391304348, age: 660, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9230769230769231, age: 360, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.31ms = 2.63ms (setup) + 19.67ms (solve)
+Optimization metrics: optimal objective value = 12.4000, effective ngpus = 8.0
+Policy optimization took 30.30ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 412.1580123901367ms
+Realloc factor: cifar10-j00 --> 0.8857142857142857, age: 1020, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9142857142857143, age: 1020, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8857142857142857, age: 1020, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9142857142857143, age: 1020, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9142857142857143, age: 1020, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9142857142857143, age: 1020, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9142857142857143, age: 1020, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9142857142857143, age: 1020, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8857142857142857, age: 1020, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.96, age: 720, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.96, age: 720, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9333333333333333, age: 420, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.73ms = 1.74ms (setup) + 18.99ms (solve)
+Optimization metrics: optimal objective value = 12.2700, effective ngpus = 8.328757286071777
+Policy optimization took 29.70ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 327.23140716552734ms
+Realloc factor: cifar10-j00 --> 0.8918918918918919, age: 1080, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.918918918918919, age: 1080, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8918918918918919, age: 1080, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.918918918918919, age: 1080, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.918918918918919, age: 1080, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.918918918918919, age: 1080, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.918918918918919, age: 1080, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.918918918918919, age: 1080, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8918918918918919, age: 1080, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9629629629629629, age: 780, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9629629629629629, age: 780, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9411764705882353, age: 480, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.84ms = 2.87ms (setup) + 17.97ms (solve)
+Optimization metrics: optimal objective value = 12.2500, effective ngpus = 8.399194717407227
+Policy optimization took 34.71ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 398.99706840515137ms
+Realloc factor: cifar10-j00 --> 0.8974358974358975, age: 1140, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9230769230769231, age: 1140, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.8974358974358975, age: 1140, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9230769230769231, age: 1140, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9230769230769231, age: 1140, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9230769230769231, age: 1140, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9230769230769231, age: 1140, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9230769230769231, age: 1140, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.8974358974358975, age: 1140, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9655172413793104, age: 840, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9655172413793104, age: 840, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9473684210526315, age: 540, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.74ms = 1.72ms (setup) + 19.02ms (solve)
+Optimization metrics: optimal objective value = 12.2300, effective ngpus = 8.468496322631836
+Policy optimization took 29.75ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 103.24406623840332ms
+Realloc factor: cifar10-j00 --> 0.9024390243902439, age: 1200, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.926829268292683, age: 1200, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9024390243902439, age: 1200, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.926829268292683, age: 1200, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.926829268292683, age: 1200, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.926829268292683, age: 1200, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.926829268292683, age: 1200, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.926829268292683, age: 1200, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9024390243902439, age: 1200, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.967741935483871, age: 900, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.967741935483871, age: 900, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9523809523809523, age: 600, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.10ms = 2.11ms (setup) + 19.99ms (solve)
+Optimization metrics: optimal objective value = 12.2000, effective ngpus = 8.55081844329834
+Policy optimization took 30.62ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 353.7600040435791ms
+Realloc factor: cifar10-j00 --> 0.9069767441860465, age: 1260, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9302325581395349, age: 1260, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9069767441860465, age: 1260, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9302325581395349, age: 1260, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9302325581395349, age: 1260, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9302325581395349, age: 1260, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9302325581395349, age: 1260, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9302325581395349, age: 1260, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9069767441860465, age: 1260, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9696969696969697, age: 960, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9696969696969697, age: 960, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9565217391304348, age: 660, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.33ms = 2.13ms (setup) + 19.19ms (solve)
+Optimization metrics: optimal objective value = 12.2000, effective ngpus = 8.55081844329834
+Policy optimization took 29.31ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 347.780704498291ms
+Realloc factor: cifar10-j00 --> 0.9111111111111111, age: 1320, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9333333333333333, age: 1320, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9111111111111111, age: 1320, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9333333333333333, age: 1320, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9333333333333333, age: 1320, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9333333333333333, age: 1320, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9333333333333333, age: 1320, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9333333333333333, age: 1320, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9111111111111111, age: 1320, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9714285714285714, age: 1020, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9714285714285714, age: 1020, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.96, age: 720, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.27ms = 1.79ms (setup) + 20.49ms (solve)
+Optimization metrics: optimal objective value = 11.1800, effective ngpus = 14.788185119628906
+Policy optimization took 31.75ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 51.9254207611084ms
+Realloc factor: cifar10-j00 --> 0.9148936170212766, age: 1380, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9361702127659575, age: 1380, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9148936170212766, age: 1380, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9361702127659575, age: 1380, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9361702127659575, age: 1380, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9361702127659575, age: 1380, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9361702127659575, age: 1380, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9361702127659575, age: 1380, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9148936170212766, age: 1380, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.972972972972973, age: 1080, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.972972972972973, age: 1080, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9629629629629629, age: 780, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.06ms = 3.01ms (setup) + 20.05ms (solve)
+Optimization metrics: optimal objective value = 11.1800, effective ngpus = 14.788185119628906
+Policy optimization took 31.54ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 245.011568069458ms
+Realloc factor: cifar10-j00 --> 0.9183673469387755, age: 1440, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9387755102040817, age: 1440, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9183673469387755, age: 1440, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9387755102040817, age: 1440, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9387755102040817, age: 1440, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9387755102040817, age: 1440, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9387755102040817, age: 1440, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9387755102040817, age: 1440, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9183673469387755, age: 1440, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9743589743589743, age: 1140, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9743589743589743, age: 1140, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9655172413793104, age: 840, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.25ms = 1.97ms (setup) + 19.29ms (solve)
+Optimization metrics: optimal objective value = 11.4000, effective ngpus = 14.136799812316895
+Policy optimization took 29.82ms, reallocating+migrating jobs took 0.05ms
+Job Step time: 105.07988929748535ms
+Realloc factor: cifar10-j00 --> 0.9215686274509803, age: 1500, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9411764705882353, age: 1500, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9215686274509803, age: 1500, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9411764705882353, age: 1500, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9411764705882353, age: 1500, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9411764705882353, age: 1500, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9411764705882353, age: 1500, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9411764705882353, age: 1500, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9215686274509803, age: 1500, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.975609756097561, age: 1200, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.975609756097561, age: 1200, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.967741935483871, age: 900, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.79ms = 1.64ms (setup) + 19.15ms (solve)
+Optimization metrics: optimal objective value = 11.1200, effective ngpus = 15.063261032104492
+Policy optimization took 29.18ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 52.37698554992676ms
+Realloc factor: cifar10-j00 --> 0.9245283018867925, age: 1560, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9433962264150944, age: 1560, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9245283018867925, age: 1560, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9433962264150944, age: 1560, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9433962264150944, age: 1560, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9433962264150944, age: 1560, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9433962264150944, age: 1560, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9433962264150944, age: 1560, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9245283018867925, age: 1560, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9767441860465116, age: 1260, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9767441860465116, age: 1260, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9696969696969697, age: 960, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.52ms = 3.26ms (setup) + 19.26ms (solve)
+Optimization metrics: optimal objective value = 11.1200, effective ngpus = 15.063261032104492
+Policy optimization took 33.08ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 232.6507568359375ms
+Realloc factor: cifar10-j00 --> 0.9272727272727272, age: 1620, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9454545454545454, age: 1620, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9272727272727272, age: 1620, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9454545454545454, age: 1620, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9454545454545454, age: 1620, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9454545454545454, age: 1620, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9454545454545454, age: 1620, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9454545454545454, age: 1620, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9272727272727272, age: 1620, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9777777777777777, age: 1320, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9777777777777777, age: 1320, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9714285714285714, age: 1020, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.45ms = 1.87ms (setup) + 18.58ms (solve)
+Optimization metrics: optimal objective value = 11.0800, effective ngpus = 15.302875518798828
+Policy optimization took 28.35ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 1039.4618511199951ms
+Realloc factor: cifar10-j00 --> 0.9298245614035088, age: 1680, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9473684210526315, age: 1680, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9298245614035088, age: 1680, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9473684210526315, age: 1680, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9473684210526315, age: 1680, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9473684210526315, age: 1680, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9473684210526315, age: 1680, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9473684210526315, age: 1680, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9298245614035088, age: 1680, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9787234042553191, age: 1380, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9787234042553191, age: 1380, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.972972972972973, age: 1080, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.21ms = 2.63ms (setup) + 19.59ms (solve)
+Optimization metrics: optimal objective value = 12.0800, effective ngpus = 9.182376861572266
+Policy optimization took 30.40ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 53.75790596008301ms
+Realloc factor: cifar10-j00 --> 0.9322033898305084, age: 1740, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9491525423728814, age: 1740, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9322033898305084, age: 1740, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9491525423728814, age: 1740, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9491525423728814, age: 1740, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9491525423728814, age: 1740, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9491525423728814, age: 1740, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9491525423728814, age: 1740, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9322033898305084, age: 1740, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9795918367346939, age: 1440, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9795918367346939, age: 1440, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9743589743589743, age: 1140, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.22ms = 2.02ms (setup) + 20.20ms (solve)
+Optimization metrics: optimal objective value = 12.0800, effective ngpus = 9.182376861572266
+Policy optimization took 31.04ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 212.27288246154785ms
+Realloc factor: cifar10-j00 --> 0.9344262295081968, age: 1800, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9508196721311475, age: 1800, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9344262295081968, age: 1800, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9508196721311475, age: 1800, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9508196721311475, age: 1800, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9508196721311475, age: 1800, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9508196721311475, age: 1800, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9508196721311475, age: 1800, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9344262295081968, age: 1800, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9803921568627451, age: 1500, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9803921568627451, age: 1500, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.975609756097561, age: 1200, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.49ms = 2.06ms (setup) + 21.43ms (solve)
+Optimization metrics: optimal objective value = 12.0800, effective ngpus = 9.182376861572266
+Policy optimization took 31.57ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 887.1669769287109ms
+Realloc factor: cifar10-j00 --> 0.9365079365079365, age: 1860, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9523809523809523, age: 1860, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9365079365079365, age: 1860, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9523809523809523, age: 1860, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9523809523809523, age: 1860, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9523809523809523, age: 1860, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9523809523809523, age: 1860, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9523809523809523, age: 1860, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9365079365079365, age: 1860, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9811320754716981, age: 1560, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9811320754716981, age: 1560, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9767441860465116, age: 1260, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.75ms = 2.36ms (setup) + 19.40ms (solve)
+Optimization metrics: optimal objective value = 12.0600, effective ngpus = 9.19282054901123
+Policy optimization took 30.19ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 819.8120594024658ms
+Realloc factor: cifar10-j00 --> 0.9384615384615385, age: 1920, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9538461538461539, age: 1920, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9384615384615385, age: 1920, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9538461538461539, age: 1920, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9538461538461539, age: 1920, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9538461538461539, age: 1920, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9538461538461539, age: 1920, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9538461538461539, age: 1920, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9384615384615385, age: 1920, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9818181818181818, age: 1620, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9818181818181818, age: 1620, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9777777777777777, age: 1320, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.67ms = 2.78ms (setup) + 20.89ms (solve)
+Optimization metrics: optimal objective value = 11.7800, effective ngpus = 10.030316352844238
+Policy optimization took 31.26ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 551.9537925720215ms
+Realloc factor: cifar10-j00 --> 0.9402985074626866, age: 1980, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9552238805970149, age: 1980, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9402985074626866, age: 1980, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9552238805970149, age: 1980, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9552238805970149, age: 1980, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9552238805970149, age: 1980, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9552238805970149, age: 1980, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9552238805970149, age: 1980, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9402985074626866, age: 1980, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9824561403508771, age: 1680, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9824561403508771, age: 1680, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9787234042553191, age: 1380, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.38ms = 2.57ms (setup) + 19.81ms (solve)
+Optimization metrics: optimal objective value = 11.6600, effective ngpus = 10.319554328918457
+Policy optimization took 30.09ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 522.876501083374ms
+Realloc factor: cifar10-j00 --> 0.9420289855072463, age: 2040, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9565217391304348, age: 2040, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9420289855072463, age: 2040, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9565217391304348, age: 2040, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9565217391304348, age: 2040, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9565217391304348, age: 2040, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9565217391304348, age: 2040, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9565217391304348, age: 2040, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9420289855072463, age: 2040, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9830508474576272, age: 1740, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9830508474576272, age: 1740, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9795918367346939, age: 1440, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.38ms = 2.52ms (setup) + 18.87ms (solve)
+Optimization metrics: optimal objective value = 12.0200, effective ngpus = 8.869115829467773
+Policy optimization took 29.00ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 211.0157012939453ms
+Realloc factor: cifar10-j00 --> 0.9436619718309859, age: 2100, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9577464788732394, age: 2100, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9436619718309859, age: 2100, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9577464788732394, age: 2100, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9577464788732394, age: 2100, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9577464788732394, age: 2100, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9577464788732394, age: 2100, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9577464788732394, age: 2100, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9436619718309859, age: 2100, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9836065573770492, age: 1800, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9836065573770492, age: 1800, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9803921568627451, age: 1500, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.44ms = 1.43ms (setup) + 18.01ms (solve)
+Optimization metrics: optimal objective value = 12.0100, effective ngpus = 8.88016414642334
+Policy optimization took 26.81ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 69.71406936645508ms
+Realloc factor: cifar10-j00 --> 0.9452054794520548, age: 2160, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.958904109589041, age: 2160, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9452054794520548, age: 2160, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.958904109589041, age: 2160, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.958904109589041, age: 2160, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.958904109589041, age: 2160, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.958904109589041, age: 2160, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.958904109589041, age: 2160, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9452054794520548, age: 2160, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9841269841269841, age: 1860, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9841269841269841, age: 1860, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9811320754716981, age: 1560, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.65ms = 2.15ms (setup) + 19.50ms (solve)
+Optimization metrics: optimal objective value = 12.0100, effective ngpus = 8.88016414642334
+Policy optimization took 28.59ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 725.6479263305664ms
+Realloc factor: cifar10-j00 --> 0.9466666666666667, age: 2220, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.96, age: 2220, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9466666666666667, age: 2220, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.96, age: 2220, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.96, age: 2220, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.96, age: 2220, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.96, age: 2220, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.96, age: 2220, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9466666666666667, age: 2220, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9846153846153847, age: 1920, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9846153846153847, age: 1920, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9818181818181818, age: 1620, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.02ms = 2.78ms (setup) + 20.23ms (solve)
+Optimization metrics: optimal objective value = 12.2500, effective ngpus = 8.32646656036377
+Policy optimization took 31.25ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 443.18485260009766ms
+Realloc factor: cifar10-j00 --> 0.948051948051948, age: 2280, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.961038961038961, age: 2280, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.948051948051948, age: 2280, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.961038961038961, age: 2280, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.961038961038961, age: 2280, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.961038961038961, age: 2280, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.961038961038961, age: 2280, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.961038961038961, age: 2280, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.948051948051948, age: 2280, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9850746268656716, age: 1980, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9850746268656716, age: 1980, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9824561403508771, age: 1680, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 104.33ms = 2.16ms (setup) + 102.17ms (solve)
+Optimization metrics: optimal objective value = 12.0900, effective ngpus = 8.756452560424805
+Policy optimization took 115.27ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 118.35265159606934ms
+Realloc factor: cifar10-j00 --> 0.9493670886075949, age: 2340, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9620253164556962, age: 2340, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9493670886075949, age: 2340, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9620253164556962, age: 2340, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9620253164556962, age: 2340, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9620253164556962, age: 2340, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9620253164556962, age: 2340, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9620253164556962, age: 2340, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9493670886075949, age: 2340, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9855072463768116, age: 2040, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9855072463768116, age: 2040, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9830508474576272, age: 1740, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.70ms = 2.05ms (setup) + 17.66ms (solve)
+Optimization metrics: optimal objective value = 11.9500, effective ngpus = 9.109869956970215
+Policy optimization took 28.54ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 132.22694396972656ms
+Realloc factor: cifar10-j00 --> 0.9506172839506173, age: 2400, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9629629629629629, age: 2400, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9506172839506173, age: 2400, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9629629629629629, age: 2400, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9629629629629629, age: 2400, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9629629629629629, age: 2400, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9629629629629629, age: 2400, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9629629629629629, age: 2400, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9506172839506173, age: 2400, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9859154929577465, age: 2100, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9859154929577465, age: 2100, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9836065573770492, age: 1800, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.84ms = 2.52ms (setup) + 17.32ms (solve)
+Optimization metrics: optimal objective value = 11.7000, effective ngpus = 9.879159927368164
+Policy optimization took 28.63ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 314.8071765899658ms
+Realloc factor: cifar10-j00 --> 0.9518072289156626, age: 2460, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.963855421686747, age: 2460, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9518072289156626, age: 2460, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.963855421686747, age: 2460, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.963855421686747, age: 2460, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.963855421686747, age: 2460, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.963855421686747, age: 2460, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.963855421686747, age: 2460, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9518072289156626, age: 2460, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9863013698630136, age: 2160, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9863013698630136, age: 2160, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9841269841269841, age: 1860, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.23ms = 1.68ms (setup) + 19.55ms (solve)
+Optimization metrics: optimal objective value = 11.9800, effective ngpus = 9.172325134277344
+Policy optimization took 29.45ms, reallocating+migrating jobs took 0.05ms
+Job Step time: 330.87682723999023ms
+Realloc factor: cifar10-j00 --> 0.9529411764705882, age: 2520, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9647058823529412, age: 2520, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9529411764705882, age: 2520, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9647058823529412, age: 2520, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9647058823529412, age: 2520, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9647058823529412, age: 2520, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9647058823529412, age: 2520, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9647058823529412, age: 2520, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9529411764705882, age: 2520, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9866666666666667, age: 2220, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9866666666666667, age: 2220, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9846153846153847, age: 1920, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.46ms = 1.99ms (setup) + 21.47ms (solve)
+Optimization metrics: optimal objective value = 11.7800, effective ngpus = 9.695272445678711
+Policy optimization took 31.03ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 425.0061511993408ms
+Realloc factor: cifar10-j00 --> 0.9540229885057471, age: 2580, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9655172413793104, age: 2580, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9540229885057471, age: 2580, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9655172413793104, age: 2580, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9655172413793104, age: 2580, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9655172413793104, age: 2580, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9655172413793104, age: 2580, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9655172413793104, age: 2580, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9540229885057471, age: 2580, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.987012987012987, age: 2280, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.987012987012987, age: 2280, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9850746268656716, age: 1980, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 30.44ms = 3.05ms (setup) + 27.39ms (solve)
+Optimization metrics: optimal objective value = 11.8600, effective ngpus = 9.364166259765625
+Policy optimization took 41.97ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 295.51243782043457ms
+Realloc factor: cifar10-j00 --> 0.9550561797752809, age: 2640, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9662921348314607, age: 2640, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9550561797752809, age: 2640, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9662921348314607, age: 2640, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9662921348314607, age: 2640, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9662921348314607, age: 2640, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9662921348314607, age: 2640, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9662921348314607, age: 2640, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9550561797752809, age: 2640, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9873417721518988, age: 2340, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9873417721518988, age: 2340, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9855072463768116, age: 2040, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 24.01ms = 2.70ms (setup) + 21.31ms (solve)
+Optimization metrics: optimal objective value = 11.8400, effective ngpus = 9.458115577697754
+Policy optimization took 32.68ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 248.0776309967041ms
+Realloc factor: cifar10-j00 --> 0.9560439560439561, age: 2700, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.967032967032967, age: 2700, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9560439560439561, age: 2700, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.967032967032967, age: 2700, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.967032967032967, age: 2700, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.967032967032967, age: 2700, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.967032967032967, age: 2700, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.967032967032967, age: 2700, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9560439560439561, age: 2700, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9876543209876543, age: 2400, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9876543209876543, age: 2400, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9859154929577465, age: 2100, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.35ms = 2.68ms (setup) + 20.67ms (solve)
+Optimization metrics: optimal objective value = 11.8300, effective ngpus = 9.505090713500977
+Policy optimization took 32.78ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 81.54678344726562ms
+Realloc factor: cifar10-j00 --> 0.956989247311828, age: 2760, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.967741935483871, age: 2760, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.956989247311828, age: 2760, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.967741935483871, age: 2760, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.967741935483871, age: 2760, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.967741935483871, age: 2760, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.967741935483871, age: 2760, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.967741935483871, age: 2760, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.956989247311828, age: 2760, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9879518072289156, age: 2460, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9879518072289156, age: 2460, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9863013698630136, age: 2160, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 27.99ms = 3.08ms (setup) + 24.90ms (solve)
+Optimization metrics: optimal objective value = 11.8300, effective ngpus = 9.505090713500977
+Policy optimization took 38.41ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 437.7427101135254ms
+Realloc factor: cifar10-j00 --> 0.9578947368421052, age: 2820, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.968421052631579, age: 2820, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9578947368421052, age: 2820, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.968421052631579, age: 2820, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.968421052631579, age: 2820, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.968421052631579, age: 2820, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.968421052631579, age: 2820, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.968421052631579, age: 2820, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9578947368421052, age: 2820, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9882352941176471, age: 2520, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9882352941176471, age: 2520, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9866666666666667, age: 2220, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 25.15ms = 1.89ms (setup) + 23.26ms (solve)
+Optimization metrics: optimal objective value = 11.8300, effective ngpus = 9.505090713500977
+Policy optimization took 33.08ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 91.64857864379883ms
+Realloc factor: cifar10-j00 --> 0.9587628865979382, age: 2880, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9690721649484536, age: 2880, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9587628865979382, age: 2880, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9690721649484536, age: 2880, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9690721649484536, age: 2880, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9690721649484536, age: 2880, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9690721649484536, age: 2880, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9690721649484536, age: 2880, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9587628865979382, age: 2880, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9885057471264368, age: 2580, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9885057471264368, age: 2580, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.987012987012987, age: 2280, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 32.58ms = 3.39ms (setup) + 29.19ms (solve)
+Optimization metrics: optimal objective value = 11.8300, effective ngpus = 9.505090713500977
+Policy optimization took 43.21ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 91.21894836425781ms
+Realloc factor: cifar10-j00 --> 0.9595959595959596, age: 2940, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9696969696969697, age: 2940, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9595959595959596, age: 2940, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9696969696969697, age: 2940, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9696969696969697, age: 2940, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9696969696969697, age: 2940, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9696969696969697, age: 2940, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9696969696969697, age: 2940, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9595959595959596, age: 2940, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9887640449438202, age: 2640, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9887640449438202, age: 2640, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9873417721518988, age: 2340, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 26.48ms = 3.33ms (setup) + 23.15ms (solve)
+Optimization metrics: optimal objective value = 11.8300, effective ngpus = 9.505090713500977
+Policy optimization took 36.11ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 77.52299308776855ms
+Realloc factor: cifar10-j00 --> 0.9603960396039604, age: 3000, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9603960396039604, age: 3000, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j05 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9603960396039604, age: 3000, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.989010989010989, age: 2700, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.989010989010989, age: 2700, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9876543209876543, age: 2400, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.07ms = 2.50ms (setup) + 20.56ms (solve)
+Optimization metrics: optimal objective value = 11.8300, effective ngpus = 9.505090713500977
+Policy optimization took 31.34ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 60.85801124572754ms
+Realloc factor: cifar10-j00 --> 0.9611650485436893, age: 3060, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j01 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j02 --> 0.9611650485436893, age: 3060, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j03 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j04 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9611650485436893, age: 3060, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.989247311827957, age: 2760, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.989247311827957, age: 2760, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9879518072289156, age: 2460, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.18ms = 1.99ms (setup) + 20.19ms (solve)
+Optimization metrics: optimal objective value = 10.7300, effective ngpus = 9.505090713500977
+Policy optimization took 29.84ms, reallocating+migrating jobs took 2.85ms
+Job Step time: 47.95694351196289ms
+Realloc factor: cifar10-j00 --> 0.9523809523809523, age: 3120, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j02 --> 0.9619047619047619, age: 3120, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j04 --> 0.9714285714285714, age: 3120, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9714285714285714, age: 3120, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9714285714285714, age: 3120, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9619047619047619, age: 3120, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9894736842105263, age: 2820, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9894736842105263, age: 2820, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9882352941176471, age: 2520, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.09ms = 1.56ms (setup) + 20.53ms (solve)
+Optimization metrics: optimal objective value = 8.5500, effective ngpus = 9.470251083374023
+Policy optimization took 28.26ms, reallocating+migrating jobs took 4.73ms
+Job Step time: 162.06979751586914ms
+Realloc factor: cifar10-j00 --> 0.9532710280373832, age: 3180, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j04 --> 0.9719626168224299, age: 3180, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9719626168224299, age: 3180, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9719626168224299, age: 3180, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9626168224299065, age: 3180, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9896907216494846, age: 2880, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j10 --> 0.9896907216494846, age: 2880, restart penalty: 30, lost seconds: 0, num restarts: 0
+Realloc factor: cifar10-j11 --> 0.9885057471264368, age: 2580, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.27ms = 1.93ms (setup) + 21.34ms (solve)
+Optimization metrics: optimal objective value = 7.4000, effective ngpus = 8.12328052520752
+SUSPEND: job: cifar10-j00
+Policy optimization took 29.17ms, reallocating+migrating jobs took 4.45ms
+Job Step time: 259.9143981933594ms
+Realloc factor: cifar10-j00 --> 0.9541284403669725, age: 3240, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j04 --> 0.9724770642201835, age: 3240, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9724770642201835, age: 3240, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9724770642201835, age: 3240, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.963302752293578, age: 3240, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9797979797979798, age: 2940, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j10 --> 0.9797979797979798, age: 2940, restart penalty: 30, lost seconds: 30, num restarts: 1
+Realloc factor: cifar10-j11 --> 0.9887640449438202, age: 2640, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.94ms = 1.90ms (setup) + 18.04ms (solve)
+Optimization metrics: optimal objective value = 7.4800, effective ngpus = 9.455472946166992
+Policy optimization took 26.18ms, reallocating+migrating jobs took 8.50ms
+Job Step time: 101.2117862701416ms
+Realloc factor: cifar10-j00 --> 0.9459459459459459, age: 3300, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j04 --> 0.972972972972973, age: 3300, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.972972972972973, age: 3300, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.972972972972973, age: 3300, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.963963963963964, age: 3300, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j10 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.989010989010989, age: 2700, restart penalty: 30, lost seconds: 0, num restarts: 0
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.81ms = 2.34ms (setup) + 19.47ms (solve)
+Optimization metrics: optimal objective value = 7.4300, effective ngpus = 8.789376258850098
+SUSPEND: job: cifar10-j00
+Policy optimization took 28.89ms, reallocating+migrating jobs took 3.21ms
+Job Step time: 149.214506149292ms
+Realloc factor: cifar10-j00 --> 0.9469026548672567, age: 3360, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j04 --> 0.9734513274336283, age: 3360, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9734513274336283, age: 3360, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9734513274336283, age: 3360, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9646017699115044, age: 3360, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j10 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.978494623655914, age: 2760, restart penalty: 30, lost seconds: 30, num restarts: 1
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.91ms = 3.17ms (setup) + 20.74ms (solve)
+Optimization metrics: optimal objective value = 7.4700, effective ngpus = 9.455472946166992
+Policy optimization took 32.31ms, reallocating+migrating jobs took 5.39ms
+Job Step time: 46.172142028808594ms
+Realloc factor: cifar10-j00 --> 0.9391304347826087, age: 3420, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j04 --> 0.9739130434782609, age: 3420, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9739130434782609, age: 3420, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9739130434782609, age: 3420, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9652173913043478, age: 3420, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9714285714285714, age: 3120, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j10 --> 0.9714285714285714, age: 3120, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.968421052631579, age: 2820, restart penalty: 30, lost seconds: 60, num restarts: 2
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.44ms = 1.73ms (setup) + 19.71ms (solve)
+Optimization metrics: optimal objective value = 7.4600, effective ngpus = 9.455472946166992
+Policy optimization took 27.69ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 59.782981872558594ms
+Realloc factor: cifar10-j00 --> 0.9401709401709402, age: 3480, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j04 --> 0.9743589743589743, age: 3480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9743589743589743, age: 3480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9743589743589743, age: 3480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9658119658119658, age: 3480, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9719626168224299, age: 3180, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j10 --> 0.9719626168224299, age: 3180, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.9690721649484536, age: 2880, restart penalty: 30, lost seconds: 60, num restarts: 2
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 27.87ms = 2.01ms (setup) + 25.86ms (solve)
+Optimization metrics: optimal objective value = 7.4600, effective ngpus = 9.455472946166992
+Policy optimization took 34.49ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 53.86066436767578ms
+Realloc factor: cifar10-j00 --> 0.9411764705882353, age: 3540, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j04 --> 0.9747899159663865, age: 3540, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9747899159663865, age: 3540, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9747899159663865, age: 3540, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9663865546218487, age: 3540, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9724770642201835, age: 3240, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j10 --> 0.9724770642201835, age: 3240, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.9696969696969697, age: 2940, restart penalty: 30, lost seconds: 60, num restarts: 2
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.42ms = 2.90ms (setup) + 18.52ms (solve)
+Optimization metrics: optimal objective value = 7.4600, effective ngpus = 9.455472946166992
+Policy optimization took 28.16ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 54.98385429382324ms
+Realloc factor: cifar10-j00 --> 0.9421487603305785, age: 3600, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j04 --> 0.9752066115702479, age: 3600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j06 --> 0.9752066115702479, age: 3600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j07 --> 0.9752066115702479, age: 3600, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.9669421487603306, age: 3600, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.972972972972973, age: 3300, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j10 --> 0.972972972972973, age: 3300, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.9702970297029703, age: 3000, restart penalty: 30, lost seconds: 60, num restarts: 2
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.28ms = 2.44ms (setup) + 16.85ms (solve)
+Optimization metrics: optimal objective value = 7.4600, effective ngpus = 9.455472946166992
+Policy optimization took 27.21ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 43.39790344238281ms
+Realloc factor: cifar10-j00 --> 0.943089430894309, age: 3660, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j07 --> 0.975609756097561, age: 3660, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j08 --> 0.967479674796748, age: 3660, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9734513274336283, age: 3360, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j10 --> 0.9734513274336283, age: 3360, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.970873786407767, age: 3060, restart penalty: 30, lost seconds: 60, num restarts: 2
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 24.15ms = 2.71ms (setup) + 21.44ms (solve)
+Optimization metrics: optimal objective value = 5.7600, effective ngpus = 6.666373252868652
+Policy optimization took 29.16ms, reallocating+migrating jobs took 5.51ms
+Job Step time: 232.4082851409912ms
+Realloc factor: cifar10-j00 --> 0.944, age: 3720, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j08 --> 0.968, age: 3720, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9652173913043478, age: 3420, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j10 --> 0.9739130434782609, age: 3420, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.9619047619047619, age: 3120, restart penalty: 30, lost seconds: 90, num restarts: 3
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.59ms = 2.03ms (setup) + 21.56ms (solve)
+Optimization metrics: optimal objective value = 4.8200, effective ngpus = 5.610729217529297
+Policy optimization took 28.69ms, reallocating+migrating jobs took 5.35ms
+Job Step time: 252.4402141571045ms
+Realloc factor: cifar10-j00 --> 0.9448818897637795, age: 3780, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j08 --> 0.968503937007874, age: 3780, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9572649572649573, age: 3480, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9743589743589743, age: 3480, restart penalty: 30, lost seconds: 60, num restarts: 2
+Realloc factor: cifar10-j11 --> 0.9532710280373832, age: 3180, restart penalty: 30, lost seconds: 120, num restarts: 4
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.71ms = 1.50ms (setup) + 20.21ms (solve)
+Optimization metrics: optimal objective value = 4.9100, effective ngpus = 5.285515785217285
+Policy optimization took 26.92ms, reallocating+migrating jobs took 5.35ms
+Job Step time: 395.2524662017822ms
+Realloc factor: cifar10-j00 --> 0.9457364341085271, age: 3840, restart penalty: 30, lost seconds: 180, num restarts: 6
+Realloc factor: cifar10-j08 --> 0.9689922480620154, age: 3840, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.957983193277311, age: 3540, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9663865546218487, age: 3540, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j11 --> 0.944954128440367, age: 3240, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.62ms = 1.66ms (setup) + 20.97ms (solve)
+Optimization metrics: optimal objective value = 4.5900, effective ngpus = 6.546854019165039
+Policy optimization took 27.36ms, reallocating+migrating jobs took 5.60ms
+Job Step time: 438.2634162902832ms
+Realloc factor: cifar10-j00 --> 0.9389312977099237, age: 3900, restart penalty: 30, lost seconds: 210, num restarts: 7
+Realloc factor: cifar10-j08 --> 0.9694656488549618, age: 3900, restart penalty: 30, lost seconds: 90, num restarts: 3
+Realloc factor: cifar10-j09 --> 0.9586776859504132, age: 3600, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9586776859504132, age: 3600, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9459459459459459, age: 3300, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 24.38ms = 2.30ms (setup) + 22.07ms (solve)
+Optimization metrics: optimal objective value = 4.5100, effective ngpus = 6.611355304718018
+Policy optimization took 29.82ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 517.9769992828369ms
+Realloc factor: cifar10-j00 --> 0.9398496240601504, age: 3960, restart penalty: 30, lost seconds: 210, num restarts: 7
+Realloc factor: cifar10-j09 --> 0.959349593495935, age: 3660, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.959349593495935, age: 3660, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9469026548672567, age: 3360, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.79ms = 2.98ms (setup) + 19.81ms (solve)
+Optimization metrics: optimal objective value = 3.5500, effective ngpus = 4.718077659606934
+SUSPEND: job: cifar10-j09
+Policy optimization took 26.57ms, reallocating+migrating jobs took 6.63ms
+Job Step time: 631.3979625701904ms
+Realloc factor: cifar10-j00 --> 0.9333333333333333, age: 4020, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.96, age: 3720, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.96, age: 3720, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9391304347826087, age: 3420, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.84ms = 1.83ms (setup) + 21.00ms (solve)
+Optimization metrics: optimal objective value = 3.4300, effective ngpus = 5.014899253845215
+Policy optimization took 28.98ms, reallocating+migrating jobs took 0.04ms
+Job Step time: 949.5179653167725ms
+Realloc factor: cifar10-j00 --> 0.9343065693430657, age: 4080, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9606299212598425, age: 3780, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9606299212598425, age: 3780, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9401709401709402, age: 3480, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 24.11ms = 2.55ms (setup) + 21.56ms (solve)
+Optimization metrics: optimal objective value = 3.3400, effective ngpus = 7.270328998565674
+Policy optimization took 27.87ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 604.6497821807861ms
+Realloc factor: cifar10-j00 --> 0.935251798561151, age: 4140, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9612403100775194, age: 3840, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9612403100775194, age: 3840, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9411764705882353, age: 3540, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 24.96ms = 1.70ms (setup) + 23.26ms (solve)
+Optimization metrics: optimal objective value = 3.6600, effective ngpus = 4.391478538513184
+Policy optimization took 29.53ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 51.595449447631836ms
+Realloc factor: cifar10-j00 --> 0.9361702127659575, age: 4200, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9618320610687023, age: 3900, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9618320610687023, age: 3900, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9421487603305785, age: 3600, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 24.11ms = 2.29ms (setup) + 21.82ms (solve)
+Optimization metrics: optimal objective value = 3.6500, effective ngpus = 4.397099494934082
+Policy optimization took 28.45ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 201.05576515197754ms
+Realloc factor: cifar10-j00 --> 0.9370629370629371, age: 4260, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9624060150375939, age: 3960, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9624060150375939, age: 3960, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.943089430894309, age: 3660, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 26.38ms = 2.31ms (setup) + 24.07ms (solve)
+Optimization metrics: optimal objective value = 3.6500, effective ngpus = 4.406674385070801
+Policy optimization took 31.15ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 168.42412948608398ms
+Realloc factor: cifar10-j00 --> 0.9379310344827586, age: 4320, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9629629629629629, age: 4020, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9629629629629629, age: 4020, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.944, age: 3720, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.85ms = 1.98ms (setup) + 21.87ms (solve)
+Optimization metrics: optimal objective value = 3.7600, effective ngpus = 4.122693061828613
+Policy optimization took 29.15ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 187.38579750061035ms
+Realloc factor: cifar10-j00 --> 0.9387755102040817, age: 4380, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9635036496350365, age: 4080, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9635036496350365, age: 4080, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9448818897637795, age: 3780, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.37ms = 1.60ms (setup) + 21.77ms (solve)
+Optimization metrics: optimal objective value = 3.5400, effective ngpus = 4.745920181274414
+Policy optimization took 27.42ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 184.56029891967773ms
+Realloc factor: cifar10-j00 --> 0.9395973154362416, age: 4440, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9640287769784173, age: 4140, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9640287769784173, age: 4140, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9457364341085271, age: 3840, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 27.37ms = 3.24ms (setup) + 24.13ms (solve)
+Optimization metrics: optimal objective value = 3.5700, effective ngpus = 4.680516242980957
+Policy optimization took 30.72ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 267.7640914916992ms
+Realloc factor: cifar10-j00 --> 0.9403973509933775, age: 4500, restart penalty: 30, lost seconds: 240, num restarts: 8
+Realloc factor: cifar10-j09 --> 0.9645390070921985, age: 4200, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.9645390070921985, age: 4200, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j11 --> 0.9465648854961832, age: 3900, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 25.78ms = 1.64ms (setup) + 24.14ms (solve)
+Optimization metrics: optimal objective value = 3.5700, effective ngpus = 4.642179489135742
+Policy optimization took 29.60ms, reallocating+migrating jobs took 5.49ms
+Job Step time: 463.9296531677246ms
+Realloc factor: cifar10-j00 --> 0.934640522875817, age: 4560, restart penalty: 30, lost seconds: 270, num restarts: 9
+Realloc factor: cifar10-j09 --> 0.965034965034965, age: 4260, restart penalty: 30, lost seconds: 120, num restarts: 4
+Realloc factor: cifar10-j10 --> 0.965034965034965, age: 4260, restart penalty: 30, lost seconds: 120, num restarts: 4
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 28.16ms = 2.91ms (setup) + 25.26ms (solve)
+Optimization metrics: optimal objective value = 2.7300, effective ngpus = 3.8702292442321777
+Policy optimization took 32.29ms, reallocating+migrating jobs took 3.17ms
+Job Step time: 309.070348739624ms
+Realloc factor: cifar10-j00 --> 0.9354838709677419, age: 4620, restart penalty: 30, lost seconds: 270, num restarts: 9
+Realloc factor: cifar10-j09 --> 0.9586206896551724, age: 4320, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9655172413793104, age: 4320, restart penalty: 30, lost seconds: 120, num restarts: 4
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 25.07ms = 1.97ms (setup) + 23.10ms (solve)
+Optimization metrics: optimal objective value = 2.7100, effective ngpus = 3.8937621116638184
+Policy optimization took 29.87ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 53.0545711517334ms
+Realloc factor: cifar10-j00 --> 0.9363057324840764, age: 4680, restart penalty: 30, lost seconds: 270, num restarts: 9
+Realloc factor: cifar10-j09 --> 0.9591836734693877, age: 4380, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9659863945578231, age: 4380, restart penalty: 30, lost seconds: 120, num restarts: 4
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 22.20ms = 2.44ms (setup) + 19.76ms (solve)
+Optimization metrics: optimal objective value = 2.7100, effective ngpus = 3.8990235328674316
+Policy optimization took 25.75ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 305.7880401611328ms
+Realloc factor: cifar10-j00 --> 0.9371069182389937, age: 4740, restart penalty: 30, lost seconds: 270, num restarts: 9
+Realloc factor: cifar10-j09 --> 0.959731543624161, age: 4440, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9664429530201343, age: 4440, restart penalty: 30, lost seconds: 120, num restarts: 4
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 28.47ms = 2.74ms (setup) + 25.73ms (solve)
+Optimization metrics: optimal objective value = 2.7200, effective ngpus = 3.8947739601135254
+Policy optimization took 31.12ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 134.5658302307129ms
+Realloc factor: cifar10-j00 --> 0.937888198757764, age: 4800, restart penalty: 30, lost seconds: 270, num restarts: 9
+Realloc factor: cifar10-j09 --> 0.9602649006622517, age: 4500, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9668874172185431, age: 4500, restart penalty: 30, lost seconds: 120, num restarts: 4
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 23.88ms = 1.97ms (setup) + 21.91ms (solve)
+Optimization metrics: optimal objective value = 2.7100, effective ngpus = 3.9017019271850586
+Policy optimization took 26.97ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 291.80192947387695ms
+Realloc factor: cifar10-j09 --> 0.9607843137254902, age: 4560, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9673202614379085, age: 4560, restart penalty: 30, lost seconds: 120, num restarts: 4
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.70ms = 2.23ms (setup) + 18.47ms (solve)
+Optimization metrics: optimal objective value = 1.8200, effective ngpus = 2.526597738265991
+Policy optimization took 22.66ms, reallocating+migrating jobs took 2.50ms
+Job Step time: 396.1026668548584ms
+Realloc factor: cifar10-j09 --> 0.9612903225806452, age: 4620, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9612903225806452, age: 4620, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.64ms = 1.58ms (setup) + 18.07ms (solve)
+Optimization metrics: optimal objective value = 1.7800, effective ngpus = 2.6377220153808594
+Policy optimization took 21.34ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 38.59066963195801ms
+Realloc factor: cifar10-j09 --> 0.9617834394904459, age: 4680, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9617834394904459, age: 4680, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.09ms = 2.51ms (setup) + 17.59ms (solve)
+Optimization metrics: optimal objective value = 1.7800, effective ngpus = 2.6423118114471436
+Policy optimization took 22.51ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 136.36088371276855ms
+Realloc factor: cifar10-j09 --> 0.9622641509433962, age: 4740, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9622641509433962, age: 4740, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.38ms = 1.87ms (setup) + 17.51ms (solve)
+Optimization metrics: optimal objective value = 1.7700, effective ngpus = 2.6504011154174805
+Policy optimization took 21.75ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 47.213077545166016ms
+Realloc factor: cifar10-j09 --> 0.9627329192546584, age: 4800, restart penalty: 30, lost seconds: 150, num restarts: 5
+Realloc factor: cifar10-j10 --> 0.9627329192546584, age: 4800, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.03ms = 2.60ms (setup) + 17.42ms (solve)
+Optimization metrics: optimal objective value = 1.7700, effective ngpus = 2.650890827178955
+Policy optimization took 22.12ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 49.80587959289551ms
+Realloc factor: cifar10-j09 --> 0.9631901840490797, age: 4860, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.34ms = 2.94ms (setup) + 18.40ms (solve)
+Optimization metrics: optimal objective value = 0.9900, effective ngpus = 1.0267066955566406
+Policy optimization took 22.83ms, reallocating+migrating jobs took 0.03ms
+Job Step time: 145.85185050964355ms
+Realloc factor: cifar10-j09 --> 0.9636363636363636, age: 4920, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 25.61ms = 3.17ms (setup) + 22.43ms (solve)
+Optimization metrics: optimal objective value = 0.9800, effective ngpus = 1.031754732131958
+Policy optimization took 27.17ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 7.292747497558594ms
+Realloc factor: cifar10-j09 --> 0.9640718562874252, age: 4980, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 26.86ms = 2.66ms (setup) + 24.20ms (solve)
+Optimization metrics: optimal objective value = 0.9800, effective ngpus = 1.031754732131958
+Policy optimization took 28.21ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 110.54801940917969ms
+Realloc factor: cifar10-j09 --> 0.9644970414201184, age: 5040, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.19ms = 2.25ms (setup) + 15.94ms (solve)
+Optimization metrics: optimal objective value = 0.9800, effective ngpus = 1.0371451377868652
+Policy optimization took 19.69ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 9.735822677612305ms
+Realloc factor: cifar10-j09 --> 0.9649122807017544, age: 5100, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.77ms = 2.25ms (setup) + 16.52ms (solve)
+Optimization metrics: optimal objective value = 0.9800, effective ngpus = 1.0371451377868652
+Policy optimization took 20.34ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 102.45633125305176ms
+Realloc factor: cifar10-j09 --> 0.9653179190751445, age: 5160, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.06ms = 1.64ms (setup) + 18.43ms (solve)
+Optimization metrics: optimal objective value = 0.9800, effective ngpus = 1.0428552627563477
+Policy optimization took 21.59ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 8.43667984008789ms
+Realloc factor: cifar10-j09 --> 0.9657142857142857, age: 5220, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 17.89ms = 1.74ms (setup) + 16.15ms (solve)
+Optimization metrics: optimal objective value = 0.9800, effective ngpus = 1.0428552627563477
+Policy optimization took 19.37ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 82.37910270690918ms
+Realloc factor: cifar10-j09 --> 0.9661016949152542, age: 5280, restart penalty: 30, lost seconds: 150, num restarts: 5
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.18ms = 1.60ms (setup) + 16.58ms (solve)
+Optimization metrics: optimal objective value = 0.9800, effective ngpus = 1.0672881603240967
+Policy optimization took 19.51ms, reallocating+migrating jobs took 3.11ms
+Job Step time: 126.23476982116699ms
+Realloc factor: cifar10-j09 --> 0.9608938547486033, age: 5340, restart penalty: 30, lost seconds: 180, num restarts: 6
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.92ms = 1.67ms (setup) + 17.25ms (solve)
+Optimization metrics: optimal objective value = 0.7300, effective ngpus = 1.9376100301742554
+Policy optimization took 20.59ms, reallocating+migrating jobs took 5.40ms
+Job Step time: 192.69990921020508ms
+Realloc factor: cifar10-j09 --> 0.9558011049723757, age: 5400, restart penalty: 30, lost seconds: 210, num restarts: 7
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.94ms = 1.83ms (setup) + 17.11ms (solve)
+Optimization metrics: optimal objective value = 0.8300, effective ngpus = 1.5093748569488525
+Policy optimization took 20.24ms, reallocating+migrating jobs took 3.92ms
+Job Step time: 285.65454483032227ms
+Realloc factor: cifar10-j09 --> 0.9508196721311475, age: 5460, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.47ms = 2.35ms (setup) + 16.12ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 19.92ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 10.082483291625977ms
+Realloc factor: cifar10-j09 --> 0.9513513513513514, age: 5520, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.92ms = 1.62ms (setup) + 18.30ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.71ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 7.293224334716797ms
+Realloc factor: cifar10-j09 --> 0.9518716577540107, age: 5580, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.59ms = 1.86ms (setup) + 16.73ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 20.21ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 10.21432876586914ms
+Realloc factor: cifar10-j09 --> 0.9523809523809523, age: 5640, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.89ms = 2.20ms (setup) + 17.69ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.50ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 9.624242782592773ms
+Realloc factor: cifar10-j09 --> 0.9528795811518325, age: 5700, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.32ms = 2.06ms (setup) + 17.26ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.13ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 9.646415710449219ms
+Realloc factor: cifar10-j09 --> 0.9533678756476683, age: 5760, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.98ms = 2.02ms (setup) + 16.95ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.05ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 9.977579116821289ms
+Realloc factor: cifar10-j09 --> 0.9538461538461539, age: 5820, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.83ms = 1.43ms (setup) + 18.40ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.29ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 8.39543342590332ms
+Realloc factor: cifar10-j09 --> 0.9543147208121827, age: 5880, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.09ms = 1.96ms (setup) + 16.14ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 19.89ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 10.679006576538086ms
+Realloc factor: cifar10-j09 --> 0.9547738693467337, age: 5940, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.91ms = 2.73ms (setup) + 16.18ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 20.76ms, reallocating+migrating jobs took 0.05ms
+Job Step time: 9.13548469543457ms
+Realloc factor: cifar10-j09 --> 0.9552238805970149, age: 6000, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.50ms = 1.97ms (setup) + 17.53ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 20.92ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 9.426593780517578ms
+Realloc factor: cifar10-j09 --> 0.9556650246305419, age: 6060, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.48ms = 1.83ms (setup) + 17.65ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.07ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 10.497093200683594ms
+Realloc factor: cifar10-j09 --> 0.9560975609756097, age: 6120, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 21.11ms = 1.85ms (setup) + 19.26ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 22.66ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 8.841753005981445ms
+Realloc factor: cifar10-j09 --> 0.9565217391304348, age: 6180, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 19.41ms = 2.00ms (setup) + 17.41ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 20.80ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 9.268045425415039ms
+Realloc factor: cifar10-j09 --> 0.9569377990430622, age: 6240, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.29ms = 1.72ms (setup) + 16.57ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 19.98ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 9.454011917114258ms
+Realloc factor: cifar10-j09 --> 0.957345971563981, age: 6300, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.07ms = 1.57ms (setup) + 18.49ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.90ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 10.472774505615234ms
+Realloc factor: cifar10-j09 --> 0.9577464788732394, age: 6360, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 18.84ms = 1.83ms (setup) + 17.01ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 20.25ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 9.48643684387207ms
+Realloc factor: cifar10-j09 --> 0.958139534883721, age: 6420, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.66ms = 2.21ms (setup) + 18.44ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 21.89ms, reallocating+migrating jobs took 0.01ms
+Job Step time: 11.960983276367188ms
+Realloc factor: cifar10-j09 --> 0.9585253456221198, age: 6480, restart penalty: 30, lost seconds: 240, num restarts: 8
+Preserving allocations for jobs blocked on checkpoint-restore: {'rigid': [], 'adaptive': []}
+Solver took: 20.97ms = 2.94ms (setup) + 18.03ms (solve)
+Optimization metrics: optimal objective value = 0.8400, effective ngpus = 1.430039644241333
+Policy optimization took 23.25ms, reallocating+migrating jobs took 0.02ms
+Job Step time: 4.718780517578125ms

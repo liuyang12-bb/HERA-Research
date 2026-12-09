@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "seed": 23,
+  "max_sim_seconds": 21600,
+  "cluster": {
+    "nodes": 4,
+    "cards_per_node": 2,
+    "gpu_sku": "v100",
+    "cpu_millicores_per_node": 8000,
+    "host_ram_gib_per_node": 32,
+    "vram_gib_per_gpu": 16
+  },
+  "horizon_rounds": {
+    "arena": 72,
+    "sia": 360,
+    "gavel": 360
+  },
+  "sia_interval_s": 60,
+  "gavel_interval_s": 60,
+  "arrivals_s": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    300,
+    300,
+    600
+  ],
+  "jobs": [
+    [
+      "short",
+      24
+    ],
+    [
+      "long",
+      36
+    ],
+    [
+      "short",
+      20
+    ],
+    [
+      "long",
+      30
+    ],
+    [
+      "short",
+      26
+    ],
+    [
+      "long",
+      42
+    ],
+    [
+      "short",
+      28
+    ],
+    [
+      "long",
+      34
+    ],
+    [
+      "short",
+      22
+    ],
+    [
+      "long",
+      32
+    ],
+    [
+      "short",
+      30
+    ],
+    [
+      "long",
+      40
+    ]
+  ],
+  "projections": {
+    "arena": {
+      "mode": "native",
+      "model": "bert__760M",
+      "batch": 128,
+      "min_gpus": 1,
+      "performance": "upstream/arena/database/prof_database.pkl",
+      "policy": "crius",
+      "enable_alpa": true,
+      "sched_with_opt": true
+    },
+    "sia": {
+      "mode": "native",
+      "model": "cifar10",
+      "min_gpus": 1,
+      "batch": 128,
+      "cluster": "azure",
+      "performance": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+      "policy": "sia",
+      "solver": "CBC",
+      "solver_threads": 1
+    },
+    "gavel": {
+      "mode": "native",
+      "short": "ResNet-18 (batch size 128)",
+      "long": "ResNet-50 (batch size 128)",
+      "policy": "max_min_fairness_perf",
+      "solver": "CLARABEL",
+      "performance": "upstream/gavel/scheduler/simulation_throughputs.json"
+    },
+    "common": {
+      "mode": "common",
+      "short_steps_s": 0.25,
+      "long_steps_s": 0.125,
+      "batch": 128,
+      "chosen_gpu_count": 1,
+      "cpu_millicores": 2000,
+      "host_ram_gib": 4,
+      "vram_gib": 9
+    }
+  }
+}

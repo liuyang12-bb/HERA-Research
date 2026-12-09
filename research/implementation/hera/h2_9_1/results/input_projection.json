@@ -1,0 +1,5658 @@
+{
+  "cluster": {
+    "nodes": [
+      {
+        "cpu_capacity": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "millicores",
+          "value": 8000
+        },
+        "gpu_count": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "gpu",
+          "value": 2
+        },
+        "gpu_sku": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "sku",
+          "value": "v100"
+        },
+        "host_ram": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "bytes",
+          "value": 34359738368
+        },
+        "network": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped inter-node links",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        },
+        "node_id": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "id",
+          "value": "n0"
+        },
+        "numa": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture lacks NUMA tiers",
+          "supported_systems": [],
+          "unit": "topology",
+          "value": null
+        },
+        "pcie": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped PCIe capacity",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        }
+      },
+      {
+        "cpu_capacity": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "millicores",
+          "value": 8000
+        },
+        "gpu_count": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "gpu",
+          "value": 2
+        },
+        "gpu_sku": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "sku",
+          "value": "v100"
+        },
+        "host_ram": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "bytes",
+          "value": 34359738368
+        },
+        "network": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped inter-node links",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        },
+        "node_id": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "id",
+          "value": "n1"
+        },
+        "numa": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture lacks NUMA tiers",
+          "supported_systems": [],
+          "unit": "topology",
+          "value": null
+        },
+        "pcie": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped PCIe capacity",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        }
+      },
+      {
+        "cpu_capacity": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "millicores",
+          "value": 8000
+        },
+        "gpu_count": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "gpu",
+          "value": 2
+        },
+        "gpu_sku": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "sku",
+          "value": "v100"
+        },
+        "host_ram": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "bytes",
+          "value": 34359738368
+        },
+        "network": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped inter-node links",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        },
+        "node_id": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "id",
+          "value": "n2"
+        },
+        "numa": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture lacks NUMA tiers",
+          "supported_systems": [],
+          "unit": "topology",
+          "value": null
+        },
+        "pcie": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped PCIe capacity",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        }
+      },
+      {
+        "cpu_capacity": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "millicores",
+          "value": 8000
+        },
+        "gpu_count": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "gpu",
+          "value": 2
+        },
+        "gpu_sku": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "sku",
+          "value": "v100"
+        },
+        "host_ram": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "hera"
+          ],
+          "unit": "bytes",
+          "value": 34359738368
+        },
+        "network": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped inter-node links",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        },
+        "node_id": {
+          "evidence_status": "SYNTHETIC_FIXTURE",
+          "source": "benchmark/small.json",
+          "supported_systems": [
+            "arena",
+            "sia",
+            "gavel",
+            "hera"
+          ],
+          "unit": "id",
+          "value": "n3"
+        },
+        "numa": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture lacks NUMA tiers",
+          "supported_systems": [],
+          "unit": "topology",
+          "value": null
+        },
+        "pcie": {
+          "evidence_status": "UNKNOWN",
+          "source": "fixture has no scoped PCIe capacity",
+          "supported_systems": [],
+          "unit": "bytes/s",
+          "value": null
+        }
+      }
+    ]
+  },
+  "config_sha256": "e93ca17094e4a027cd4577754901f883f5892223d97bf44a63b270cb43f17d24",
+  "jobs": [
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j00"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 24
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 24
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-18 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 24
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 24
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j01"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 36
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 36
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-50 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 36
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 36
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j02"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 20
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 20
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-18 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 20
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 20
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j03"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 30
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 30
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-50 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 30
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 30
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j04"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 26
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 26
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-18 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 26
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 26
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j05"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 42
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 42
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-50 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 42
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 42
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j06"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 28
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 28
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-18 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 28
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 28
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j07"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 34
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 34
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-50 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 34
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 34
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 0
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j08"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 22
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 22
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-18 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 22
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 22
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 300
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j09"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 32
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 32
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-50 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 32
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 32
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 300
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j10"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 30
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 30
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-18 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 30
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/short/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/short"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-18 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.25
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 30
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    },
+    {
+      "arrival_time": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "s",
+        "value": 600
+      },
+      "job_id": {
+        "evidence_status": "SYNTHETIC_FIXTURE",
+        "source": "benchmark/small.json",
+        "supported_systems": [
+          "arena",
+          "sia",
+          "gavel",
+          "hera"
+        ],
+        "unit": "id",
+        "value": "j11"
+      },
+      "projections": {
+        "arena/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "id",
+            "value": "arena:bert__760M:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "model",
+            "value": "bert__760M"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/arena/database/prof_database.pkl",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "profile key",
+            "value": "upstream/arena/database/prof_database.pkl"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "arena"
+            ],
+            "unit": "native iteration",
+            "value": 40
+          }
+        },
+        "gavel/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 40
+          }
+        },
+        "gavel/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "id",
+            "value": "gavel:ResNet-50 (batch size 128):batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/gavel/scheduler/simulation_throughputs.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "profile key",
+            "value": "upstream/gavel/scheduler/simulation_throughputs.json"
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel"
+            ],
+            "unit": "training step",
+            "value": 40
+          }
+        },
+        "hera/common": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "samples/step",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "millicores",
+            "value": 2000
+          },
+          "execution_plan": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "plan id",
+            "value": "synthetic-v1/long/v100/one-gpu"
+          },
+          "fingerprint": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "id",
+            "value": "synthetic/common/v1/long"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "hera"
+            ],
+            "unit": "bytes",
+            "value": 4294967296
+          },
+          "model": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "model",
+            "value": "ResNet-50 (batch size 128)"
+          },
+          "performance_evidence": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step/s",
+            "value": 0.125
+          },
+          "remaining_steps": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "gavel",
+              "hera"
+            ],
+            "unit": "optimizer step",
+            "value": 40
+          }
+        },
+        "sia/native": {
+          "batch_semantics": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "target samples",
+            "value": 128
+          },
+          "cpu_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native CPU quota in this projection",
+            "supported_systems": [],
+            "unit": "millicores",
+            "value": null
+          },
+          "execution_plan": {
+            "evidence_status": "UNKNOWN",
+            "source": "native allocator has no equivalent HERA plan ID",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "plan id",
+            "value": null
+          },
+          "fingerprint": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "id",
+            "value": "sia:cifar10:batch128"
+          },
+          "gpu_requirement": {
+            "evidence_status": "SYNTHETIC_FIXTURE",
+            "source": "benchmark/small.json",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "gpu",
+            "value": 1
+          },
+          "host_ram_requirement": {
+            "evidence_status": "UNKNOWN",
+            "source": "no native host RAM demand in this projection",
+            "supported_systems": [],
+            "unit": "bytes",
+            "value": null
+          },
+          "model": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "model",
+            "value": "cifar10"
+          },
+          "performance_evidence": {
+            "evidence_status": "PUBLIC_PROFILE",
+            "source": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "profile key",
+            "value": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv"
+          },
+          "remaining_steps": {
+            "evidence_status": "UNKNOWN",
+            "source": "Sia uses native epoch/progress thresholds",
+            "supported_systems": [
+              "sia"
+            ],
+            "unit": "optimizer step",
+            "value": null
+          }
+        }
+      }
+    }
+  ],
+  "schema_version": 1
+}

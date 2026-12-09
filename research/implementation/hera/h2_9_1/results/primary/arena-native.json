@@ -1,0 +1,1411 @@
+{
+  "allocation": {},
+  "jobs": [
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j00",
+      "native_queue_s": 0,
+      "native_work": 24,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j01",
+      "native_queue_s": 0,
+      "native_work": 36,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 300,
+      "jct_s": 300,
+      "job_id": "j02",
+      "native_queue_s": 0,
+      "native_work": 20,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j03",
+      "native_queue_s": 0,
+      "native_work": 30,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j04",
+      "native_queue_s": 0,
+      "native_work": 26,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j05",
+      "native_queue_s": 0,
+      "native_work": 42,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j06",
+      "native_queue_s": 0,
+      "native_work": 28,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j07",
+      "native_queue_s": 0,
+      "native_work": 34,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 600,
+      "jct_s": 600,
+      "job_id": "j08",
+      "native_queue_s": 300,
+      "native_work": 22,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 300,
+      "waiting_s": 300
+    },
+    {
+      "arrival_s": 300,
+      "completion_s": 900,
+      "jct_s": 600,
+      "job_id": "j09",
+      "native_queue_s": 300,
+      "native_work": 32,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 600,
+      "waiting_s": 300
+    },
+    {
+      "arrival_s": 300,
+      "completion_s": 900,
+      "jct_s": 600,
+      "job_id": "j10",
+      "native_queue_s": 300,
+      "native_work": 30,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 600,
+      "waiting_s": 300
+    },
+    {
+      "arrival_s": 600,
+      "completion_s": 900,
+      "jct_s": 300,
+      "job_id": "j11",
+      "native_queue_s": 0,
+      "native_work": 40,
+      "native_work_unit": "native iteration",
+      "reschedules": 1,
+      "start_s": 600,
+      "waiting_s": 0
+    }
+  ],
+  "metadata": {
+    "gpu_budget": [
+      "v100",
+      4,
+      2
+    ],
+    "idle_gpu_ids_at_end": [
+      "n0/g0",
+      "n0/g1",
+      "n1/g0",
+      "n1/g1",
+      "n2/g0",
+      "n2/g1",
+      "n3/g0",
+      "n3/g1"
+    ],
+    "native_ap": true,
+    "native_clock_origin_s": 1,
+    "native_release_confirmations": [
+      "j00",
+      "j01",
+      "j02",
+      "j03",
+      "j04",
+      "j05",
+      "j06",
+      "j07",
+      "j08",
+      "j09",
+      "j10",
+      "j11"
+    ],
+    "policy": "crius",
+    "profile": "upstream/arena/database/prof_database.pkl",
+    "round_s": 300,
+    "sched_with_opt": true,
+    "termination": "COMPLETE",
+    "trace_sha256": "e93ca17094e4a027cd4577754901f883f5892223d97bf44a63b270cb43f17d24",
+    "work_semantics": "fixed Arena native iterations",
+    "workload_order": [
+      [
+        "j00",
+        0
+      ],
+      [
+        "j01",
+        0
+      ],
+      [
+        "j02",
+        0
+      ],
+      [
+        "j03",
+        0
+      ],
+      [
+        "j04",
+        0
+      ],
+      [
+        "j05",
+        0
+      ],
+      [
+        "j06",
+        0
+      ],
+      [
+        "j07",
+        0
+      ],
+      [
+        "j08",
+        0
+      ],
+      [
+        "j09",
+        300
+      ],
+      [
+        "j10",
+        300
+      ],
+      [
+        "j11",
+        600
+      ]
+    ]
+  },
+  "metrics": {
+    "admission_rate": {
+      "evidence_status": "SIMULATED",
+      "source": "first allocation / submitted",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": 1.0
+    },
+    "completed_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "native completion events",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "job",
+      "value": 12
+    },
+    "cpu_reservation": {
+      "evidence_status": "UNKNOWN",
+      "source": "native simulator has no corresponding capacity or reservation",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": null
+    },
+    "gpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "Arena GPU owner snapshots integrated over native rounds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": 0.9166666666666666
+    },
+    "makespan": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 900
+    },
+    "mean_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 550
+    },
+    "mean_waiting": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 75
+    },
+    "p50_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 600
+    },
+    "p95_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 600
+    },
+    "p99_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 600
+    },
+    "ram_reservation": {
+      "evidence_status": "UNKNOWN",
+      "source": "native simulator has no corresponding capacity or reservation",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": null
+    },
+    "scheduler_cpu_time": {
+      "evidence_status": "MEASURED",
+      "source": "Arena Scheduler.schedule, including completion/progress accounting; Python process CPU time including native in-process solver",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ns",
+      "value": 31250000
+    },
+    "scheduler_wall_time": {
+      "evidence_status": "MEASURED",
+      "source": "Arena Scheduler.schedule, including completion/progress accounting; elapsed wall clock",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ns",
+      "value": 31075100
+    },
+    "submitted_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "submitted envelope count",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "job",
+      "value": 12
+    }
+  },
+  "mode": "native",
+  "rounds": [
+    {
+      "allocations": {
+        "j00": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n0/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n1/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j02": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n2/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j03": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n3/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j04": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n0/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n1/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j06": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n2/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j07": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n3/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n3"
+          ]
+        }
+      },
+      "at_s": 0,
+      "native": {
+        "ended_jct_s": [],
+        "queue_times_s": [],
+        "throughput": {
+          "source": "Arena _get_cluster_perf post-reschedule",
+          "unit": "samples/s",
+          "value": 74.472
+        }
+      },
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 12113000,
+      "transitions": [
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j00"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n1/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n1"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j01"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j02"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n3"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j03"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j04"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n1"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j05"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j06"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n3"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j07"
+        }
+      ]
+    },
+    {
+      "allocations": {
+        "j00": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n0/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n1/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j03": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n3/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j04": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n0/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n1/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j06": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n2/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j07": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n3/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j08": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "n2/g0"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 13.292
+          },
+          "locality": [
+            1
+          ],
+          "nodes": [
+            "n2"
+          ]
+        }
+      },
+      "at_s": 300,
+      "native": {
+        "ended_jct_s": [
+          300
+        ],
+        "queue_times_s": [
+          0
+        ],
+        "throughput": {
+          "source": "Arena _get_cluster_perf post-reschedule",
+          "unit": "samples/s",
+          "value": 76.71900000000001
+        }
+      },
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 10722800,
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j02"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j08"
+        }
+      ]
+    },
+    {
+      "allocations": {
+        "j09": {
+          "gpu_count": 2,
+          "gpu_ids": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 6.991
+          },
+          "locality": [
+            2
+          ],
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j10": {
+          "gpu_count": 2,
+          "gpu_ids": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 6.991
+          },
+          "locality": [
+            2
+          ],
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j11": {
+          "gpu_count": 2,
+          "gpu_ids": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "gpu_sku": "v100",
+          "iteration_time": {
+            "source": "upstream/arena/database/prof_database.pkl",
+            "unit": "s/native iteration",
+            "value": 6.991
+          },
+          "locality": [
+            2
+          ],
+          "nodes": [
+            "n2"
+          ]
+        }
+      },
+      "at_s": 600,
+      "native": {
+        "ended_jct_s": [
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600,
+          600
+        ],
+        "queue_times_s": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          300
+        ],
+        "throughput": {
+          "source": "Arena _get_cluster_perf post-reschedule",
+          "unit": "samples/s",
+          "value": 51.2652
+        }
+      },
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 7097500,
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j00"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n1/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n1"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j01"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n3"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j03"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n0/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j04"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n1"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j05"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j06"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n3"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j07"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "n2/g0"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 13.292
+            },
+            "locality": [
+              1
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j08"
+        },
+        {
+          "after": {
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n0/g0",
+              "n0/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 6.991
+            },
+            "locality": [
+              2
+            ],
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j09"
+        },
+        {
+          "after": {
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n1/g0",
+              "n1/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 6.991
+            },
+            "locality": [
+              2
+            ],
+            "nodes": [
+              "n1"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j10"
+        },
+        {
+          "after": {
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n2/g0",
+              "n2/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 6.991
+            },
+            "locality": [
+              2
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j11"
+        }
+      ]
+    },
+    {
+      "allocations": {},
+      "at_s": 900,
+      "native": {
+        "ended_jct_s": [
+          600,
+          600,
+          300
+        ],
+        "queue_times_s": [
+          300,
+          300,
+          0
+        ],
+        "throughput": {
+          "source": "Arena _get_cluster_perf post-reschedule",
+          "unit": "samples/s",
+          "value": 0.0
+        }
+      },
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 1141800,
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n0/g0",
+              "n0/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 6.991
+            },
+            "locality": [
+              2
+            ],
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j09"
+        },
+        {
+          "before": {
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n1/g0",
+              "n1/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 6.991
+            },
+            "locality": [
+              2
+            ],
+            "nodes": [
+              "n1"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j10"
+        },
+        {
+          "before": {
+            "gpu_count": 2,
+            "gpu_ids": [
+              "n2/g0",
+              "n2/g1"
+            ],
+            "gpu_sku": "v100",
+            "iteration_time": {
+              "source": "upstream/arena/database/prof_database.pkl",
+              "unit": "s/native iteration",
+              "value": 6.991
+            },
+            "locality": [
+              2
+            ],
+            "nodes": [
+              "n2"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j11"
+        }
+      ]
+    }
+  ],
+  "system": "arena"
+}
