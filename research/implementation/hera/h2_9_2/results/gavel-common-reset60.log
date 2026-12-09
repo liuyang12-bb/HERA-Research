@@ -1,0 +1,202 @@
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:189: SyntaxWarning: invalid escape sequence '\d'
+  res = re.search('(\d+) +(\d+) +(\w+) +(.+) +(\d+)MiB', line)
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:383: SyntaxWarning: invalid escape sequence '\('
+  match = re.match('(.*) \(scale factor (\d+)\)', job_type)
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:391: SyntaxWarning: invalid escape sequence '\('
+  match = re.match('\(\'(.*)\', (\d+)\)', job_type)
+scheduler:INFO [0] Running scheduler in simulation with the following args: policy=MaxMinFairness_Perf, seed=23, time_per_iteration=60, profiling_percentage=1.0, num_reference_models=26
+scheduler:INFO [0] [Job dispatched]	Job ID: 0
+scheduler:INFO [0] [Job dispatched]	Job ID: 1
+scheduler:INFO [0] [Job dispatched]	Job ID: 2
+scheduler:INFO [0] [Job dispatched]	Job ID: 3
+scheduler:INFO [0] [Job dispatched]	Job ID: 4
+scheduler:INFO [0] [Job dispatched]	Job ID: 5
+scheduler:INFO [0] [Job dispatched]	Job ID: 6
+scheduler:INFO [0] [Job dispatched]	Job ID: 7
+scheduler:INFO [0] [Job dispatched]	Job ID: 8
+scheduler:DEBUG [0] Resetting time run so far
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 8	Worker type: v100	Worker ID(s): 0	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 0	Worker type: v100	Worker ID(s): 1	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 2	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 2	Worker type: v100	Worker ID(s): 3	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 3	Worker type: v100	Worker ID(s): 4	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 4	Worker type: v100	Worker ID(s): 5	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 5	Worker type: v100	Worker ID(s): 6	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 6	Worker type: v100	Worker ID(s): 7	Priority: 8.00	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 0	Worker type: v100	Worker ID(s): [1]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 2	Worker type: v100	Worker ID(s): [3]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 4	Worker type: v100	Worker ID(s): [5]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 6	Worker type: v100	Worker ID(s): [7]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 8	Worker type: v100	Worker ID(s): [0]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [2]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 3	Worker type: v100	Worker ID(s): [4]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 5	Worker type: v100	Worker ID(s): [6]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 2	Priority: 7.63	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 3	Worker type: v100	Worker ID(s): 4	Priority: 7.63	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 5	Worker type: v100	Worker ID(s): 6	Priority: 7.63	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 8	Worker type: v100	Worker ID(s): 0	Priority: 7.29	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 0	Worker type: v100	Worker ID(s): 1	Priority: 7.29	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 2	Worker type: v100	Worker ID(s): 3	Priority: 7.29	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 4	Worker type: v100	Worker ID(s): 5	Priority: 7.29	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 7	Worker type: v100	Worker ID(s): 7	Priority: 21.87	Deficit: 0.00	Allocation:  [v100 0.89]
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [2]
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 3	Worker type: v100	Worker ID(s): [4]
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 5	Worker type: v100	Worker ID(s): [6]
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 7	Worker type: v100	Worker ID(s): [7]
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 4	Worker type: v100	Worker ID(s): [5]
+scheduler:INFO [116.0] [Job succeeded]	Job ID: 4	Start timestamp: 0.00	End timestamp: 104.00	Duration: 104.00
+scheduler:INFO [116.0] Remaining active jobs: 8
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 0	Worker type: v100	Worker ID(s): [1]
+scheduler:INFO [116.0] [Job succeeded]	Job ID: 0	Start timestamp: 0.00	End timestamp: 96.00	Duration: 96.00
+scheduler:INFO [116.0] Remaining active jobs: 7
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 8	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [116.0] [Job succeeded]	Job ID: 8	Start timestamp: 0.00	End timestamp: 88.00	Duration: 88.00
+scheduler:INFO [116.0] Remaining active jobs: 6
+scheduler:DEBUG [116.0] Current active completion events: dict_keys([])
+scheduler:INFO [116.0] [Micro-task succeeded]	Job ID: 2	Worker type: v100	Worker ID(s): [3]
+scheduler:INFO [116.0] [Job succeeded]	Job ID: 2	Start timestamp: 0.00	End timestamp: 80.00	Duration: 80.00
+scheduler:INFO [116.0] Remaining active jobs: 5
+scheduler:DEBUG [116.0] Resetting time run so far
+scheduler:INFO [116.0] [Micro-task scheduled]	Job ID: 7	Worker type: v100	Worker ID(s): 7	Priority: 5.00	Deficit: 47.11	Allocation:  [v100 1.00]
+scheduler:INFO [116.0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 2	Priority: 5.00	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [116.0] [Micro-task scheduled]	Job ID: 3	Worker type: v100	Worker ID(s): 4	Priority: 5.00	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [116.0] [Micro-task scheduled]	Job ID: 5	Worker type: v100	Worker ID(s): 6	Priority: 5.00	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [116.0] [Micro-task scheduled]	Job ID: 6	Worker type: v100	Worker ID(s): 0	Priority: 5.00	Deficit: 43.11	Allocation:  [v100 1.00]
+scheduler:WARNING [116.0] 3 GPUs of type v100 left unused. Number of active jobs: 5
+scheduler:DEBUG [172.0] Current active completion events: dict_keys([])
+scheduler:INFO [172.0] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [2]
+scheduler:DEBUG [172.0] Current active completion events: dict_keys([])
+scheduler:INFO [172.0] [Micro-task succeeded]	Job ID: 3	Worker type: v100	Worker ID(s): [4]
+scheduler:DEBUG [172.0] Current active completion events: dict_keys([])
+scheduler:INFO [172.0] [Micro-task succeeded]	Job ID: 5	Worker type: v100	Worker ID(s): [6]
+scheduler:DEBUG [172.0] Current active completion events: dict_keys([])
+scheduler:INFO [172.0] [Micro-task succeeded]	Job ID: 7	Worker type: v100	Worker ID(s): [7]
+scheduler:DEBUG [172.0] Current active completion events: dict_keys([])
+scheduler:INFO [172.0] [Micro-task succeeded]	Job ID: 6	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [172.0] [Job succeeded]	Job ID: 6	Start timestamp: 0.00	End timestamp: 168.00	Duration: 168.00
+scheduler:INFO [172.0] Remaining active jobs: 4
+scheduler:INFO [172.0] [Micro-task scheduled]	Job ID: 7	Worker type: v100	Worker ID(s): 7	Priority: 4.95	Deficit: 47.11	Allocation:  [v100 1.00]
+scheduler:INFO [172.0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 2	Priority: 4.95	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [172.0] [Micro-task scheduled]	Job ID: 3	Worker type: v100	Worker ID(s): 4	Priority: 4.95	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [172.0] [Micro-task scheduled]	Job ID: 5	Worker type: v100	Worker ID(s): 6	Priority: 4.95	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:WARNING [172.0] 4 GPUs of type v100 left unused. Number of active jobs: 4
+scheduler:DEBUG [228.0] Current active completion events: dict_keys([])
+scheduler:INFO [228.0] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [2]
+scheduler:DEBUG [228.0] Current active completion events: dict_keys([])
+scheduler:INFO [228.0] [Micro-task succeeded]	Job ID: 3	Worker type: v100	Worker ID(s): [4]
+scheduler:DEBUG [228.0] Current active completion events: dict_keys([])
+scheduler:INFO [228.0] [Micro-task succeeded]	Job ID: 5	Worker type: v100	Worker ID(s): [6]
+scheduler:DEBUG [228.0] Current active completion events: dict_keys([])
+scheduler:INFO [228.0] [Micro-task succeeded]	Job ID: 7	Worker type: v100	Worker ID(s): [7]
+scheduler:DEBUG [228.0] Resetting time run so far
+scheduler:INFO [228.0] [Micro-task scheduled]	Job ID: 7	Worker type: v100	Worker ID(s): 7	Priority: 4.00	Deficit: 47.11	Allocation:  [v100 1.00]
+scheduler:INFO [228.0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 2	Priority: 4.00	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [228.0] [Micro-task scheduled]	Job ID: 3	Worker type: v100	Worker ID(s): 4	Priority: 4.00	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [228.0] [Micro-task scheduled]	Job ID: 5	Worker type: v100	Worker ID(s): 6	Priority: 4.00	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:WARNING [228.0] 4 GPUs of type v100 left unused. Number of active jobs: 4
+scheduler:DEBUG [284.0] Current active completion events: dict_keys([])
+scheduler:INFO [284.0] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [2]
+scheduler:DEBUG [284.0] Current active completion events: dict_keys([])
+scheduler:INFO [284.0] [Micro-task succeeded]	Job ID: 5	Worker type: v100	Worker ID(s): [6]
+scheduler:DEBUG [284.0] Current active completion events: dict_keys([])
+scheduler:INFO [284.0] [Micro-task succeeded]	Job ID: 7	Worker type: v100	Worker ID(s): [7]
+scheduler:DEBUG [284.0] Current active completion events: dict_keys([])
+scheduler:INFO [284.0] [Micro-task succeeded]	Job ID: 3	Worker type: v100	Worker ID(s): [4]
+scheduler:INFO [284.0] [Job succeeded]	Job ID: 3	Start timestamp: 0.00	End timestamp: 244.00	Duration: 244.00
+scheduler:INFO [284.0] Remaining active jobs: 3
+scheduler:INFO [284.0] [Micro-task scheduled]	Job ID: 7	Worker type: v100	Worker ID(s): 7	Priority: 3.53	Deficit: 47.11	Allocation:  [v100 1.00]
+scheduler:INFO [284.0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 2	Priority: 3.53	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:INFO [284.0] [Micro-task scheduled]	Job ID: 5	Worker type: v100	Worker ID(s): 6	Priority: 3.53	Deficit: -8.89	Allocation:  [v100 1.00]
+scheduler:WARNING [284.0] 5 GPUs of type v100 left unused. Number of active jobs: 3
+scheduler:DEBUG [340.0] Current active completion events: dict_keys([])
+scheduler:INFO [340.0] [Micro-task succeeded]	Job ID: 5	Worker type: v100	Worker ID(s): [6]
+scheduler:INFO [340.0] [Job succeeded]	Job ID: 5	Start timestamp: 0.00	End timestamp: 340.00	Duration: 340.00
+scheduler:INFO [340.0] Remaining active jobs: 2
+scheduler:DEBUG [340.0] Current active completion events: dict_keys([])
+scheduler:INFO [340.0] [Micro-task succeeded]	Job ID: 7	Worker type: v100	Worker ID(s): [7]
+scheduler:INFO [340.0] [Job succeeded]	Job ID: 7	Start timestamp: 0.00	End timestamp: 332.00	Duration: 332.00
+scheduler:INFO [340.0] Remaining active jobs: 1
+scheduler:DEBUG [340.0] Current active completion events: dict_keys([])
+scheduler:INFO [340.0] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [2]
+scheduler:INFO [340.0] [Job succeeded]	Job ID: 1	Start timestamp: 0.00	End timestamp: 292.00	Duration: 292.00
+scheduler:INFO [340.0] Remaining active jobs: 0
+scheduler:INFO [340.0] [Job dispatched]	Job ID: 9
+scheduler:INFO [340.0] [Job dispatched]	Job ID: 10
+scheduler:DEBUG [340.0] Resetting time run so far
+scheduler:INFO [340.0] [Micro-task scheduled]	Job ID: 9	Worker type: v100	Worker ID(s): 0	Priority: 2.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:INFO [340.0] [Micro-task scheduled]	Job ID: 10	Worker type: v100	Worker ID(s): 1	Priority: 2.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [340.0] 6 GPUs of type v100 left unused. Number of active jobs: 2
+scheduler:DEBUG [400.0] Current active completion events: dict_keys([])
+scheduler:INFO [400.0] [Micro-task succeeded]	Job ID: 10	Worker type: v100	Worker ID(s): [1]
+scheduler:DEBUG [400.0] Current active completion events: dict_keys([])
+scheduler:INFO [400.0] [Micro-task succeeded]	Job ID: 9	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [400.0] [Micro-task scheduled]	Job ID: 9	Worker type: v100	Worker ID(s): 0	Priority: 2.05	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:INFO [400.0] [Micro-task scheduled]	Job ID: 10	Worker type: v100	Worker ID(s): 1	Priority: 1.96	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [400.0] 6 GPUs of type v100 left unused. Number of active jobs: 2
+scheduler:DEBUG [460.0] Current active completion events: dict_keys([])
+scheduler:INFO [460.0] [Micro-task succeeded]	Job ID: 10	Worker type: v100	Worker ID(s): [1]
+scheduler:INFO [460.0] [Job succeeded]	Job ID: 10	Start timestamp: 300.00	End timestamp: 460.00	Duration: 160.00
+scheduler:INFO [460.0] Remaining active jobs: 1
+scheduler:DEBUG [460.0] Current active completion events: dict_keys([])
+scheduler:INFO [460.0] [Micro-task succeeded]	Job ID: 9	Worker type: v100	Worker ID(s): [0]
+scheduler:DEBUG [460.0] Resetting time run so far
+scheduler:INFO [460.0] [Micro-task scheduled]	Job ID: 9	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 8.00	Allocation:  [v100 1.00]
+scheduler:WARNING [460.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [516.0] Current active completion events: dict_keys([])
+scheduler:INFO [516.0] [Micro-task succeeded]	Job ID: 9	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [516.0] [Micro-task scheduled]	Job ID: 9	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 8.00	Allocation:  [v100 1.00]
+scheduler:WARNING [516.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [572.0] Current active completion events: dict_keys([])
+scheduler:INFO [572.0] [Micro-task succeeded]	Job ID: 9	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [572.0] [Micro-task scheduled]	Job ID: 9	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 8.00	Allocation:  [v100 1.00]
+scheduler:WARNING [572.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [604.0] Current active completion events: dict_keys([])
+scheduler:INFO [604.0] [Micro-task succeeded]	Job ID: 9	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [604.0] [Job succeeded]	Job ID: 9	Start timestamp: 300.00	End timestamp: 604.00	Duration: 304.00
+scheduler:INFO [604.0] Remaining active jobs: 0
+scheduler:INFO [604.0] [Job dispatched]	Job ID: 11
+scheduler:DEBUG [604.0] Resetting time run so far
+scheduler:INFO [604.0] [Micro-task scheduled]	Job ID: 11	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [604.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [660.0] Current active completion events: dict_keys([])
+scheduler:INFO [660.0] [Micro-task succeeded]	Job ID: 11	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [660.0] [Micro-task scheduled]	Job ID: 11	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [660.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [716.0] Current active completion events: dict_keys([])
+scheduler:INFO [716.0] [Micro-task succeeded]	Job ID: 11	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [716.0] [Micro-task scheduled]	Job ID: 11	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [716.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [772.0] Current active completion events: dict_keys([])
+scheduler:INFO [772.0] [Micro-task succeeded]	Job ID: 11	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [772.0] [Micro-task scheduled]	Job ID: 11	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [772.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [828.0] Current active completion events: dict_keys([])
+scheduler:INFO [828.0] [Micro-task succeeded]	Job ID: 11	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [828.0] [Micro-task scheduled]	Job ID: 11	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [828.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [884.0] Current active completion events: dict_keys([])
+scheduler:INFO [884.0] [Micro-task succeeded]	Job ID: 11	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [884.0] [Micro-task scheduled]	Job ID: 11	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:WARNING [884.0] 7 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [924.0] Current active completion events: dict_keys([])
+scheduler:INFO [924.0] [Micro-task succeeded]	Job ID: 11	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [924.0] [Job succeeded]	Job ID: 11	Start timestamp: 600.00	End timestamp: 924.00	Duration: 324.00
+scheduler:INFO [924.0] Remaining active jobs: 0
+scheduler:DEBUG [924.0] Resetting time run so far
+scheduler:WARNING [924.0] 8 GPUs of type v100 left unused. Number of active jobs: 0
+Total duration: 924.000 seconds (0.26 hours)

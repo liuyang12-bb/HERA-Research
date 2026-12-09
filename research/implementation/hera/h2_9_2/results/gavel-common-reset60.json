@@ -1,0 +1,2522 @@
+{
+  "allocation": {},
+  "jobs": [
+    {
+      "arrival_s": 0,
+      "completion_s": 96.0,
+      "dispatch_count": 2,
+      "jct_s": 96.0,
+      "job_id": "j00",
+      "native_work": 24,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 292.0,
+      "dispatch_count": 6,
+      "jct_s": 292.0,
+      "job_id": "j01",
+      "native_work": 36,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 4.0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 80.0,
+      "dispatch_count": 2,
+      "jct_s": 80.0,
+      "job_id": "j02",
+      "native_work": 20,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 244.0,
+      "dispatch_count": 5,
+      "jct_s": 244.0,
+      "job_id": "j03",
+      "native_work": 30,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 4.0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 104.0,
+      "dispatch_count": 2,
+      "jct_s": 104.0,
+      "job_id": "j04",
+      "native_work": 26,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 340.0,
+      "dispatch_count": 6,
+      "jct_s": 340.0,
+      "job_id": "j05",
+      "native_work": 42,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 4.0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 168.0,
+      "dispatch_count": 2,
+      "jct_s": 168.0,
+      "job_id": "j06",
+      "native_work": 28,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 56.0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 332.0,
+      "dispatch_count": 5,
+      "jct_s": 332.0,
+      "job_id": "j07",
+      "native_work": 34,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 0,
+      "start_s": 60.0,
+      "waiting_s": 60.0
+    },
+    {
+      "arrival_s": 0,
+      "completion_s": 88.0,
+      "dispatch_count": 2,
+      "jct_s": 88.0,
+      "job_id": "j08",
+      "native_work": 22,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 0,
+      "start_s": 0,
+      "waiting_s": 0
+    },
+    {
+      "arrival_s": 300,
+      "completion_s": 604.0,
+      "dispatch_count": 5,
+      "jct_s": 304.0,
+      "job_id": "j09",
+      "native_work": 32,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 8.0,
+      "start_s": 340.0,
+      "waiting_s": 40.0
+    },
+    {
+      "arrival_s": 300,
+      "completion_s": 460.0,
+      "dispatch_count": 2,
+      "jct_s": 160.0,
+      "job_id": "j10",
+      "native_work": 30,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 0,
+      "start_s": 340.0,
+      "waiting_s": 40.0
+    },
+    {
+      "arrival_s": 600,
+      "completion_s": 924.0,
+      "dispatch_count": 6,
+      "jct_s": 324.0,
+      "job_id": "j11",
+      "native_work": 40,
+      "native_work_unit": "optimizer step",
+      "post_start_pause_s": 0,
+      "start_s": 604.0,
+      "waiting_s": 4.0
+    }
+  ],
+  "metadata": {
+    "allocation_phase_cpu_ns": 125000000,
+    "allocation_phase_wall_ns": 104236100,
+    "arrival_events": [
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 0,
+        "job_id": "j00"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 1,
+        "job_id": "j01"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 2,
+        "job_id": "j02"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 3,
+        "job_id": "j03"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 4,
+        "job_id": "j04"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 5,
+        "job_id": "j05"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 6,
+        "job_id": "j06"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 7,
+        "job_id": "j07"
+      },
+      {
+        "arrival_s": 0,
+        "entered_scheduler_s": 0,
+        "event_order": 8,
+        "job_id": "j08"
+      },
+      {
+        "arrival_s": 300,
+        "entered_scheduler_s": 340.0,
+        "event_order": 27,
+        "job_id": "j09"
+      },
+      {
+        "arrival_s": 300,
+        "entered_scheduler_s": 340.0,
+        "event_order": 28,
+        "job_id": "j10"
+      },
+      {
+        "arrival_s": 600,
+        "entered_scheduler_s": 604.0,
+        "event_order": 38,
+        "job_id": "j11"
+      }
+    ],
+    "completion_events": [
+      {
+        "completion_s": 104.0,
+        "event_order": 12,
+        "job_id": "j04",
+        "processed_s": 116.0
+      },
+      {
+        "completion_s": 96.0,
+        "event_order": 13,
+        "job_id": "j00",
+        "processed_s": 116.0
+      },
+      {
+        "completion_s": 88.0,
+        "event_order": 14,
+        "job_id": "j08",
+        "processed_s": 116.0
+      },
+      {
+        "completion_s": 80.0,
+        "event_order": 15,
+        "job_id": "j02",
+        "processed_s": 116.0
+      },
+      {
+        "completion_s": 168.0,
+        "event_order": 18,
+        "job_id": "j06",
+        "processed_s": 172.0
+      },
+      {
+        "completion_s": 244.0,
+        "event_order": 22,
+        "job_id": "j03",
+        "processed_s": 284.0
+      },
+      {
+        "completion_s": 340.0,
+        "event_order": 24,
+        "job_id": "j05",
+        "processed_s": 340.0
+      },
+      {
+        "completion_s": 332.0,
+        "event_order": 25,
+        "job_id": "j07",
+        "processed_s": 340.0
+      },
+      {
+        "completion_s": 292.0,
+        "event_order": 26,
+        "job_id": "j01",
+        "processed_s": 340.0
+      },
+      {
+        "completion_s": 460.0,
+        "event_order": 32,
+        "job_id": "j10",
+        "processed_s": 460.0
+      },
+      {
+        "completion_s": 604.0,
+        "event_order": 37,
+        "job_id": "j09",
+        "processed_s": 604.0
+      },
+      {
+        "completion_s": 924.0,
+        "event_order": 46,
+        "job_id": "j11",
+        "processed_s": 924.0
+      }
+    ],
+    "fairness_objective": "native throughput-aware max-min fairness",
+    "gpu_budget": [
+      "v100",
+      4,
+      2
+    ],
+    "last_simulated_s": 924.0,
+    "minimum_time_between_allocation_resets_s": 60,
+    "native_active_job_ids_at_end": [],
+    "native_available_worker_ids_at_end": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "native_dispatches": [
+      {
+        "finish_s": 60.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j08",
+        "start_s": 0,
+        "steps": 15,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 60.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j00",
+        "start_s": 0,
+        "steps": 15,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 56.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j01",
+        "start_s": 0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 60.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j02",
+        "start_s": 0,
+        "steps": 15,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 56.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j03",
+        "start_s": 0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 60.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j04",
+        "start_s": 0,
+        "steps": 15,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 56.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j05",
+        "start_s": 0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 60.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j06",
+        "start_s": 0,
+        "steps": 15,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 116.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j01",
+        "start_s": 60.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 116.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j03",
+        "start_s": 60.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 116.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j05",
+        "start_s": 60.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 88.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j08",
+        "start_s": 60.0,
+        "steps": 7,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 96.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j00",
+        "start_s": 60.0,
+        "steps": 9,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 80.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j02",
+        "start_s": 60.0,
+        "steps": 5,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 104.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j04",
+        "start_s": 60.0,
+        "steps": 11,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 116.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j07",
+        "start_s": 60.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 172.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j07",
+        "start_s": 116.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 172.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j01",
+        "start_s": 116.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 172.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j03",
+        "start_s": 116.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 172.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j05",
+        "start_s": 116.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 168.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j06",
+        "start_s": 116.0,
+        "steps": 13,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 228.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j07",
+        "start_s": 172.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 228.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j01",
+        "start_s": 172.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 228.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j03",
+        "start_s": 172.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 228.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j05",
+        "start_s": 172.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 284.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j07",
+        "start_s": 228.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 284.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j01",
+        "start_s": 228.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 244.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j03",
+        "start_s": 228.0,
+        "steps": 2,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 284.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j05",
+        "start_s": 228.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 332.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j07",
+        "start_s": 284.0,
+        "steps": 6,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 292.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j01",
+        "start_s": 284.0,
+        "steps": 1,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 340.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j05",
+        "start_s": 284.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 396.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j09",
+        "start_s": 340.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 400.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j10",
+        "start_s": 340.0,
+        "steps": 15,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 456.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j09",
+        "start_s": 400.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 460.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j10",
+        "start_s": 400.0,
+        "steps": 15,
+        "throughput": 0.25,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 516.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j09",
+        "start_s": 460.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 572.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j09",
+        "start_s": 516.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 604.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j09",
+        "start_s": 572.0,
+        "steps": 4,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 660.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j11",
+        "start_s": 604.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 716.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j11",
+        "start_s": 660.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 772.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j11",
+        "start_s": 716.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 828.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j11",
+        "start_s": 772.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 884.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j11",
+        "start_s": 828.0,
+        "steps": 7,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      },
+      {
+        "finish_s": 924.0,
+        "gpu_count": 1,
+        "gpu_sku": "v100",
+        "job_id": "j11",
+        "start_s": 884.0,
+        "steps": 5,
+        "throughput": 0.125,
+        "throughput_unit": "training step/s"
+      }
+    ],
+    "native_fairness": {
+      "source": "no achieved fairness metric in Gavel",
+      "status": "UNKNOWN",
+      "unit": "ratio"
+    },
+    "native_release_confirmations": [
+      "j00",
+      "j01",
+      "j02",
+      "j03",
+      "j04",
+      "j05",
+      "j06",
+      "j07",
+      "j08",
+      "j09",
+      "j10",
+      "j11"
+    ],
+    "policy": "max_min_fairness_perf",
+    "profile": "benchmark/small.json::projections.common",
+    "round_s": 60,
+    "solver": "CLARABEL",
+    "termination": "COMPLETE",
+    "timing_scope": {
+      "subphase": "policy allocation nested in worker assignment, excluded from total",
+      "total": "outermost measured scheduler call intervals"
+    },
+    "trace_sha256": "4a443e2c501bffa94e7f6dfd37de8e48e8c9257df06861bcfa26ff3a453d3c81",
+    "workload_order": [
+      [
+        "j00",
+        0
+      ],
+      [
+        "j01",
+        0
+      ],
+      [
+        "j02",
+        0
+      ],
+      [
+        "j03",
+        0
+      ],
+      [
+        "j04",
+        0
+      ],
+      [
+        "j05",
+        0
+      ],
+      [
+        "j06",
+        0
+      ],
+      [
+        "j07",
+        0
+      ],
+      [
+        "j08",
+        0
+      ],
+      [
+        "j09",
+        300
+      ],
+      [
+        "j10",
+        300
+      ],
+      [
+        "j11",
+        600
+      ]
+    ]
+  },
+  "metrics": {
+    "admission_rate": {
+      "evidence_status": "SIMULATED",
+      "source": "first allocation / submitted",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "ratio",
+      "value": 1.0
+    },
+    "completed_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "native completion events",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "job",
+      "value": 12
+    },
+    "cpu_reservation": {
+      "evidence_status": "UNKNOWN",
+      "source": "native simulator has no corresponding capacity or reservation",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "ratio",
+      "value": null
+    },
+    "gpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "Gavel native micro-task GPU engagement duration / full GPU-time budget through simulator stop",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "ratio",
+      "value": 0.31277056277056275
+    },
+    "makespan": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "s",
+      "value": 924.0
+    },
+    "mean_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "s",
+      "value": 211.0
+    },
+    "mean_waiting": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "s",
+      "value": 12.0
+    },
+    "p50_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "s",
+      "value": 168.0
+    },
+    "p95_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "s",
+      "value": 340.0
+    },
+    "p99_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "s",
+      "value": 340.0
+    },
+    "ram_reservation": {
+      "evidence_status": "UNKNOWN",
+      "source": "native simulator has no corresponding capacity or reservation",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "ratio",
+      "value": null
+    },
+    "scheduler_cpu_time": {
+      "evidence_status": "MEASURED",
+      "source": "Gavel outermost measured intervals; nested policy solves are subphase-only; Python process CPU time including native in-process solver",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "ns",
+      "value": 125000000
+    },
+    "scheduler_wall_time": {
+      "evidence_status": "MEASURED",
+      "source": "Gavel outermost measured intervals; nested policy solves are subphase-only; elapsed wall clock",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "ns",
+      "value": 108359600
+    },
+    "started_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "first nonempty native allocations",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "job",
+      "value": 12
+    },
+    "submitted_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "submitted envelope count",
+      "supported_systems": [
+        "gavel"
+      ],
+      "unit": "job",
+      "value": 12
+    }
+  },
+  "mode": "common",
+  "rounds": [
+    {
+      "active_jobs": [
+        "j00",
+        "j01",
+        "j02",
+        "j03",
+        "j04",
+        "j05",
+        "j06",
+        "j07",
+        "j08"
+      ],
+      "after": {
+        "last_reset_s": 0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j00": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w1"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w2"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j02": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w3"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j03": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w4"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j04": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w5"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w6"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j06": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w7"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j08": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 0,
+      "before": {
+        "last_reset_s": 0,
+        "needs_allocation": true
+      },
+      "event_order": 9,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j00",
+        "j01",
+        "j02",
+        "j03",
+        "j04",
+        "j05",
+        "j06",
+        "j07",
+        "j08"
+      ],
+      "scheduler_cpu_ns": 31250000,
+      "scheduler_wall_ns": 31230900,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w1"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j00"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w2"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n1"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j01"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w3"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n1"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j02"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w4"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n2"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j03"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w5"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n2"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j04"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w6"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n3"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j05"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w7"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n3"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j06"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j08"
+        }
+      ]
+    },
+    {
+      "at_s": 0,
+      "event_order": 10,
+      "ideal_time_fractions": {
+        "j00": {
+          "v100": 0.8888888888493955
+        },
+        "j01": {
+          "v100": 0.8888888888493955
+        },
+        "j02": {
+          "v100": 0.8888888888493955
+        },
+        "j03": {
+          "v100": 0.8888888888493955
+        },
+        "j04": {
+          "v100": 0.8888888888493955
+        },
+        "j05": {
+          "v100": 0.8888888888493955
+        },
+        "j06": {
+          "v100": 0.8888888888493955
+        },
+        "j07": {
+          "v100": 0.8888888888493955
+        },
+        "j08": {
+          "v100": 0.8888888888493958
+        }
+      },
+      "phase": "native policy allocation",
+      "scheduler_cpu_ns": 31250000,
+      "scheduler_wall_ns": 30520100,
+      "timing_role": "subphase"
+    },
+    {
+      "active_jobs": [
+        "j00",
+        "j01",
+        "j02",
+        "j03",
+        "j04",
+        "j05",
+        "j06",
+        "j07",
+        "j08"
+      ],
+      "after": {
+        "last_reset_s": 0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j00": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w1"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w2"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j02": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w3"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j03": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w4"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j04": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w5"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w6"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j07": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w7"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j08": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 60.0,
+      "before": {
+        "last_reset_s": 0,
+        "needs_allocation": false
+      },
+      "event_order": 11,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j00",
+        "j01",
+        "j02",
+        "j03",
+        "j04",
+        "j05",
+        "j06",
+        "j07",
+        "j08"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 266600,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w7"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n3"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j06"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w7"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n3"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j07"
+        }
+      ]
+    },
+    {
+      "active_jobs": [
+        "j01",
+        "j03",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "after": {
+        "last_reset_s": 116.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w2"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j03": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w4"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w6"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j06": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j07": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w7"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        }
+      },
+      "at_s": 116.0,
+      "before": {
+        "last_reset_s": 0,
+        "needs_allocation": true
+      },
+      "event_order": 16,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j01",
+        "j03",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 13313100,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w1"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j00"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w3"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n1"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j02"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w5"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n2"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j04"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j06"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j08"
+        }
+      ]
+    },
+    {
+      "at_s": 116.0,
+      "event_order": 17,
+      "ideal_time_fractions": {
+        "j01": {
+          "v100": 0.9999999995859057
+        },
+        "j03": {
+          "v100": 0.9999999995859057
+        },
+        "j05": {
+          "v100": 0.9999999995859057
+        },
+        "j06": {
+          "v100": 0.9999999995859057
+        },
+        "j07": {
+          "v100": 0.9999999995859057
+        }
+      },
+      "phase": "native policy allocation",
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 12866400,
+      "timing_role": "subphase"
+    },
+    {
+      "active_jobs": [
+        "j01",
+        "j03",
+        "j05",
+        "j07"
+      ],
+      "after": {
+        "last_reset_s": 116.0,
+        "needs_allocation": true
+      },
+      "allocations": {
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w2"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j03": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w4"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w6"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j07": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w7"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        }
+      },
+      "at_s": 172.0,
+      "before": {
+        "last_reset_s": 116.0,
+        "needs_allocation": true
+      },
+      "event_order": 19,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j01",
+        "j03",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 178400,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j06"
+        }
+      ]
+    },
+    {
+      "active_jobs": [
+        "j01",
+        "j03",
+        "j05",
+        "j07"
+      ],
+      "after": {
+        "last_reset_s": 228.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w2"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j03": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w4"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n2"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w6"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j07": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w7"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        }
+      },
+      "at_s": 228.0,
+      "before": {
+        "last_reset_s": 116.0,
+        "needs_allocation": true
+      },
+      "event_order": 20,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j01",
+        "j03",
+        "j05",
+        "j07"
+      ],
+      "scheduler_cpu_ns": 31250000,
+      "scheduler_wall_ns": 24500000,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "at_s": 228.0,
+      "event_order": 21,
+      "ideal_time_fractions": {
+        "j01": {
+          "v100": 0.9999999996277651
+        },
+        "j03": {
+          "v100": 0.9999999996277651
+        },
+        "j05": {
+          "v100": 0.9999999996277651
+        },
+        "j07": {
+          "v100": 0.9999999996277651
+        }
+      },
+      "phase": "native policy allocation",
+      "scheduler_cpu_ns": 31250000,
+      "scheduler_wall_ns": 24102000,
+      "timing_role": "subphase"
+    },
+    {
+      "active_jobs": [
+        "j01",
+        "j05",
+        "j07"
+      ],
+      "after": {
+        "last_reset_s": 228.0,
+        "needs_allocation": true
+      },
+      "allocations": {
+        "j01": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w2"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n1"
+          ]
+        },
+        "j05": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w6"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        },
+        "j07": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w7"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n3"
+          ]
+        }
+      },
+      "at_s": 284.0,
+      "before": {
+        "last_reset_s": 228.0,
+        "needs_allocation": true
+      },
+      "event_order": 23,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j01",
+        "j03",
+        "j05",
+        "j07"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 129700,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w4"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n2"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j03"
+        }
+      ]
+    },
+    {
+      "active_jobs": [
+        "j09",
+        "j10"
+      ],
+      "after": {
+        "last_reset_s": 340.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j09": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j10": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w1"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 340.0,
+      "before": {
+        "last_reset_s": 228.0,
+        "needs_allocation": true
+      },
+      "event_order": 29,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j09",
+        "j10"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 11045200,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w2"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n1"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j01"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w6"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n3"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j05"
+        },
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w7"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n3"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j07"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j09"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w1"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j10"
+        }
+      ]
+    },
+    {
+      "at_s": 340.0,
+      "event_order": 30,
+      "ideal_time_fractions": {
+        "j09": {
+          "v100": 0.9999999998309488
+        },
+        "j10": {
+          "v100": 0.9999999998309486
+        }
+      },
+      "phase": "native policy allocation",
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 10718000,
+      "timing_role": "subphase"
+    },
+    {
+      "active_jobs": [
+        "j09",
+        "j10"
+      ],
+      "after": {
+        "last_reset_s": 340.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j09": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        },
+        "j10": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w1"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 400.0,
+      "before": {
+        "last_reset_s": 340.0,
+        "needs_allocation": false
+      },
+      "event_order": 31,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j09",
+        "j10"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 122300,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [
+        "j09"
+      ],
+      "after": {
+        "last_reset_s": 460.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j09": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 460.0,
+      "before": {
+        "last_reset_s": 340.0,
+        "needs_allocation": true
+      },
+      "event_order": 33,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j09"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 15329400,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w1"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j10"
+        }
+      ]
+    },
+    {
+      "at_s": 460.0,
+      "event_order": 34,
+      "ideal_time_fractions": {
+        "j09": {
+          "v100": 0.9999999999437093
+        }
+      },
+      "phase": "native policy allocation",
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 14990300,
+      "timing_role": "subphase"
+    },
+    {
+      "active_jobs": [
+        "j09"
+      ],
+      "after": {
+        "last_reset_s": 460.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j09": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 516.0,
+      "before": {
+        "last_reset_s": 460.0,
+        "needs_allocation": false
+      },
+      "event_order": 35,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j09"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 82400,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [
+        "j09"
+      ],
+      "after": {
+        "last_reset_s": 460.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j09": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 572.0,
+      "before": {
+        "last_reset_s": 460.0,
+        "needs_allocation": false
+      },
+      "event_order": 36,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j09"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 61300,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [
+        "j11"
+      ],
+      "after": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j11": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 604.0,
+      "before": {
+        "last_reset_s": 460.0,
+        "needs_allocation": true
+      },
+      "event_order": 39,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j11"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 11230300,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j09"
+        },
+        {
+          "after": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "before": null,
+          "events": [
+            "ALLOCATED_AFTER_ABSENCE"
+          ],
+          "job_id": "j11"
+        }
+      ]
+    },
+    {
+      "at_s": 604.0,
+      "event_order": 40,
+      "ideal_time_fractions": {
+        "j11": {
+          "v100": 0.9999999999437093
+        }
+      },
+      "phase": "native policy allocation",
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 10997000,
+      "timing_role": "subphase"
+    },
+    {
+      "active_jobs": [
+        "j11"
+      ],
+      "after": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j11": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 660.0,
+      "before": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "event_order": 41,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j11"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 132400,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [
+        "j11"
+      ],
+      "after": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j11": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 716.0,
+      "before": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "event_order": 42,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j11"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 126700,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [
+        "j11"
+      ],
+      "after": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j11": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 772.0,
+      "before": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "event_order": 43,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j11"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 122700,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [
+        "j11"
+      ],
+      "after": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j11": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 828.0,
+      "before": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "event_order": 44,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j11"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 120000,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [
+        "j11"
+      ],
+      "after": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "allocations": {
+        "j11": {
+          "gpu_count": 1,
+          "gpu_ids": [
+            "w0"
+          ],
+          "gpu_sku": "v100",
+          "nodes": [
+            "n0"
+          ]
+        }
+      },
+      "at_s": 884.0,
+      "before": {
+        "last_reset_s": 604.0,
+        "needs_allocation": false
+      },
+      "event_order": 45,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [
+        "j11"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 103500,
+      "timing_role": "total",
+      "transitions": []
+    },
+    {
+      "active_jobs": [],
+      "after": {
+        "last_reset_s": 924.0,
+        "needs_allocation": false
+      },
+      "allocations": {},
+      "at_s": 924.0,
+      "before": {
+        "last_reset_s": 604.0,
+        "needs_allocation": true
+      },
+      "event_order": 47,
+      "phase": "native worker assignment",
+      "positive_fraction_jobs": [],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 264700,
+      "timing_role": "total",
+      "transitions": [
+        {
+          "before": {
+            "gpu_count": 1,
+            "gpu_ids": [
+              "w0"
+            ],
+            "gpu_sku": "v100",
+            "nodes": [
+              "n0"
+            ]
+          },
+          "events": [
+            "RELEASED_OR_PREEMPTED"
+          ],
+          "job_id": "j11"
+        }
+      ]
+    },
+    {
+      "at_s": 924.0,
+      "event_order": 48,
+      "ideal_time_fractions": {},
+      "phase": "native policy allocation",
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 42300,
+      "timing_role": "subphase"
+    }
+  ],
+  "system": "gavel"
+}

@@ -30,6 +30,7 @@ def summarize(system, jobs, rounds, reservations, timing_scope):
 
     result = {
         "submitted_jobs": simulated(len(jobs), "job", "submitted envelope count"),
+        "started_jobs": simulated(started, "job", "first nonempty native allocations"),
         "completed_jobs": simulated(completed, "job", "native completion events"),
         "admission_rate": simulated(started / len(jobs), "ratio", "first allocation / submitted"),
         "mean_jct": duration(mean(cohort) if cohort else None),
@@ -46,7 +47,8 @@ def summarize(system, jobs, rounds, reservations, timing_scope):
         result[f"{resource}_reservation"] = simulated(value, "ratio", source)
     for kind in ("wall", "cpu"):
         key = f"scheduler_{kind}_ns"
-        measured = [row[key] for row in rounds if key in row]
+        measured = [row[key] for row in rounds
+                    if key in row and row.get("timing_role", "total") == "total"]
         scope = f"{timing_scope}; " + ("elapsed wall clock" if kind == "wall" else
                                      "Python process CPU time including native in-process solver")
         result[f"scheduler_{kind}_time"] = (Field(sum(measured), "ns", scope, Evidence.MEASURED,

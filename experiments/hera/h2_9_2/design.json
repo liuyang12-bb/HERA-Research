@@ -1,0 +1,253 @@
+{
+  "schema_version": 1,
+  "gavel": {
+    "native_reset_s": 1920,
+    "comparison_reset_s": 60,
+    "cases": {
+      "arrival_during_run": {
+        "arrivals_s": [
+          0,
+          30
+        ],
+        "jobs": [
+          [
+            "short",
+            25
+          ],
+          [
+            "short",
+            6
+          ]
+        ]
+      },
+      "waiting_future_arrival": {
+        "arrivals_s": [
+          0,
+          30,
+          100,
+          600
+        ],
+        "jobs": [
+          [
+            "short",
+            25
+          ],
+          [
+            "short",
+            12
+          ],
+          [
+            "short",
+            6
+          ],
+          [
+            "short",
+            6
+          ]
+        ]
+      },
+      "waiting_no_future_arrival": {
+        "arrivals_s": [
+          0,
+          30,
+          100
+        ],
+        "jobs": [
+          [
+            "short",
+            25
+          ],
+          [
+            "short",
+            12
+          ],
+          [
+            "short",
+            6
+          ]
+        ]
+      }
+    }
+  },
+  "rubick_smoke": {
+    "model": "vit",
+    "simulator_cpu_units": 12,
+    "simulator_memory_units": 32,
+    "online_gpu_counts": [
+      1,
+      2,
+      2
+    ]
+  },
+  "common": {
+    "profile_evidence": "SYNTHETIC_FIXTURE",
+    "gpu_sku": "sim-h29-v100",
+    "nodes": 4,
+    "gpus_per_node": 2,
+    "vram_gib_per_gpu": 16,
+    "batch": 64,
+    "microbatch": 16,
+    "horizon_s": 2000,
+    "budget_mode": "deterministic_replay",
+    "capacities": {
+      "roomy": {
+        "cpu_m": 9000,
+        "ram_gib": 32
+      },
+      "cpu-tight": {
+        "cpu_m": 9000,
+        "ram_gib": 32,
+        "node_overrides": {
+          "n2": {
+            "cpu_m": 3500
+          },
+          "n3": {
+            "cpu_m": 3500
+          }
+        }
+      },
+      "ram-tight": {
+        "cpu_m": 9000,
+        "ram_gib": 32,
+        "node_overrides": {
+          "n2": {
+            "ram_gib": 12
+          },
+          "n3": {
+            "ram_gib": 12
+          }
+        }
+      }
+    },
+    "rubick_cpu_m_per_accounting_unit": 500,
+    "rubick_host_gib_per_accounting_unit": 1,
+    "workloads": {
+      "cpu-heavier": {
+        "rubick_visible_offer": [
+          "cpu-fast",
+          "cpu-wide"
+        ],
+        "plans": [
+          {
+            "id": "cpu-fast",
+            "gpu": 1,
+            "cpu_m_per_rank": 3500,
+            "ram_gib_per_rank": 7,
+            "vram_gib_per_rank": 10,
+            "step_s": 4
+          },
+          {
+            "id": "cpu-lean",
+            "gpu": 1,
+            "cpu_m_per_rank": 1500,
+            "ram_gib_per_rank": 5,
+            "vram_gib_per_rank": 9,
+            "step_s": 5
+          },
+          {
+            "id": "cpu-wide",
+            "gpu": 2,
+            "cpu_m_per_rank": 2000,
+            "ram_gib_per_rank": 5,
+            "vram_gib_per_rank": 7,
+            "step_s": 3.5
+          }
+        ]
+      },
+      "ram-heavier": {
+        "rubick_visible_offer": [
+          "ram-fast",
+          "ram-wide"
+        ],
+        "plans": [
+          {
+            "id": "ram-fast",
+            "gpu": 1,
+            "cpu_m_per_rank": 2000,
+            "ram_gib_per_rank": 12,
+            "vram_gib_per_rank": 10,
+            "step_s": 5
+          },
+          {
+            "id": "ram-lean",
+            "gpu": 1,
+            "cpu_m_per_rank": 1500,
+            "ram_gib_per_rank": 4,
+            "vram_gib_per_rank": 8,
+            "step_s": 6
+          },
+          {
+            "id": "ram-wide",
+            "gpu": 2,
+            "cpu_m_per_rank": 2000,
+            "ram_gib_per_rank": 7,
+            "vram_gib_per_rank": 7,
+            "step_s": 4.5
+          }
+        ]
+      }
+    },
+    "trace": [
+      [
+        0,
+        "cpu-heavier",
+        20
+      ],
+      [
+        0,
+        "ram-heavier",
+        23
+      ],
+      [
+        0,
+        "cpu-heavier",
+        18
+      ],
+      [
+        0,
+        "ram-heavier",
+        19
+      ],
+      [
+        5,
+        "cpu-heavier",
+        16
+      ],
+      [
+        5,
+        "cpu-heavier",
+        14
+      ],
+      [
+        5,
+        "ram-heavier",
+        16
+      ],
+      [
+        5,
+        "ram-heavier",
+        15
+      ],
+      [
+        9,
+        "cpu-heavier",
+        13
+      ],
+      [
+        9,
+        "ram-heavier",
+        16
+      ],
+      [
+        13,
+        "cpu-heavier",
+        18
+      ],
+      [
+        13,
+        "ram-heavier",
+        14
+      ]
+    ]
+  }
+}

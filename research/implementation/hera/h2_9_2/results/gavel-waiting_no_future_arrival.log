@@ -1,0 +1,34 @@
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:189: SyntaxWarning: invalid escape sequence '\d'
+  res = re.search('(\d+) +(\d+) +(\w+) +(.+) +(\d+)MiB', line)
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:383: SyntaxWarning: invalid escape sequence '\('
+  match = re.match('(.*) \(scale factor (\d+)\)', job_type)
+D:\科研启航\ArenaRubick\upstream\gavel\scheduler\utils.py:391: SyntaxWarning: invalid escape sequence '\('
+  match = re.match('\(\'(.*)\', (\d+)\)', job_type)
+scheduler:INFO [0] Running scheduler in simulation with the following args: policy=MaxMinFairness_Perf, seed=23, time_per_iteration=60, profiling_percentage=1.0, num_reference_models=26
+scheduler:INFO [0] [Job dispatched]	Job ID: 0
+scheduler:DEBUG [0] Resetting time run so far
+scheduler:INFO [0] [Micro-task scheduled]	Job ID: 0	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:DEBUG [60.0] Current active completion events: dict_keys([])
+scheduler:INFO [60.0] [Micro-task succeeded]	Job ID: 0	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [60.0] [Job dispatched]	Job ID: 1
+scheduler:DEBUG [60.0] Resetting time run so far
+scheduler:INFO [60.0] [Micro-task scheduled]	Job ID: 1	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 0.50]
+scheduler:DEBUG [108.0] Current active completion events: dict_keys([])
+scheduler:INFO [108.0] [Micro-task succeeded]	Job ID: 1	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [108.0] [Job succeeded]	Job ID: 1	Start timestamp: 30.00	End timestamp: 108.00	Duration: 78.00
+scheduler:INFO [108.0] Remaining active jobs: 1
+scheduler:INFO [108.0] [Job dispatched]	Job ID: 2
+scheduler:INFO [108.0] [Micro-task scheduled]	Job ID: 0	Worker type: v100	Worker ID(s): 0	Priority: 1.80	Deficit: -0.00	Allocation:  [v100 0.50]
+scheduler:DEBUG [148.0] Current active completion events: dict_keys([])
+scheduler:INFO [148.0] [Micro-task succeeded]	Job ID: 0	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [148.0] [Job succeeded]	Job ID: 0	Start timestamp: 0.00	End timestamp: 148.00	Duration: 148.00
+scheduler:INFO [148.0] Remaining active jobs: 1
+scheduler:WARNING [148.0] 1 GPUs of type v100 left unused. Number of active jobs: 1
+scheduler:DEBUG [148.0] Resetting time run so far
+scheduler:INFO [148.0] [Micro-task scheduled]	Job ID: 2	Worker type: v100	Worker ID(s): 0	Priority: 1.00	Deficit: 0.00	Allocation:  [v100 1.00]
+scheduler:DEBUG [172.0] Current active completion events: dict_keys([])
+scheduler:INFO [172.0] [Micro-task succeeded]	Job ID: 2	Worker type: v100	Worker ID(s): [0]
+scheduler:INFO [172.0] [Job succeeded]	Job ID: 2	Start timestamp: 100.00	End timestamp: 172.00	Duration: 72.00
+scheduler:INFO [172.0] Remaining active jobs: 0
+scheduler:WARNING [172.0] 1 GPUs of type v100 left unused. Number of active jobs: 0
+Total duration: 172.000 seconds (0.05 hours)

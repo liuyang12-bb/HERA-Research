@@ -1,10 +1,10 @@
 """Project the common profile to the unchanged H2.8 event replay."""
 from collections import defaultdict
-from dataclasses import asdict, replace
-import json
+from dataclasses import asdict
 
 from adapters.base import SchedulerAdapter
-from benchmark.fixture import GIB, ROOT
+from adapters.budget import search_settings
+from benchmark.fixture import GIB
 
 
 class HeraAdapter(SchedulerAdapter):
@@ -20,7 +20,6 @@ class HeraAdapter(SchedulerAdapter):
         from hera.resources import GPUDevice, NodeResources, ResourceSnapshot
         from hera.scheduler.incremental_fragmentation import DemandIndex
         from hera.scheduler.scalable import ScalableScheduler, Submission, replay
-        from hera.search.budget import SearchConfig
 
         sku, _, cards = self.cluster.homogeneous_shape("hera")
         entries = list(self.projected())
@@ -69,9 +68,8 @@ class HeraAdapter(SchedulerAdapter):
             arrivals.append(Submission(at, Job(key, template.plan.workload, p.remaining_steps.require(
                 "hera", "optimizer step"), source)))
         catalog = CandidateCatalog(tuple(templates.values()))
-        settings_path = ROOT / "experiments" / "hera" / "h2_8" / "search_config.json"
-        settings = SearchConfig(**json.loads(settings_path.read_text(encoding="utf-8")))
-        settings = replace(settings, per_job_search_budget_ms=None, scheduling_round_budget_ms=None)
+        budget_mode = self.config.get("hera_budget_mode", "bounded")
+        settings = search_settings(budget_mode)
         model_types = tuple(template.plan.workload for template in templates.values())
         pool = probes(snapshot, catalog, settings, limit_per_plan=8, job_types=model_types)
         opportunity = defaultdict(list)
@@ -119,7 +117,7 @@ class HeraAdapter(SchedulerAdapter):
         reservations = summary["reservation"]
         return self.result_from(
             {"policy": "H2.8 ScalableScheduler", "profile": "benchmark/small.json::projections.common",
-             "search_settings": asdict(settings), "profile_ids": {k: v.plan.plan_id for k, v in templates.items()},
+             "budget_mode": budget_mode, "search_settings": asdict(settings), "profile_ids": {k: v.plan.plan_id for k, v in templates.items()},
              "demand_probe_fingerprints": sorted(templates), "termination": summary["termination"],
              "native_opportunity_cost": dict(opportunity), "active_leases_at_end": len(final),
              "nonzero_resource_claims_at_end": len(post.usage())},

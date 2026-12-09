@@ -1,5 +1,6 @@
 """Run the official Gavel simulator with a public or explicit common matrix."""
 from collections import defaultdict
+from itertools import count
 import json
 from pathlib import Path
 import random
@@ -8,9 +9,13 @@ from tempfile import TemporaryDirectory
 
 from adapters.arena import upstream_directory
 from adapters.base import SchedulerAdapter
-from adapters.observations import measured, transitions
+from adapters.observations import transitions
+from adapters.timing import SchedulerTiming
 from benchmark.fixture import ROOT
 from benchmark.metrics.reservation import validate_allocation
+
+
+NATIVE_ALLOCATION_RESET_S = 1920
 
 
 class GavelAdapter(SchedulerAdapter):
@@ -59,21 +64,43 @@ class GavelAdapter(SchedulerAdapter):
         else:
             profile = cfg["performance"]
             matrix_path = ROOT / profile
-        wall_cpu = []
+        allocations, arrivals, completions = [], [], []
         dispatches, rounds, first, previous = [], [], {}, {}
+        timing = SchedulerTiming()
+        events = count()
         interval = self.config["gavel_interval_s"]
+        reset_s = cfg.get("minimum_time_between_allocation_resets", NATIVE_ALLOCATION_RESET_S)
+        if type(reset_s) is not int or reset_s < 0:
+            raise ValueError("Gavel allocation reset interval must be nonnegative seconds")
 
         class ObservedScheduler(Scheduler):
+            def add_job(self, job, timestamp=None):
+                order = next(events)
+                actual = self.get_current_timestamp()
+                job_id = super().add_job(job, timestamp=timestamp)
+                arrivals.append({"event_order": order, "job_id": key_for_id[job_id], "arrival_s": timestamp,
+                                 "entered_scheduler_s": actual})
+                return job_id
+
+            def _remove_job(self, job_id):
+                order = next(events)
+                super()._remove_job(job_id)
+                completions.append({"event_order": order, "job_id": key_for_id[job_id], "processed_s": self.get_current_timestamp(),
+                                    "completion_s": self._per_job_latest_timestamps[job_id]})
+
             def _compute_allocation(self, *args, **kwargs):
-                allocation, timing = measured(super()._compute_allocation, *args, **kwargs)
-                wall_cpu.append({"at_s": self.get_current_timestamp(), **timing,
-                                 "ideal_time_fractions": {key_for_id[job]: shares
-                                                          for job, shares in (allocation or {}).items()}})
+                order = next(events)
+                allocation, clocks = timing.observe(super()._compute_allocation, *args, **kwargs)
+                allocations.append({"event_order": order, "at_s": self.get_current_timestamp(), **clocks,
+                                    "ideal_time_fractions": {key_for_id[job]: shares
+                                                             for job, shares in (allocation or {}).items()}})
                 return allocation
 
             def _schedule_jobs_on_workers(self):
                 nonlocal previous
-                assignments, timing = measured(super()._schedule_jobs_on_workers)
+                order = next(events)
+                before = {"last_reset_s": self._last_reset_time, "needs_allocation": self._need_to_update_allocation}
+                assignments, clocks = timing.observe(super()._schedule_jobs_on_workers)
                 at = self.get_current_timestamp()
                 server_of = {worker: f"n{server}" for server, group in enumerate(
                     self._worker_type_to_worker_id_mapping[sku]) for worker in group}
@@ -84,8 +111,14 @@ class GavelAdapter(SchedulerAdapter):
                 for key in current:
                     first.setdefault(key, at)
                 validate_allocation(current, nodes * cards)
-                rounds.append({"at_s": at, "allocations": current, **timing,
-                               "transitions": transitions(previous, current)})
+                rounds.append({"event_order": order, "at_s": at, "allocations": current, **clocks,
+                               "transitions": transitions(previous, current), "before": before,
+                               "after": {"last_reset_s": self._last_reset_time,
+                                         "needs_allocation": self._need_to_update_allocation},
+                               "active_jobs": sorted(key_for_id[job] for job in self._jobs),
+                               "positive_fraction_jobs": sorted(key_for_id[job] for job, shares
+                                                                in (self._allocation or {}).items()
+                                                                if any(share > 0 for share in shares.values()))})
                 previous = current
                 return assignments
 
@@ -101,6 +134,7 @@ class GavelAdapter(SchedulerAdapter):
         scheduler = ObservedScheduler(get_policy(cfg["policy"], solver=cfg["solver"]), simulate=True,
                                       throughputs_file=str(matrix_path), seed=self.config["seed"],
                                       time_per_iteration=interval,
+                                      minimum_time_between_allocation_resets=reset_s,
                                       max_rounds=self.config["horizon_rounds"]["gavel"])
         jobs = [Job(JobIdPair(i, None), projection.model.require("gavel", "model"),
                     "simulation-only", ".", "--steps", projection.remaining_steps.require(
@@ -127,14 +161,33 @@ class GavelAdapter(SchedulerAdapter):
                 for (key, at, projection), job in zip(entries, jobs, strict=True)]
         use = sum(max(0, min(stop, chunk["finish_s"]) - chunk["start_s"]) * chunk["gpu_count"]
                   for chunk in dispatches)
-        for row in wall_cpu:
+        for row in rows:
+            job_id = row["job_id"]
+            finish, start = row["completion_s"], row["start_s"]
+            spans = sorted((x["start_s"], x["finish_s"]) for x in by_job[job_id])
+            if finish is None or start is None:
+                row["post_start_pause_s"] = None
+            else:
+                end = start
+                busy = 0.0
+                for left, right in spans:
+                    busy += max(0, min(finish, right) - max(end, left))
+                    end = max(end, right)
+                row["post_start_pause_s"] = max(0, finish - start - busy)
+        for row in allocations:
             row["phase"] = "native policy allocation"
         for row in rounds:
             row["phase"] = "native worker assignment"
-        all_rounds = sorted([*wall_cpu, *rounds], key=lambda row: (row["at_s"], row["phase"]))
+        all_rounds = sorted([*allocations, *rounds], key=lambda row: row["event_order"])
         return self.result_from(
             {"policy": cfg["policy"], "solver": cfg["solver"], "profile": profile,
-             "round_s": interval, "native_fairness": {"status": "UNKNOWN", "unit": "ratio",
+             "round_s": interval, "minimum_time_between_allocation_resets_s": reset_s,
+             "arrival_events": arrivals, "completion_events": completions,
+             "timing_scope": {"total": "outermost measured scheduler call intervals",
+                              "subphase": "policy allocation nested in worker assignment, excluded from total"},
+             "allocation_phase_wall_ns": sum(row["scheduler_wall_ns"] for row in allocations),
+             "allocation_phase_cpu_ns": sum(row["scheduler_cpu_ns"] for row in allocations),
+             "native_fairness": {"status": "UNKNOWN", "unit": "ratio",
                                                       "source": "no achieved fairness metric in Gavel"},
              "fairness_objective": "native throughput-aware max-min fairness",
              "native_dispatches": dispatches, "last_simulated_s": stop,
@@ -144,4 +197,4 @@ class GavelAdapter(SchedulerAdapter):
             rows, all_rounds, finals,
             (use / (stop * nodes * cards) if stop else None,
              "Gavel native micro-task GPU engagement duration / full GPU-time budget through simulator stop"),
-            "Gavel Scheduler._compute_allocation and _schedule_jobs_on_workers")
+            "Gavel outermost measured intervals; nested policy solves are subphase-only")

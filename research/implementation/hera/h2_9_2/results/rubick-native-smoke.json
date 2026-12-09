@@ -1,0 +1,211 @@
+{
+  "batch": 64,
+  "data_class": "MODEL_ESTIMATE",
+  "evaluated": [
+    {
+      "bandwidth_class": 0,
+      "policy_row": [
+        557.1484791212572,
+        [
+          "DP",
+          "ga",
+          "zero-dp"
+        ],
+        {
+          "bandwidth": 0,
+          "cpu": 1,
+          "gpu": 1
+        }
+      ],
+      "requested_gpus": 1,
+      "samples_per_s_before_model_pruning": 557.1484791212572,
+      "strategy_before_model_pruning": [
+        "DP",
+        "ga",
+        "zero-dp"
+      ],
+      "threads_per_gpu_profile_index": 1
+    },
+    {
+      "bandwidth_class": 0,
+      "policy_row": [
+        903.1876664912312,
+        [
+          "DP",
+          "ga",
+          "zero-dp"
+        ],
+        {
+          "bandwidth": 0,
+          "cpu": 1,
+          "gpu": 2
+        }
+      ],
+      "requested_gpus": 2,
+      "samples_per_s_before_model_pruning": 903.1876664912312,
+      "strategy_before_model_pruning": [
+        "DP",
+        "ga",
+        "zero-dp"
+      ],
+      "threads_per_gpu_profile_index": 1
+    }
+  ],
+  "model": "vit",
+  "observed_gpu_counts": [
+    1,
+    2,
+    0
+  ],
+  "official_profile_function": "PerformanceModel.get_plan_with_fixed_res",
+  "rounds": [
+    {
+      "auxiliary": null,
+      "input_jobs": {
+        "native-vit": {
+          "age_s": 0,
+          "attained_optimizer_steps": 0,
+          "model": "vit",
+          "throughput_samples_per_s": 0
+        }
+      },
+      "input_previous": {
+        "cpu": {},
+        "exec_plan": {},
+        "gpu": {},
+        "mem": {}
+      },
+      "native_allocated_totals": {
+        "cpu": {},
+        "gpu": {
+          "0": 1
+        },
+        "mem": {}
+      },
+      "native_proposal": {
+        "cpu": {},
+        "exec_plan": {
+          "native-vit": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ]
+        },
+        "gpu": {
+          "native-vit": [
+            0
+          ]
+        },
+        "mem": {}
+      },
+      "official_function": "MorphlingPolicy.optimize",
+      "online_gpus": 1,
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 916800,
+      "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+      "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+      "tick": 0,
+      "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+    },
+    {
+      "auxiliary": null,
+      "input_jobs": {
+        "native-vit": {
+          "age_s": 1,
+          "attained_optimizer_steps": 1,
+          "model": "vit",
+          "throughput_samples_per_s": 0
+        }
+      },
+      "input_previous": {
+        "cpu": {},
+        "exec_plan": {
+          "native-vit": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ]
+        },
+        "gpu": {
+          "native-vit": [
+            0
+          ]
+        },
+        "mem": {}
+      },
+      "native_allocated_totals": {
+        "cpu": {},
+        "gpu": {
+          "0": 2
+        },
+        "mem": {}
+      },
+      "native_proposal": {
+        "cpu": {},
+        "exec_plan": {
+          "native-vit": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ]
+        },
+        "gpu": {
+          "native-vit": [
+            0,
+            0
+          ]
+        },
+        "mem": {}
+      },
+      "official_function": "MorphlingPolicy.optimize",
+      "online_gpus": 2,
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 605300,
+      "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+      "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+      "tick": 1,
+      "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+    },
+    {
+      "auxiliary": null,
+      "input_jobs": {},
+      "input_previous": {
+        "cpu": {},
+        "exec_plan": {
+          "native-vit": [
+            "DP",
+            "ga",
+            "zero-dp"
+          ]
+        },
+        "gpu": {
+          "native-vit": [
+            0,
+            0
+          ]
+        },
+        "mem": {}
+      },
+      "native_allocated_totals": {
+        "cpu": {},
+        "gpu": {},
+        "mem": {}
+      },
+      "native_proposal": {
+        "cpu": {},
+        "exec_plan": {},
+        "gpu": {},
+        "mem": {}
+      },
+      "official_function": "MorphlingPolicy.optimize",
+      "online_gpus": 2,
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 131300,
+      "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+      "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+      "tick": 2,
+      "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+    }
+  ],
+  "source": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+}

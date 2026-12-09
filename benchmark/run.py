@@ -9,6 +9,7 @@ from pathlib import Path
 import subprocess
 import sys
 
+from adapters.budget import BUDGET_MODES
 from benchmark.fixture import DEFAULT_CONFIG, ROOT, load
 
 
@@ -34,12 +35,14 @@ def numeric_scalar(value):
     raise TypeError(f"Unsupported native result type: {type(value).__name__}")
 
 
-def run_case(case, config_path, out):
+def run_case(case, config_path, out, *, budget_mode=None):
     if case == "arena-stock":
         from adapters.arena import stock_smoke
         write(out, stock_smoke())
         return
     config, cluster, jobs = load(config_path)
+    if budget_mode is not None:
+        config["hera_budget_mode"] = budget_mode
     module, name, mode = CASES[case]
     adapter = getattr(importlib.import_module(module), name)()
     adapter.initialize_cluster(cluster, config, mode)
@@ -68,7 +71,7 @@ def omit_host_clock(value):
     return value
 
 
-def run_suite(config, out):
+def run_suite(config, out, *, budget_mode=None):
     config = config.resolve()
     out = out.resolve()
     out.mkdir(parents=True, exist_ok=True)
@@ -92,13 +95,16 @@ def run_suite(config, out):
             log = base.with_suffix(".log")
             cmd = [sys.executable, "-m", "benchmark.run", "--case", case,
                    "--config", str(config), "--out", str(output)]
+            if budget_mode is not None:
+                cmd.extend(("--budget-mode", budget_mode))
             print(f"{name} {case}", flush=True)
             with log.open("w", encoding="utf-8", newline="\n") as stream:
                 subprocess.run(cmd, cwd=ROOT, env=env, stdout=stream, stderr=subprocess.STDOUT,
                                check=True, timeout=180)
             attempts.append(json.loads(output.read_text(encoding="utf-8")))
         first, second = map(omit_host_clock, attempts)
-        manifest[case] = {"repeated_semantics_equal": first == second,
+        compare = attempts[0].get("metadata", {}).get("budget_mode") != "bounded"
+        manifest[case] = {"repeated_semantics_equal": first == second if compare else None,
                           "primary_sha256": sha256((out / "primary" / output.name).read_bytes()).hexdigest(),
                           "repeat_sha256": sha256(output.read_bytes()).hexdigest()}
         if "metrics" in attempts[0]:
@@ -109,7 +115,7 @@ def run_suite(config, out):
                     problems.append(f"{case}: input changed during replay")
                 if len(attempt["metadata"]["native_release_confirmations"]) != len(jobs) or attempt["allocation"]:
                     problems.append(f"{case}: submitted set did not drain")
-        if not manifest[case]["repeated_semantics_equal"]:
+        if compare and not manifest[case]["repeated_semantics_equal"]:
             problems.append(f"{case}: repeated native outcomes differed")
     write(out / "summary.json", manifest)
     if problems:
@@ -121,11 +127,12 @@ def main(argv=None):
     parser.add_argument("--case", choices=(*CASES, "arena-stock"))
     parser.add_argument("--config", type=Path, default=DEFAULT_CONFIG)
     parser.add_argument("--out", required=True, type=Path)
+    parser.add_argument("--budget-mode", choices=BUDGET_MODES)
     args = parser.parse_args(argv)
     if args.case is None:
-        run_suite(args.config, args.out)
+        run_suite(args.config, args.out, budget_mode=args.budget_mode)
     else:
-        run_case(args.case, args.config.resolve(), args.out.resolve())
+        run_case(args.case, args.config.resolve(), args.out.resolve(), budget_mode=args.budget_mode)
 
 
 if __name__ == "__main__":

@@ -109,7 +109,7 @@ class BaselineIntegrationTests(unittest.TestCase):
         from benchmark.fixture import DEFAULT_CONFIG
         with TemporaryDirectory() as work:
             out = Path(work) / "hera.json"
-            run_case("hera-common", DEFAULT_CONFIG, out)
+            run_case("hera-common", DEFAULT_CONFIG, out, budget_mode="deterministic_replay")
             result = json.loads(out.read_text(encoding="utf-8"))
         self.assertEqual(result["metrics"]["completed_jobs"]["value"], 12)
         self.assertEqual(result["metadata"]["nonzero_resource_claims_at_end"], 0)

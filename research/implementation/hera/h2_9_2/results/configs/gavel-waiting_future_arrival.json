@@ -1,0 +1,86 @@
+{
+  "arrivals_s": [
+    0,
+    30,
+    100,
+    600
+  ],
+  "cluster": {
+    "cards_per_node": 1,
+    "cpu_millicores_per_node": 8000,
+    "gpu_sku": "v100",
+    "host_ram_gib_per_node": 32,
+    "nodes": 1,
+    "vram_gib_per_gpu": 16
+  },
+  "gavel_interval_s": 60,
+  "horizon_rounds": {
+    "arena": 72,
+    "gavel": 360,
+    "sia": 360
+  },
+  "jobs": [
+    [
+      "short",
+      25
+    ],
+    [
+      "short",
+      12
+    ],
+    [
+      "short",
+      6
+    ],
+    [
+      "short",
+      6
+    ]
+  ],
+  "max_sim_seconds": 21600,
+  "projections": {
+    "arena": {
+      "batch": 128,
+      "enable_alpa": true,
+      "min_gpus": 1,
+      "mode": "native",
+      "model": "bert__760M",
+      "performance": "upstream/arena/database/prof_database.pkl",
+      "policy": "crius",
+      "sched_with_opt": true
+    },
+    "common": {
+      "batch": 128,
+      "chosen_gpu_count": 1,
+      "cpu_millicores": 2000,
+      "host_ram_gib": 4,
+      "long_steps_s": 0.125,
+      "mode": "common",
+      "short_steps_s": 0.25,
+      "vram_gib": 9
+    },
+    "gavel": {
+      "long": "ResNet-50 (batch size 128)",
+      "minimum_time_between_allocation_resets": 1920,
+      "mode": "native",
+      "performance": "upstream/gavel/scheduler/simulation_throughputs.json",
+      "policy": "max_min_fairness_perf",
+      "short": "ResNet-18 (batch size 128)",
+      "solver": "CLARABEL"
+    },
+    "sia": {
+      "batch": 128,
+      "cluster": "azure",
+      "min_gpus": 1,
+      "mode": "native",
+      "model": "cifar10",
+      "performance": "upstream/sia/sia-simulator/traces/cifar10/*-azure.csv + validation-*.csv",
+      "policy": "sia",
+      "solver": "CBC",
+      "solver_threads": 1
+    }
+  },
+  "schema_version": 1,
+  "seed": 23,
+  "sia_interval_s": 60
+}
