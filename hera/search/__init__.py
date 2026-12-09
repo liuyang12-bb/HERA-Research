@@ -109,7 +109,10 @@ class AnytimeSearch:
         state=self.nodes.state
         for claim in report.claims:
             kind=claim.key.kind
-            if kind not in (ResourceKind.CPU,ResourceKind.HOST_RAM) or claim.key.domain_id is not None:
+            if kind == ResourceKind.PARENT_CPU_BUDGET:
+                kind = ResourceKind.CPU
+            elif (kind not in (ResourceKind.CPU, ResourceKind.HOST_RAM) or claim.key.domain_id is not None
+                  or (kind == ResourceKind.CPU and instance.allocation.requirements.parent_cpu_budget is not None)):
                 continue
             if len(self.nodes.free_cards[claim.key.node_id])<2:
                 continue

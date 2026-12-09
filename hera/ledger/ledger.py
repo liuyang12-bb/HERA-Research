@@ -109,6 +109,12 @@ class NodeResourceLedger:
         host_kinds = (ResourceKind.CPU, ResourceKind.HOST_RAM)
         if any(ResourceKey(kind, node) not in amounts for node, _ in slots for kind in host_kinds):
             raise LedgerError("An active training lease needs both host resources at each GPU node")
+        pools = {ResourceKey(ResourceKind.PARENT_CPU_BUDGET,node.node_id,node.parent_cpu_budget.domain_id)
+                 for node in snapshot.nodes if node.parent_cpu_budget and any(n == node.node_id for n, _ in slots)}
+        parent_claims = {key for key in amounts if key.kind == ResourceKind.PARENT_CPU_BUDGET}
+        if (parent_claims != pools or (pools and len(slots) != 1)
+                or any(not 0 < amounts[key] <= 10000 for key in parent_claims)):
+            raise LedgerError("An enabled parent CPU budget requires one bound job reservation")
         numa_totals = defaultdict(int)
         for key, amount in amounts.items():
             if key.kind in host_kinds and key.domain_id is not None:

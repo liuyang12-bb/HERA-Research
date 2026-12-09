@@ -77,6 +77,9 @@ class NodeResourceIndex:
         self.network_masks={}
         self.topology_unknown=defaultdict(int)
         self.cpu,self.ram,self.slots=CapacityIndex(),CapacityIndex(),CapacityIndex()
+        self.parent_cpu = CapacityIndex() if any(node.parent_cpu_budget for node in state.nodes) else None
+        self.parent_cpu_nodes = sum(1 << self.positions[node.node_id]
+                                    for node in state.nodes if node.parent_cpu_budget)
         self.gpu_known={}
         self.gpu_possible={}
         self.free_cards={}
@@ -102,6 +105,10 @@ class NodeResourceIndex:
         index=self.positions[name]
         self.cpu.set(index,self.state.free(ResourceKey(ResourceKind.CPU,name)))
         self.ram.set(index,self.state.free(ResourceKey(ResourceKind.HOST_RAM,name)))
+        if self.parent_cpu is not None:
+            pool = node.parent_cpu_budget
+            self.parent_cpu.set(index, self.state.free(ResourceKey(ResourceKind.PARENT_CPU_BUDGET, name, pool.domain_id))
+                                if pool else None)
         cards=tuple(g for g in node.gpus if self.state.gpu_owner(g.gpu_id) is None)
         self.free_cards[name]=cards
         self.slots.set(index,len(cards))
@@ -167,6 +174,16 @@ class NodeResourceIndex:
                 considered|=1<<i
                 if None not in (*values,cpu,ram) and self.gpu_known[group.sku,vram].values[i]>=group.count:
                     known|=1<<i
+        if template.parent_cpu_budget is not None:
+            if self.parent_cpu is None:
+                known = 0
+            else:
+                parent = template.parent_cpu_budget.demand(Unit.PARENT_CPU_BUDGET_BASIS_POINTS)
+                ok, uncertain = self.parent_cpu.above(parent)
+                considered &= ok | uncertain
+                known &= ok
+        else:
+            known &= ~self.parent_cpu_nodes
         if role.local_numa:
             known&=~self.topology_unknown["numa"]
         if role.pcie_per_rank is not None:

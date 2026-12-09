@@ -5,7 +5,7 @@ from dataclasses import dataclass, field
 
 from hera.models import (
     AllocationCandidate, BandwidthRequirement, CPURequirement, ExecutionPlan, HostMemoryRequirement, LinkKind, OffloadTarget,
-    PerformancePrediction, RequirementBinding, ResourceEvidence, ResourceRequirements, ResourceScope, ScopeKind,
+    ParentCPURequirement, PerformancePrediction, RequirementBinding, ResourceEvidence, ResourceRequirements, ResourceScope, ScopeKind,
     Unit, VRAMRequirement, EvidenceStatus,
 )
 from hera.models.workload import identity
@@ -45,6 +45,7 @@ class CandidateTemplate:
     iteration: ResourceEvidence
     network: ResourceEvidence | None = None
     allowed_placements: frozenset[str] | None = None
+    parent_cpu_budget: ResourceEvidence | None = None
     fingerprint: str = field(init=False)
 
     def __post_init__(self):
@@ -64,7 +65,8 @@ class CandidateTemplate:
         key=identity("h28-candidate-template",1,self.plan.plan_id,
                      [(r.role,r.local_numa,*(evidence(d) for d in (r.cpu,r.ram,r.vram,r.pcie_per_rank))) for r in roles],
                      evidence(self.iteration),evidence(self.network),
-                     sorted(self.allowed_placements) if self.allowed_placements is not None else None)
+                     sorted(self.allowed_placements) if self.allowed_placements is not None else None,
+                     *((evidence(self.parent_cpu_budget),) if self.parent_cpu_budget is not None else ()))
         object.__setattr__(self,"fingerprint",key)
 
     @property
@@ -77,7 +79,7 @@ class CandidateTemplate:
                 tuple((g.role,g.sku,g.count) for g in self.plan.gpu.groups),self.plan.gpu.topology_class,
                 tuple((r.role,r.local_numa,r.pcie_per_rank is not None) for r in self.ranks),
                 self.plan.required_link_kinds,self.plan.offload_target,self.network is not None,
-                self.allowed_placements)
+                self.allowed_placements,self.parent_cpu_budget is not None)
 
     def vector(self):
         vector=[self.iteration.certified_upper if self.seconds is not None else None]
@@ -87,6 +89,8 @@ class CandidateTemplate:
                 vector.append(role.pcie_per_rank.demand(Unit.BYTES_PER_SECOND))
         if self.network is not None:
             vector.append(self.network.demand(Unit.BYTES_PER_SECOND))
+        if self.parent_cpu_budget is not None:
+            vector.append(self.parent_cpu_budget.demand(Unit.PARENT_CPU_BUDGET_BASIS_POINTS))
         return tuple(vector)
 
     def bind(self, job, placement, state):
@@ -122,8 +126,15 @@ class CandidateTemplate:
             for link in placement.link_ids:
                 if link in links and links[link].kind==LinkKind.NETWORK:
                     bandwidth.append(BandwidthRequirement(f"net/{link}",link,LinkKind.NETWORK,self.network))
+        parent = None
+        if self.parent_cpu_budget is not None:
+            node = nodes.get(placement.coordinator_node_id)
+            pool = node.parent_cpu_budget if node else None
+            parent = ParentCPURequirement(placement.coordinator_node_id, pool.domain_id if pool else None,
+                                          self.parent_cpu_budget)
         req=ResourceRequirements(RequirementBinding(self.plan.plan_id,placement.placement_id,self.fingerprint,self.plan.source),
-                                 tuple(cpu),tuple(ram),tuple(vram),None if missing_pcie else tuple(bandwidth))
+                                 tuple(cpu),tuple(ram),tuple(vram),None if missing_pcie else tuple(bandwidth),
+                                 parent_cpu_budget=parent)
         allocation=AllocationCandidate(job,self.plan,placement,req)
         return CandidateInstance(self,allocation,state.generation)
 

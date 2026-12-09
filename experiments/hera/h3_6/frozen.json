@@ -1,0 +1,89 @@
+{
+  "baseline_commit": "8ce9ec656ff5982b987e0ed677f5575341d619a9",
+  "source_profiles": "research/implementation/hera/h3_5/results/profiles.json",
+  "source_results": "research/implementation/hera/h3_5/results",
+  "search_config": "experiments/hera/h2_8/search_config.json",
+  "data_class": "MEASURED_SOLO_TIME_WITH_SIMULATED_CPU_RESERVATION_AND_ASSUMED_LEAN_DELAY",
+  "budget_mode": "deterministic_replay",
+  "wall_clock_limits_in_matrix": false,
+  "hera_policy": "no-fragmentation",
+  "diagnostics": "off",
+  "round_log": {
+    "mode": "bounded",
+    "sample_limit": 4
+  },
+  "jobs": 12,
+  "arrival_s": 0,
+  "optimizer_steps": 30,
+  "nodes": 4,
+  "virtual_inventory": {
+    "gpus_per_node": 2,
+    "control_gpus_per_node": 1,
+    "cpu_millicores": 8000,
+    "host_ram_bytes": 8589934592,
+    "vram_bytes": 6442450944,
+    "parent_cpu_budget_basis_points": 10000
+  },
+  "simulation_contract": {
+    "cpu_millicores": 2000,
+    "host_ram_bytes": 1073741824,
+    "vram_bytes": 536870912,
+    "parent_cpu_budget_basis_points": {
+      "normal": 10000,
+      "cpu-lean": 5000
+    }
+  },
+  "rubick_cpu_m_per_accounting_unit": 500,
+  "rubick_host_gib_per_accounting_unit": 1,
+  "fallback": {
+    "max_candidates_per_job": 6,
+    "max_checks_per_round": 24,
+    "time_budget_ms": 8
+  },
+  "gamma": [
+    1,
+    1.1,
+    1.25
+  ],
+  "alpha_pair": null,
+  "pair_coverage": {
+    "minimum_fraction_of_shorter_steady_interval": 0.9,
+    "maximum_steady_start_skew_s": 1,
+    "repeats": 3
+  },
+  "execution": {
+    "horizon_s": 3600,
+    "retry_delay_s": 1,
+    "max_idle_retries": 3
+  },
+  "matrix": {
+    "two_slots": {
+      "1.00": [
+        "HERA",
+        "HERA-no-CPU-cost",
+        "Arena-normal-view",
+        "Rubick-normal-view",
+        "Arena-lean-view",
+        "Rubick-lean-view"
+      ],
+      "1.10": [
+        "HERA",
+        "HERA-no-CPU-cost",
+        "Arena-normal-view",
+        "Rubick-normal-view"
+      ],
+      "1.25": [
+        "HERA",
+        "HERA-no-CPU-cost",
+        "Arena-normal-view",
+        "Rubick-normal-view"
+      ]
+    },
+    "one_slot": {
+      "1.00": [
+        "HERA",
+        "HERA-no-CPU-cost"
+      ]
+    }
+  }
+}

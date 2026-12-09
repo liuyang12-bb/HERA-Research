@@ -11,6 +11,7 @@ class ResourceKind(StrEnum):
     GPU_SLOT = "GPU_SLOT"
     VRAM = "VRAM"
     CPU = "CPU"
+    PARENT_CPU_BUDGET = "PARENT_CPU_BUDGET"
     HOST_RAM = "HOST_RAM"
     BANDWIDTH = "BANDWIDTH"
 
@@ -78,6 +79,18 @@ class BandwidthDomain:
 
 
 @dataclass(frozen=True, slots=True)
+class ParentCPUBudget:
+    domain_id: str
+    capacity: ResourceEvidence
+
+    def __post_init__(self):
+        if not self.domain_id or self.capacity.unit != Unit.PARENT_CPU_BUDGET_BASIS_POINTS:
+            raise ValueError("A parent CPU budget needs a named domain and its own basis-point unit")
+        if self.capacity.value is not None and not 0 < self.capacity.value <= 10000:
+            raise ValueError("A known parent CPU budget must be within 1–10000 basis points")
+
+
+@dataclass(frozen=True, slots=True)
 class NodeResources:
     node_id: str
     gpus: tuple[GPUDevice, ...]
@@ -87,6 +100,7 @@ class NodeResources:
     source: EvidenceSource
     logical_cpus: ResourceEvidence | None = None
     version: int = 1
+    parent_cpu_budget: ParentCPUBudget | None = None
 
     def __post_init__(self):
         object.__setattr__(self, "gpus", tuple(self.gpus))
@@ -144,6 +158,9 @@ class ResourceSnapshot:
         node_ids = {node.node_id for node in self.nodes}
         if len(node_ids) != len(self.nodes):
             raise ValueError("Duplicate node identifier")
+        pools = [node.parent_cpu_budget.domain_id for node in self.nodes if node.parent_cpu_budget]
+        if len(set(pools)) != len(pools):
+            raise ValueError("A parent CPU budget domain must belong to exactly one node")
         gpu_ids = [device.gpu_id for node in self.nodes for device in node.gpus]
         if not all(gpu_ids) or len(set(gpu_ids)) != len(gpu_ids):
             raise ValueError("Physical GPU IDs must be globally unique and nonempty")
@@ -163,6 +180,10 @@ class ResourceSnapshot:
             for kind, capacity in ((ResourceKind.CPU, node.cpu_capacity),
                                    (ResourceKind.HOST_RAM, node.ram_capacity)):
                 limits[ResourceKey(kind, node.node_id)] = capacity.supply(_RESOURCE_UNITS[kind])
+            if pool := node.parent_cpu_budget:
+                limits[ResourceKey(ResourceKind.PARENT_CPU_BUDGET, node.node_id, pool.domain_id)] = (
+                    pool.capacity.supply(Unit.PARENT_CPU_BUDGET_BASIS_POINTS)
+                )
             for domain in node.numa_domains or ():
                 for kind, capacity in ((ResourceKind.CPU, domain.cpu_capacity),
                                        (ResourceKind.HOST_RAM, domain.ram_capacity)):

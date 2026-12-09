@@ -1,0 +1,554 @@
+two_slots--1.00--HERA COMPLETE 18.5478032
+two_slots--1.00--HERA-no-CPU-cost COMPLETE 27.5430598
+upstream\arena\scheduler.py:1334: SyntaxWarning: invalid escape sequence '\e'
+  - Global migration num = \eta_g / \sum_i (gpu_num_i)
+
+[I] Scheduling Job alias 'j00' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0016117095947265625 s.
+
+[I] Scheduling Job alias 'j01' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j01' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001742839813232422 s.
+
+[I] Scheduling Job alias 'j02' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j02' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013971328735351562 s.
+
+[I] Scheduling Job alias 'j03' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j03' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001373291015625 s.
+
+[I] Scheduling Job alias 'j04' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013875961303710938 s.
+
+[I] Scheduling Job alias 'j05' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00014209747314453125 s.
+
+[I] Scheduling Job alias 'j06' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013303756713867188 s.
+
+[I] Scheduling Job alias 'j07' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001747608184814453 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013303756713867188 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013709068298339844 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00012040138244628906 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013375282287597656 s.
+
+[I] Scheduling Job alias 'j04' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00016427040100097656 s.
+
+[I] Scheduling Job alias 'j05' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00014662742614746094 s.
+
+[I] Scheduling Job alias 'j06' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00014257431030273438 s.
+
+[I] Scheduling Job alias 'j07' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00012302398681640625 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001373291015625 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013494491577148438 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013256072998046875 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001361370086669922 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001499652862548828 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00014495849609375 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00022149085998535156 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013971328735351562 s.
+two_slots--1.00--Arena-normal-view COMPLETE 27.5430598
+two_slots--1.00--Rubick-normal-view COMPLETE 27.5430598
+
+[I] Scheduling Job alias 'j00' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00012183189392089844 s.
+
+[I] Scheduling Job alias 'j01' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j01' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 8.225440979003906e-05 s.
+
+[I] Scheduling Job alias 'j02' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j02' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 8.130073547363281e-05 s.
+
+[I] Scheduling Job alias 'j03' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j03' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.796287536621094e-05 s.
+
+[I] Scheduling Job alias 'j04' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.677078247070312e-05 s.
+
+[I] Scheduling Job alias 'j05' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.390975952148438e-05 s.
+
+[I] Scheduling Job alias 'j06' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.390975952148438e-05 s.
+
+[I] Scheduling Job alias 'j07' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.224082946777344e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 9.036064147949219e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 7.915496826171875e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 6.914138793945312e-05 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] Begin iterative job shrink and HTC search...
+----------------------------------------
+ - No feasible plan found.
+----------------------------------------
+[I] Scheduling process takes 6.556510925292969e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.224082946777344e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.724761962890625e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 6.866455078125e-05 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.05718994140625e-05 s.
+two_slots--1.00--Arena-lean-view COMPLETE 18.5478032
+two_slots--1.00--Rubick-lean-view COMPLETE 18.5478032
+two_slots--1.10--HERA COMPLETE 20.40258352
+two_slots--1.10--HERA-no-CPU-cost COMPLETE 27.5430598
+
+[I] Scheduling Job alias 'j00' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00012826919555664062 s.
+
+[I] Scheduling Job alias 'j01' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j01' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 8.368492126464844e-05 s.
+
+[I] Scheduling Job alias 'j02' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j02' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.62939453125e-05 s.
+
+[I] Scheduling Job alias 'j03' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j03' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.772445678710938e-05 s.
+
+[I] Scheduling Job alias 'j04' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 9.584426879882812e-05 s.
+
+[I] Scheduling Job alias 'j05' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 9.441375732421875e-05 s.
+
+[I] Scheduling Job alias 'j06' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.891654968261719e-05 s.
+
+[I] Scheduling Job alias 'j07' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.43865966796875e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.271766662597656e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.367134094238281e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.224082946777344e-05 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 6.818771362304688e-05 s.
+
+[I] Scheduling Job alias 'j04' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00010657310485839844 s.
+
+[I] Scheduling Job alias 'j05' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.653236389160156e-05 s.
+
+[I] Scheduling Job alias 'j06' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.343292236328125e-05 s.
+
+[I] Scheduling Job alias 'j07' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 6.961822509765625e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.390975952148438e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.104873657226562e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 8.130073547363281e-05 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 6.985664367675781e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 9.822845458984375e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.581710815429688e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001266002655029297 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.000118255615234375 s.
+two_slots--1.10--Arena-normal-view COMPLETE 27.5430598
+two_slots--1.10--Rubick-normal-view COMPLETE 27.5430598
+two_slots--1.25--HERA COMPLETE 27.5430598
+two_slots--1.25--HERA-no-CPU-cost COMPLETE 27.5430598
+
+[I] Scheduling Job alias 'j00' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j00' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00013518333435058594 s.
+
+[I] Scheduling Job alias 'j01' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j01' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 9.942054748535156e-05 s.
+
+[I] Scheduling Job alias 'j02' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j02' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 8.106231689453125e-05 s.
+
+[I] Scheduling Job alias 'j03' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j03' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.867813110351562e-05 s.
+
+[I] Scheduling Job alias 'j04' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.62939453125e-05 s.
+
+[I] Scheduling Job alias 'j05' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.319450378417969e-05 s.
+
+[I] Scheduling Job alias 'j06' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.62939453125e-05 s.
+
+[I] Scheduling Job alias 'j07' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 8.940696716308594e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.104873657226562e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.152557373046875e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.295608520507812e-05 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 6.842613220214844e-05 s.
+
+[I] Scheduling Job alias 'j04' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j04' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.00012731552124023438 s.
+
+[I] Scheduling Job alias 'j05' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j05' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.843971252441406e-05 s.
+
+[I] Scheduling Job alias 'j06' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j06' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.557868957519531e-05 s.
+
+[I] Scheduling Job alias 'j07' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j07' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.128715515136719e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.534027099609375e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.081031799316406e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 6.890296936035156e-05 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.081031799316406e-05 s.
+
+[I] Scheduling Job alias 'j08' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j08' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 8.273124694824219e-05 s.
+
+[I] Scheduling Job alias 'j09' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j09' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.104873657226562e-05 s.
+
+[I] Scheduling Job alias 'j10' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j10' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 0.0001220703125 s.
+
+[I] Scheduling Job alias 'j11' | Model name: resnet18__cifar | Batch size: 32 | Job GPU type: NVIDIA GeForce RTX 3060 Laptop GPU | Job GPU num: 1
+[I] Begin vanilla bubble migration search...
+[I] The optimized placing plan of job 'j11' (alias) is:
+     - Modifying Info: No modifying operation is performed.
+[I] Scheduling process takes 7.224082946777344e-05 s.
+two_slots--1.25--Arena-normal-view COMPLETE 27.5430598
+two_slots--1.25--Rubick-normal-view COMPLETE 27.5430598
+one_slot--1.00--HERA COMPLETE 27.5430598
+one_slot--1.00--HERA-no-CPU-cost COMPLETE 27.5430598

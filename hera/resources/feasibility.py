@@ -187,6 +187,41 @@ class _Assessment:
         for node_id in sorted(self.placed_nodes - covered):
             self.unknown("HOST_DEMAND_MISSING", f"{kind}/{node_id}", "Placed node lacks a bound resource requirement")
 
+    def check_parent_cpu_budget(self, requirement):
+        node_id = self.candidate.placement.coordinator_node_id
+        enabled = any(self.nodes[node].parent_cpu_budget for node in self.placed_nodes if node in self.nodes)
+        if not enabled and requirement is None:
+            return
+        if self.placed_nodes != {node_id} or self.candidate.plan.gpu.count != 1:
+            self.fail("PARENT_CPU_BUDGET_SHAPE", node_id, "Parent CPU reservations support one node and one GPU")
+            return
+        if requirement is None:
+            self.unknown("PARENT_CPU_BUDGET_DEMAND_MISSING", node_id, "An enabled pool requires a job reservation")
+            return
+        node = self.nodes.get(node_id)
+        pool = node.parent_cpu_budget if node else None
+        if requirement.node_id != node_id or (requirement.domain_id is not None and
+                                              (pool is None or requirement.domain_id != pool.domain_id)):
+            self.fail("PARENT_CPU_BUDGET_DOMAIN", node_id, "The claim does not bind to the placed parent domain")
+            return
+        if pool is None:
+            self.unknown("PARENT_CPU_BUDGET_CAPACITY_MISSING", node_id, "No parent CPU budget at this placement")
+            return
+        if requirement.domain_id is None:
+            self.unknown("PARENT_CPU_BUDGET_DOMAIN_MISSING", node_id, "The claim has no parent domain binding")
+            return
+        unit = Unit.PARENT_CPU_BUDGET_BASIS_POINTS
+        if requirement.reserved.unit != unit:
+            self.fail("PARENT_CPU_BUDGET_UNIT", node_id, f"Parent CPU reservations require {unit}")
+            return
+        amount = requirement.reserved.demand(unit)
+        if amount is None:
+            self.unknown("PARENT_CPU_BUDGET_DEMAND_UNCERTIFIED", node_id, "Missing a scoped upper bound")
+        elif not 0 < amount <= 10000:
+            self.fail("PARENT_CPU_BUDGET_AMOUNT", node_id, "A reservation must be within 1–10000 basis points")
+        else:
+            self.amounts[ResourceKey(ResourceKind.PARENT_CPU_BUDGET, node_id, pool.domain_id)] = amount
+
     def check_vram(self):
         covered = set()
         for requirement in self.candidate.requirements.vram:
@@ -287,6 +322,7 @@ def resolve_candidate_constraints(candidate: AllocationCandidate, snapshot: Reso
         assessment.fail("DUPLICATE_OR_EMPTY_REQUIREMENT_ID", candidate.job.job_id, "Resource claim identities must be unique")
     assessment.check_host(req.cpu, ResourceKind.CPU, Unit.MILLICORES, "reserved")
     assessment.check_host(req.host_memory, ResourceKind.HOST_RAM, Unit.RAM_BYTES, "peak")
+    assessment.check_parent_cpu_budget(req.parent_cpu_budget)
     assessment.check_vram()
     assessment.check_links()
     return assessment

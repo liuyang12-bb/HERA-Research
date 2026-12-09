@@ -124,6 +124,15 @@ class RequirementBinding:
 
 
 @dataclass(frozen=True, slots=True)
+class ParentCPURequirement:
+    """One simulation reservation per job in a named node parent budget."""
+
+    node_id: str
+    domain_id: str | None
+    reserved: ResourceEvidence
+
+
+@dataclass(frozen=True, slots=True)
 class ResourceRequirements:
     binding: RequirementBinding
     cpu: tuple[CPURequirement, ...]
@@ -131,6 +140,7 @@ class ResourceRequirements:
     vram: tuple[VRAMRequirement, ...]
     bandwidth: tuple[BandwidthRequirement, ...] | None
     version: int = 1
+    parent_cpu_budget: ParentCPURequirement | None = None
 
     def __post_init__(self):
         for name in ("cpu", "host_memory", "vram", "bandwidth"):

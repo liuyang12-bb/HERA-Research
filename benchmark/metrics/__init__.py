@@ -40,8 +40,7 @@ def summarize(system, jobs, rounds, reservations, timing_scope):
     }
     for name, fraction in (("p50_jct", .50), ("p95_jct", .95), ("p99_jct", .99)):
         result[name] = duration(cohort[ceil(fraction * len(cohort)) - 1] if cohort else None)
-    for resource in ("gpu", "cpu", "ram"):
-        value, source = reservations[resource]
+    for resource, (value, source) in reservations.items():
         if value is not None and not 0 <= value <= 1 + 1e-9:
             raise ValueError(f"Over-reserved {resource}: {value}")
         result[f"{resource}_reservation"] = simulated(value, "ratio", source)

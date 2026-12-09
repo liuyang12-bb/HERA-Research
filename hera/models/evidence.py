@@ -15,6 +15,7 @@ class EvidenceStatus(StrEnum):
 
 
 class Unit(StrEnum):
+    PARENT_CPU_BUDGET_BASIS_POINTS = "parent_cpu_budget_basis_points"
     MILLICORES = "millicores"
     LOGICAL_CPUS = "logical_cpus"
     THREADS = "threads"
@@ -29,7 +30,7 @@ class Unit(StrEnum):
 
 _INTEGER_UNITS = {
     Unit.MILLICORES, Unit.LOGICAL_CPUS, Unit.THREADS, Unit.VRAM_BYTES,
-    Unit.RAM_BYTES, Unit.BYTES_PER_SECOND,
+    Unit.RAM_BYTES, Unit.BYTES_PER_SECOND, Unit.PARENT_CPU_BUDGET_BASIS_POINTS,
 }
 
 

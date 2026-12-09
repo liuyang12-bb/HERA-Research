@@ -23,6 +23,10 @@ from hera.scheduler.scalable import LIGHTWEIGHT_POLICIES, ScalableScheduler
 from hera.search.placement import PlacementTemplate
 
 RESOURCES = (ResourceKind.GPU_SLOT, ResourceKind.CPU, ResourceKind.HOST_RAM)
+POOL = ResourceKind.PARENT_CPU_BUDGET
+RESERVATION_FIELDS = dict(zip(RESOURCES, ("gpu_count", "cpu_m", "host_ram_bytes"), strict=True)) | {
+    POOL: "parent_cpu_budget_basis_points",
+}
 RUBICK_LABEL = "Rubick-artifact + shared admission"
 FALLBACK_LABEL = "Rubick-artifact + bounded feasible fallback"
 
@@ -39,13 +43,17 @@ def instance_on(state, template, job, node):
 def reservation(candidate, lease):
     allocation = candidate.allocation
     where, = allocation.placement.nodes
-    return {"plan": candidate.template.plan.strategy, "plan_id": lease.plan_id,
+    result = {"plan": candidate.template.plan.strategy, "plan_id": lease.plan_id,
             "placement_id": lease.placement_id, "node": where.node_id,
             "native_node": int(where.node_id[1:]), "gpu_ids": [rank.gpu_id for rank in where.ranks],
             "gpu_count": len(where.ranks), "cpu_m": sum(c.amount for c in lease.claims if c.key.kind == ResourceKind.CPU),
             "host_ram_bytes": sum(c.amount for c in lease.claims if c.key.kind == ResourceKind.HOST_RAM),
             "vram_bytes": sum(c.amount for c in lease.claims if c.key.kind == ResourceKind.VRAM),
             "step_s": candidate.iteration_seconds}
+    for claim in lease.claims:
+        if claim.key.kind == POOL:
+            result.update(parent_cpu_budget_basis_points=claim.amount, parent_cpu_budget_domain=claim.key.domain_id)
+    return result
 
 
 @dataclass(frozen=True)
@@ -112,8 +120,9 @@ class HeraEpisode:
 class RubickEpisode:
     label = RUBICK_LABEL
 
-    def __init__(self, snapshot, templates, spec, *, fallback_config=None, profile_view=None):
+    def __init__(self, snapshot, templates, spec, *, fallback_config=None, profile_view=None, single_gpu_view=False):
         self.official = RubickPolicy()
+        self.single_gpu_view = single_gpu_view
         self.fallback_config = fallback_config
         self._fallback_checked = {}
         self.retry_needed = False
@@ -132,7 +141,7 @@ class RubickEpisode:
             projections = profile_view.rubick_offers()
         self.offers = {kind: offers for kind, (_, offers) in projections.items()}
         self.batches = {kind: batch for kind, (batch, _) in projections.items()}
-        self.matrices = {kind: projected_matrix(offers, self.batches[kind])
+        self.matrices = {kind: projected_matrix(offers, self.batches[kind], single_gpu_view=single_gpu_view)
                          for kind, offers in self.offers.items()}
         module = self.official.job_module
         self.nodes = add_padding(module, {
@@ -156,8 +165,9 @@ class RubickEpisode:
                          "running_resize_or_preemption": "UNSUPPORTED_IN_COMMON_EXECUTION"}
         if profile_view:
             self.metadata.update(profile_view.describe())
+            plateau = "2..8" if self.single_gpu_view else "3..8"
             self.metadata["solver_only_indices"] = {"-1": "infeasible sentinel", "0": "no allocation",
-                                                   "3..8": "slope probes aliased to the last supported two-card point"}
+                                                   plateau: "slope probes alias the largest executable shape"}
         if fallback_config:
             self.metadata["fallback_settings"] = asdict(fallback_config)
             self.metadata["timing_scope"]["fallback"] = "nested fixed-order checks after all native proposals"
@@ -198,6 +208,9 @@ class RubickEpisode:
                 decision["status"] = "PRESERVED" if preserved else "RUNNING_CHANGE_UNSUPPORTED"
             elif not nodes:
                 decision["status"] = "POLICY_NO_OFFER"
+            elif self.single_gpu_view and (len(nodes) != 1 or nodes[0] not in self.node_ids
+                                           or plan != (self.offers[entry.kind][1]["id"],)):
+                decision["status"] = "REJECTED_OUTSIDE_SINGLE_GPU_VIEW"
             elif len(set(nodes)) != 1 or nodes[0] not in range(4) or len(plan) != 1:
                 raise ValueError("Unsupported shape proposed by Rubick common projection")
             else:
@@ -209,7 +222,11 @@ class RubickEpisode:
             decisions.append(decision)
         fallback = {}
         if self.fallback_config:
-            (extra, details), clocks = measured(feasible_fallback, self.fallback_config, decisions, active,
+            fallback_decisions = [
+                {**d, "offered_nodes": [], "offered_plan": ()}
+                if d["status"] == "REJECTED_OUTSIDE_SINGLE_GPU_VIEW" else d for d in decisions
+            ] if self.single_gpu_view else decisions
+            (extra, details), clocks = measured(feasible_fallback, self.fallback_config, fallback_decisions, active,
                                                 accepted, self.offers, self.node_ids, self._attempt,
                                                 checked=self._fallback_checked)
             self.retry_needed = details["retry_needed"]
@@ -263,8 +280,8 @@ def probe_pending(ledger, catalog, waiting, diagnostics):
 
 
 def change_occupancy(occupied, capacities, allocation, direction):
-    for kind, key in zip(RESOURCES, ("gpu_count", "cpu_m", "host_ram_bytes"), strict=True):
-        occupied[kind] += direction * allocation[key]
+    for kind in capacities:
+        occupied[kind] += direction * allocation.get(RESERVATION_FIELDS[kind], 0)
         if not 0 <= occupied[kind] <= capacities[kind]:
             raise RuntimeError(f"Invalid executor occupancy for {kind}")
 
@@ -326,9 +343,14 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
     capacities = Counter()
     rounds = []
     round_log_wall_ns = round_log_cpu_ns = 0
-    for key, amount in snapshot.capacity_limits().items():
-        if key.kind in RESOURCES and (key.kind == ResourceKind.GPU_SLOT or key.domain_id is None):
-            capacities[key.kind] += amount
+    limits = snapshot.capacity_limits()
+    tracks_parent = any(key.kind == POOL for key in limits)
+    resources = (*RESOURCES, POOL) if tracks_parent else RESOURCES
+    tracked_keys = {key for key in limits if key.kind in resources
+                    and (key.kind in (ResourceKind.GPU_SLOT, POOL) or key.domain_id is None)}
+    for key in tracked_keys:
+        if limits[key] is not None:
+            capacities[key.kind] += limits[key]
 
     retries = 0
     retry_events = []
@@ -347,7 +369,7 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
             break
         if tick == retry_at:
             retry_events.append(tick)
-        for kind in RESOURCES:
+        for kind in resources:
             integrated[kind] += (tick - now) * occupied[kind]
         now = tick
         finished = [key for key, job in active.items() if job.end <= now]
@@ -393,9 +415,9 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
     end_state = engine.ledger.snapshot()
     audited = Counter()
     for key, amount in end_state.usage().items():
-        if key.kind in RESOURCES and (key.kind == ResourceKind.GPU_SLOT or key.domain_id is None):
+        if key in tracked_keys:
             audited[key.kind] += amount
-    if any(occupied[kind] != audited[kind] for kind in RESOURCES):
+    if any(occupied[kind] != audited[kind] for kind in resources):
         raise RuntimeError("Integrated executor occupancy diverges from the resource ledger")
     if policy == "hera":
         engine.metadata["demand_probe_final"] = asdict(engine.scheduler.demands.observe())
@@ -404,10 +426,10 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
     if live != set(active):
         raise RuntimeError("Ledger active owners differ from the executor")
     unscheduled = [key for key, row in jrows.items() if row["completion_s"] is None]
-    ratios = {kind: integrated[kind] / (capacities[kind] * now) if now else None for kind in RESOURCES}
-    scopes = ("gpu", "cpu", "ram")
+    ratios = {kind: integrated[kind] / (capacities[kind] * now) if now and capacities[kind] else None for kind in resources}
+    scopes = ("gpu", "cpu", "ram", "parent_cpu_budget") if tracks_parent else ("gpu", "cpu", "ram")
     reservations = {name: (ratios[kind], f"shared ledger {kind} integral / capacity-time")
-                    for name, kind in zip(scopes, RESOURCES, strict=True)}
+                    for name, kind in zip(scopes, resources, strict=True)}
     system = "rubick" if policy == "rubick-fallback" else policy
     timing_scope = engine.metadata.get("timing_scope", {}).get("total", f"{system} scheduling")
     metrics = summarize(system, jobs, rounds, reservations, timing_scope)
@@ -427,7 +449,7 @@ def run_prepared(spec, condition, policy, prepare, *, diagnostics="off", sample_
             "timing": timing, "diagnostics": observer.describe(),
             "round_log": {"mode": round_log, "sample_limit": round_sample_limit if round_log == "bounded" else None},
             "metrics": {key: asdict(metric) for key, metric in metrics.items()},
-            "raw_reservation_integrals": {str(kind): integrated[kind] for kind in RESOURCES},
+            "raw_reservation_integrals": {str(kind): integrated[kind] for kind in resources},
             "integral_observation_end_s": now,
             "scheduler_candidate_evaluations": (sum(row.get("round_evaluated", 0) for row in rounds)
                                                 if policy == "hera" else None),

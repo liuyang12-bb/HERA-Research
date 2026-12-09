@@ -1,0 +1,69 @@
+{
+  "alpha_pair": null,
+  "coverage_rule": {
+    "maximum_steady_start_skew_s": 1,
+    "minimum_fraction_of_shorter_steady_interval": 0.9,
+    "repeats": 3
+  },
+  "environment": {
+    "available_ram_bytes": 3248562176,
+    "control_platform": "WINDOWS_JOB_OBJECT",
+    "cpu_affinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "cuda_runtime": null,
+    "dataset": null,
+    "gpu_inventory": {
+      "devices": [
+        {
+          "count": 1,
+          "driver": "546.30",
+          "driver_model": "WDDM",
+          "index": 0,
+          "pci_bus_id": "00000000:01:00.0",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "vram_capacity_bytes": 6442450944,
+          "vram_free_bytes_before_context": 6301941760
+        }
+      ],
+      "error": null
+    },
+    "logical_cpu_count": 16,
+    "packages": {
+      "Pillow": "12.0.0",
+      "filelock": "4.2.4",
+      "fsspec": "2026.9.0",
+      "jsonschema": "4.25.1",
+      "networkx": "3.7",
+      "numpy": "2.3.4",
+      "psutil": "7.1.3",
+      "sympy": "1.14.0",
+      "torch": "2.7.1+cu118",
+      "torchvision": "0.22.1+cu118"
+    },
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python": "3.13.9",
+    "total_ram_bytes": 14702026752
+  },
+  "h3_5_training_config_sha256": "e2ed75f816020ecda8b6b0bb58950e74ab0badf0e644942262a82ad0cdb2b6a1",
+  "h3_6_pair_entry_sha256": "01d050966cadc885ae337a9cd07f2e2f61cd744777038a8d9da1d6afcffc6b5a",
+  "pair_measurements": null,
+  "planned_groups": [],
+  "status": "UNKNOWN_NO_TWO_COMPARABLE_PHYSICAL_GPUS"
+}

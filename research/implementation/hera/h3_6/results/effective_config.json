@@ -1,0 +1,1825 @@
+{
+  "alpha_solo_median": 1.0101167046081059,
+  "bounded_search_config": {
+    "aging_units_per_second": 0.05,
+    "cache_entries": 4096,
+    "cpu_cost": 0.15,
+    "exact_gpu_sets": false,
+    "fragmentation_cost": 0.75,
+    "indexed_nodes": true,
+    "max_branches_per_plan": 256,
+    "max_candidate_evaluations_per_round": 20000,
+    "max_candidates_per_job": 128,
+    "max_demands_per_evaluation": 64,
+    "max_fragmentation_alternatives_per_round": 20000,
+    "max_jobs_per_round": 256,
+    "max_nodes_per_candidate": 16,
+    "max_placements_per_plan": 8,
+    "max_plans_per_workload": 16,
+    "pareto": true,
+    "per_job_search_budget_ms": 5,
+    "ram_cost": 0.2,
+    "scheduling_round_budget_ms": 100,
+    "strategy": "combined",
+    "use_feasibility_cache": true
+  },
+  "frozen": {
+    "alpha_pair": null,
+    "arrival_s": 0,
+    "baseline_commit": "8ce9ec656ff5982b987e0ed677f5575341d619a9",
+    "budget_mode": "deterministic_replay",
+    "data_class": "MEASURED_SOLO_TIME_WITH_SIMULATED_CPU_RESERVATION_AND_ASSUMED_LEAN_DELAY",
+    "diagnostics": "off",
+    "execution": {
+      "horizon_s": 3600,
+      "max_idle_retries": 3,
+      "retry_delay_s": 1
+    },
+    "fallback": {
+      "max_candidates_per_job": 6,
+      "max_checks_per_round": 24,
+      "time_budget_ms": 8
+    },
+    "gamma": [
+      1,
+      1.1,
+      1.25
+    ],
+    "hera_policy": "no-fragmentation",
+    "jobs": 12,
+    "matrix": {
+      "one_slot": {
+        "1.00": [
+          "HERA",
+          "HERA-no-CPU-cost"
+        ]
+      },
+      "two_slots": {
+        "1.00": [
+          "HERA",
+          "HERA-no-CPU-cost",
+          "Arena-normal-view",
+          "Rubick-normal-view",
+          "Arena-lean-view",
+          "Rubick-lean-view"
+        ],
+        "1.10": [
+          "HERA",
+          "HERA-no-CPU-cost",
+          "Arena-normal-view",
+          "Rubick-normal-view"
+        ],
+        "1.25": [
+          "HERA",
+          "HERA-no-CPU-cost",
+          "Arena-normal-view",
+          "Rubick-normal-view"
+        ]
+      }
+    },
+    "nodes": 4,
+    "optimizer_steps": 30,
+    "pair_coverage": {
+      "maximum_steady_start_skew_s": 1,
+      "minimum_fraction_of_shorter_steady_interval": 0.9,
+      "repeats": 3
+    },
+    "round_log": {
+      "mode": "bounded",
+      "sample_limit": 4
+    },
+    "rubick_cpu_m_per_accounting_unit": 500,
+    "rubick_host_gib_per_accounting_unit": 1,
+    "search_config": "experiments/hera/h2_8/search_config.json",
+    "simulation_contract": {
+      "cpu_millicores": 2000,
+      "host_ram_bytes": 1073741824,
+      "parent_cpu_budget_basis_points": {
+        "cpu-lean": 5000,
+        "normal": 10000
+      },
+      "vram_bytes": 536870912
+    },
+    "source_profiles": "research/implementation/hera/h3_5/results/profiles.json",
+    "source_results": "research/implementation/hera/h3_5/results",
+    "virtual_inventory": {
+      "control_gpus_per_node": 1,
+      "cpu_millicores": 8000,
+      "gpus_per_node": 2,
+      "host_ram_bytes": 8589934592,
+      "parent_cpu_budget_basis_points": 10000,
+      "vram_bytes": 6442450944
+    },
+    "wall_clock_limits_in_matrix": false
+  },
+  "frozen_sha256": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49",
+  "physical_solo_profiles": {
+    "cpu-lean": {
+      "binding": {
+        "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+        "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+        "plan_id": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+        "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+      },
+      "certified_upper_bounds": {
+        "cpu_millicores": null,
+        "host_ram_bytes": null,
+        "vram_bytes": null
+      },
+      "control": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "child_commit_limit_bytes": 4294967296,
+        "child_readback_bp": 5000,
+        "child_requested_bp": 5000,
+        "effective_system_bp": null,
+        "parent": {
+          "ambient_immediate_cpu_rate": {
+            "flags": 0,
+            "raw_rate": 0
+          },
+          "ambient_job_before_attach": true,
+          "basis": "AMBIENT_JOB_CHAIN",
+          "commit_limit_bytes": 6442450944,
+          "readback_bp": 4000,
+          "requested_bp": 4000,
+          "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "unit": "windows_job_cycle_basis_points"
+      },
+      "dataset": {
+        "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+        "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+        "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "dataset": "CIFAR-10",
+        "member": "cifar-10-batches-bin/data_batch_1.bin",
+        "rows": 10000,
+        "split": "train"
+      },
+      "device": {
+        "count": 1,
+        "pci_bus_id": "00000000:01:00.0",
+        "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "vram_capacity_bytes": 6442450944
+      },
+      "host_label": "hera-local-windows",
+      "plan_name": "cpu-lean",
+      "replicates": [
+        {
+          "repeat_id": "sha256:f1684f946a4260afaa17a6a22f3100df3588f2568eb2d1d54a979f4bfda8276c",
+          "source_file": "cpu-lean-solo-r0.json",
+          "source_sha256": "3a285ba83c47146bad6557c4ed9d91fdb4e6c5c3757750bd501e87b36d5351d7",
+          "worker": "w0"
+        },
+        {
+          "repeat_id": "sha256:ff6ee24fa53c46ea4529b9f788cbdde72408f6890a3321c029254cc939a73e23",
+          "source_file": "cpu-lean-solo-r1.json",
+          "source_sha256": "59e636d0d5cbdb4afae78be5a612607ac1a9a52ee90592a10650b64a5dc77ff5",
+          "worker": "w0"
+        },
+        {
+          "repeat_id": "sha256:e9f795a5332d70b091a1bd9af06eab3662fdc493e7664cf992e5e9d106a8497b",
+          "source_file": "cpu-lean-solo-r2.json",
+          "source_sha256": "6c2cfe188fdee7d55d4edb6593000c21cd12b872986c476551155180e74a8b35",
+          "worker": "w0"
+        }
+      ],
+      "runtime": {
+        "cuda": "11.8",
+        "cudnn": 90100,
+        "numpy": "2.3.4",
+        "os": "Windows-11-10.0.26300-SP0",
+        "pillow": "12.0.0",
+        "psutil": "7.1.3",
+        "python": "3.13.9",
+        "torch": "2.7.1+cu118",
+        "torchvision": "0.22.1+cu118"
+      },
+      "scope": "SOLO",
+      "simulation_reservation": null,
+      "source_class": "MEASURED_TRAINING",
+      "stats": {
+        "child_rss_peak_bytes": {
+          "max": 0,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3,
+          "p95": 0
+        },
+        "cpu_seconds_per_wall_second": {
+          "max": 1.9259328428564502,
+          "mean": 1.909451627751578,
+          "median": 1.904987504575924,
+          "min": 1.8974345358223599,
+          "n": 3,
+          "p95": 1.9259328428564502
+        },
+        "cpu_tree_seconds": {
+          "max": 26.8125,
+          "mean": 26.541666666666668,
+          "median": 26.5,
+          "min": 26.3125,
+          "n": 3,
+          "p95": 26.8125
+        },
+        "gpu_allocated_peak_bytes": {
+          "max": 329010176,
+          "mean": 329010176,
+          "median": 329010176,
+          "min": 329010176,
+          "n": 3,
+          "p95": 329010176
+        },
+        "gpu_busy_pct": {
+          "max": 18.182266009852217,
+          "mean": 17.889869569375186,
+          "median": 17.80597014925373,
+          "min": 17.681372549019606,
+          "n": 3,
+          "p95": 18.182266009852217
+        },
+        "gpu_event_s": {
+          "max": 0.10730345731576284,
+          "mean": 0.10547244058317608,
+          "median": 0.10719200966755549,
+          "min": 0.10192185476620992,
+          "n": 3,
+          "p95": 0.10730345731576284
+        },
+        "gpu_reserved_peak_bytes": {
+          "max": 335544320,
+          "mean": 335544320,
+          "median": 335544320,
+          "min": 335544320,
+          "n": 3,
+          "p95": 335544320
+        },
+        "job_commit_peak_bytes": {
+          "max": 1735323648,
+          "mean": 1733969237.3333333,
+          "median": 1733677056,
+          "min": 1732907008,
+          "n": 3,
+          "p95": 1735323648
+        },
+        "loader_wait_s": {
+          "max": 0.36799354333391726,
+          "mean": 0.36405869555544795,
+          "median": 0.36358571666593587,
+          "min": 0.36059682666649073,
+          "n": 3,
+          "p95": 0.36799354333391726
+        },
+        "minimum_system_available_bytes": {
+          "max": 2365546496,
+          "mean": 2335159637.3333335,
+          "median": 2321055744,
+          "min": 2318876672,
+          "n": 3,
+          "p95": 2365546496
+        },
+        "steady_wall_s": {
+          "max": 13.921825,
+          "mean": 13.900028666666666,
+          "median": 13.9108524,
+          "min": 13.8674086,
+          "n": 3,
+          "p95": 13.921825
+        },
+        "step_p50_s": {
+          "max": 0.47270504999869445,
+          "mean": 0.46688481666569714,
+          "median": 0.46500715000001946,
+          "min": 0.4629422499983775,
+          "n": 3,
+          "p95": 0.47270504999869445
+        },
+        "step_p95_s": {
+          "max": 0.5287079999980051,
+          "mean": 0.5144611333331947,
+          "median": 0.5116087999995216,
+          "min": 0.5030666000020574,
+          "n": 3,
+          "p95": 0.5287079999980051
+        },
+        "step_s": {
+          "max": 0.4640608333333333,
+          "mean": 0.4633342888888889,
+          "median": 0.46369508,
+          "min": 0.4622469533333333,
+          "n": 3,
+          "p95": 0.4640608333333333
+        },
+        "trainer_rss_peak_bytes": {
+          "max": 885899264,
+          "mean": 882420394.6666666,
+          "median": 881012736,
+          "min": 880349184,
+          "n": 3,
+          "p95": 885899264
+        },
+        "tree_rss_peak_bytes": {
+          "max": 885899264,
+          "mean": 882420394.6666666,
+          "median": 881012736,
+          "min": 880349184,
+          "n": 3,
+          "p95": 885899264
+        }
+      },
+      "workload": {
+        "accumulation": 2,
+        "cublas_workspace_config": ":4096:8",
+        "deterministic_cudnn": true,
+        "global_batch": 32,
+        "microbatch": 16,
+        "model": "resnet18_cifar",
+        "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+        "pin_memory": false,
+        "precision": "float32",
+        "workers": 2
+      }
+    },
+    "normal": {
+      "binding": {
+        "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+        "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+        "plan_id": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+        "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+      },
+      "certified_upper_bounds": {
+        "cpu_millicores": null,
+        "host_ram_bytes": null,
+        "vram_bytes": null
+      },
+      "control": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "child_commit_limit_bytes": 4294967296,
+        "child_readback_bp": 10000,
+        "child_requested_bp": 10000,
+        "effective_system_bp": null,
+        "parent": {
+          "ambient_immediate_cpu_rate": {
+            "flags": 0,
+            "raw_rate": 0
+          },
+          "ambient_job_before_attach": true,
+          "basis": "AMBIENT_JOB_CHAIN",
+          "commit_limit_bytes": 6442450944,
+          "readback_bp": 4000,
+          "requested_bp": 4000,
+          "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "unit": "windows_job_cycle_basis_points"
+      },
+      "dataset": {
+        "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+        "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+        "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "dataset": "CIFAR-10",
+        "member": "cifar-10-batches-bin/data_batch_1.bin",
+        "rows": 10000,
+        "split": "train"
+      },
+      "device": {
+        "count": 1,
+        "pci_bus_id": "00000000:01:00.0",
+        "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "vram_capacity_bytes": 6442450944
+      },
+      "host_label": "hera-local-windows",
+      "plan_name": "normal",
+      "replicates": [
+        {
+          "repeat_id": "sha256:3022109ee0860e1b46d2e7a936d9ac6326eaa1185f4ff48a1bfd4fdb2420dca6",
+          "source_file": "normal-solo-r0.json",
+          "source_sha256": "f42d169386ff7e3a5013b1b8925b6bf6d184462e02e7c04bb95345fa3176edd1",
+          "worker": "w0"
+        },
+        {
+          "repeat_id": "sha256:a7d2e41072590cde6be191522571a9ac081cdb3d5d0a1f85ee4c9bf37ec5f4cd",
+          "source_file": "normal-solo-r1.json",
+          "source_sha256": "943861c653aa1bdc0820fb06f072b6889b94af901d84ca4b211d97dc97cb1fab",
+          "worker": "w0"
+        },
+        {
+          "repeat_id": "sha256:a4d7f998fee6293b3616a31ae376c745b179841353387296e9f13c187dd11069",
+          "source_file": "normal-solo-r2.json",
+          "source_sha256": "c2ec4268349853f9a93c3416ee91ab39e22e3e75c4496345e4a44fd24943c8e5",
+          "worker": "w0"
+        }
+      ],
+      "runtime": {
+        "cuda": "11.8",
+        "cudnn": 90100,
+        "numpy": "2.3.4",
+        "os": "Windows-11-10.0.26300-SP0",
+        "pillow": "12.0.0",
+        "psutil": "7.1.3",
+        "python": "3.13.9",
+        "torch": "2.7.1+cu118",
+        "torchvision": "0.22.1+cu118"
+      },
+      "scope": "SOLO",
+      "simulation_reservation": null,
+      "source_class": "MEASURED_TRAINING",
+      "stats": {
+        "child_rss_peak_bytes": {
+          "max": 0,
+          "mean": 0,
+          "median": 0,
+          "min": 0,
+          "n": 3,
+          "p95": 0
+        },
+        "cpu_seconds_per_wall_second": {
+          "max": 1.956403754324219,
+          "mean": 1.932159878173135,
+          "median": 1.9231251133543266,
+          "min": 1.9169507668408594,
+          "n": 3,
+          "p95": 1.956403754324219
+        },
+        "cpu_tree_seconds": {
+          "max": 27.078125,
+          "mean": 26.348958333333332,
+          "median": 26.484375,
+          "min": 25.484375,
+          "n": 3,
+          "p95": 27.078125
+        },
+        "gpu_allocated_peak_bytes": {
+          "max": 329010176,
+          "mean": 329010176,
+          "median": 329010176,
+          "min": 329010176,
+          "n": 3,
+          "p95": 329010176
+        },
+        "gpu_busy_pct": {
+          "max": 19.253886010362695,
+          "mean": 18.610701581980614,
+          "median": 18.487309644670052,
+          "min": 18.09090909090909,
+          "n": 3,
+          "p95": 19.253886010362695
+        },
+        "gpu_event_s": {
+          "max": 0.10853078434467316,
+          "mean": 0.1079358762078815,
+          "median": 0.10835516769886017,
+          "min": 0.10692167658011119,
+          "n": 3,
+          "p95": 0.10853078434467316
+        },
+        "gpu_reserved_peak_bytes": {
+          "max": 335544320,
+          "mean": 335544320,
+          "median": 335544320,
+          "min": 335544320,
+          "n": 3,
+          "p95": 335544320
+        },
+        "job_commit_peak_bytes": {
+          "max": 1736351744,
+          "mean": 1734205440,
+          "median": 1733165056,
+          "min": 1733099520,
+          "n": 3,
+          "p95": 1736351744
+        },
+        "loader_wait_s": {
+          "max": 0.36019568666645985,
+          "mean": 0.3527187699998548,
+          "median": 0.35709568999979335,
+          "min": 0.34086493333331114,
+          "n": 3,
+          "p95": 0.36019568666645985
+        },
+        "minimum_system_available_bytes": {
+          "max": 2393042944,
+          "mean": 2356387840,
+          "median": 2373828608,
+          "min": 2302291968,
+          "n": 3,
+          "p95": 2393042944
+        },
+        "steady_wall_s": {
+          "max": 13.8407652,
+          "mean": 13.635506733333333,
+          "median": 13.7715299,
+          "min": 13.2942251,
+          "n": 3,
+          "p95": 13.8407652
+        },
+        "step_p50_s": {
+          "max": 0.46139804999984335,
+          "mean": 0.4541559499994037,
+          "median": 0.45721304999824497,
+          "min": 0.4438567500001227,
+          "n": 3,
+          "p95": 0.46139804999984335
+        },
+        "step_p95_s": {
+          "max": 0.5238680000002205,
+          "mean": 0.5099357666683014,
+          "median": 0.5202644000019063,
+          "min": 0.4856749000027776,
+          "n": 3,
+          "p95": 0.5238680000002205
+        },
+        "step_s": {
+          "max": 0.46135884,
+          "mean": 0.4545168911111111,
+          "median": 0.4590509966666667,
+          "min": 0.44314083666666665,
+          "n": 3,
+          "p95": 0.46135884
+        },
+        "trainer_rss_peak_bytes": {
+          "max": 882524160,
+          "mean": 881765034.6666666,
+          "median": 881610752,
+          "min": 881160192,
+          "n": 3,
+          "p95": 882524160
+        },
+        "tree_rss_peak_bytes": {
+          "max": 882524160,
+          "mean": 881765034.6666666,
+          "median": 881610752,
+          "min": 881160192,
+          "n": 3,
+          "p95": 882524160
+        }
+      },
+      "workload": {
+        "accumulation": 2,
+        "cublas_workspace_config": ":4096:8",
+        "deterministic_cudnn": true,
+        "global_batch": 32,
+        "microbatch": 16,
+        "model": "resnet18_cifar",
+        "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+        "pin_memory": false,
+        "precision": "float32",
+        "workers": 2
+      }
+    }
+  },
+  "projected_profile_records": {
+    "1.00": {
+      "cpu-lean": {
+        "arena_query_key": [
+          "resnet18",
+          "cifar",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:ad70c033cd5705c783a418ad94fce55bae2e8cc05db6303ed39b74e6fc14ccfe",
+        "fields": {
+          "alpha_pair": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no observation on two independent GPUs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/alpha_pair",
+            "kind": "UNKNOWN",
+            "raw_unit": "ratio",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "average_cpu_use": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/average_cpu_use",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds/wall_second",
+            "raw_value": {
+              "max": 1.9259328428564502,
+              "mean": 1.909451627751578,
+              "median": 1.904987504575924,
+              "min": 1.8974345358223599,
+              "n": 3,
+              "p95": 1.9259328428564502
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "certified_deployment_bounds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no certified deployment upper bounds",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/certified_deployment_bounds",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "cpu_tree_seconds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/cpu_tree_seconds",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds",
+            "raw_value": {
+              "max": 26.8125,
+              "mean": 26.541666666666668,
+              "median": 26.5,
+              "min": 26.3125,
+              "n": 3,
+              "p95": 26.8125
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "lean_delay_multiplier": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "fixed for every lean execution in the scenario",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/lean_delay_multiplier",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "ratio",
+            "raw_value": 1,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "measured_binding": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 identity of the solo measurement",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/measured_binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "measured_device": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "as recorded on the physical host",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/measured_device",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "device",
+            "raw_value": {
+              "count": 1,
+              "pci_bus_id": "00000000:01:00.0",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+              "vram_capacity_bytes": 6442450944
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_cpu_budget": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "policy assignment scoped to each virtual node parent",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/parent_cpu_budget",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 5000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "solo_steady_wall_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "median of three H3.5 solo runs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/solo_steady_wall_s",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s",
+            "raw_value": 13.9108524,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "solo median × fixed multiplier / 30",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/step_time_s",
+            "kind": "PROJECT_MODEL_ESTIMATE",
+            "raw_unit": "s/step",
+            "raw_value": 0.46369508,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "windows_child_cap": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "native request/readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/windows_child_cap",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 5000,
+              "child_requested_bp": 5000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "cpu-lean",
+        "model_key": "resnet18_cifar",
+        "plan_id": "sha256:f14da501b3edaa3c19c6a36aae718ee8631f18f9c44c4c43c4c91689dc67fae9",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.46369508,
+        "workload_id": "sha256:54d7fc45c6cbcf8fa907c81cb9214a23383b73fb7dc71f7701b6bdd571716ef3"
+      },
+      "normal": {
+        "arena_query_key": [
+          "resnet18",
+          "cifar",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:3e831250d5c27ace9d8dcb7cc2478af684508b70daa7fcdc7c3c3f3771f473b9",
+        "fields": {
+          "alpha_pair": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no observation on two independent GPUs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/alpha_pair",
+            "kind": "UNKNOWN",
+            "raw_unit": "ratio",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "average_cpu_use": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/average_cpu_use",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds/wall_second",
+            "raw_value": {
+              "max": 1.956403754324219,
+              "mean": 1.932159878173135,
+              "median": 1.9231251133543266,
+              "min": 1.9169507668408594,
+              "n": 3,
+              "p95": 1.956403754324219
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "certified_deployment_bounds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no certified deployment upper bounds",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/certified_deployment_bounds",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "cpu_tree_seconds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/cpu_tree_seconds",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds",
+            "raw_value": {
+              "max": 27.078125,
+              "mean": 26.348958333333332,
+              "median": 26.484375,
+              "min": 25.484375,
+              "n": 3,
+              "p95": 27.078125
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "lean_delay_multiplier": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "fixed for every lean execution in the scenario",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/lean_delay_multiplier",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "ratio",
+            "raw_value": 1.0,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "measured_binding": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 identity of the solo measurement",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/measured_binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "measured_device": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "as recorded on the physical host",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/measured_device",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "device",
+            "raw_value": {
+              "count": 1,
+              "pci_bus_id": "00000000:01:00.0",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+              "vram_capacity_bytes": 6442450944
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_cpu_budget": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "policy assignment scoped to each virtual node parent",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/parent_cpu_budget",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 10000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "solo_steady_wall_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "median of three H3.5 solo runs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/solo_steady_wall_s",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s",
+            "raw_value": 13.7715299,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "solo median × fixed multiplier / 30",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/step_time_s",
+            "kind": "PROJECT_MODEL_ESTIMATE",
+            "raw_unit": "s/step",
+            "raw_value": 0.4590509966666667,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "windows_child_cap": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "native request/readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/windows_child_cap",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 10000,
+              "child_requested_bp": 10000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "normal",
+        "model_key": "resnet18_cifar",
+        "plan_id": "sha256:6fcbd1bf8a0f298a144d84a8f0e5f85e55a78ff1da7e1677e29bce37cfc208c2",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.4590509966666667,
+        "workload_id": "sha256:54d7fc45c6cbcf8fa907c81cb9214a23383b73fb7dc71f7701b6bdd571716ef3"
+      }
+    },
+    "1.10": {
+      "cpu-lean": {
+        "arena_query_key": [
+          "resnet18",
+          "cifar",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:7ca23a19a48cabc0fb142aaad3482eff638c49e30c0b655a7dfcfea94ab724d2",
+        "fields": {
+          "alpha_pair": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no observation on two independent GPUs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/alpha_pair",
+            "kind": "UNKNOWN",
+            "raw_unit": "ratio",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "average_cpu_use": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/average_cpu_use",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds/wall_second",
+            "raw_value": {
+              "max": 1.9259328428564502,
+              "mean": 1.909451627751578,
+              "median": 1.904987504575924,
+              "min": 1.8974345358223599,
+              "n": 3,
+              "p95": 1.9259328428564502
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "certified_deployment_bounds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no certified deployment upper bounds",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/certified_deployment_bounds",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "cpu_tree_seconds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/cpu_tree_seconds",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds",
+            "raw_value": {
+              "max": 26.8125,
+              "mean": 26.541666666666668,
+              "median": 26.5,
+              "min": 26.3125,
+              "n": 3,
+              "p95": 26.8125
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "lean_delay_multiplier": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "fixed for every lean execution in the scenario",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/lean_delay_multiplier",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "ratio",
+            "raw_value": 1.1,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "measured_binding": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 identity of the solo measurement",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/measured_binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "measured_device": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "as recorded on the physical host",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/measured_device",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "device",
+            "raw_value": {
+              "count": 1,
+              "pci_bus_id": "00000000:01:00.0",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+              "vram_capacity_bytes": 6442450944
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_cpu_budget": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "policy assignment scoped to each virtual node parent",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/parent_cpu_budget",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 5000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "solo_steady_wall_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "median of three H3.5 solo runs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/solo_steady_wall_s",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s",
+            "raw_value": 13.9108524,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "solo median × fixed multiplier / 30",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/step_time_s",
+            "kind": "PROJECT_MODEL_ESTIMATE",
+            "raw_unit": "s/step",
+            "raw_value": 0.510064588,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "windows_child_cap": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "native request/readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/windows_child_cap",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 5000,
+              "child_requested_bp": 5000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "cpu-lean",
+        "model_key": "resnet18_cifar",
+        "plan_id": "sha256:f14da501b3edaa3c19c6a36aae718ee8631f18f9c44c4c43c4c91689dc67fae9",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.510064588,
+        "workload_id": "sha256:54d7fc45c6cbcf8fa907c81cb9214a23383b73fb7dc71f7701b6bdd571716ef3"
+      },
+      "normal": {
+        "arena_query_key": [
+          "resnet18",
+          "cifar",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:3e831250d5c27ace9d8dcb7cc2478af684508b70daa7fcdc7c3c3f3771f473b9",
+        "fields": {
+          "alpha_pair": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no observation on two independent GPUs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/alpha_pair",
+            "kind": "UNKNOWN",
+            "raw_unit": "ratio",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "average_cpu_use": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/average_cpu_use",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds/wall_second",
+            "raw_value": {
+              "max": 1.956403754324219,
+              "mean": 1.932159878173135,
+              "median": 1.9231251133543266,
+              "min": 1.9169507668408594,
+              "n": 3,
+              "p95": 1.956403754324219
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "certified_deployment_bounds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no certified deployment upper bounds",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/certified_deployment_bounds",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "cpu_tree_seconds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/cpu_tree_seconds",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds",
+            "raw_value": {
+              "max": 27.078125,
+              "mean": 26.348958333333332,
+              "median": 26.484375,
+              "min": 25.484375,
+              "n": 3,
+              "p95": 27.078125
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "lean_delay_multiplier": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "fixed for every lean execution in the scenario",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/lean_delay_multiplier",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "ratio",
+            "raw_value": 1.0,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "measured_binding": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 identity of the solo measurement",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/measured_binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "measured_device": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "as recorded on the physical host",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/measured_device",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "device",
+            "raw_value": {
+              "count": 1,
+              "pci_bus_id": "00000000:01:00.0",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+              "vram_capacity_bytes": 6442450944
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_cpu_budget": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "policy assignment scoped to each virtual node parent",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/parent_cpu_budget",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 10000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "solo_steady_wall_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "median of three H3.5 solo runs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/solo_steady_wall_s",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s",
+            "raw_value": 13.7715299,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "solo median × fixed multiplier / 30",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/step_time_s",
+            "kind": "PROJECT_MODEL_ESTIMATE",
+            "raw_unit": "s/step",
+            "raw_value": 0.4590509966666667,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "windows_child_cap": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "native request/readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/windows_child_cap",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 10000,
+              "child_requested_bp": 10000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "normal",
+        "model_key": "resnet18_cifar",
+        "plan_id": "sha256:6fcbd1bf8a0f298a144d84a8f0e5f85e55a78ff1da7e1677e29bce37cfc208c2",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.4590509966666667,
+        "workload_id": "sha256:54d7fc45c6cbcf8fa907c81cb9214a23383b73fb7dc71f7701b6bdd571716ef3"
+      }
+    },
+    "1.25": {
+      "cpu-lean": {
+        "arena_query_key": [
+          "resnet18",
+          "cifar",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:9df7d49330e737f732fc91541102b2655b5247ca7527460bcef1d303c03ae666",
+        "fields": {
+          "alpha_pair": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no observation on two independent GPUs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/alpha_pair",
+            "kind": "UNKNOWN",
+            "raw_unit": "ratio",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "average_cpu_use": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/average_cpu_use",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds/wall_second",
+            "raw_value": {
+              "max": 1.9259328428564502,
+              "mean": 1.909451627751578,
+              "median": 1.904987504575924,
+              "min": 1.8974345358223599,
+              "n": 3,
+              "p95": 1.9259328428564502
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "certified_deployment_bounds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no certified deployment upper bounds",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/certified_deployment_bounds",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "cpu_tree_seconds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/cpu_tree_seconds",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds",
+            "raw_value": {
+              "max": 26.8125,
+              "mean": 26.541666666666668,
+              "median": 26.5,
+              "min": 26.3125,
+              "n": 3,
+              "p95": 26.8125
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "lean_delay_multiplier": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "fixed for every lean execution in the scenario",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/lean_delay_multiplier",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "ratio",
+            "raw_value": 1.25,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "measured_binding": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 identity of the solo measurement",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/measured_binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "measured_device": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "as recorded on the physical host",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/measured_device",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "device",
+            "raw_value": {
+              "count": 1,
+              "pci_bus_id": "00000000:01:00.0",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+              "vram_capacity_bytes": 6442450944
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_cpu_budget": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "policy assignment scoped to each virtual node parent",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/parent_cpu_budget",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 5000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "solo_steady_wall_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "median of three H3.5 solo runs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/solo_steady_wall_s",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s",
+            "raw_value": 13.9108524,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "solo median × fixed multiplier / 30",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "cpu-lean/step_time_s",
+            "kind": "PROJECT_MODEL_ESTIMATE",
+            "raw_unit": "s/step",
+            "raw_value": 0.5796188499999999,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "windows_child_cap": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "native request/readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "cpu-lean/windows_child_cap",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 5000,
+              "child_requested_bp": 5000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "cpu-lean",
+        "model_key": "resnet18_cifar",
+        "plan_id": "sha256:f14da501b3edaa3c19c6a36aae718ee8631f18f9c44c4c43c4c91689dc67fae9",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.5796188499999999,
+        "workload_id": "sha256:54d7fc45c6cbcf8fa907c81cb9214a23383b73fb7dc71f7701b6bdd571716ef3"
+      },
+      "normal": {
+        "arena_query_key": [
+          "resnet18",
+          "cifar",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:3e831250d5c27ace9d8dcb7cc2478af684508b70daa7fcdc7c3c3f3771f473b9",
+        "fields": {
+          "alpha_pair": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no observation on two independent GPUs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/alpha_pair",
+            "kind": "UNKNOWN",
+            "raw_unit": "ratio",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "average_cpu_use": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/average_cpu_use",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds/wall_second",
+            "raw_value": {
+              "max": 1.956403754324219,
+              "mean": 1.932159878173135,
+              "median": 1.9231251133543266,
+              "min": 1.9169507668408594,
+              "n": 3,
+              "p95": 1.956403754324219
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "certified_deployment_bounds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "no certified deployment upper bounds",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/certified_deployment_bounds",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "cpu_tree_seconds": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 repeat statistics",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/cpu_tree_seconds",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "cpu_seconds",
+            "raw_value": {
+              "max": 27.078125,
+              "mean": 26.348958333333332,
+              "median": 26.484375,
+              "min": 25.484375,
+              "n": 3,
+              "p95": 27.078125
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "lean_delay_multiplier": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "fixed for every lean execution in the scenario",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/lean_delay_multiplier",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "ratio",
+            "raw_value": 1.0,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "measured_binding": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "H3.5 identity of the solo measurement",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/measured_binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "measured_device": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "as recorded on the physical host",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/measured_device",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "device",
+            "raw_value": {
+              "count": 1,
+              "pci_bus_id": "00000000:01:00.0",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+              "vram_capacity_bytes": 6442450944
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_cpu_budget": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "policy assignment scoped to each virtual node parent",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/parent_cpu_budget",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 10000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "solo_steady_wall_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "median of three H3.5 solo runs",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/solo_steady_wall_s",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s",
+            "raw_value": 13.7715299,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time_s": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "solo median × fixed multiplier / 30",
+            "file": "experiments/hera/h3_6/frozen.json",
+            "key": "normal/step_time_s",
+            "kind": "PROJECT_MODEL_ESTIMATE",
+            "raw_unit": "s/step",
+            "raw_value": 0.4590509966666667,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "551b7d33e40305abb670f3e32ce9260870d5038fff9a63b8dfc5617e3bba6e49"
+          },
+          "windows_child_cap": {
+            "conditions": "Four virtual nodes with a same-SKU timing transfer and non-overcommitted parent budget policy",
+            "conversion": "native request/readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "normal/windows_child_cap",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 10000,
+              "child_requested_bp": 10000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "normal",
+        "model_key": "resnet18_cifar",
+        "plan_id": "sha256:6fcbd1bf8a0f298a144d84a8f0e5f85e55a78ff1da7e1677e29bce37cfc208c2",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.4590509966666667,
+        "workload_id": "sha256:54d7fc45c6cbcf8fa907c81cb9214a23383b73fb7dc71f7701b6bdd571716ef3"
+      }
+    }
+  },
+  "solo_profiles_sha256": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+}

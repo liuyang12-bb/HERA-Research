@@ -59,17 +59,19 @@ def feedback(accepted, cpu_unit, ram_unit, *, plan_key="plan"):
     return previous
 
 
-def projected_matrix(offers, batch):
+def projected_matrix(offers, batch, *, single_gpu_view=False):
     """One predeclared plan per GPU count, in Rubick's ordinary [g][1][0] slice."""
-    if set(offers) != {1, 2}:
-        raise ValueError("Rubick common mode requires exact one- and two-GPU rows")
+    required = {1} if single_gpu_view else {1, 2}
+    if set(offers) != required:
+        raise ValueError(f"Rubick projection requires exact GPU rows {sorted(required)}")
     cells = {0: [0.0, (), {"gpu": 0}]}
     for count, row in offers.items():
         cells[count] = [batch / row["step_s"], (row["id"],),
                         {"gpu": count, "cpu": 1, "bandwidth": 0}]
-    # Native GPU slope probes g+1 for existing two-card jobs. A plateau aliases
-    # the last allowed shape and never represents a third GPU or profile row.
-    matrix = {count: {1: {0: cells[min(count, 2)]}} for count in range(9)}
+    # Native slope probes need g+1 even at the largest executable shape.
+    # Keep the executable shape's metadata, including its actual GPU count.
+    largest = max(required)
+    matrix = {count: {1: {0: cells[min(count, largest)]}} for count in range(9)}
     # A zero-GPU pending job can reach the donor slope query at g - 1.
     # Rubick's default PerformanceModel initializes this sentinel itself.
     matrix[-1] = {1: {0: [-1, None, None]}}

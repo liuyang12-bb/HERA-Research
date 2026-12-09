@@ -2,7 +2,7 @@
 
 from .candidate import (
     AllocationCandidate, BandwidthRequirement, CPURequirement, HostMemoryRequirement,
-    NodePlacement, PerformancePrediction, PlacedNode, RankPlacement,
+    NodePlacement, ParentCPURequirement, PerformancePrediction, PlacedNode, RankPlacement,
     RequirementBinding, ResourceRequirements, ResourceScope, ScopeKind, VRAMRequirement,
 )
 from .evidence import EvidenceSource, EvidenceStatus, ResourceEvidence, Unit

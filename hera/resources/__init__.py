@@ -5,5 +5,5 @@ from .feasibility import (
 )
 from .inventory import (
     AllocationLease, BandwidthDomain, GPUDevice, LeaseState, NodeResources,
-    NUMADomain, ResourceClaim, ResourceKey, ResourceKind, ResourceSnapshot,
+    NUMADomain, ParentCPUBudget, ResourceClaim, ResourceKey, ResourceKind, ResourceSnapshot,
 )

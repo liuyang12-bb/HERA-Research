@@ -53,7 +53,7 @@ class ArenaAdmissionEpisode:
     label = LABEL
     retry_needed = False
 
-    def __init__(self, snapshot, view, *, fallback_config=None, fallback_clock=perf_counter_ns):
+    def __init__(self, snapshot, view, *, fallback_config=None, fallback_clock=perf_counter_ns, virtual_hardware=None):
         self.view = view
         self.fallback_config = fallback_config
         self._fallback_clock = fallback_clock
@@ -99,8 +99,17 @@ class ArenaAdmissionEpisode:
             if any(len(node.gpus) != self.cards_per_node or any(g.sku != self.sku for g in node.gpus)
                    for node in snapshot.nodes):
                 raise ValueError("Arena admission requires the scoped homogeneous GPU inventory")
-            profile = gpu_specs_suite[self.sku]
-            specs = {"max_mem": profile.max_mem, "max_bw": profile.max_bw, "sm_num": profile.sm_sum}
+            self.virtual_node_capacity = {}
+            if virtual_hardware is None:
+                profile = gpu_specs_suite[self.sku]
+                specs = {"max_mem": profile.max_mem, "max_bw": profile.max_bw, "sm_num": profile.sm_sum}
+            else:
+                if (virtual_hardware.keys() != {"max_mem", "max_bw", "sm_num"}
+                        or not all(record.template.plan.gpu.count == 1
+                                   for rows in self.job_membership.values() for record in rows)):
+                    raise ValueError("The virtual Arena projection requires a single-GPU view and named specs")
+                specs = virtual_hardware
+                self.virtual_node_capacity = {self.sku: self.cards_per_node}
             pool = {n.node_id: Node(n.node_id, n.node_id, "none", self.cards_per_node,
                                     [GPU(g.gpu_id, g.gpu_id, g.sku, n.node_id, specs) for g in n.gpus])
                     for n in snapshot.nodes}
@@ -120,6 +129,8 @@ class ArenaAdmissionEpisode:
                          "ordering": "arrival FIFO; first shared-feasible native proposal",
                          "timing_scope": {"total": "Arena native fit plus shared proposal checks and admission",
                                           "phases": "individual fit calls are nested wall/CPU intervals"}}
+        if virtual_hardware is not None:
+            self.metadata["virtual_hardware"] = {"sku": self.sku, "slots_per_node": self.cards_per_node, **virtual_hardware}
         if fallback_config is not None:
             self.metadata["fallback_settings"] = asdict(fallback_config)
             self.metadata["fallback_order"] = "after native admissions; FIFO jobs, native plan order, ascending other node ID"
@@ -148,7 +159,11 @@ class ArenaAdmissionEpisode:
         self.scheduler.migration_search_result = None
         self.scheduler.downgrade_excluded = False
         self.database.queries.clear()
-        (ok, proposed, budget_left), clocks = measured(self.scheduler._fit_one_job, table, native_job, 0, 0)
+        if self.virtual_node_capacity:
+            with patch.dict(self.node_capacity, self.virtual_node_capacity):
+                (ok, proposed, budget_left), clocks = measured(self.scheduler._fit_one_job, table, native_job, 0, 0)
+        else:
+            (ok, proposed, budget_left), clocks = measured(self.scheduler._fit_one_job, table, native_job, 0, 0)
         search = self.scheduler.migration_search_result
         row = {"job": key, "plan_id": plan.plan_id, "requested_gpu_count": count,
                "function": "Scheduler._fit_one_job", "upstream_sha": ARENA_SHA,
