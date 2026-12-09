@@ -1,0 +1,36 @@
+{
+  "base_commit": "ede987b1074c2ae3315452ad126470f0f9dfcbe7",
+  "baseline_inputs": "experiments/hera/h3_2/frozen.json",
+  "profile_manifest": "experiments/hera/h3_1/profile_manifest.json",
+  "search_config": "experiments/hera/h2_8/search_config.json",
+  "primary_metric": "mean_jct seconds for the entire completed cohort",
+  "same_batch_timing_only": true,
+  "round_log": {
+    "mode": "bounded",
+    "sample_limit": 4
+  },
+  "changed_prediction_limit": 4,
+  "diagnostics": "off",
+  "suites": {
+    "deterministic_replay": [
+      "common--roomy",
+      "common--cpu-tight",
+      "common--host-split",
+      "common--reverse-batches",
+      "full--cpu-tight"
+    ],
+    "bounded": [
+      "common--roomy",
+      "common--cpu-tight"
+    ],
+    "rubick": [
+      "common--roomy",
+      "common--cpu-tight"
+    ]
+  },
+  "policies": [
+    "no-fragmentation",
+    "completion-no-fragmentation"
+  ],
+  "max_new_replays": 16
+}

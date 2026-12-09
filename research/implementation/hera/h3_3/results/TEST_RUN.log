@@ -1,0 +1,11 @@
+........................................................................ [ 32%]
+............................................................s........... [ 64%]
+........................................................................ [ 97%]
+......                                                                   [100%]
+============================== warnings summary ===============================
+tests/hera/test_h3_1_shared_profiles.py::SharedProfileTests::test_actual_arena_core_and_rejected_offers_do_not_progress
+  upstream\arena\scheduler.py:1334: SyntaxWarning: invalid escape sequence '\e'
+    - Global migration num = \eta_g / \sum_i (gpu_num_i)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+221 passed, 1 skipped, 1 warning in 32.26s

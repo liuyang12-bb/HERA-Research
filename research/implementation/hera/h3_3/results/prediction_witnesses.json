@@ -1,0 +1,236 @@
+{
+  "deterministic_replay--full--cpu-tight--completion-no-fragmentation": [
+    {
+      "at_s": 0,
+      "choice": {
+        "base_placement": [
+          [
+            "n2",
+            [
+              "n2/g0"
+            ]
+          ]
+        ],
+        "base_plan": "bert_760M_128/lean-simulated",
+        "base_score_s": 408.3759379386902,
+        "score_s": 378.4680757522583,
+        "selected_placement": [
+          [
+            "n2",
+            [
+              "n2/g0"
+            ]
+          ]
+        ],
+        "selected_plan": "bert_760M_128/published-1gpu",
+        "waiter_completion_s": {
+          "j03": 258.83662700653076
+        },
+        "waiter_plans": {
+          "j03": {
+            "gpu_count": 1,
+            "plan": "wide_resnet_500M_256/lean-simulated",
+            "plan_id": "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e",
+            "start_s": 0.0
+          }
+        }
+      },
+      "job": "j02",
+      "successors": [
+        {
+          "actual": {
+            "finish_relative_s": 207.0693016052246,
+            "plan": "wide_resnet_500M_256/published-1gpu",
+            "plan_id": "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+            "start_relative_s": 0
+          },
+          "job": "j03",
+          "plan_equal": false,
+          "predicted": {
+            "completion_s": 258.83662700653076,
+            "gpu_count": 1,
+            "plan": "wide_resnet_500M_256/lean-simulated",
+            "plan_id": "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e",
+            "start_s": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "at_s": 119.63144874572754,
+      "choice": {
+        "base_placement": [
+          [
+            "n2",
+            [
+              "n2/g0"
+            ]
+          ]
+        ],
+        "base_plan": "bert_760M_128/lean-simulated",
+        "base_score_s": 1234.9977054595947,
+        "score_s": 1180.0400366783142,
+        "selected_placement": [
+          [
+            "n2",
+            [
+              "n2/g0"
+            ]
+          ]
+        ],
+        "selected_plan": "bert_760M_128/published-1gpu",
+        "waiter_completion_s": {
+          "j06": 91.95074462890625,
+          "j07": 94.73271751403809,
+          "j08": 203.74620580673218,
+          "j09": 299.2132749557495,
+          "j10": 168.85084438323975,
+          "j11": 201.9148006439209
+        },
+        "waiter_plans": {
+          "j06": {
+            "gpu_count": 2,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_s": 6.205078125
+          },
+          "j07": {
+            "gpu_count": 2,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_s": 8.987051010131836
+          },
+          "j08": {
+            "gpu_count": 1,
+            "plan": "bert_760M_128/lean-simulated",
+            "plan_id": "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+            "start_s": 87.43785285949707
+          },
+          "j09": {
+            "gpu_count": 1,
+            "plan": "wide_resnet_500M_256/lean-simulated",
+            "plan_id": "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e",
+            "start_s": 87.43785285949707
+          },
+          "j10": {
+            "gpu_count": 2,
+            "plan": "bert_760M_128/published-2gpu",
+            "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "start_s": 91.95074462890625
+          },
+          "j11": {
+            "gpu_count": 2,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_s": 94.73271751403809
+          }
+        }
+      },
+      "job": "j05",
+      "successors": [
+        {
+          "actual": {
+            "finish_relative_s": 91.95074462890625,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_relative_s": 6.205078125
+          },
+          "job": "j06",
+          "plan_equal": true,
+          "predicted": {
+            "completion_s": 91.95074462890625,
+            "gpu_count": 2,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_s": 6.205078125
+          }
+        },
+        {
+          "actual": {
+            "finish_relative_s": 94.73271751403809,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_relative_s": 8.987051010131836
+          },
+          "job": "j07",
+          "plan_equal": true,
+          "predicted": {
+            "completion_s": 94.73271751403809,
+            "gpu_count": 2,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_s": 8.987051010131836
+          }
+        },
+        {
+          "actual": {
+            "finish_relative_s": 203.74620580673218,
+            "plan": "bert_760M_128/lean-simulated",
+            "plan_id": "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+            "start_relative_s": 87.43785285949707
+          },
+          "job": "j08",
+          "plan_equal": true,
+          "predicted": {
+            "completion_s": 203.74620580673218,
+            "gpu_count": 1,
+            "plan": "bert_760M_128/lean-simulated",
+            "plan_id": "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+            "start_s": 87.43785285949707
+          }
+        },
+        {
+          "actual": {
+            "finish_relative_s": 299.2132749557495,
+            "plan": "wide_resnet_500M_256/lean-simulated",
+            "plan_id": "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e",
+            "start_relative_s": 87.43785285949707
+          },
+          "job": "j09",
+          "plan_equal": true,
+          "predicted": {
+            "completion_s": 299.2132749557495,
+            "gpu_count": 1,
+            "plan": "wide_resnet_500M_256/lean-simulated",
+            "plan_id": "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e",
+            "start_s": 87.43785285949707
+          }
+        },
+        {
+          "actual": {
+            "finish_relative_s": 168.85084438323975,
+            "plan": "bert_760M_128/published-2gpu",
+            "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "start_relative_s": 91.95074462890625
+          },
+          "job": "j10",
+          "plan_equal": true,
+          "predicted": {
+            "completion_s": 168.85084438323975,
+            "gpu_count": 2,
+            "plan": "bert_760M_128/published-2gpu",
+            "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "start_s": 91.95074462890625
+          }
+        },
+        {
+          "actual": {
+            "finish_relative_s": 201.9148006439209,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_relative_s": 94.73271751403809
+          },
+          "job": "j11",
+          "plan_equal": true,
+          "predicted": {
+            "completion_s": 201.9148006439209,
+            "gpu_count": 2,
+            "plan": "wide_resnet_500M_256/published-2gpu",
+            "plan_id": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+            "start_s": 94.73271751403809
+          }
+        }
+      ]
+    }
+  ]
+}
