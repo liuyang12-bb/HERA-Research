@@ -1,0 +1,230 @@
+{
+  "version": 1,
+  "base_commit": "a07cd533b63636249303da28ec0a3a531aef2721",
+  "profile_archive": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+  "data_class": "MEASURED_PROFILE_SIMULATION",
+  "device_model": "SIM_RTX_3060_LAPTOP_H26_CALIBRATED",
+  "measurement_kind": "MEASURED_TRAINING",
+  "cpu_rule": {
+    "mode": "CONFIGURED_QUOTA_PROXY",
+    "reference_logical_processors": 16,
+    "reference_affinity_count": 8
+  },
+  "ram_rule": {
+    "mode": "MAX_TRAINING_REPEAT_PROCESS_TREE_RSS_TIMES_HEADROOM",
+    "headroom": 1.25
+  },
+  "timing": {
+    "mode": "MEDIAN_OF_REPEAT_STEP_MEANS",
+    "tick_hz": 1048576,
+    "hidden_repeat_index": 4,
+    "horizon_serial_multiplier": 1.01
+  },
+  "knee_relative": 1.05,
+  "hera": {
+    "max_relative_service": 1.5,
+    "min_free_gpus_for_gate": 2,
+    "weights": {
+      "cpu": 0.15,
+      "ram": 0.2,
+      "fragmentation": 0.75
+    }
+  },
+  "workloads": {
+    "count": 32,
+    "steps": [
+      40,
+      60,
+      100,
+      140,
+      200
+    ],
+    "gaps_seconds": {
+      "low": [
+        4,
+        8,
+        12,
+        16,
+        20
+      ],
+      "high": [
+        0,
+        1,
+        2,
+        4,
+        6
+      ]
+    },
+    "model_weights": [
+      1,
+      1
+    ]
+  },
+  "seed_list": [
+    27001,
+    27002,
+    27003,
+    27004,
+    27005,
+    27006,
+    27007,
+    27008,
+    27009,
+    27010
+  ],
+  "development_seed": 27999,
+  "bootstrap": {
+    "seed": 27801,
+    "draws": 4000,
+    "level": 0.95
+  },
+  "resource_conditions": {
+    "roomy": [
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 0,
+        "cpuAvailable": 16000,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 4096,
+        "ramAvailableMiB": 4096
+      },
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 3200,
+        "cpuAvailable": 12800,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 5120,
+        "ramAvailableMiB": 3072
+      }
+    ],
+    "cpu_tight": [
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 6400,
+        "cpuAvailable": 9600,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 4096,
+        "ramAvailableMiB": 4096
+      },
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 9600,
+        "cpuAvailable": 6400,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 5120,
+        "ramAvailableMiB": 3072
+      }
+    ],
+    "ram_tight": [
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 0,
+        "cpuAvailable": 16000,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 5888,
+        "ramAvailableMiB": 2304
+      },
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 3200,
+        "cpuAvailable": 12800,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 6656,
+        "ramAvailableMiB": 1536
+      }
+    ],
+    "mixed": [
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 9600,
+        "cpuAvailable": 6400,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 5888,
+        "ramAvailableMiB": 2304
+      },
+      {
+        "cpuCapacity": 16000,
+        "cpuBackground": 6400,
+        "cpuAvailable": 9600,
+        "ramCapacityMiB": 8192,
+        "ramBackgroundMiB": 6656,
+        "ramAvailableMiB": 1536
+      }
+    ]
+  },
+  "scale_out": {
+    "nodes": 4,
+    "gpus_per_node": 4,
+    "template_factor": 2,
+    "seeds": [
+      27003,
+      27007
+    ],
+    "conditions": [
+      "roomy",
+      "mixed"
+    ],
+    "load": "high"
+  },
+  "time_scale": {
+    "factors": [
+      10,
+      100
+    ],
+    "cases": [
+      [
+        "roomy",
+        "low",
+        27001
+      ],
+      [
+        "mixed",
+        "high",
+        27004
+      ],
+      [
+        "cpu_tight",
+        "high",
+        27006
+      ]
+    ]
+  },
+  "sensitivity": {
+    "seeds": [
+      27002,
+      27008
+    ],
+    "conditions": [
+      "ram_tight",
+      "mixed"
+    ],
+    "load": "high",
+    "ram_headrooms": [
+      1.1,
+      1.4
+    ]
+  },
+  "gpu_extension": {
+    "use_for_main": false,
+    "use_for_sensitivity": false,
+    "scope": "within-configuration long-window check; compare to H2.6 without replacing its curve",
+    "warmup_steps": 12,
+    "minimum_measured_steps": 100,
+    "minimum_measured_seconds": 20,
+    "measurement_guard_steps": 240,
+    "block_steps": 20,
+    "repeat_seeds": [
+      26001,
+      26002,
+      26003
+    ],
+    "windows_cpu_rate_bp": [
+      1000,
+      2000,
+      4000
+    ],
+    "workers": 2,
+    "order_seed": 27091,
+    "timeout_seconds_per_attempt": 280
+  }
+}
