@@ -1,0 +1,157 @@
+{
+  "status": "FINAL",
+  "planned_groups": [
+    {
+      "group_id": "normal-solo-r0",
+      "condition": "normal-solo",
+      "repeat": 0,
+      "seed": 26001,
+      "scope": "SOLO",
+      "workers": [
+        {
+          "worker_id": "w0",
+          "plan_name": "normal",
+          "device": {
+            "index": 0,
+            "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+            "pci_bus_id": "00000000:01:00.0",
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "count": 1,
+            "driver": "546.30",
+            "driver_model": "WDDM",
+            "vram_capacity_bytes": 6442450944,
+            "vram_free_bytes_before_context": 6301941760
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "cpu-lean-solo-r0",
+      "condition": "cpu-lean-solo",
+      "repeat": 0,
+      "seed": 26001,
+      "scope": "SOLO",
+      "workers": [
+        {
+          "worker_id": "w0",
+          "plan_name": "cpu-lean",
+          "device": {
+            "index": 0,
+            "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+            "pci_bus_id": "00000000:01:00.0",
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "count": 1,
+            "driver": "546.30",
+            "driver_model": "WDDM",
+            "vram_capacity_bytes": 6442450944,
+            "vram_free_bytes_before_context": 6301941760
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "cpu-lean-solo-r1",
+      "condition": "cpu-lean-solo",
+      "repeat": 1,
+      "seed": 26002,
+      "scope": "SOLO",
+      "workers": [
+        {
+          "worker_id": "w0",
+          "plan_name": "cpu-lean",
+          "device": {
+            "index": 0,
+            "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+            "pci_bus_id": "00000000:01:00.0",
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "count": 1,
+            "driver": "546.30",
+            "driver_model": "WDDM",
+            "vram_capacity_bytes": 6442450944,
+            "vram_free_bytes_before_context": 6301941760
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "normal-solo-r1",
+      "condition": "normal-solo",
+      "repeat": 1,
+      "seed": 26002,
+      "scope": "SOLO",
+      "workers": [
+        {
+          "worker_id": "w0",
+          "plan_name": "normal",
+          "device": {
+            "index": 0,
+            "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+            "pci_bus_id": "00000000:01:00.0",
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "count": 1,
+            "driver": "546.30",
+            "driver_model": "WDDM",
+            "vram_capacity_bytes": 6442450944,
+            "vram_free_bytes_before_context": 6301941760
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "normal-solo-r2",
+      "condition": "normal-solo",
+      "repeat": 2,
+      "seed": 26003,
+      "scope": "SOLO",
+      "workers": [
+        {
+          "worker_id": "w0",
+          "plan_name": "normal",
+          "device": {
+            "index": 0,
+            "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+            "pci_bus_id": "00000000:01:00.0",
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "count": 1,
+            "driver": "546.30",
+            "driver_model": "WDDM",
+            "vram_capacity_bytes": 6442450944,
+            "vram_free_bytes_before_context": 6301941760
+          }
+        }
+      ]
+    },
+    {
+      "group_id": "cpu-lean-solo-r2",
+      "condition": "cpu-lean-solo",
+      "repeat": 2,
+      "seed": 26003,
+      "scope": "SOLO",
+      "workers": [
+        {
+          "worker_id": "w0",
+          "plan_name": "cpu-lean",
+          "device": {
+            "index": 0,
+            "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+            "pci_bus_id": "00000000:01:00.0",
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "count": 1,
+            "driver": "546.30",
+            "driver_model": "WDDM",
+            "vram_capacity_bytes": 6442450944,
+            "vram_free_bytes_before_context": 6301941760
+          }
+        }
+      ]
+    }
+  ],
+  "outcomes": {
+    "normal-solo-r0": "COMPLETE",
+    "cpu-lean-solo-r0": "COMPLETE",
+    "cpu-lean-solo-r1": "COMPLETE",
+    "normal-solo-r1": "COMPLETE",
+    "normal-solo-r2": "COMPLETE",
+    "cpu-lean-solo-r2": "COMPLETE"
+  }
+}

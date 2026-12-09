@@ -1,0 +1,64 @@
+{
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.9",
+  "logical_cpu_count": 16,
+  "cpu_affinity": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+  ],
+  "total_ram_bytes": 14702026752,
+  "available_ram_bytes": 3135717376,
+  "packages": {
+    "torch": "2.7.1+cu118",
+    "torchvision": "0.22.1+cu118",
+    "numpy": "2.3.4",
+    "Pillow": "12.0.0",
+    "psutil": "7.1.3",
+    "jsonschema": "4.25.1",
+    "filelock": "4.2.4",
+    "networkx": "3.7",
+    "fsspec": "2026.9.0",
+    "sympy": "1.14.0"
+  },
+  "gpu_inventory": {
+    "devices": [
+      {
+        "index": 0,
+        "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "pci_bus_id": "00000000:01:00.0",
+        "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "count": 1,
+        "driver": "546.30",
+        "driver_model": "WDDM",
+        "vram_capacity_bytes": 6442450944,
+        "vram_free_bytes_before_context": 6301941760
+      }
+    ],
+    "error": null
+  },
+  "dataset": {
+    "dataset": "CIFAR-10",
+    "split": "train",
+    "member": "cifar-10-batches-bin/data_batch_1.bin",
+    "rows": 10000,
+    "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+    "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+    "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5"
+  },
+  "control_platform": "WINDOWS_JOB_OBJECT",
+  "cuda_runtime": null
+}

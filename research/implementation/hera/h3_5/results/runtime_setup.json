@@ -1,0 +1,13 @@
+{
+  "data_class": "RUNTIME_SETUP_PROVENANCE",
+  "environment": "Dedicated H3.5 Windows Python 3.13 venv on D drive",
+  "existing_data": "Reused a local verified CIFAR-10 binary archive with byte identity to H2.6",
+  "official_index": "https://download.pytorch.org/whl/cu118",
+  "torch": {
+    "filename": "torch-2.7.1+cu118-cp313-cp313-win_amd64.whl",
+    "bytes": 2817175599,
+    "verified_sha256": "3122e59a5fe4e9ee991e7ad4e7002afa549b2873e421759df6454f20f53a6c74"
+  },
+  "torchvision": "0.22.1+cu118",
+  "details": "Pinned torch and torchvision CUDA wheels; exact resolved versions and CUDA functionality recorded in cuda_environment.json."
+}

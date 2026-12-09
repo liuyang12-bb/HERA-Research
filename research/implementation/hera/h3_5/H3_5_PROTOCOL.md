@@ -36,4 +36,4 @@ $out = Join-Path $scratch 'h35-repro'
 & $py -B -m experiments.hera.h3_5.replay --profiles "$out\profiles.json" --out "$out\replay.json"
 ```
 
-最后一条需要已验证的 normal/lean 单跑画像；无可用 GPU 时，环境探测、离线历史重算、控制探针、schema 校验和 CPU-only 测试仍可独立运行。
+最后一条需要已验证的 normal/lean 单跑画像。无可用 GPU 时，环境探测、离线历史重算、控制探针、schema 校验和 CPU-only 测试仍可独立运行。

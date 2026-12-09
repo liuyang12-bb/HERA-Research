@@ -1,0 +1,231 @@
+{
+  "source": "HISTORICAL_H2_6_MEASURED_TRAINING_ARCHIVE",
+  "archive": "A/calibration.jsonl.gz",
+  "sha256": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829",
+  "window": "2 warmup plus 7 steady steps; source configuration uses the H2.6 native Job caps",
+  "pairs": [
+    {
+      "repeat": 0,
+      "normal": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q4000-r0",
+        "seed": 26001,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.24726364285535446,
+        "steady_wall_s": 1.7399184000096284,
+        "cpu_seconds": 3.75,
+        "job_commit_peak_bytes": 2107482112,
+        "rss_peak_bytes": 875724800
+      },
+      "cpu_lean": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r0",
+        "seed": 26001,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.229001985717332,
+        "steady_wall_s": 1.6116411000257358,
+        "cpu_seconds": 3.5,
+        "job_commit_peak_bytes": 2107068416,
+        "rss_peak_bytes": 878268416
+      },
+      "lean_over_normal_wall": 0.926273956305547,
+      "lean_minus_normal_step_s": -0.01826165713802247
+    },
+    {
+      "repeat": 1,
+      "normal": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q4000-r1",
+        "seed": 26002,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.23092648570725163,
+        "steady_wall_s": 1.6268163000058848,
+        "cpu_seconds": 3.546875,
+        "job_commit_peak_bytes": 2109116416,
+        "rss_peak_bytes": 874582016
+      },
+      "cpu_lean": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r1",
+        "seed": 26002,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.2542983714208406,
+        "steady_wall_s": 1.7896782000025269,
+        "cpu_seconds": 3.875,
+        "job_commit_peak_bytes": 2107940864,
+        "rss_peak_bytes": 875405312
+      },
+      "lean_over_normal_wall": 1.100110811525587,
+      "lean_minus_normal_step_s": 0.023371885713588975
+    },
+    {
+      "repeat": 2,
+      "normal": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q4000-r2",
+        "seed": 26003,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.24576998571033723,
+        "steady_wall_s": 1.7302330000093207,
+        "cpu_seconds": 3.953125,
+        "job_commit_peak_bytes": 2107076608,
+        "rss_peak_bytes": 875696128
+      },
+      "cpu_lean": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r2",
+        "seed": 26003,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.24774362857403634,
+        "steady_wall_s": 1.745272100000875,
+        "cpu_seconds": 3.828125,
+        "job_commit_peak_bytes": 2105151488,
+        "rss_peak_bytes": 874627072
+      },
+      "lean_over_normal_wall": 1.0086919507323426,
+      "lean_minus_normal_step_s": 0.00197364286369911
+    },
+    {
+      "repeat": 3,
+      "normal": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q4000-r3",
+        "seed": 26004,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.24397644285844372,
+        "steady_wall_s": 1.7174940000113565,
+        "cpu_seconds": 3.703125,
+        "job_commit_peak_bytes": 2108096512,
+        "rss_peak_bytes": 873967616
+      },
+      "cpu_lean": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r3",
+        "seed": 26004,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.24753195713856257,
+        "steady_wall_s": 1.743192399997497,
+        "cpu_seconds": 3.75,
+        "job_commit_peak_bytes": 2108649472,
+        "rss_peak_bytes": 880209920
+      },
+      "lean_over_normal_wall": 1.0149627305748785,
+      "lean_minus_normal_step_s": 0.0035555142801188544
+    },
+    {
+      "repeat": 4,
+      "normal": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q4000-r4",
+        "seed": 26005,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:ac9ede15ee2522055b33227973016861026412c8e87f574ff67d9032e286532b",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.2424978571445016,
+        "steady_wall_s": 1.7075430999975652,
+        "cpu_seconds": 3.671875,
+        "job_commit_peak_bytes": 2107822080,
+        "rss_peak_bytes": 878268416
+      },
+      "cpu_lean": {
+        "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r4",
+        "seed": 26005,
+        "binding": {
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+          "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890"
+        },
+        "gpu_uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+        "dataset_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+        "measured_steps": 7,
+        "step_mean_s": 0.24978899999821028,
+        "steady_wall_s": 1.7580875999992713,
+        "cpu_seconds": 3.75,
+        "job_commit_peak_bytes": 2106716160,
+        "rss_peak_bytes": 876462080
+      },
+      "lean_over_normal_wall": 1.0296007169609822,
+      "lean_minus_normal_step_s": 0.0072911428537086875
+    }
+  ],
+  "medians": {
+    "normal": {
+      "step_mean_s": 0.24397644285844372,
+      "steady_wall_s": 1.7174940000113565,
+      "cpu_seconds": 3.703125,
+      "job_commit_peak_bytes": 2107822080,
+      "rss_peak_bytes": 875696128
+    },
+    "cpu_lean": {
+      "step_mean_s": 0.24774362857403634,
+      "steady_wall_s": 1.745272100000875,
+      "cpu_seconds": 3.75,
+      "job_commit_peak_bytes": 2107068416,
+      "rss_peak_bytes": 876462080
+    }
+  },
+  "median_paired_wall_ratio": 1.0149627305748785,
+  "median_paired_step_delta_s": 0.0035555142801188544
+}

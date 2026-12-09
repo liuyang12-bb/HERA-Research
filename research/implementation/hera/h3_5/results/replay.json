@@ -1,0 +1,293 @@
+{
+  "data_class": "SINGLE_GPU_SERIAL_SIMULATION_WITH_MEASURED_SOLO_TIMINGS",
+  "certified_deployment_dry_check": {
+    "normal": {
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "status": "UNKNOWN",
+          "code": "DEMAND_UNCERTIFIED",
+          "subject": "cpu/0",
+          "reason": "Need a certified millicores upper bound (UNKNOWN, millicores)",
+          "requested": null,
+          "available": null
+        },
+        {
+          "status": "UNKNOWN",
+          "code": "DEMAND_UNCERTIFIED",
+          "subject": "ram/0",
+          "reason": "Need a certified host_ram_bytes upper bound (UNKNOWN, host_ram_bytes)",
+          "requested": null,
+          "available": null
+        },
+        {
+          "status": "UNKNOWN",
+          "code": "VRAM_DEMAND_UNCERTIFIED",
+          "subject": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "reason": "Missing certified GPU VRAM upper bound",
+          "requested": null,
+          "available": null
+        }
+      ]
+    },
+    "cpu-lean": {
+      "status": "UNKNOWN",
+      "checks": [
+        {
+          "status": "UNKNOWN",
+          "code": "DEMAND_UNCERTIFIED",
+          "subject": "cpu/0",
+          "reason": "Need a certified millicores upper bound (UNKNOWN, millicores)",
+          "requested": null,
+          "available": null
+        },
+        {
+          "status": "UNKNOWN",
+          "code": "DEMAND_UNCERTIFIED",
+          "subject": "ram/0",
+          "reason": "Need a certified host_ram_bytes upper bound (UNKNOWN, host_ram_bytes)",
+          "requested": null,
+          "available": null
+        },
+        {
+          "status": "UNKNOWN",
+          "code": "VRAM_DEMAND_UNCERTIFIED",
+          "subject": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "reason": "Missing certified GPU VRAM upper bound",
+          "requested": null,
+          "available": null
+        }
+      ]
+    }
+  },
+  "reservation_contract": {
+    "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c": {
+      "data_class": "EXPLICIT_SIMULATION_RESERVATION",
+      "observed_placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+      "cpu_millicores": 1926,
+      "host_ram_bytes": 885899264,
+      "vram_bytes": 335544320,
+      "basis": {
+        "cpu_millicores": "Ceiling of largest observed average CPU seconds per second times 1000 as a simulated CPU rate",
+        "host_ram_bytes": "Largest observed sampled tree working set as a simulated memory claim",
+        "vram_bytes": "Largest observed PyTorch reserved bytes as a simulated allocator-only claim"
+      }
+    },
+    "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb": {
+      "data_class": "EXPLICIT_SIMULATION_RESERVATION",
+      "observed_placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+      "cpu_millicores": 1957,
+      "host_ram_bytes": 882524160,
+      "vram_bytes": 335544320,
+      "basis": {
+        "cpu_millicores": "Ceiling of largest observed average CPU seconds per second times 1000 as a simulated CPU rate",
+        "host_ram_bytes": "Largest observed sampled tree working set as a simulated memory claim",
+        "vram_bytes": "Largest observed PyTorch reserved bytes as a simulated allocator-only claim"
+      }
+    }
+  },
+  "simulation_plan_mapping": {
+    "sha256:9b8915256efe3953b6e7e9375009e72acaecdcdaeddc618ec29711a45df4263b": {
+      "measured_plan_id": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+      "strategy": "normal",
+      "gpu_count": 1
+    },
+    "sha256:8778e69d1b33504350c86a6b8980eb0fa1438cc0b3ff3a6e55b2e90377ff9db7": {
+      "measured_plan_id": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+      "strategy": "cpu-lean",
+      "gpu_count": 1
+    }
+  },
+  "cohort": {
+    "submitted": 2,
+    "started": 2,
+    "completed": 2,
+    "admission_rate": 1.0,
+    "mean_jct": 20.65729485,
+    "makespan": 27.5430598,
+    "termination": "COMPLETE",
+    "reservation": {
+      "GPU_SLOT": 1.0,
+      "CPU": 0.24462499999999998,
+      "HOST_RAM": 0.20547866821289062
+    },
+    "cache": {
+      "feasibility_hits": 0,
+      "feasibility_misses": 4,
+      "candidate_hits": 2,
+      "candidate_misses": 2,
+      "fragmentation_hits": 0,
+      "fragmentation_misses": 0
+    },
+    "rounds": 2
+  },
+  "jobs": [
+    {
+      "job": "job-0",
+      "arrival": 0,
+      "start": 0,
+      "finished": 13.7715299,
+      "plan": "sha256:9b8915256efe3953b6e7e9375009e72acaecdcdaeddc618ec29711a45df4263b",
+      "placement": "sha256:1a321ae24d14bbdc011aa00d3e02d18b01453ab369aed94e4f14c7f188acee93",
+      "nodes_and_gpus": [
+        [
+          "n0",
+          [
+            "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8"
+          ]
+        ]
+      ],
+      "jct": 13.7715299
+    },
+    {
+      "job": "job-1",
+      "arrival": 0,
+      "start": 13.7715299,
+      "finished": 27.5430598,
+      "plan": "sha256:9b8915256efe3953b6e7e9375009e72acaecdcdaeddc618ec29711a45df4263b",
+      "placement": "sha256:1a321ae24d14bbdc011aa00d3e02d18b01453ab369aed94e4f14c7f188acee93",
+      "nodes_and_gpus": [
+        [
+          "n0",
+          [
+            "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8"
+          ]
+        ]
+      ],
+      "jct": 27.5430598
+    }
+  ],
+  "rounds": [
+    {
+      "at": 0,
+      "scheduler_wall_ns": 1340200,
+      "scheduler_cpu_ns": 0,
+      "arrived_or_reactivated": 2,
+      "started": 1,
+      "pending": 1,
+      "round_exhaustion": null,
+      "round_evaluated": 2,
+      "decisions": [
+        {
+          "job": "job-0",
+          "status": "STARTED",
+          "complete_search": true,
+          "priority_aged": 0.0,
+          "chosen_plan": "sha256:9b8915256efe3953b6e7e9375009e72acaecdcdaeddc618ec29711a45df4263b",
+          "chosen_placement": "sha256:1a321ae24d14bbdc011aa00d3e02d18b01453ab369aed94e4f14c7f188acee93",
+          "nodes": [
+            "n0"
+          ],
+          "plans_available": 2,
+          "plans_omitted": 0,
+          "feasible": 2,
+          "evaluated_gate_rejections": {},
+          "feasibility_calls": 2,
+          "node_candidates": 2,
+          "nodes_retained": 2,
+          "nodes_unknown": 0,
+          "placement_branches": 2,
+          "branch_prunes": 0,
+          "dropped_node_sample": [],
+          "unknown": 0,
+          "fragmentation_calls": 0,
+          "fragmentation_limited": 0,
+          "limits": [],
+          "concrete_unexplored_upper_bound": 0,
+          "first_feasible_ns": 479200,
+          "generation": 0,
+          "score_lower_bound": 1.0,
+          "profile_lookup_ns": 2600,
+          "node_search_ns": 186900,
+          "enumeration_ns": 71300,
+          "feasibility_ns": 271800,
+          "fragmentation_ns": 0,
+          "ranking_ns": 32500
+        },
+        {
+          "job": "job-1",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "complete_search": true,
+          "priority_aged": 0.0,
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "nodes": [],
+          "plans_available": 2,
+          "plans_omitted": 0,
+          "feasible": 0,
+          "evaluated_gate_rejections": {},
+          "feasibility_calls": 0,
+          "node_candidates": 0,
+          "nodes_retained": 0,
+          "nodes_unknown": 0,
+          "placement_branches": 0,
+          "branch_prunes": 2,
+          "dropped_node_sample": [],
+          "unknown": 0,
+          "fragmentation_calls": 0,
+          "fragmentation_limited": 0,
+          "limits": [],
+          "concrete_unexplored_upper_bound": 0,
+          "first_feasible_ns": null,
+          "generation": 2,
+          "score_lower_bound": null,
+          "profile_lookup_ns": 1700,
+          "node_search_ns": 93900,
+          "enumeration_ns": 7200,
+          "feasibility_ns": 0,
+          "fragmentation_ns": 0,
+          "ranking_ns": 0
+        }
+      ]
+    },
+    {
+      "at": 13.7715299,
+      "scheduler_wall_ns": 547700,
+      "scheduler_cpu_ns": 0,
+      "arrived_or_reactivated": 1,
+      "started": 1,
+      "pending": 0,
+      "round_exhaustion": null,
+      "round_evaluated": 2,
+      "decisions": [
+        {
+          "job": "job-1",
+          "status": "STARTED",
+          "complete_search": true,
+          "priority_aged": 0.6885764950000001,
+          "chosen_plan": "sha256:9b8915256efe3953b6e7e9375009e72acaecdcdaeddc618ec29711a45df4263b",
+          "chosen_placement": "sha256:1a321ae24d14bbdc011aa00d3e02d18b01453ab369aed94e4f14c7f188acee93",
+          "nodes": [
+            "n0"
+          ],
+          "plans_available": 2,
+          "plans_omitted": 0,
+          "feasible": 2,
+          "evaluated_gate_rejections": {},
+          "feasibility_calls": 2,
+          "node_candidates": 2,
+          "nodes_retained": 2,
+          "nodes_unknown": 0,
+          "placement_branches": 2,
+          "branch_prunes": 0,
+          "dropped_node_sample": [],
+          "unknown": 0,
+          "fragmentation_calls": 0,
+          "fragmentation_limited": 0,
+          "limits": [],
+          "concrete_unexplored_upper_bound": 0,
+          "first_feasible_ns": 204800,
+          "generation": 3,
+          "score_lower_bound": 1.0,
+          "profile_lookup_ns": 900,
+          "node_search_ns": 105600,
+          "enumeration_ns": 29900,
+          "feasibility_ns": 164900,
+          "fragmentation_ns": 0,
+          "ranking_ns": 13600
+        }
+      ]
+    }
+  ],
+  "scope": "Two serial jobs on one modeled slot. No pair timing or co-placement effect is inferred."
+}

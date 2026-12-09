@@ -1,0 +1,450 @@
+{
+  "group_id": "control-probe",
+  "condition": "two-worker-control",
+  "repeat": 0,
+  "seed": 26001,
+  "scope": "CPU_FUNCTIONAL_PROBE",
+  "source_class": "CPU_CONTROL_FUNCTIONAL_TEST",
+  "status": "COMPLETE",
+  "preflight": {
+    "unix_ns": 1796820310051191600,
+    "monotonic_ns": 16646875619300
+  },
+  "available_before_bytes": 3062280192,
+  "barrier_release": {
+    "unix_ns": 1796820310651430500,
+    "monotonic_ns": 16647475858300
+  },
+  "parent_control": {
+    "unit": "windows_job_cycle_basis_points",
+    "requested_bp": 4000,
+    "readback_bp": 4000,
+    "commit_limit_bytes": 6442450944,
+    "ambient_job_before_attach": true,
+    "ambient_immediate_cpu_rate": {
+      "flags": 0,
+      "raw_rate": 0
+    },
+    "basis": "AMBIENT_JOB_CHAIN",
+    "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS"
+  },
+  "parent_samples": [
+    {
+      "at": {
+        "unix_ns": 1796820310086045400,
+        "monotonic_ns": 16646910474100
+      },
+      "system_available_bytes": 3061211136,
+      "cpu_seconds": 0.390625,
+      "job_commit_peak_bytes": 21725184,
+      "active_processes": 4,
+      "lifetime_processes": 4
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310136950100,
+        "monotonic_ns": 16646961378500
+      },
+      "system_available_bytes": 3054768128,
+      "cpu_seconds": 0.453125,
+      "job_commit_peak_bytes": 28581888,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310187774800,
+        "monotonic_ns": 16647012203200
+      },
+      "system_available_bytes": 3042660352,
+      "cpu_seconds": 0.546875,
+      "job_commit_peak_bytes": 37679104,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310238674900,
+        "monotonic_ns": 16647063104000
+      },
+      "system_available_bytes": 3042177024,
+      "cpu_seconds": 0.65625,
+      "job_commit_peak_bytes": 41234432,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310289643200,
+        "monotonic_ns": 16647114071600
+      },
+      "system_available_bytes": 3041685504,
+      "cpu_seconds": 0.71875,
+      "job_commit_peak_bytes": 45293568,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310340787500,
+        "monotonic_ns": 16647165216200
+      },
+      "system_available_bytes": 3031859200,
+      "cpu_seconds": 0.796875,
+      "job_commit_peak_bytes": 48205824,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310391826500,
+        "monotonic_ns": 16647216255000
+      },
+      "system_available_bytes": 3025571840,
+      "cpu_seconds": 0.859375,
+      "job_commit_peak_bytes": 52256768,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310442927100,
+        "monotonic_ns": 16647267355700
+      },
+      "system_available_bytes": 3026706432,
+      "cpu_seconds": 0.953125,
+      "job_commit_peak_bytes": 54427648,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310494025900,
+        "monotonic_ns": 16647318454300
+      },
+      "system_available_bytes": 3026554880,
+      "cpu_seconds": 1.0625,
+      "job_commit_peak_bytes": 57405440,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310545144800,
+        "monotonic_ns": 16647369573100
+      },
+      "system_available_bytes": 3018756096,
+      "cpu_seconds": 1.109375,
+      "job_commit_peak_bytes": 60313600,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310595945400,
+        "monotonic_ns": 16647420373800
+      },
+      "system_available_bytes": 3014930432,
+      "cpu_seconds": 1.1875,
+      "job_commit_peak_bytes": 62173184,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310646608900,
+        "monotonic_ns": 16647471036900
+      },
+      "system_available_bytes": 3017920512,
+      "cpu_seconds": 1.234375,
+      "job_commit_peak_bytes": 63508480,
+      "active_processes": 7,
+      "lifetime_processes": 7
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310703305000,
+        "monotonic_ns": 16647527733200
+      },
+      "system_available_bytes": 3017240576,
+      "cpu_seconds": 1.28125,
+      "job_commit_peak_bytes": 67465216,
+      "active_processes": 11,
+      "lifetime_processes": 11
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310753959800,
+        "monotonic_ns": 16647578388100
+      },
+      "system_available_bytes": 3010469888,
+      "cpu_seconds": 1.375,
+      "job_commit_peak_bytes": 78381056,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310804826900,
+        "monotonic_ns": 16647629255600
+      },
+      "system_available_bytes": 3002929152,
+      "cpu_seconds": 1.484375,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310855741700,
+        "monotonic_ns": 16647680171400
+      },
+      "system_available_bytes": 3002953728,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310906830300,
+        "monotonic_ns": 16647731259300
+      },
+      "system_available_bytes": 3002953728,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820310957557900,
+        "monotonic_ns": 16647781986500
+      },
+      "system_available_bytes": 3002884096,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820311008303200,
+        "monotonic_ns": 16647832731500
+      },
+      "system_available_bytes": 3002884096,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820311059952400,
+        "monotonic_ns": 16647884381200
+      },
+      "system_available_bytes": 3005595648,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820311110868900,
+        "monotonic_ns": 16647935297700
+      },
+      "system_available_bytes": 3005526016,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820311161679200,
+        "monotonic_ns": 16647986108400
+      },
+      "system_available_bytes": 3005526016,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820311212556500,
+        "monotonic_ns": 16648036985200
+      },
+      "system_available_bytes": 3004989440,
+      "cpu_seconds": 1.546875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 13,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820311263540600,
+        "monotonic_ns": 16648087968700
+      },
+      "system_available_bytes": 3015241728,
+      "cpu_seconds": 1.625,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 7,
+      "lifetime_processes": 13
+    },
+    {
+      "at": {
+        "unix_ns": 1796820311314312900,
+        "monotonic_ns": 16648138741600
+      },
+      "system_available_bytes": 3045990400,
+      "cpu_seconds": 1.6875,
+      "job_commit_peak_bytes": 79323136,
+      "active_processes": 1,
+      "lifetime_processes": 13
+    }
+  ],
+  "workers": [
+    {
+      "source_class": "CPU_CONTROL_FUNCTIONAL_TEST",
+      "phases": {
+        "steady_start": {
+          "unix_ns": 1796820310661830800,
+          "monotonic_ns": 16647486260200
+        },
+        "steady_end": {
+          "unix_ns": 1796820311248206100,
+          "monotonic_ns": 16648072634900
+        }
+      },
+      "child_control": {
+        "cpu_value": 10000,
+        "cpu_unit": "windows_job_cycle_basis_points",
+        "memory_limit_bytes": 4294967296,
+        "memory_kind": "windows_job_commit_limit"
+      },
+      "descendant_in_child_job": true,
+      "accounting": {
+        "cpu_seconds": 0.53125,
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "limit_memory_peak": 26734592,
+        "numa_bytes": null,
+        "scope": "WINDOWS_JOB_OBJECT",
+        "memory_accounting": "Windows job peak committed bytes"
+      }
+    },
+    {
+      "source_class": "CPU_CONTROL_FUNCTIONAL_TEST",
+      "phases": {
+        "steady_start": {
+          "unix_ns": 1796820310655900000,
+          "monotonic_ns": 16647480328900
+        },
+        "steady_end": {
+          "unix_ns": 1796820311251648000,
+          "monotonic_ns": 16648076076800
+        }
+      },
+      "child_control": {
+        "cpu_value": 5000,
+        "cpu_unit": "windows_job_cycle_basis_points",
+        "memory_limit_bytes": 4294967296,
+        "memory_kind": "windows_job_commit_limit"
+      },
+      "descendant_in_child_job": true,
+      "accounting": {
+        "cpu_seconds": 0.59375,
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "limit_memory_peak": 28315648,
+        "numa_bytes": null,
+        "scope": "WINDOWS_JOB_OBJECT",
+        "memory_accounting": "Windows job peak committed bytes"
+      }
+    }
+  ],
+  "attempts": [
+    {
+      "worker_id": "w0",
+      "device_uuid": "functional-slot-0",
+      "return_code": 0,
+      "ready": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "child_control": {
+          "cpu_value": 10000,
+          "cpu_unit": "windows_job_cycle_basis_points",
+          "memory_limit_bytes": 4294967296,
+          "memory_kind": "windows_job_commit_limit"
+        },
+        "gpu_uuid": "functional-slot-0"
+      },
+      "stdout": "",
+      "failure_trace": null,
+      "partial_success": null
+    },
+    {
+      "worker_id": "w1",
+      "device_uuid": "functional-slot-1",
+      "return_code": 0,
+      "ready": {
+        "affinity": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7
+        ],
+        "child_control": {
+          "cpu_value": 5000,
+          "cpu_unit": "windows_job_cycle_basis_points",
+          "memory_limit_bytes": 4294967296,
+          "memory_kind": "windows_job_commit_limit"
+        },
+        "gpu_uuid": "functional-slot-1"
+      },
+      "stdout": "",
+      "failure_trace": null,
+      "partial_success": null
+    }
+  ],
+  "error": null,
+  "parent_at_barrier": {
+    "cpu_seconds": 1.234375,
+    "job_commit_peak_bytes": 63508480,
+    "active_processes": 7,
+    "lifetime_processes": 7
+  },
+  "parent_after_exit": {
+    "cpu_seconds": 1.6875,
+    "job_commit_peak_bytes": 79323136,
+    "active_processes": 1,
+    "lifetime_processes": 13
+  },
+  "parent_cpu_seconds_after_barrier_until_exit": 0.453125,
+  "parent_job_commit_peak_bytes": 79323136,
+  "overlap": {
+    "start_skew_s": 0.0059313,
+    "overlap_s": 0.5863747,
+    "union_s": 0.5957479,
+    "finishes_relative_to_first_start_s": [
+      0.592306,
+      0.5957479
+    ]
+  },
+  "supervisor_stdout": "",
+  "supervisor_return_code": 0
+}
