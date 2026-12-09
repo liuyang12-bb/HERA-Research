@@ -1,0 +1,5020 @@
+{
+  "active_leases_at_end": [],
+  "budget_mode": "deterministic_replay",
+  "claims_at_end": {},
+  "cohort": {
+    "cpu_millicore_seconds": 4785257.949829102,
+    "first_start_s": 0,
+    "first_wave_jobs": 4,
+    "gpu_seconds": 1595.0859832763672,
+    "host_ram_byte_seconds": 15414394798080.0,
+    "occupancy_events": [
+      {
+        "at_s": 0.0,
+        "cpu_m": 12000,
+        "gpu_count": 4,
+        "host_ram_bytes": 38654705664,
+        "running_jobs": 4
+      },
+      {
+        "at_s": 132.92383193969727,
+        "cpu_m": 12000,
+        "gpu_count": 4,
+        "host_ram_bytes": 38654705664,
+        "running_jobs": 4
+      },
+      {
+        "at_s": 265.84766387939453,
+        "cpu_m": 12000,
+        "gpu_count": 4,
+        "host_ram_bytes": 38654705664,
+        "running_jobs": 4
+      },
+      {
+        "at_s": 398.7714958190918,
+        "cpu_m": 0,
+        "gpu_count": 0,
+        "host_ram_bytes": 0,
+        "running_jobs": 0
+      }
+    ],
+    "peak": {
+      "cpu_m": 12000,
+      "gpu_count": 4,
+      "host_ram_bytes": 38654705664,
+      "running_jobs": 4
+    },
+    "plan_counts": {
+      "published-1gpu": 12
+    },
+    "started_at_zero": 4
+  },
+  "condition": "cpu-pressure",
+  "data_class": "SYNTHETIC_HOST_BOTTLENECK_WITH_PUBLIC_STEP_TIMES",
+  "diagnostics": {
+    "mode": "off",
+    "records": 0,
+    "sample_limits": null
+  },
+  "incomplete_waiting_reasons": {},
+  "integral_observation_end_s": 398.7714958190918,
+  "jobs": [
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n0/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 0,
+        "node": "n0",
+        "placement_id": "sha256:e54774276d7119b8bb09d681d77f644f1bb5d2cf9d96e86cbf7b29e25ba988ff",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j00",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n1/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 1,
+        "node": "n1",
+        "placement_id": "sha256:076bf60641d16696413f412fd3becb236ee01d713a9da55d7212496c4fa9afd3",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j01",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n2/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 2,
+        "node": "n2",
+        "placement_id": "sha256:eb2e8c74911e90cfe5a930302f0f61c2a29581be3730d81c22346e6b9f4626ec",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j02",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n3/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 3,
+        "node": "n3",
+        "placement_id": "sha256:a86eac3ebbe1e8d6c7739ab2065544162e3c17834130a20185523f2e088c7946",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j03",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n0/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 0,
+        "node": "n0",
+        "placement_id": "sha256:e54774276d7119b8bb09d681d77f644f1bb5d2cf9d96e86cbf7b29e25ba988ff",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j04",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n1/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 1,
+        "node": "n1",
+        "placement_id": "sha256:076bf60641d16696413f412fd3becb236ee01d713a9da55d7212496c4fa9afd3",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j05",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n2/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 2,
+        "node": "n2",
+        "placement_id": "sha256:eb2e8c74911e90cfe5a930302f0f61c2a29581be3730d81c22346e6b9f4626ec",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j06",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n3/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 3,
+        "node": "n3",
+        "placement_id": "sha256:a86eac3ebbe1e8d6c7739ab2065544162e3c17834130a20185523f2e088c7946",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j07",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n0/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 0,
+        "node": "n0",
+        "placement_id": "sha256:e54774276d7119b8bb09d681d77f644f1bb5d2cf9d96e86cbf7b29e25ba988ff",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j08",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n1/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 1,
+        "node": "n1",
+        "placement_id": "sha256:076bf60641d16696413f412fd3becb236ee01d713a9da55d7212496c4fa9afd3",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j09",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n2/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 2,
+        "node": "n2",
+        "placement_id": "sha256:eb2e8c74911e90cfe5a930302f0f61c2a29581be3730d81c22346e6b9f4626ec",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j10",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n3/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 3,
+        "node": "n3",
+        "placement_id": "sha256:a86eac3ebbe1e8d6c7739ab2065544162e3c17834130a20185523f2e088c7946",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j11",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    }
+  ],
+  "menu_mode": "common",
+  "metadata": {
+    "allowed_execution_plan_ids": [
+      "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+      "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+      "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+      "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+    ],
+    "allowed_prediction_plan_ids": [
+      "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+      "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+      "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+      "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+    ],
+    "arena_upstream_sha": "87b09e9109158e351803a940ef089b75d581485a",
+    "fallback_order": "after native admissions; FIFO jobs, native plan order, ascending other node ID",
+    "fallback_settings": {
+      "max_candidates_per_job": 6,
+      "max_checks_per_round": 24,
+      "time_budget_ms": null
+    },
+    "migration_budget": 0,
+    "native_functions": [
+      "Scheduler._fit_one_job",
+      "Scheduler._migration_search",
+      "Scheduler._is_alloc_feasible",
+      "Scheduler._get_delta_thr",
+      "Scheduler._place_job"
+    ],
+    "ordering": "arrival FIFO; first shared-feasible native proposal",
+    "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+    "profile_view_version": "h3.1-common-opaque-v1",
+    "running_changes": "EXCLUDED",
+    "shape_selection": "one native fit per visible shape; descending native structured gain",
+    "timing_scope": {
+      "fallback": "nested external same-plan node attempts",
+      "phases": "individual fit calls are nested wall/CPU intervals",
+      "total": "Arena native fit plus shared proposal checks and admission"
+    }
+  },
+  "metrics": {
+    "admission_rate": {
+      "evidence_status": "SIMULATED",
+      "source": "first allocation / submitted",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": 1.0
+    },
+    "completed_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "native completion events",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "job",
+      "value": 12
+    },
+    "cpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger CPU integral / capacity-time",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": 0.75
+    },
+    "gpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger GPU_SLOT integral / capacity-time",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": 0.5
+    },
+    "makespan": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 398.7714958190918
+    },
+    "mean_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 265.84766387939453
+    },
+    "mean_waiting": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 132.92383193969727
+    },
+    "p50_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 265.84766387939453
+    },
+    "p95_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 398.7714958190918
+    },
+    "p99_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "s",
+      "value": 398.7714958190918
+    },
+    "ram_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger HOST_RAM integral / capacity-time",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ratio",
+      "value": 0.28125
+    },
+    "scheduler_cpu_time": {
+      "evidence_status": "MEASURED",
+      "source": "Arena native fit plus shared proposal checks and admission; Python process CPU time including native in-process solver",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ns",
+      "value": 46875000
+    },
+    "scheduler_wall_time": {
+      "evidence_status": "MEASURED",
+      "source": "Arena native fit plus shared proposal checks and admission; elapsed wall clock",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "ns",
+      "value": 41385000
+    },
+    "started_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "first nonempty native allocations",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "job",
+      "value": 12
+    },
+    "submitted_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "submitted envelope count",
+      "supported_systems": [
+        "arena"
+      ],
+      "unit": "job",
+      "value": 12
+    }
+  },
+  "mode": "arena-common",
+  "name": "deterministic_replay--cpu-pressure--arena-common",
+  "never_submitted_before_stop": [],
+  "policy": "Arena-Crius-admission + bounded-node-fallback",
+  "raw_reservation_integrals": {
+    "CPU": 4785257.949829102,
+    "GPU_SLOT": 1595.0859832763672,
+    "HOST_RAM": 15414394798080.0
+  },
+  "retry_events_s": [],
+  "round_log": {
+    "mode": "bounded",
+    "sample_limit": 4
+  },
+  "rounds": [
+    {
+      "arrivals": [
+        "j00",
+        "j01",
+        "j02",
+        "j03",
+        "j04",
+        "j05",
+        "j06",
+        "j07",
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ],
+      "at": 0,
+      "completions": [],
+      "decisions": [
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n0/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 0,
+                "node": "n0",
+                "placement_id": "sha256:e54774276d7119b8bb09d681d77f644f1bb5d2cf9d96e86cbf7b29e25ba988ff",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j00",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j00",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 1715500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j00",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g0",
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 447900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n1"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n1/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 1,
+                "node": "n1",
+                "placement_id": "sha256:076bf60641d16696413f412fd3becb236ee01d713a9da55d7212496c4fa9afd3",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j01",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j01",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n1": [
+                  "n1/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 727900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j01",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n1": [
+                  "n1/g0",
+                  "n1/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 337500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n2"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n2/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 2,
+                "node": "n2",
+                "placement_id": "sha256:eb2e8c74911e90cfe5a930302f0f61c2a29581be3730d81c22346e6b9f4626ec",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j02",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j02",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n2": [
+                  "n2/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 360000,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j02",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n2": [
+                  "n2/g0",
+                  "n2/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 310900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n3"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n3/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 3,
+                "node": "n3",
+                "placement_id": "sha256:a86eac3ebbe1e8d6c7739ab2065544162e3c17834130a20185523f2e088c7946",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j03",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j03",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n3": [
+                  "n3/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 327000,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j03",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n3": [
+                  "n3/g0",
+                  "n3/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 362400,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j04",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j04",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 350500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j04",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 443500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j05",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j05",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 328200,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j05",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 470200,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j06",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j06",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 424100,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j06",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 437300,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j07",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j07",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 376700,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j07",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 383100,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j08",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j08",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 302300,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j08",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 375800,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j09",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j09",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 297200,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j09",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 372700,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j10",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j10",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 374300,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j10",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 415700,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j11",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j11",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 305500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j11",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 473900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        }
+      ],
+      "fallback": {
+        "attempts": [
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j04",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j04",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j04",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j05",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j05",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j05",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j06",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j06",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j06",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j07",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j07",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j07",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j08",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j08",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j08",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j09",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j09",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j09",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j10",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j10",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j10",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j11",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j11",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j11",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          }
+        ],
+        "checks": 24,
+        "job_limit_hits": [],
+        "retry_needed": false,
+        "round_exhaustion": null,
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 3948900,
+        "seen_skips": 0,
+        "successes": 0,
+        "timing_role": "subphase",
+        "visited_candidates": 24,
+        "visited_jobs": 8
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j00",
+        "j01",
+        "j02",
+        "j03"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 19700000,
+      "waiting_count_after": 8,
+      "waiting_sample_after": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 132.92383193969727,
+      "completions": [
+        "j00",
+        "j01",
+        "j02",
+        "j03"
+      ],
+      "decisions": [
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n0/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 0,
+                "node": "n0",
+                "placement_id": "sha256:e54774276d7119b8bb09d681d77f644f1bb5d2cf9d96e86cbf7b29e25ba988ff",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j04",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j04",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 383500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j04",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g0",
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 313800,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n1"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n1/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 1,
+                "node": "n1",
+                "placement_id": "sha256:076bf60641d16696413f412fd3becb236ee01d713a9da55d7212496c4fa9afd3",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j05",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j05",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n1": [
+                  "n1/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 316300,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j05",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n1": [
+                  "n1/g0",
+                  "n1/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 710400,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n2"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n2/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 2,
+                "node": "n2",
+                "placement_id": "sha256:eb2e8c74911e90cfe5a930302f0f61c2a29581be3730d81c22346e6b9f4626ec",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j06",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j06",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n2": [
+                  "n2/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 514300,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j06",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n2": [
+                  "n2/g0",
+                  "n2/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 454400,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n3"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n3/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 3,
+                "node": "n3",
+                "placement_id": "sha256:a86eac3ebbe1e8d6c7739ab2065544162e3c17834130a20185523f2e088c7946",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j07",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j07",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n3": [
+                  "n3/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 486500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j07",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n3": [
+                  "n3/g0",
+                  "n3/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 15625000,
+              "scheduler_wall_ns": 326300,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j08",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j08",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 317200,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j08",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 401200,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j09",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j09",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 662900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j09",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 762600,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j10",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j10",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 452200,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j10",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 566700,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 1000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 3000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "REJECTED_HARD_GATE"
+            }
+          ],
+          "job": "j11",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j11",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 477800,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": true,
+              "function": "Scheduler._fit_one_job",
+              "job": "j11",
+              "migration_budget_left": 0,
+              "native_fit": false,
+              "native_gain_samples_per_s": null,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    2,
+                    1
+                  ],
+                  "status": "OUTSIDE_VIEW"
+                }
+              ],
+              "proposed_gpu_ids_by_node": {},
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 570800,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "REJECTED_HARD_GATE"
+        }
+      ],
+      "fallback": {
+        "attempts": [
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j08",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j08",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j08",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j09",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j09",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j09",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j10",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j10",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j10",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "gpu_ids": [
+              "n1/g1"
+            ],
+            "job": "j11",
+            "node": "n1",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "gpu_ids": [
+              "n2/g1"
+            ],
+            "job": "j11",
+            "node": "n2",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "gpu_ids": [
+              "n3/g1"
+            ],
+            "job": "j11",
+            "node": "n3",
+            "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          }
+        ],
+        "checks": 12,
+        "job_limit_hits": [],
+        "retry_needed": false,
+        "round_exhaustion": null,
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 3499200,
+        "seen_skips": 0,
+        "successes": 0,
+        "timing_role": "subphase",
+        "visited_candidates": 12,
+        "visited_jobs": 4
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 16379800,
+      "waiting_count_after": 4,
+      "waiting_sample_after": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 265.84766387939453,
+      "completions": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "decisions": [
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n0"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n0/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 0,
+                "node": "n0",
+                "placement_id": "sha256:e54774276d7119b8bb09d681d77f644f1bb5d2cf9d96e86cbf7b29e25ba988ff",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j08",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j08",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 368600,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j08",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n0": [
+                  "n0/g0",
+                  "n0/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 287900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n1"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n1/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 1,
+                "node": "n1",
+                "placement_id": "sha256:076bf60641d16696413f412fd3becb236ee01d713a9da55d7212496c4fa9afd3",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j09",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j09",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n1": [
+                  "n1/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 309100,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j09",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n1": [
+                  "n1/g0",
+                  "n1/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 283200,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n2"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n2/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 2,
+                "node": "n2",
+                "placement_id": "sha256:eb2e8c74911e90cfe5a930302f0f61c2a29581be3730d81c22346e6b9f4626ec",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j10",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j10",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n2": [
+                  "n2/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 310300,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j10",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n2": [
+                  "n2/g0",
+                  "n2/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 283500,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        },
+        {
+          "admission_attempts": [
+            {
+              "checks": [
+                {
+                  "available": 4000,
+                  "code": "CAPACITY_EXCEEDED",
+                  "reason": "Requested amount exceeds currently available capacity",
+                  "requested": 5000,
+                  "status": "FAIL",
+                  "subject": "CPU/n3"
+                }
+              ],
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "status": "REJECTED_HARD_GATE"
+            },
+            {
+              "allocation": {
+                "cpu_m": 3000,
+                "gpu_count": 1,
+                "gpu_ids": [
+                  "n3/g0"
+                ],
+                "host_ram_bytes": 9663676416,
+                "native_node": 3,
+                "node": "n3",
+                "placement_id": "sha256:a86eac3ebbe1e8d6c7739ab2065544162e3c17834130a20185523f2e088c7946",
+                "plan": "bert_760M_128/published-1gpu",
+                "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                "step_s": 13.292383193969727,
+                "vram_bytes": 9663676416
+              },
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j11",
+          "native_proposals": [
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j11",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 9.629574932662862,
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    1
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 13.292383193969727,
+                  "throughput_samples_per_s": 9.629574932662862
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n3": [
+                  "n3/g0"
+                ]
+              },
+              "requested_gpu_count": 1,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 583900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            },
+            {
+              "downgrade_branch_excluded": false,
+              "function": "Scheduler._fit_one_job",
+              "job": "j11",
+              "migration_budget_left": 0,
+              "native_fit": true,
+              "native_gain_samples_per_s": 18.309469096893544,
+              "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+              "profile_queries": [
+                {
+                  "force_opt": false,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                },
+                {
+                  "force_opt": true,
+                  "only_opt": true,
+                  "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+                  "query": [
+                    "bert",
+                    "760M",
+                    128,
+                    "v100",
+                    1,
+                    2
+                  ],
+                  "status": "HIT",
+                  "step_time_s": 6.990918159484863,
+                  "throughput_samples_per_s": 18.309469096893544
+                }
+              ],
+              "proposed_gpu_ids_by_node": {
+                "n3": [
+                  "n3/g0",
+                  "n3/g1"
+                ]
+              },
+              "requested_gpu_count": 2,
+              "scheduler_cpu_ns": 0,
+              "scheduler_wall_ns": 555900,
+              "source_file": "upstream/arena/scheduler.py",
+              "source_file_sha256": "e1c19a5063b2bce31516e11e2d65685f8d5098f4c5558568ba16a2299b0b3ba6",
+              "timing_role": "subphase",
+              "unsupported_changes": [],
+              "upstream_sha": "87b09e9109158e351803a940ef089b75d581485a"
+            }
+          ],
+          "status": "STARTED"
+        }
+      ],
+      "fallback": {
+        "attempts": [],
+        "checks": 0,
+        "job_limit_hits": [],
+        "retry_needed": false,
+        "round_exhaustion": null,
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 8800,
+        "seen_skips": 0,
+        "successes": 0,
+        "timing_role": "subphase",
+        "visited_candidates": 0,
+        "visited_jobs": 0
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 5305200,
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    },
+    {
+      "arrivals": [],
+      "at": 398.7714958190918,
+      "completions": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ],
+      "running_count_after": 0,
+      "running_sample_after": [],
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    }
+  ],
+  "scheduler_candidate_evaluations": null,
+  "stop_reason": "ALL_JOBS_COMPLETE",
+  "termination": "COMPLETE",
+  "timing": {
+    "diagnostics_cpu_ns": 0,
+    "diagnostics_wall_ns": 0,
+    "end_to_end_cpu_ns": 890625000,
+    "end_to_end_wall_ns": 1454937800,
+    "fallback_phase_cpu_ns": 0,
+    "fallback_phase_wall_ns": 7456900,
+    "initialization_cpu_ns": 843750000,
+    "initialization_wall_ns": 1412091600,
+    "round_log_cpu_ns": 0,
+    "round_log_wall_ns": 32800,
+    "scheduler_core_cpu_ns": 46875000,
+    "scheduler_core_wall_ns": 41385000
+  },
+  "training_budget_per_node": {
+    "cpu_m": 4000,
+    "ram_gib": 32
+  },
+  "uncompleted_jobs": [],
+  "waiting_at_end": []
+}

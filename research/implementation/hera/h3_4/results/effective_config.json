@@ -1,0 +1,1164 @@
+{
+  "bert_profiles": [
+    {
+      "arena_query_key": [
+        "bert",
+        "760M",
+        128,
+        "v100",
+        1,
+        1
+      ],
+      "configuration_fingerprint": "sha256:306d89f8a06d9ffbdf65751a12ab90936c0f34f03c7193b1ca5a926e0dc3515d",
+      "fields": {
+        "checkpointing": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "cpu_m": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "CPU millicores per node = base_cpu_m + allocated_GPU_count × cpu_m_per_gpu",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "workloads/bert_760M_128",
+          "kind": "PROJECT_MODEL_ESTIMATE",
+          "raw_unit": "millicores",
+          "raw_value": [
+            1000,
+            2000,
+            1
+          ],
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "framework": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "documented Alpa artifact pipeline; version unknown",
+          "file": "upstream/arena/README.md",
+          "key": "optimal profiling workflow",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "workflow",
+          "raw_value": "JAX/Alpa artifact workflow",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "global_batch": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "samples/iteration",
+          "raw_value": 128,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gpu_layout": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode device key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "nodes,gpus/node",
+          "raw_value": [
+            1,
+            1
+          ],
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gpu_sku": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode exact device key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "sku",
+          "raw_value": "v100",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gradient_accumulation": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "host_ram_bytes": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "Host RAM bytes per node = (base_ram_gib + allocated_GPU_count × ram_gib_per_gpu) × 2^30",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "workloads/bert_760M_128",
+          "kind": "PROJECT_MODEL_ESTIMATE",
+          "raw_unit": "GiB",
+          "raw_value": [
+            4,
+            5,
+            1
+          ],
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "microbatch": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "model": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "name",
+          "raw_value": "bert",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "model_version": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "tag",
+          "raw_value": "760M",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "network": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "numa": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "offload": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "optimizer_steps": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "One Arena training iteration per common optimizer-step counter under its fixed global batch; accumulation identity unavailable",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "trace",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "optimizer step",
+          "raw_value": "per-job trace column 3",
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "parallelism": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "pcie": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "precision": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "published_step_time": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation. Raw matching scalar: upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_128.pkl; measurement command and plan unavailable.",
+          "conversion": "one published iteration = one modeled optimizer-step counter",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "s/iteration",
+          "raw_value": 13.292383193969727,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "simulated_link_contract": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "one node, no link or NUMA claim in this simulation",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "cluster",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "nodes,gpus/node",
+          "raw_value": [
+            1,
+            1
+          ],
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "step_time_s": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation. Raw matching scalar: upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_128.pkl; measurement command and plan unavailable.",
+          "conversion": "one published iteration = one modeled optimizer-step counter",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "s/iteration",
+          "raw_value": 13.292383193969727,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "vram_bytes_per_gpu": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "GiB × 2^30",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "workloads/bert_760M_128/vram_gib_per_gpu",
+          "kind": "PROJECT_MODEL_ESTIMATE",
+          "raw_unit": "GiB",
+          "raw_value": 9,
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "zero_stage": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        }
+      },
+      "global_batch": 128,
+      "gpu_count": 1,
+      "label": "bert_760M_128/published-1gpu",
+      "model_key": "bert_760M_128",
+      "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+      "resolved_node_requests": [
+        {
+          "cpu_millicores": 3000,
+          "gpus_per_node": 1,
+          "host_ram_bytes": 9663676416,
+          "node_role": "single-node",
+          "vram_bytes_per_gpu": 9663676416
+        }
+      ],
+      "step_time_s": 13.292383193969727,
+      "workload_id": "sha256:963e98d9de56d5fc132319b9cdbd4f662e872294c4ab74cb96909aac7d3aa2f8"
+    },
+    {
+      "arena_query_key": null,
+      "configuration_fingerprint": "sha256:3aad65ea566a18c41f499272605283791e7a295e201b54bf65220d9415c4680c",
+      "fields": {
+        "checkpointing": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "cpu_m": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "identity",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "model_contract/lean/cpu_m",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "millicores",
+          "raw_value": 1500,
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "framework": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "documented Alpa artifact pipeline; version unknown",
+          "file": "upstream/arena/README.md",
+          "key": "optimal profiling workflow",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "workflow",
+          "raw_value": "JAX/Alpa artifact workflow",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "global_batch": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "samples/iteration",
+          "raw_value": 128,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gpu_layout": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode device key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "nodes,gpus/node",
+          "raw_value": [
+            1,
+            1
+          ],
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gpu_sku": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode exact device key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "sku",
+          "raw_value": "v100",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gradient_accumulation": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "host_ram_bytes": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "GiB × 2^30",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "model_contract/lean/host_ram_gib",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "GiB",
+          "raw_value": 5,
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "microbatch": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "model": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "name",
+          "raw_value": "bert",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "model_version": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "tag",
+          "raw_value": "760M",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "network": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "numa": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "offload": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "optimizer_steps": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "One Arena training iteration per common optimizer-step counter under its fixed global batch; accumulation identity unavailable",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "trace",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "optimizer step",
+          "raw_value": "per-job trace column 3",
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "parallelism": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "pcie": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "precision": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "published_step_time": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation. Raw matching scalar: upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_128.pkl; measurement command and plan unavailable.",
+          "conversion": "one published iteration = one modeled optimizer-step counter",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "s/iteration",
+          "raw_value": 13.292383193969727,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "simulated_link_contract": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "one node, no link or NUMA claim in this simulation",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "cluster",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "nodes,gpus/node",
+          "raw_value": [
+            1,
+            1
+          ],
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "step_time_s": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "published_step_time × multiplier",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "model_contract/lean/step_multiplier",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "ratio",
+          "raw_value": 1.25,
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "vram_bytes_per_gpu": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "GiB × 2^30",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "workloads/bert_760M_128/vram_gib_per_gpu",
+          "kind": "PROJECT_MODEL_ESTIMATE",
+          "raw_unit": "GiB",
+          "raw_value": 9,
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "zero_stage": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 1 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        }
+      },
+      "global_batch": 128,
+      "gpu_count": 1,
+      "label": "bert_760M_128/lean-simulated",
+      "model_key": "bert_760M_128",
+      "plan_id": "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+      "resolved_node_requests": [
+        {
+          "cpu_millicores": 1500,
+          "gpus_per_node": 1,
+          "host_ram_bytes": 5368709120,
+          "node_role": "single-node",
+          "vram_bytes_per_gpu": 9663676416
+        }
+      ],
+      "step_time_s": 16.615478992462158,
+      "workload_id": "sha256:963e98d9de56d5fc132319b9cdbd4f662e872294c4ab74cb96909aac7d3aa2f8"
+    },
+    {
+      "arena_query_key": [
+        "bert",
+        "760M",
+        128,
+        "v100",
+        1,
+        2
+      ],
+      "configuration_fingerprint": "sha256:d416206f65288f12504da4666c54c051306e0a7284e4cfd7630a53657b8f1479",
+      "fields": {
+        "checkpointing": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "cpu_m": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "CPU millicores per node = base_cpu_m + allocated_GPU_count × cpu_m_per_gpu",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "workloads/bert_760M_128",
+          "kind": "PROJECT_MODEL_ESTIMATE",
+          "raw_unit": "millicores",
+          "raw_value": [
+            1000,
+            2000,
+            2
+          ],
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "framework": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "documented Alpa artifact pipeline; version unknown",
+          "file": "upstream/arena/README.md",
+          "key": "optimal profiling workflow",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "workflow",
+          "raw_value": "JAX/Alpa artifact workflow",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "global_batch": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "samples/iteration",
+          "raw_value": 128,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gpu_layout": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode device key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "nodes,gpus/node",
+          "raw_value": [
+            1,
+            2
+          ],
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gpu_sku": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode exact device key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "sku",
+          "raw_value": "v100",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "gradient_accumulation": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "host_ram_bytes": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "Host RAM bytes per node = (base_ram_gib + allocated_GPU_count × ram_gib_per_gpu) × 2^30",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "workloads/bert_760M_128",
+          "kind": "PROJECT_MODEL_ESTIMATE",
+          "raw_unit": "GiB",
+          "raw_value": [
+            4,
+            5,
+            2
+          ],
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "microbatch": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "model": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "name",
+          "raw_value": "bert",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "model_version": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "decode model key",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "tag",
+          "raw_value": "760M",
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "network": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "numa": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "offload": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "optimizer_steps": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "One Arena training iteration per common optimizer-step counter under its fixed global batch; accumulation identity unavailable",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "trace",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "optimizer step",
+          "raw_value": "per-job trace column 3",
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "parallelism": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "pcie": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "precision": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "published_step_time": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation. Raw matching scalar: upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_128.pkl; measurement command and plan unavailable.",
+          "conversion": "one published iteration = one modeled optimizer-step counter",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "s/iteration",
+          "raw_value": 6.990918159484863,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "simulated_link_contract": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "one node, no link or NUMA claim in this simulation",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "cluster",
+          "kind": "SYNTHETIC_ASSUMPTION",
+          "raw_unit": "nodes,gpus/node",
+          "raw_value": [
+            1,
+            2
+          ],
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "step_time_s": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation. Raw matching scalar: upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100/bert_760M_128.pkl; measurement command and plan unavailable.",
+          "conversion": "one published iteration = one modeled optimizer-step counter",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "SOURCE_REPORTED_OPTIMAL",
+          "raw_unit": "s/iteration",
+          "raw_value": 6.990918159484863,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        },
+        "vram_bytes_per_gpu": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "GiB × 2^30",
+          "file": "experiments/hera/h3_1/profile_manifest.json",
+          "key": "workloads/bert_760M_128/vram_gib_per_gpu",
+          "kind": "PROJECT_MODEL_ESTIMATE",
+          "raw_unit": "GiB",
+          "raw_value": 9,
+          "repository": "liuyang12-bb/HERA-Research",
+          "revision": "sha256:9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe"
+        },
+        "zero_stage": {
+          "conditions": "bert_760M_128, fixed global batch 128, v100, one node, 2 GPU(s). Scope is the declared common simulation.",
+          "conversion": "scalar artifact carries no value",
+          "file": "upstream/arena/database/prof_database.pkl",
+          "key": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "kind": "UNKNOWN",
+          "raw_unit": "n/a",
+          "raw_value": null,
+          "repository": "sjtu-epcc/arena",
+          "revision": "87b09e9109158e351803a940ef089b75d581485a"
+        }
+      },
+      "global_batch": 128,
+      "gpu_count": 2,
+      "label": "bert_760M_128/published-2gpu",
+      "model_key": "bert_760M_128",
+      "plan_id": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+      "resolved_node_requests": [
+        {
+          "cpu_millicores": 5000,
+          "gpus_per_node": 2,
+          "host_ram_bytes": 15032385536,
+          "node_role": "single-node",
+          "vram_bytes_per_gpu": 9663676416
+        }
+      ],
+      "step_time_s": 6.990918159484863,
+      "workload_id": "sha256:963e98d9de56d5fc132319b9cdbd4f662e872294c4ab74cb96909aac7d3aa2f8"
+    }
+  ],
+  "frozen": {
+    "additional_replay_limit": 16,
+    "arrival_s": 0,
+    "base_commit": "38b6cdb65e8f3c138aab7c0deeb2f9b47b0218ca",
+    "conditions": {
+      "cpu-pressure": {
+        "cpu_m": 4000,
+        "ram_gib": 32
+      },
+      "ram-pressure": {
+        "cpu_m": 9000,
+        "ram_gib": 12
+      },
+      "roomy": {
+        "cpu_m": 9000,
+        "ram_gib": 32
+      }
+    },
+    "data_class": "SYNTHETIC_HOST_BOTTLENECK_WITH_PUBLIC_STEP_TIMES",
+    "hera_policy": "no-fragmentation",
+    "jobs": 12,
+    "matrix": {
+      "bounded": {
+        "cpu-pressure": [
+          "hera-full",
+          "rubick-common",
+          "arena-common"
+        ]
+      },
+      "deterministic_replay": {
+        "cpu-pressure": [
+          "hera-full",
+          "hera-common",
+          "hera-full-no-host-cost",
+          "rubick-common",
+          "arena-common"
+        ],
+        "ram-pressure": [
+          "hera-full",
+          "hera-common",
+          "hera-full-no-host-cost",
+          "rubick-common",
+          "arena-common"
+        ],
+        "roomy": [
+          "hera-full",
+          "rubick-common",
+          "arena-common"
+        ]
+      }
+    },
+    "optimizer_steps": 10,
+    "profile_manifest": "experiments/hera/h3_1/profile_manifest.json",
+    "resources": "per-node training allocatable budgets",
+    "round_log": {
+      "mode": "bounded",
+      "sample_limit": 4
+    },
+    "search_config": "experiments/hera/h2_8/search_config.json",
+    "strategy_cases": {
+      "arena-common": {
+        "menu": "common"
+      },
+      "hera-common": {
+        "host_score_overrides": {},
+        "menu": "common"
+      },
+      "hera-full": {
+        "host_score_overrides": {},
+        "menu": "full"
+      },
+      "hera-full-no-host-cost": {
+        "host_score_overrides": {
+          "cpu_cost": 0,
+          "ram_cost": 0
+        },
+        "menu": "full"
+      },
+      "rubick-common": {
+        "menu": "common"
+      }
+    },
+    "workload": "bert_760M_128"
+  },
+  "input_sha256": {
+    "experiments/hera/h2_8/search_config.json": "f63520829f6cc2e57d9a976938bd2092089536feffbd7798621a0b2d729cd184",
+    "experiments/hera/h3_1/profile_manifest.json": "9b183f7d2af44ee369b73dc2ee5f56c90cc6fad37b11e927ff9ed4f6ead684fe",
+    "experiments/hera/h3_4/frozen.json": "4754874fe5bc586ac249f97f39d86ce4152223e97f6486b1ab0640dc778026a0"
+  },
+  "profile": {
+    "base": "9a511b0717254e0755314778fdb33396367a0539",
+    "capacities": {
+      "cpu-tight": {
+        "cpu_m": 9000,
+        "node_overrides": {
+          "n2": {
+            "cpu_m": 4000
+          },
+          "n3": {
+            "cpu_m": 4000
+          }
+        },
+        "ram_gib": 32
+      },
+      "ram-tight": {
+        "cpu_m": 9000,
+        "node_overrides": {
+          "n2": {
+            "ram_gib": 12
+          },
+          "n3": {
+            "ram_gib": 12
+          }
+        },
+        "ram_gib": 32
+      },
+      "roomy": {
+        "cpu_m": 9000,
+        "ram_gib": 32
+      }
+    },
+    "cluster": {
+      "gpus_per_node": 2,
+      "nodes": 4,
+      "sku": "v100",
+      "vram_gib_per_gpu": 16
+    },
+    "execution": {
+      "common_run_budget": "deterministic_replay",
+      "diagnostics": "off",
+      "horizon_s": 3600,
+      "max_idle_retries": 3,
+      "retry_delay_s": 1,
+      "smoke_budget": "bounded"
+    },
+    "fallback": {
+      "max_candidates_per_job": 6,
+      "max_checks_per_round": 24,
+      "time_budget_ms": 8
+    },
+    "model_contract": {
+      "cpu": "CPU millicores per node = base_cpu_m + allocated_GPU_count × cpu_m_per_gpu",
+      "lean": {
+        "applicability": "Synthetic single-GPU slow/low-host variant, without any measured offload or checkpoint setting",
+        "cpu_m": 1500,
+        "gpu": 1,
+        "host_ram_gib": 5,
+        "step_multiplier": 1.25
+      },
+      "ram": "Host RAM bytes per node = (base_ram_gib + allocated_GPU_count × ram_gib_per_gpu) × 2^30",
+      "vram": "VRAM bytes per GPU = workload.vram_gib_per_gpu × 2^30"
+    },
+    "rubick_cpu_m_per_accounting_unit": 500,
+    "rubick_host_gib_per_accounting_unit": 1,
+    "schema_version": 1,
+    "source": {
+      "commit": "87b09e9109158e351803a940ef089b75d581485a",
+      "database": "upstream/arena/database/prof_database.pkl",
+      "framework": "JAX/Alpa artifact workflow",
+      "layer": "optimal",
+      "raw_root": "upstream/arena/runtime/jaxpr/prof_log/optimal/raw_data/v100",
+      "repository": "sjtu-epcc/arena",
+      "step_interpretation": "One Arena training iteration per common optimizer-step counter under its fixed global batch; accumulation identity unavailable"
+    },
+    "trace": [
+      [
+        0,
+        "bert_760M_128",
+        10
+      ],
+      [
+        0,
+        "wide_resnet_500M_256",
+        12
+      ],
+      [
+        0,
+        "bert_760M_128",
+        9
+      ],
+      [
+        0,
+        "wide_resnet_500M_256",
+        11
+      ],
+      [
+        20,
+        "bert_760M_128",
+        8
+      ],
+      [
+        20,
+        "bert_760M_128",
+        9
+      ],
+      [
+        20,
+        "wide_resnet_500M_256",
+        8
+      ],
+      [
+        20,
+        "wide_resnet_500M_256",
+        8
+      ],
+      [
+        45,
+        "bert_760M_128",
+        7
+      ],
+      [
+        45,
+        "wide_resnet_500M_256",
+        9
+      ],
+      [
+        60,
+        "bert_760M_128",
+        11
+      ],
+      [
+        60,
+        "wide_resnet_500M_256",
+        10
+      ]
+    ],
+    "workloads": {
+      "bert_760M_128": {
+        "base_cpu_m": 1000,
+        "base_ram_gib": 4,
+        "batch": 128,
+        "cpu_m_per_gpu": 2000,
+        "model": "bert",
+        "ram_gib_per_gpu": 5,
+        "version": "760M",
+        "vram_gib_per_gpu": 9
+      },
+      "wide_resnet_500M_256": {
+        "base_cpu_m": 1000,
+        "base_ram_gib": 5,
+        "batch": 256,
+        "cpu_m_per_gpu": 2500,
+        "model": "wide_resnet",
+        "ram_gib_per_gpu": 7,
+        "version": "500M",
+        "vram_gib_per_gpu": 10
+      }
+    }
+  },
+  "shared_profile_views": {
+    "common": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      ],
+      "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+      "profile_view_version": "h3.1-common-opaque-v1"
+    },
+    "full": {
+      "allowed_execution_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+        "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "sha256:6dbe950ea356e49de186b056699982672bc0fe38f7b5975d38a445b07b451048",
+        "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+        "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90",
+        "sha256:e84d1d2cc5eda65bfd10c82cb15b3564279a81f4c69b75773729ca475a1fa17e"
+      ],
+      "profile_view_hash": "89d364b5f0cb16725605ebde4da54bc3c6a04fdf9287364d0f0fc13ef50ac26f",
+      "profile_view_version": "h3.1-hera-extended-v1"
+    }
+  }
+}

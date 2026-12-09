@@ -1,0 +1,4352 @@
+{
+  "active_leases_at_end": [],
+  "budget_mode": "deterministic_replay",
+  "claims_at_end": {},
+  "cohort": {
+    "cpu_millicore_seconds": 4785257.949829102,
+    "first_start_s": 0,
+    "first_wave_jobs": 4,
+    "gpu_seconds": 1595.0859832763672,
+    "host_ram_byte_seconds": 15414394798080.0,
+    "occupancy_events": [
+      {
+        "at_s": 0.0,
+        "cpu_m": 12000,
+        "gpu_count": 4,
+        "host_ram_bytes": 38654705664,
+        "running_jobs": 4
+      },
+      {
+        "at_s": 132.92383193969727,
+        "cpu_m": 12000,
+        "gpu_count": 4,
+        "host_ram_bytes": 38654705664,
+        "running_jobs": 4
+      },
+      {
+        "at_s": 265.84766387939453,
+        "cpu_m": 12000,
+        "gpu_count": 4,
+        "host_ram_bytes": 38654705664,
+        "running_jobs": 4
+      },
+      {
+        "at_s": 398.7714958190918,
+        "cpu_m": 0,
+        "gpu_count": 0,
+        "host_ram_bytes": 0,
+        "running_jobs": 0
+      }
+    ],
+    "peak": {
+      "cpu_m": 12000,
+      "gpu_count": 4,
+      "host_ram_bytes": 38654705664,
+      "running_jobs": 4
+    },
+    "plan_counts": {
+      "published-1gpu": 12
+    },
+    "started_at_zero": 4
+  },
+  "condition": "ram-pressure",
+  "data_class": "SYNTHETIC_HOST_BOTTLENECK_WITH_PUBLIC_STEP_TIMES",
+  "diagnostics": {
+    "mode": "off",
+    "records": 0,
+    "sample_limits": null
+  },
+  "incomplete_waiting_reasons": {},
+  "integral_observation_end_s": 398.7714958190918,
+  "jobs": [
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n0/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 0,
+        "node": "n0",
+        "placement_id": "sha256:469f764ae3ff83574ae80d04609a9231fb0524fd04dc3900ad46a6040afa2297",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j00",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n1/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 1,
+        "node": "n1",
+        "placement_id": "sha256:9407d5b60229adb7395371e88ef70c93e61135036d4ec853488d4d1084da849f",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j01",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n2/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 2,
+        "node": "n2",
+        "placement_id": "sha256:717bd907f878aadc9faaa786b7ff6a85cc04173cf77b7d87aa6186f6bd2e3bbb",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j02",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n3/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 3,
+        "node": "n3",
+        "placement_id": "sha256:ed7da6397b6727d29c46131c83832f4e52561f62c7ba822dabab2a20a6f10ff3",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 132.92383193969727,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 132.92383193969727,
+      "job_id": "j03",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "waiting_s": 0,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n0/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 0,
+        "node": "n0",
+        "placement_id": "sha256:469f764ae3ff83574ae80d04609a9231fb0524fd04dc3900ad46a6040afa2297",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j04",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n1/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 1,
+        "node": "n1",
+        "placement_id": "sha256:9407d5b60229adb7395371e88ef70c93e61135036d4ec853488d4d1084da849f",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j05",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n2/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 2,
+        "node": "n2",
+        "placement_id": "sha256:717bd907f878aadc9faaa786b7ff6a85cc04173cf77b7d87aa6186f6bd2e3bbb",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j06",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n3/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 3,
+        "node": "n3",
+        "placement_id": "sha256:ed7da6397b6727d29c46131c83832f4e52561f62c7ba822dabab2a20a6f10ff3",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 265.84766387939453,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 265.84766387939453,
+      "job_id": "j07",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 132.92383193969727,
+      "waiting_s": 132.92383193969727,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n0/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 0,
+        "node": "n0",
+        "placement_id": "sha256:469f764ae3ff83574ae80d04609a9231fb0524fd04dc3900ad46a6040afa2297",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j08",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n1/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 1,
+        "node": "n1",
+        "placement_id": "sha256:9407d5b60229adb7395371e88ef70c93e61135036d4ec853488d4d1084da849f",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j09",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n2/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 2,
+        "node": "n2",
+        "placement_id": "sha256:717bd907f878aadc9faaa786b7ff6a85cc04173cf77b7d87aa6186f6bd2e3bbb",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j10",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    },
+    {
+      "allocation": {
+        "cpu_m": 3000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "n3/g0"
+        ],
+        "host_ram_bytes": 9663676416,
+        "native_node": 3,
+        "node": "n3",
+        "placement_id": "sha256:ed7da6397b6727d29c46131c83832f4e52561f62c7ba822dabab2a20a6f10ff3",
+        "plan": "bert_760M_128/published-1gpu",
+        "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "step_s": 13.292383193969727,
+        "vram_bytes": 9663676416
+      },
+      "arrival_s": 0,
+      "completion_s": 398.7714958190918,
+      "execution_s": 132.92383193969727,
+      "global_batch": 128,
+      "jct_s": 398.7714958190918,
+      "job_id": "j11",
+      "optimizer_steps": 10,
+      "post_start_pause_s": 0.0,
+      "start_s": 265.84766387939453,
+      "waiting_s": 265.84766387939453,
+      "work_unit": "modeled optimizer step",
+      "workload": "bert_760M_128"
+    }
+  ],
+  "menu_mode": "common",
+  "metadata": {
+    "allowed_execution_plan_ids": [
+      "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+      "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+      "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+      "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+    ],
+    "allowed_prediction_plan_ids": [
+      "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+      "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+      "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+      "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+    ],
+    "cpu_millicores_per_accounting_unit": 500,
+    "fallback_settings": {
+      "max_candidates_per_job": 6,
+      "max_checks_per_round": 24,
+      "time_budget_ms": null
+    },
+    "host_bytes_per_accounting_unit": 1073741824,
+    "plan_projection": {
+      "bert_760M_128": {
+        "1": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+        "2": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+      },
+      "wide_resnet_500M_256": {
+        "1": "sha256:8a291a9c52808faecadff7712b73e817698b8590824bdce813084cb75a4a990a",
+        "2": "sha256:b2691c3c23e7522c232103b506dff4ac869820318123df32704f3f0935ecdf90"
+      }
+    },
+    "profile_view_hash": "ed954cee3a47aa05a97d6c84ce5cc59971c4e1e12abffc8f17df66f20b697f54",
+    "profile_view_version": "h3.1-common-opaque-v1",
+    "running_resize_or_preemption": "UNSUPPORTED_IN_COMMON_EXECUTION",
+    "solver_only_indices": {
+      "-1": "infeasible sentinel",
+      "0": "no allocation",
+      "3..8": "slope probes aliased to the last supported two-card point"
+    },
+    "thread_index_used_by_policy": 1,
+    "timing_scope": {
+      "fallback": "nested fixed-order checks after all native proposals",
+      "phases": "official optimize is a nested interval",
+      "total": "official optimize plus common placement validation and admission"
+    }
+  },
+  "metrics": {
+    "admission_rate": {
+      "evidence_status": "SIMULATED",
+      "source": "first allocation / submitted",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "ratio",
+      "value": 1.0
+    },
+    "completed_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "native completion events",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "job",
+      "value": 12
+    },
+    "cpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger CPU integral / capacity-time",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "ratio",
+      "value": 0.3333333333333333
+    },
+    "gpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger GPU_SLOT integral / capacity-time",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "ratio",
+      "value": 0.5
+    },
+    "makespan": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "s",
+      "value": 398.7714958190918
+    },
+    "mean_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "s",
+      "value": 265.84766387939453
+    },
+    "mean_waiting": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "s",
+      "value": 132.92383193969727
+    },
+    "p50_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "s",
+      "value": 265.84766387939453
+    },
+    "p95_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "s",
+      "value": 398.7714958190918
+    },
+    "p99_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "s",
+      "value": 398.7714958190918
+    },
+    "ram_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger HOST_RAM integral / capacity-time",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "ratio",
+      "value": 0.75
+    },
+    "scheduler_cpu_time": {
+      "evidence_status": "MEASURED",
+      "source": "official optimize plus common placement validation and admission; Python process CPU time including native in-process solver",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "ns",
+      "value": 46875000
+    },
+    "scheduler_wall_time": {
+      "evidence_status": "MEASURED",
+      "source": "official optimize plus common placement validation and admission; elapsed wall clock",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "ns",
+      "value": 42906900
+    },
+    "started_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "first nonempty native allocations",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "job",
+      "value": 12
+    },
+    "submitted_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "submitted envelope count",
+      "supported_systems": [
+        "rubick"
+      ],
+      "unit": "job",
+      "value": 12
+    }
+  },
+  "mode": "rubick-common",
+  "name": "deterministic_replay--ram-pressure--rubick-common",
+  "never_submitted_before_stop": [],
+  "policy": "Rubick-artifact + bounded feasible fallback",
+  "raw_reservation_integrals": {
+    "CPU": 4785257.949829102,
+    "GPU_SLOT": 1595.0859832763672,
+    "HOST_RAM": 15414394798080.0
+  },
+  "retry_events_s": [
+    1,
+    133.92383193969727
+  ],
+  "round_log": {
+    "mode": "bounded",
+    "sample_limit": 4
+  },
+  "rounds": [
+    {
+      "arrivals": [
+        "j00",
+        "j01",
+        "j02",
+        "j03",
+        "j04",
+        "j05",
+        "j06",
+        "j07",
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ],
+      "at": 0,
+      "completions": [],
+      "decisions": [
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n0"
+            }
+          ],
+          "job": "j00",
+          "offered_nodes": [
+            0,
+            0
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n1"
+            }
+          ],
+          "job": "j01",
+          "offered_nodes": [
+            1,
+            1
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n2"
+            }
+          ],
+          "job": "j02",
+          "offered_nodes": [
+            2,
+            2
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n3"
+            }
+          ],
+          "job": "j03",
+          "offered_nodes": [
+            3,
+            3
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "job": "j04",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j05",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j06",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j07",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j08",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j09",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j10",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j11",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        }
+      ],
+      "fallback": {
+        "attempts": [
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j00",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j00",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j00",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n0/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 0,
+              "node": "n0",
+              "placement_id": "sha256:469f764ae3ff83574ae80d04609a9231fb0524fd04dc3900ad46a6040afa2297",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j00",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j01",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j01",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j01",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n1/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 1,
+              "node": "n1",
+              "placement_id": "sha256:9407d5b60229adb7395371e88ef70c93e61135036d4ec853488d4d1084da849f",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j01",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j02",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j02",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j02",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n2/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 2,
+              "node": "n2",
+              "placement_id": "sha256:717bd907f878aadc9faaa786b7ff6a85cc04173cf77b7d87aa6186f6bd2e3bbb",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j02",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j03",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j03",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j03",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n3/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 3,
+              "node": "n3",
+              "placement_id": "sha256:ed7da6397b6727d29c46131c83832f4e52561f62c7ba822dabab2a20a6f10ff3",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j03",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j04",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j04",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j04",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j04",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j05",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j05",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j05",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j05",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          }
+        ],
+        "checks": 24,
+        "job_limit_hits": [],
+        "retry_needed": true,
+        "round_exhaustion": "ROUND_CHECKS",
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 4042900,
+        "seen_skips": 0,
+        "successes": 4,
+        "timing_role": "subphase",
+        "visited_candidates": 25,
+        "visited_jobs": 7
+      },
+      "next_previous": {
+        "cpu": {
+          "j00": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j01": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j02": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j03": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "exec_plan": {
+          "j00": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j01": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j02": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j03": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ]
+        },
+        "gpu": {
+          "j00": [
+            0
+          ],
+          "j01": [
+            1
+          ],
+          "j02": [
+            2
+          ],
+          "j03": [
+            3
+          ]
+        },
+        "mem": {
+          "j00": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j01": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j02": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j03": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "official_call": {
+        "auxiliary": null,
+        "input_jobs": {
+          "j00": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j01": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j02": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j03": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j04": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j05": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j06": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j07": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j08": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j09": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j10": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j11": {
+            "age_s": 0,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          }
+        },
+        "input_previous": {
+          "cpu": {},
+          "exec_plan": {},
+          "gpu": {},
+          "mem": {}
+        },
+        "native_proposal": {
+          "cpu": {},
+          "exec_plan": {
+            "j00": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j01": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j02": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j03": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j04": [],
+            "j05": [],
+            "j06": [],
+            "j07": [],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "gpu": {
+            "j00": [
+              0,
+              0
+            ],
+            "j01": [
+              1,
+              1
+            ],
+            "j02": [
+              2,
+              2
+            ],
+            "j03": [
+              3,
+              3
+            ],
+            "j04": [],
+            "j05": [],
+            "j06": [],
+            "j07": [],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "mem": {}
+        },
+        "official_function": "MorphlingPolicy.optimize",
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 4707100,
+        "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+        "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+        "timing_role": "subphase",
+        "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j00",
+        "j01",
+        "j02",
+        "j03"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 10698900,
+      "status_after_admission": {
+        "j00": "RUNNING",
+        "j01": "RUNNING",
+        "j02": "RUNNING",
+        "j03": "RUNNING",
+        "j04": "PENDING",
+        "j05": "PENDING",
+        "j06": "PENDING",
+        "j07": "PENDING",
+        "j08": "PENDING",
+        "j09": "PENDING",
+        "j10": "PENDING",
+        "j11": "PENDING"
+      },
+      "waiting_count_after": 8,
+      "waiting_sample_after": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 1,
+      "completions": [],
+      "decisions": [
+        {
+          "job": "j00",
+          "offered_nodes": [
+            0,
+            0
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j01",
+          "offered_nodes": [
+            1,
+            1
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j02",
+          "offered_nodes": [
+            2,
+            2
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j03",
+          "offered_nodes": [
+            3,
+            3
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j04",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j05",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j06",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j07",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j08",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j09",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j10",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j11",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        }
+      ],
+      "fallback": {
+        "attempts": [
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j06",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j06",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j06",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j06",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j07",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j07",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j07",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j07",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j08",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j08",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j08",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j08",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j09",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j09",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j09",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j09",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j10",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j10",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j10",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j10",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j11",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j11",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j11",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j11",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          }
+        ],
+        "checks": 24,
+        "job_limit_hits": [],
+        "retry_needed": false,
+        "round_exhaustion": null,
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 5261600,
+        "seen_skips": 8,
+        "successes": 0,
+        "timing_role": "subphase",
+        "visited_candidates": 32,
+        "visited_jobs": 8
+      },
+      "next_previous": {
+        "cpu": {
+          "j00": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j01": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j02": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j03": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "exec_plan": {
+          "j00": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j01": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j02": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j03": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ]
+        },
+        "gpu": {
+          "j00": [
+            0
+          ],
+          "j01": [
+            1
+          ],
+          "j02": [
+            2
+          ],
+          "j03": [
+            3
+          ]
+        },
+        "mem": {
+          "j00": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j01": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j02": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j03": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "official_call": {
+        "auxiliary": null,
+        "input_jobs": {
+          "j00": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j01": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j02": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j03": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j04": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j05": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j06": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j07": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j08": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j09": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j10": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j11": {
+            "age_s": 1,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          }
+        },
+        "input_previous": {
+          "cpu": {
+            "j00": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j01": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j02": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j03": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          "exec_plan": {
+            "j00": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ],
+            "j01": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ],
+            "j02": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ],
+            "j03": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ]
+          },
+          "gpu": {
+            "j00": [
+              0
+            ],
+            "j01": [
+              1
+            ],
+            "j02": [
+              2
+            ],
+            "j03": [
+              3
+            ]
+          },
+          "mem": {
+            "j00": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j01": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j02": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j03": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        },
+        "native_proposal": {
+          "cpu": {
+            "j00": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j01": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j02": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j03": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          "exec_plan": {
+            "j00": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j01": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j02": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j03": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j04": [],
+            "j05": [],
+            "j06": [],
+            "j07": [],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "gpu": {
+            "j00": [
+              0,
+              0
+            ],
+            "j01": [
+              1,
+              1
+            ],
+            "j02": [
+              2,
+              2
+            ],
+            "j03": [
+              3,
+              3
+            ],
+            "j04": [],
+            "j05": [],
+            "j06": [],
+            "j07": [],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "mem": {
+            "j00": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j01": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j02": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j03": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        },
+        "official_function": "MorphlingPolicy.optimize",
+        "scheduler_cpu_ns": 15625000,
+        "scheduler_wall_ns": 4220300,
+        "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+        "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+        "timing_role": "subphase",
+        "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j00",
+        "j01",
+        "j02",
+        "j03"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 11046400,
+      "status_after_admission": {
+        "j00": "RUNNING",
+        "j01": "RUNNING",
+        "j02": "RUNNING",
+        "j03": "RUNNING",
+        "j04": "PENDING",
+        "j05": "PENDING",
+        "j06": "PENDING",
+        "j07": "PENDING",
+        "j08": "PENDING",
+        "j09": "PENDING",
+        "j10": "PENDING",
+        "j11": "PENDING"
+      },
+      "waiting_count_after": 8,
+      "waiting_sample_after": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 132.92383193969727,
+      "completions": [
+        "j00",
+        "j01",
+        "j02",
+        "j03"
+      ],
+      "decisions": [
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n0"
+            }
+          ],
+          "job": "j04",
+          "offered_nodes": [
+            0,
+            0
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n1"
+            }
+          ],
+          "job": "j05",
+          "offered_nodes": [
+            1,
+            1
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n2"
+            }
+          ],
+          "job": "j06",
+          "offered_nodes": [
+            2,
+            2
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n3"
+            }
+          ],
+          "job": "j07",
+          "offered_nodes": [
+            3,
+            3
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "job": "j08",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j09",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j10",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j11",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        }
+      ],
+      "fallback": {
+        "attempts": [
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j04",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j04",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j04",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n0/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 0,
+              "node": "n0",
+              "placement_id": "sha256:469f764ae3ff83574ae80d04609a9231fb0524fd04dc3900ad46a6040afa2297",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j04",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j05",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j05",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j05",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n1/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 1,
+              "node": "n1",
+              "placement_id": "sha256:9407d5b60229adb7395371e88ef70c93e61135036d4ec853488d4d1084da849f",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j05",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j06",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j06",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j06",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n2/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 2,
+              "node": "n2",
+              "placement_id": "sha256:717bd907f878aadc9faaa786b7ff6a85cc04173cf77b7d87aa6186f6bd2e3bbb",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j06",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j07",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j07",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j07",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n3/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 3,
+              "node": "n3",
+              "placement_id": "sha256:ed7da6397b6727d29c46131c83832f4e52561f62c7ba822dabab2a20a6f10ff3",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j07",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j08",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j08",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j08",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j08",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j09",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j09",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j09",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j09",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          }
+        ],
+        "checks": 24,
+        "job_limit_hits": [],
+        "retry_needed": true,
+        "round_exhaustion": "ROUND_CHECKS",
+        "scheduler_cpu_ns": 15625000,
+        "scheduler_wall_ns": 4139400,
+        "seen_skips": 0,
+        "successes": 4,
+        "timing_role": "subphase",
+        "visited_candidates": 25,
+        "visited_jobs": 7
+      },
+      "next_previous": {
+        "cpu": {
+          "j04": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j05": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j06": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j07": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "exec_plan": {
+          "j04": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j05": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j06": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j07": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ]
+        },
+        "gpu": {
+          "j04": [
+            0
+          ],
+          "j05": [
+            1
+          ],
+          "j06": [
+            2
+          ],
+          "j07": [
+            3
+          ]
+        },
+        "mem": {
+          "j04": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j05": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j06": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j07": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "official_call": {
+        "auxiliary": null,
+        "input_jobs": {
+          "j04": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j05": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j06": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j07": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j08": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j09": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j10": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j11": {
+            "age_s": 132.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          }
+        },
+        "input_previous": {
+          "cpu": {},
+          "exec_plan": {},
+          "gpu": {},
+          "mem": {}
+        },
+        "native_proposal": {
+          "cpu": {},
+          "exec_plan": {
+            "j04": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j05": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j06": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j07": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "gpu": {
+            "j04": [
+              0,
+              0
+            ],
+            "j05": [
+              1,
+              1
+            ],
+            "j06": [
+              2,
+              2
+            ],
+            "j07": [
+              3,
+              3
+            ],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "mem": {}
+        },
+        "official_function": "MorphlingPolicy.optimize",
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 2019500,
+        "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+        "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+        "timing_role": "subphase",
+        "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 7681200,
+      "status_after_admission": {
+        "j04": "RUNNING",
+        "j05": "RUNNING",
+        "j06": "RUNNING",
+        "j07": "RUNNING",
+        "j08": "PENDING",
+        "j09": "PENDING",
+        "j10": "PENDING",
+        "j11": "PENDING"
+      },
+      "waiting_count_after": 4,
+      "waiting_sample_after": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 133.92383193969727,
+      "completions": [],
+      "decisions": [
+        {
+          "job": "j04",
+          "offered_nodes": [
+            0,
+            0
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j05",
+          "offered_nodes": [
+            1,
+            1
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j06",
+          "offered_nodes": [
+            2,
+            2
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j07",
+          "offered_nodes": [
+            3,
+            3
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "RUNNING_CHANGE_UNSUPPORTED"
+        },
+        {
+          "job": "j08",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j09",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j10",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        },
+        {
+          "job": "j11",
+          "offered_nodes": [],
+          "offered_plan": [],
+          "status": "POLICY_NO_OFFER"
+        }
+      ],
+      "fallback": {
+        "attempts": [
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j10",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j10",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j10",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j10",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "job": "j11",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j11",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j11",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j11",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "REJECTED_HARD_GATE"
+          }
+        ],
+        "checks": 8,
+        "job_limit_hits": [],
+        "retry_needed": false,
+        "round_exhaustion": null,
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 1537000,
+        "seen_skips": 8,
+        "successes": 0,
+        "timing_role": "subphase",
+        "visited_candidates": 16,
+        "visited_jobs": 4
+      },
+      "next_previous": {
+        "cpu": {
+          "j04": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j05": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j06": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j07": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "exec_plan": {
+          "j04": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j05": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j06": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j07": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ]
+        },
+        "gpu": {
+          "j04": [
+            0
+          ],
+          "j05": [
+            1
+          ],
+          "j06": [
+            2
+          ],
+          "j07": [
+            3
+          ]
+        },
+        "mem": {
+          "j04": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j05": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j06": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j07": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "official_call": {
+        "auxiliary": null,
+        "input_jobs": {
+          "j04": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j05": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j06": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j07": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 9.629574932662862
+          },
+          "j08": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j09": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j10": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j11": {
+            "age_s": 133.92383193969727,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          }
+        },
+        "input_previous": {
+          "cpu": {
+            "j04": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j05": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j06": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j07": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          "exec_plan": {
+            "j04": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ],
+            "j05": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ],
+            "j06": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ],
+            "j07": [
+              "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+            ]
+          },
+          "gpu": {
+            "j04": [
+              0
+            ],
+            "j05": [
+              1
+            ],
+            "j06": [
+              2
+            ],
+            "j07": [
+              3
+            ]
+          },
+          "mem": {
+            "j04": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j05": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j06": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j07": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        },
+        "native_proposal": {
+          "cpu": {
+            "j04": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j05": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j06": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j07": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          },
+          "exec_plan": {
+            "j04": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j05": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j06": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j07": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "gpu": {
+            "j04": [
+              0,
+              0
+            ],
+            "j05": [
+              1,
+              1
+            ],
+            "j06": [
+              2,
+              2
+            ],
+            "j07": [
+              3,
+              3
+            ],
+            "j08": [],
+            "j09": [],
+            "j10": [],
+            "j11": []
+          },
+          "mem": {
+            "j04": [
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            "j05": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "j06": [
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2,
+              2
+            ],
+            "j07": [
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3,
+              3
+            ]
+          }
+        },
+        "official_function": "MorphlingPolicy.optimize",
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 6310600,
+        "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+        "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+        "timing_role": "subphase",
+        "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 8633300,
+      "status_after_admission": {
+        "j04": "RUNNING",
+        "j05": "RUNNING",
+        "j06": "RUNNING",
+        "j07": "RUNNING",
+        "j08": "PENDING",
+        "j09": "PENDING",
+        "j10": "PENDING",
+        "j11": "PENDING"
+      },
+      "waiting_count_after": 4,
+      "waiting_sample_after": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 265.84766387939453,
+      "completions": [
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "decisions": [
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n0"
+            }
+          ],
+          "job": "j08",
+          "offered_nodes": [
+            0,
+            0
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n1"
+            }
+          ],
+          "job": "j09",
+          "offered_nodes": [
+            1,
+            1
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n2"
+            }
+          ],
+          "job": "j10",
+          "offered_nodes": [
+            2,
+            2
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        },
+        {
+          "checks": [
+            {
+              "available": 12884901888,
+              "code": "CAPACITY_EXCEEDED",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 15032385536,
+              "status": "FAIL",
+              "subject": "HOST_RAM/n3"
+            }
+          ],
+          "job": "j11",
+          "offered_nodes": [
+            3,
+            3
+          ],
+          "offered_plan": [
+            "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+          ],
+          "status": "REJECTED_HARD_GATE"
+        }
+      ],
+      "fallback": {
+        "attempts": [
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "job": "j08",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j08",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j08",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n0/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 0,
+              "node": "n0",
+              "placement_id": "sha256:469f764ae3ff83574ae80d04609a9231fb0524fd04dc3900ad46a6040afa2297",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j08",
+            "node": "n0",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j09",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "job": "j09",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j09",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n1/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 1,
+              "node": "n1",
+              "placement_id": "sha256:9407d5b60229adb7395371e88ef70c93e61135036d4ec853488d4d1084da849f",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j09",
+            "node": "n1",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j10",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j10",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "job": "j10",
+            "node": "n3",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_HARD_GATE"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n2/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 2,
+              "node": "n2",
+              "placement_id": "sha256:717bd907f878aadc9faaa786b7ff6a85cc04173cf77b7d87aa6186f6bd2e3bbb",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j10",
+            "node": "n2",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          },
+          {
+            "job": "j11",
+            "node": "n0",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j11",
+            "node": "n1",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "job": "j11",
+            "node": "n2",
+            "plan": "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc",
+            "status": "REJECTED_GPU_SLOTS"
+          },
+          {
+            "allocation": {
+              "cpu_m": 3000,
+              "gpu_count": 1,
+              "gpu_ids": [
+                "n3/g0"
+              ],
+              "host_ram_bytes": 9663676416,
+              "native_node": 3,
+              "node": "n3",
+              "placement_id": "sha256:ed7da6397b6727d29c46131c83832f4e52561f62c7ba822dabab2a20a6f10ff3",
+              "plan": "bert_760M_128/published-1gpu",
+              "plan_id": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+              "step_s": 13.292383193969727,
+              "vram_bytes": 9663676416
+            },
+            "job": "j11",
+            "node": "n3",
+            "plan": "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb",
+            "status": "STARTED"
+          }
+        ],
+        "checks": 16,
+        "job_limit_hits": [],
+        "retry_needed": false,
+        "round_exhaustion": null,
+        "scheduler_cpu_ns": 15625000,
+        "scheduler_wall_ns": 2265500,
+        "seen_skips": 0,
+        "successes": 4,
+        "timing_role": "subphase",
+        "visited_candidates": 16,
+        "visited_jobs": 4
+      },
+      "next_previous": {
+        "cpu": {
+          "j08": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j09": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j10": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j11": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        },
+        "exec_plan": {
+          "j08": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j09": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j10": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ],
+          "j11": [
+            "sha256:0c4c216ce41c20481f7e2ba521b0ed68fc45045ba9672438368b3e0583202dcb"
+          ]
+        },
+        "gpu": {
+          "j08": [
+            0
+          ],
+          "j09": [
+            1
+          ],
+          "j10": [
+            2
+          ],
+          "j11": [
+            3
+          ]
+        },
+        "mem": {
+          "j08": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "j09": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "j10": [
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "j11": [
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3,
+            3
+          ]
+        }
+      },
+      "official_call": {
+        "auxiliary": null,
+        "input_jobs": {
+          "j08": {
+            "age_s": 265.84766387939453,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j09": {
+            "age_s": 265.84766387939453,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j10": {
+            "age_s": 265.84766387939453,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          },
+          "j11": {
+            "age_s": 265.84766387939453,
+            "attained_optimizer_steps": 0,
+            "model": "bert_760M_128",
+            "remaining_optimizer_steps": 10,
+            "throughput_samples_per_s": 0
+          }
+        },
+        "input_previous": {
+          "cpu": {},
+          "exec_plan": {},
+          "gpu": {},
+          "mem": {}
+        },
+        "native_proposal": {
+          "cpu": {},
+          "exec_plan": {
+            "j08": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j09": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j10": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ],
+            "j11": [
+              "sha256:8d0b88c44a1aad4b2ef6f031cf150c2ce03814f8dd825c479cde6dad9a0a0edc"
+            ]
+          },
+          "gpu": {
+            "j08": [
+              0,
+              0
+            ],
+            "j09": [
+              1,
+              1
+            ],
+            "j10": [
+              2,
+              2
+            ],
+            "j11": [
+              3,
+              3
+            ]
+          },
+          "mem": {}
+        },
+        "official_function": "MorphlingPolicy.optimize",
+        "scheduler_cpu_ns": 0,
+        "scheduler_wall_ns": 953600,
+        "source_file": "upstream/rubick/sched/morphling_sched/policy/morphling.py",
+        "source_file_sha256": "799db1ff53ffa794014bce98d26d43cf4f88c7f73dd5bc83c14208013bd467fc",
+        "timing_role": "subphase",
+        "upstream_sha": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98"
+      },
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 4847100,
+      "status_after_admission": {
+        "j08": "RUNNING",
+        "j09": "RUNNING",
+        "j10": "RUNNING",
+        "j11": "RUNNING"
+      },
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    },
+    {
+      "arrivals": [],
+      "at": 398.7714958190918,
+      "completions": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ],
+      "running_count_after": 0,
+      "running_sample_after": [],
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    }
+  ],
+  "scheduler_candidate_evaluations": null,
+  "stop_reason": "ALL_JOBS_COMPLETE",
+  "termination": "COMPLETE",
+  "timing": {
+    "diagnostics_cpu_ns": 0,
+    "diagnostics_wall_ns": 0,
+    "end_to_end_cpu_ns": 78125000,
+    "end_to_end_wall_ns": 68607900,
+    "fallback_phase_cpu_ns": 31250000,
+    "fallback_phase_wall_ns": 17246400,
+    "initialization_cpu_ns": 31250000,
+    "initialization_wall_ns": 23750800,
+    "round_log_cpu_ns": 0,
+    "round_log_wall_ns": 48800,
+    "scheduler_core_cpu_ns": 46875000,
+    "scheduler_core_wall_ns": 42906900
+  },
+  "training_budget_per_node": {
+    "cpu_m": 9000,
+    "ram_gib": 12
+  },
+  "uncompleted_jobs": [],
+  "waiting_at_end": []
+}

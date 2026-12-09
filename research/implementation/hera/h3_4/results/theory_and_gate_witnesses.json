@@ -1,0 +1,2878 @@
+{
+  "by_condition": {
+    "cpu-pressure": [
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 4000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5000,
+                "status": "FAIL",
+                "subject": "CPU/n0"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n0"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 1500,
+                "status": "FAIL",
+                "subject": "CPU/n0"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 4000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 1500,
+                "status": "FAIL",
+                "subject": "CPU/n1"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 4000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 1500,
+                "status": "FAIL",
+                "subject": "CPU/n2"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 4000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 3000,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 1000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 1500,
+                "status": "FAIL",
+                "subject": "CPU/n3"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      }
+    ],
+    "ram-pressure": [
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5368709120,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n0"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5368709120,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n1"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5368709120,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n2"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [
+              {
+                "available": 12884901888,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 15032385536,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 9663676416,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": false,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 3221225472,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5368709120,
+                "status": "FAIL",
+                "subject": "HOST_RAM/n3"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      }
+    ],
+    "roomy": [
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 5000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 15032385536,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n0",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 5000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 15032385536,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n1",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 5000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 15032385536,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n2",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 5000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 15032385536,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-2gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu",
+          "published-1gpu"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 3000,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "published-1gpu",
+          "lean-simulated"
+        ]
+      },
+      {
+        "accepted_claims": [
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          },
+          {
+            "amount": 1500,
+            "kind": "CPU"
+          },
+          {
+            "amount": 1,
+            "kind": "GPU_SLOT"
+          },
+          {
+            "amount": 5368709120,
+            "kind": "HOST_RAM"
+          },
+          {
+            "amount": 9663676416,
+            "kind": "VRAM"
+          }
+        ],
+        "admitted": true,
+        "checks": [
+          {
+            "checks": [],
+            "status": "PASS"
+          },
+          {
+            "checks": [],
+            "status": "PASS"
+          }
+        ],
+        "node": "n3",
+        "plans": [
+          "lean-simulated",
+          "lean-simulated"
+        ]
+      }
+    ]
+  },
+  "reference": {
+    "T_s": 132.92383193969727,
+    "interpretation": "hypotheses for cpu-pressure and ram-pressure only; raw replay is separate",
+    "lean_packed": {
+      "gpu_seconds": 1993.857479095459,
+      "makespan_s": 332.30957984924316,
+      "mean_jct_s": 221.53971989949545,
+      "wave_sizes": [
+        8,
+        4
+      ]
+    },
+    "mean_jct_and_makespan_reduction": 0.16666666666666666,
+    "public_best": {
+      "gpu_seconds": 1595.0859832763672,
+      "makespan_s": 398.7714958190918,
+      "mean_jct_s": 265.84766387939453,
+      "wave_sizes": [
+        4,
+        4,
+        4
+      ]
+    }
+  }
+}

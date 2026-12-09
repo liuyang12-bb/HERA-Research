@@ -1,0 +1,84 @@
+{
+  "base_commit": "38b6cdb65e8f3c138aab7c0deeb2f9b47b0218ca",
+  "data_class": "SYNTHETIC_HOST_BOTTLENECK_WITH_PUBLIC_STEP_TIMES",
+  "profile_manifest": "experiments/hera/h3_1/profile_manifest.json",
+  "search_config": "experiments/hera/h2_8/search_config.json",
+  "workload": "bert_760M_128",
+  "jobs": 12,
+  "arrival_s": 0,
+  "optimizer_steps": 10,
+  "resources": "per-node training allocatable budgets",
+  "conditions": {
+    "cpu-pressure": {
+      "cpu_m": 4000,
+      "ram_gib": 32
+    },
+    "ram-pressure": {
+      "cpu_m": 9000,
+      "ram_gib": 12
+    },
+    "roomy": {
+      "cpu_m": 9000,
+      "ram_gib": 32
+    }
+  },
+  "hera_policy": "no-fragmentation",
+  "strategy_cases": {
+    "hera-full": {
+      "menu": "full",
+      "host_score_overrides": {}
+    },
+    "hera-common": {
+      "menu": "common",
+      "host_score_overrides": {}
+    },
+    "hera-full-no-host-cost": {
+      "menu": "full",
+      "host_score_overrides": {
+        "cpu_cost": 0,
+        "ram_cost": 0
+      }
+    },
+    "rubick-common": {
+      "menu": "common"
+    },
+    "arena-common": {
+      "menu": "common"
+    }
+  },
+  "matrix": {
+    "deterministic_replay": {
+      "cpu-pressure": [
+        "hera-full",
+        "hera-common",
+        "hera-full-no-host-cost",
+        "rubick-common",
+        "arena-common"
+      ],
+      "ram-pressure": [
+        "hera-full",
+        "hera-common",
+        "hera-full-no-host-cost",
+        "rubick-common",
+        "arena-common"
+      ],
+      "roomy": [
+        "hera-full",
+        "rubick-common",
+        "arena-common"
+      ]
+    },
+    "bounded": {
+      "cpu-pressure": [
+        "hera-full",
+        "rubick-common",
+        "arena-common"
+      ]
+    }
+  },
+  "round_log": {
+    "mode": "bounded",
+    "sample_limit": 4
+  },
+  "additional_replay_limit": 16
+}
