@@ -47,6 +47,8 @@ class ForecastChecks:
         self.budget = budget
         self.limit = limit
         self.static = self.dynamic = self.events = 0
+        self.static_requests = self.static_cache_hits = self.static_placement_visits = 0
+        self.dynamic_visits = self.dynamic_failure_hits = 0
 
     def guard(self):
         if not self.budget.available():
@@ -81,9 +83,10 @@ def _plan_footprint(template):
 
 
 class CompletionObjective:
-    def __init__(self, inventory, catalog, limits):
+    def __init__(self, inventory, catalog, limits, *, deduplicate=False):
         self.catalog = catalog
         self.limits = limits
+        self.deduplicate = deduplicate
         self.empty = ResourceStateSummary(replace(inventory, allocations=()))
         self.index = NodeResourceIndex(self.empty, (p for plans in catalog.full.values() for p in plans))
 
@@ -101,7 +104,8 @@ class CompletionObjective:
                 status = "ONE_FEASIBLE_OPTION"
             else:
                 checks.guard()
-                options = [(job, self._options(job, checks)) for job in waiting]
+                static = {} if self.deduplicate else None
+                options = [(job, self._options(job, checks, static)) for job in waiting]
                 for picked in unique.values():
                     duration = current.remaining_optimizer_steps * picked.instance.iteration_seconds
                     forecasts = self._trial(picked.claims, duration, state, now, options, releases, checks)
@@ -124,7 +128,7 @@ class CompletionObjective:
                                 for value, item, forecasts in costs]
         return chosen, audit, checks
 
-    def _options(self, job, checks):
+    def _options(self, job, checks, static):
         checks.guard()
         budget = checks.budget
         cfg = budget.manager.config
@@ -135,7 +139,24 @@ class CompletionObjective:
         fastest = plans[0]
         cheaper = min((p for p in plans if p is not fastest), default=None, key=_plan_footprint)
         retained = (fastest, cheaper)[:self.limits.plans]
-        return [(p, [], self._placements(job, p, checks)) for p in retained if p is not None]
+        options = []
+        for plan in retained:
+            if plan is None:
+                continue
+            if static is not None:
+                checks.guard()
+            checks.static_requests += 1
+            # The template fingerprint binds the full plan, rank/link requirements, and placement applicability.
+            key = self.empty.topology_revision, plan.fingerprint
+            if static is not None and key in static:
+                checks.static_cache_hits += 1
+                cached, remaining = static[key]
+            else:
+                cached, remaining = [], self._placements(job, plan, checks)
+                if static is not None:
+                    static[key] = (cached, remaining)
+            options.append((plan, cached, remaining))
+        return options
 
     def _placements(self, job, plan, checks):
         budget = checks.budget
@@ -144,11 +165,17 @@ class CompletionObjective:
         candidates = placements(plan, self.index, budget, PlacementAudit(), exact_gpu_sets=True,
                                 node_limit=min(cfg.max_nodes_per_candidate or 16, 16))
         for physical in islice(candidates, min(cfg.max_placements_per_plan or 8, 8)):
-            checks.check(static=True)
+            if self.deduplicate:
+                checks.guard()
+            else:
+                checks.check(static=True)
+            checks.static_placement_visits += 1
             rough = physical.bind(plan, self.empty)
             candidate = plan.bind(job, rough, self.empty)
             if candidate is None:
                 continue
+            if self.deduplicate:
+                checks.check(static=True)
             report = JointPlacementOptimizer.evaluate(candidate.allocation, self.empty)
             if report.status == FeasibilityStatus.PASS:
                 yield report.claims
@@ -157,28 +184,46 @@ class CompletionObjective:
         limits = state.capacity_limits()
         used = state.usage()
         delta = defaultdict(int)
+        failed = {} if self.deduplicate else None
+        releases_by_key = defaultdict(int)
         serial = count()
 
         def apply(claims, direction):
             for claim in claims:
                 delta[claim.key] += direction * claim.amount
+                if failed is not None and direction < 0 and claim.amount:
+                    releases_by_key[claim.key] += 1
 
         def try_start(job, plans, at):
             for profile, cached, remaining in plans:
                 for claims in cached:
-                    checks.check()
                     if fits(claims):
                         return at + job.remaining_optimizer_steps * profile.seconds, claims
                 for claims in remaining:
                     cached.append(claims)
-                    checks.check()
                     if fits(claims):
                         return at + job.remaining_optimizer_steps * profile.seconds, claims
             return None
 
         def fits(claims):
-            # Static PASS certified every bound domain, link and topology constraint.
-            return all(used.get(c.key, 0) + delta[c.key] + c.amount <= limits[c.key] for c in claims)
+            checks.dynamic_visits += 1
+            # Static PASS certified all bound domains and links. Only occupancy changes in a trial.
+            if failed is None:
+                checks.check()
+                return all(used.get(c.key, 0) + delta[c.key] + c.amount <= limits[c.key] for c in claims)
+            checks.guard()
+            previous = failed.get(claims)
+            if previous is not None and all(releases_by_key[k] == version for k, version in previous):
+                checks.dynamic_failure_hits += 1
+                return False
+            checks.check()
+            blocked = tuple((c.key, releases_by_key[c.key]) for c in claims
+                            if used.get(c.key, 0) + delta[c.key] + c.amount > limits[c.key])
+            if blocked:
+                failed[claims] = blocked
+                return False
+            failed.pop(claims, None)
+            return True
 
         apply(current_claims, 1)
         kept = releases[:self.limits.known_releases]

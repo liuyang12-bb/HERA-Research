@@ -244,6 +244,11 @@ class AnytimeSearch:
             chosen = finalist.instance
             comparison = {"completion": details, "shadow_checks": work.static + work.dynamic,
                           "shadow_static_checks": work.static, "shadow_capacity_checks": work.dynamic,
+                          "shadow_static_requests": work.static_requests,
+                          "shadow_static_cache_hits": work.static_cache_hits,
+                          "shadow_static_placement_visits": work.static_placement_visits,
+                          "shadow_dynamic_visits": work.dynamic_visits,
+                          "shadow_dynamic_failure_hits": work.dynamic_failure_hits,
                           "prediction_events": work.events, "completion_ns": perf_counter_ns() - t}
         for row in audits:
             budget.reasons.update(row.truncation)
