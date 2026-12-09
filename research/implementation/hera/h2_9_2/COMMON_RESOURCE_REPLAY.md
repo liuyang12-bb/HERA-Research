@@ -36,7 +36,7 @@ roomy 的两套策略都用双卡计划排空相同作业集合，平均 JCT 和
 
 - **CPU-tight**。在 5 s，HERA 的 n3 已运行 j03 的 `ram-fast`，占 2,000m CPU，剩余 1,500m 和一张卡。j04 的 `cpu-fast` 需 3,500m。HERA 选择 1,500m、每步 5 s 的 `cpu-lean`，5 s 启动、85 s 完成。Rubick 在 0 s 已提出把 j02/j03 分别以双卡放入 n2/n3，两个 4,000m 提案均被 3,500m 的硬门拒绝。它对 j04 最终在 133 s 以双卡启动，189 s 完成。[HERA CPU-tight](results/hera-cpu-tight.json) · [Rubick CPU-tight](results/rubick-cpu-tight.json)
 - **RAM-tight**。HERA 在 0 s 将 j03 以 `ram-lean` 放到 n3。该计划需 4 GiB，留出的主机内存容纳了 5 s 到达、需 7 GiB 的 j04。69 s j04 完成后，j06 的 12 GiB `ram-fast` 仍无法与 j03 同驻 n3。HERA 给 j06 选择 4 GiB `ram-lean`，69 s 启动、165 s 完成。Rubick 的初始 j03 双卡提案需 14 GiB，高于 n3 的 12 GiB；它后来在可容纳节点启动 j03。这里能看到速度、工作集和初始放置同时改变。[HERA RAM-tight](results/hera-ram-tight.json) · [Rubick RAM-tight](results/rubick-ram-tight.json)
-- **roomy**。双方均选用两类双卡计划各六次。两种 trace 的 GPU、CPU、RAM 积分和 227.5 s makespan 均一致。[两组结果](results/summary.json)
+- **roomy**。双方均选用两类双卡计划各六次。两套策略的 GPU、CPU、RAM 积分和 227.5 s makespan 均一致。[两组结果](results/summary.json)
 
 当前对照包含两种策略可见动作的差异。Rubick 普通路径在同一卡数只读取固定一档，HERA 可在同一卡数选择 lean。共享 gate 对双方实行相同硬资源约束，Rubick 拒绝后维持待调度状态。固定容量、SKU 和合成性能只用于机制验证，比较值不外推为真实训练或集群效应。没有校准缺页、swap、带宽干扰和重配置代价。HERA 的 bounded 模式在单独 smoke 中检查。
 

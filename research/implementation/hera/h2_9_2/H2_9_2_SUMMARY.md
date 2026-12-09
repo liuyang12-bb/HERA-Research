@@ -26,13 +26,21 @@ H2.9.1 的共同回放把策略求解子调用的 **44.6387 ms** 与包含该子
 
 Rubick 官方策略 smoke 与共同资源适配分别保存。共同场景证据为合成数据，内存压力按容量与工作集处理。比较受计划菜单、GPU 数原生选择、初始放置与非抢占执行语义共同影响。运行中弹性变更、真实训练干扰、不同 SKU 和大规模搜索仍待验证。[Rubick 接入报告](RUBICK_INTEGRATION.md) · [共同资源回放与逐作业结果](COMMON_RESOURCE_REPLAY.md)
 
-在新分支根目录使用已装好 H2.9.1 依赖的 Python 3.13 环境运行。
+在新分支根目录使用已装好 H2.9.1 依赖的 Python 3.13 环境。已检出固定版本的子模块时，可直接运行：
 
 ```powershell
-git submodule update --init upstream/gavel upstream/rubick
 python -B -m experiments.hera.h2_9_2.run --out "$env:TEMP\hera-h2-9-2"
 $env:HERA_H28_LARGE_TESTS = '0'
 python -B -m pytest -q -p no:cacheprovider tests/hera
+```
+
+首次检出时，先运行 `git submodule update --init upstream/gavel`。Windows 上的固定 Rubick 提交含三个带冒号的原始日志文件。下面的 PowerShell 命令适用于全新 checkout 中空的 `upstream/rubick`，按固定提交稀疏检出运行所需的 `sched/`。NTFS 路径保护的临时覆盖仅作用于两条 Git 命令，三个日志仍留在上游 Git 对象中。支持原始文件名的平台可以直接运行 `git submodule update --init upstream/rubick`。
+
+```powershell
+git submodule init upstream/rubick
+git clone --no-checkout https://github.com/AlibabaPAI/reconfigurable-dl-scheduler.git upstream/rubick
+git -C upstream/rubick -c core.protectNTFS=false sparse-checkout set sched
+git -C upstream/rubick -c core.protectNTFS=false checkout --detach 80e85248c65c1ae231e2cf8bbfe0918b7af45c98
 ```
 
 [依赖](../../../../benchmark/requirements-win-py313.txt) · [冻结配置](../../../../experiments/hera/h2_9_2/design.json) · [CPU-only 测试日志](results/cpu-tests.log)
