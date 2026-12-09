@@ -1,6 +1,6 @@
 """A bounded CPU event replay. It neither loads nor starts a training runtime."""
 
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 import heapq
 from itertools import count
 from math import isfinite
@@ -25,6 +25,28 @@ class JobComplete:
     at: float
     owner_id: str
     lease_id: str
+
+
+@dataclass(frozen=True, slots=True)
+class SimulatedExecution:
+    service_seconds: float
+    failure: str | None = None
+
+    def __post_init__(self):
+        if not isfinite(self.service_seconds) or self.service_seconds < 0:
+            raise ValueError("Modeled service time must be finite and nonnegative")
+        if self.failure is None and self.service_seconds == 0:
+            raise ValueError("A simulated success requires positive service time")
+        if self.failure is not None and (not self.failure or self.service_seconds != 0):
+            raise ValueError("A resource violation terminates at startup")
+
+
+@dataclass(frozen=True, slots=True)
+class _ExecutionFailure:
+    at: float
+    owner_id: str
+    lease_id: str
+    reason: str
 
 
 @dataclass(frozen=True, slots=True)
@@ -66,9 +88,10 @@ class ReplayResult:
     completed_samples: int | None
     observation_end_seconds: float
     termination: str
+    failures: dict[str, str] = field(default_factory=dict)
 
 
-_PRIORITY = {JobComplete: 0, ResourceRelease: 1, JobSubmit: 2, SchedulingRound: 3}
+_PRIORITY = {JobComplete: 0, _ExecutionFailure: 0, ResourceRelease: 1, JobSubmit: 2, SchedulingRound: 3}
 _UTIL_KINDS = (ResourceKind.GPU_SLOT, ResourceKind.CPU, ResourceKind.HOST_RAM)
 
 
@@ -106,9 +129,10 @@ class _Occupancy:
 
 
 class TraceReplay:
-    def __init__(self, scheduler: Scheduler, candidate_provider, *, fragmentation=None):
+    def __init__(self, scheduler: Scheduler, candidate_provider, *, fragmentation=None, execution_model=None):
         self.scheduler = scheduler
         self.provider = candidate_provider
+        self.execution_model = execution_model
         self.fragmentation = fragmentation if fragmentation is not None else FragmentationEstimator()
 
     def run(self, events, *, horizon_seconds: float, simulate_execution: bool = False,
@@ -126,6 +150,8 @@ class _ReplayState:
     def __init__(self, replay, horizon, simulate_execution, drain):
         self.scheduler = replay.scheduler
         self.provider = replay.provider
+        self.execution_model = replay.execution_model
+        self.failures = {}
         self.horizon = horizon
         self.simulate_execution = simulate_execution
         self.drain = drain
@@ -162,6 +188,8 @@ class _ReplayState:
                 self.submit(event)
             elif isinstance(event, JobComplete):
                 self.complete(event)
+            elif isinstance(event, _ExecutionFailure):
+                self.fail(event)
             elif isinstance(event, ResourceRelease):
                 self.release(event)
             else:
@@ -175,7 +203,10 @@ class _ReplayState:
                 termination = "SAFETY_LIMIT"
             else:
                 observation_end = self.clock
-                termination = "BLOCKED" if self.pending or self.running else "COMPLETE"
+                if self.pending or self.running:
+                    termination = "BLOCKED"
+                else:
+                    termination = "EXECUTION_FAILURE" if self.failures else "COMPLETE"
         self.occupancy.advance(observation_end, snapshot)
         self.ledger.validate()
         jct = (sum(at - self.submissions[owner] for owner, at in self.completions.items()) / len(self.completions)
@@ -196,7 +227,7 @@ class _ReplayState:
             self.horizon, self.submissions, self.starts, self.completions, tuple(self.pending), tuple(self.running),
             tuple(self.rounds), tuple(self.events), self.candidates, self.generation_ns,
             self.occupancy.utilization(observation_end), frag, residual_resources(snapshot), jct, completed_samples,
-            observation_end, termination,
+            observation_end, termination, self.failures,
         )
 
     def submit(self, event):
@@ -229,11 +260,20 @@ class _ReplayState:
             self.starts[owner] = decision
             self.running[owner] = decision.lease.lease_id
             timing = decision.selected.prediction.iteration_time
-            if self.simulate_execution and timing.status in (EvidenceStatus.EXACT, EvidenceStatus.MEASURED):
-                finish = event.at + job.remaining_optimizer_steps * timing.value
-                if not isfinite(finish):
-                    raise ValueError("Simulated completion time is not finite")
-                self.enqueue(JobComplete(finish, owner, decision.lease.lease_id))
+            if not self.simulate_execution or timing.status not in (EvidenceStatus.EXACT, EvidenceStatus.MEASURED):
+                continue
+            if self.execution_model is None:
+                duration = job.remaining_optimizer_steps * timing.value
+            else:
+                execution = self.execution_model(decision.selected)
+                if execution.failure is not None:
+                    self.enqueue(_ExecutionFailure(event.at, owner, decision.lease.lease_id, execution.failure))
+                    continue
+                duration = execution.service_seconds
+            finish = event.at + duration
+            if not isfinite(finish):
+                raise ValueError("Simulated completion time is not finite")
+            self.enqueue(JobComplete(finish, owner, decision.lease.lease_id))
 
     def complete(self, event):
         if self.running.get(event.owner_id) != event.lease_id or event.owner_id in self.completions:
@@ -242,8 +282,17 @@ class _ReplayState:
         self.events.append((event.at, "JobComplete", event.owner_id))
         self.enqueue(ResourceRelease(event.at, event.owner_id, event.lease_id))
 
+    def fail(self, event):
+        if self.running.get(event.owner_id) != event.lease_id:
+            return
+        self.failures[event.owner_id] = event.reason
+        self.events.append((event.at, "ExecutionFailure", event.owner_id))
+        self.enqueue(ResourceRelease(event.at, event.owner_id, event.lease_id))
+
     def release(self, event):
-        if self.running.get(event.owner_id) != event.lease_id or event.owner_id not in self.completions:
+        if self.running.get(event.owner_id) != event.lease_id:
+            return
+        if event.owner_id not in self.completions and event.owner_id not in self.failures:
             return
         self.ledger.release(event.owner_id)
         del self.running[event.owner_id]
