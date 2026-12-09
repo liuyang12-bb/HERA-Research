@@ -27,15 +27,22 @@ def fallback_options(original, fast_plan, node_ids):
         for node in node_ids:
             if node != first_node:
                 yield plan[0], node
-        yield fast_plan, first_node
+        if first_node is not None:
+            yield fast_plan, first_node
     for node in node_ids:
         if node != first_node:
             yield fast_plan, node
 
 
-def feasible_fallback(config, decisions, active, accepted, offers, node_ids, admit, *, clock=perf_counter_ns):
+def feasible_fallback(config, decisions, active, accepted, offers, node_ids, admit, *,
+                      checked=None, clock=perf_counter_ns):
     """Run after all native proposals were tried. Always keep the first feasible result."""
     started_at = clock()
+    # Failed choices remain failures as reservations consume resources. An actual release
+    # invalidates the remembered sweep in the episode, so newly feasible options can be revisited.
+    checked = {} if checked is None else checked
+    for key in accepted:
+        checked.pop(key, None)
     original = {decision["job"]: decision for decision in decisions}
     rejected = (d["job"] for d in decisions if d["status"].startswith("REJECTED"))
     unoffered = (key for key in active if original[key]["status"] == "POLICY_NO_OFFER")
@@ -47,23 +54,31 @@ def feasible_fallback(config, decisions, active, accepted, offers, node_ids, adm
             continue
         entry = active[key]
         fast = offers[entry.kind][1]["id"]
-        for index, (plan, node) in enumerate(fallback_options(original[key], fast, node_ids)):
+        seen = checked.setdefault(key, set())
+        job_checks = 0
+        for plan, node in fallback_options(original[key], fast, node_ids):
+            if (plan, node) in seen:
+                continue
             if len(attempts) >= config.max_checks_per_round:
                 exhaustion = "ROUND_CHECKS"
                 break
             if clock() - started_at >= config.time_budget_ms * 1_000_000:
                 exhaustion = "ROUND_TIME"
                 break
-            if index >= config.max_candidates_per_job:
+            if job_checks >= config.max_candidates_per_job:
                 per_job_limits.append(key)
                 break
             decision, allocation = admit(entry, plan, node)
+            seen.add((plan, node))
+            job_checks += 1
             attempts.append({"job": key, "node": f"n{node}", "plan": plan, **decision})
             if allocation is not None:
+                checked.pop(key, None)
                 accepted[key] = allocation
                 starts.append((entry.job, allocation))
                 break
         if exhaustion:
             break
     return starts, {"checks": len(attempts), "successes": len(starts), "attempts": attempts,
-                    "job_limit_hits": per_job_limits, "round_exhaustion": exhaustion}
+                    "job_limit_hits": per_job_limits, "round_exhaustion": exhaustion,
+                    "retry_needed": bool(exhaustion or per_job_limits)}

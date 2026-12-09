@@ -100,6 +100,8 @@ class RubickEpisode:
     def __init__(self, snapshot, templates, spec, *, fallback_config=None, profile_view=None):
         self.official = RubickPolicy()
         self.fallback_config = fallback_config
+        self._fallback_checked = {}
+        self.retry_needed = False
         self.label = FALLBACK_LABEL if fallback_config else RUBICK_LABEL
         self.node_ids = tuple(range(len(snapshot.nodes)))
         self.ledger = IndexedResourceLedger(snapshot)
@@ -193,7 +195,9 @@ class RubickEpisode:
         fallback = {}
         if self.fallback_config:
             (extra, details), clocks = measured(feasible_fallback, self.fallback_config, decisions, active,
-                                                accepted, self.offers, self.node_ids, self._attempt)
+                                                accepted, self.offers, self.node_ids, self._attempt,
+                                                checked=self._fallback_checked)
+            self.retry_needed = details["retry_needed"]
             starts.extend(extra)
             fallback["fallback"] = {"timing_role": "subphase", **clocks, **details}
         statuses = self.official.reconcile(active, accepted)
@@ -222,8 +226,7 @@ class RubickEpisode:
     def release(self, key):
         self.ledger.release(key)
         self.arrived.pop(key)
-
-    retry_needed = False
+        self._fallback_checked.clear()
 
 
 def probe_pending(ledger, catalog, waiting, diagnostics):
