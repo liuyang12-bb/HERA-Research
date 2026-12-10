@@ -1,0 +1,937 @@
+{
+  "high": {
+    "alpha_cpu": 1.4487628700853263,
+    "paired_distribution": {
+      "max": 1.5095736520664664,
+      "median": 1.4274569209858594,
+      "min": 1.3370334983658019,
+      "n": 5
+    },
+    "paired_ratios": [
+      1.5095736520664664,
+      1.4274569209858594,
+      1.3372810393749128,
+      1.3370334983658019,
+      1.488594800177906
+    ],
+    "physical_pair_slowdown": null,
+    "plans": {
+      "cpu-lean": {
+        "binding": {
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+          "plan_id": "sha256:630ac55981e1e687c8c047ebb1ea53fdb20e06ef54707f136f4a54f7bff779d5",
+          "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d"
+        },
+        "dataset": {
+          "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+          "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+          "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+          "dataset": "CIFAR-10",
+          "member": "cifar-10-batches-bin/data_batch_1.bin",
+          "rows": 10000,
+          "split": "train"
+        },
+        "device": {
+          "count": 1,
+          "driver": "546.30",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "vram_capacity_bytes": 6442450944
+        },
+        "input_pipeline": {
+          "microbatches": 1,
+          "pipeline": "CIFAR mmap; bicubic 448x448, Gaussian blur 1.25, Lanczos 32x32",
+          "torch_dataloader_prefetch_factor": null,
+          "type": "bounded ThreadPool preprocessor; one microbatch of futures"
+        },
+        "job_commit_peak_bytes": {
+          "max": 1982914560,
+          "median": 1979682816,
+          "min": 1978109952,
+          "n": 5
+        },
+        "mean_cpu_use": {
+          "max": 1.6720110697344381,
+          "median": 1.6131965070167817,
+          "min": 1.5959942833613476,
+          "n": 5
+        },
+        "measured_steps_per_repeat": 7,
+        "native_cpu": {
+          "parent_readback_bp": null,
+          "readback_bp": 1000,
+          "requested_bp": 1000,
+          "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "pinned_total_bytes": null,
+        "process_tree_cpu_seconds": {
+          "max": 4.25,
+          "median": 4.0,
+          "min": 3.90625,
+          "n": 5
+        },
+        "replicates": [
+          {
+            "repeat_id": "sha256:bc51ba2fb24aaca1857413fa2e8bee371794ed5e045c84cb545db31c8b5f0cf2",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q1000-r0",
+            "seed": 26001
+          },
+          {
+            "repeat_id": "sha256:accb3af69c2c6d6b5bb3576218bbd846754e97c1cda6610a049ca18bd4d12453",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q1000-r1",
+            "seed": 26002
+          },
+          {
+            "repeat_id": "sha256:5e9dc929b51ab9f69ab88da28b64b122d7cb62cc9ab63a32ab02008a4eae91d8",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q1000-r2",
+            "seed": 26003
+          },
+          {
+            "repeat_id": "sha256:a954dd436cda02e6d9445f44e226658b26316961eeb519ef4be0d69061845df5",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q1000-r3",
+            "seed": 26004
+          },
+          {
+            "repeat_id": "sha256:f5a62b11c09d2ceacd644877157be08f0ca5fb91a1bf1ec0b086e82ac6e5c0f8",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q1000-r4",
+            "seed": 26005
+          }
+        ],
+        "rss_peak_bytes": {
+          "max": 860291072,
+          "median": 853630976,
+          "min": 851525632,
+          "n": 5
+        },
+        "runtime": {
+          "cohost": null,
+          "cpu_affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda": "11.8",
+          "cudnn": 90100,
+          "host_label": "win-rtx3060-laptop",
+          "host_ram_bytes": 14702026752,
+          "logical_cpus": 16,
+          "numpy": "2.3.4",
+          "os": "Windows",
+          "os_version": "10.0.26300",
+          "psutil": "7.1.3",
+          "python": "3.13.9",
+          "torch": "2.7.1+cu118",
+          "torchvision": "0.22.1+cu118"
+        },
+        "source_file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+        "source_sha256": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829",
+        "step_time": {
+          "max": 0.36142738571340616,
+          "median": 0.3508635857184085,
+          "min": 0.34307035714820294,
+          "n": 5
+        },
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "training": {
+          "accumulation": 2,
+          "allocator_limit_bytes": 1610612736,
+          "controls": {
+            "cpu_unit": "windows_job_cycle_basis_points",
+            "cpu_value": 1000,
+            "memory_kind": "windows_job_commit_limit",
+            "memory_limit_bytes": 4294967296
+          },
+          "dtype": "float32",
+          "global_batch": 32,
+          "microbatch": 16,
+          "model": "mobilenet_v2_cifar",
+          "name": "mobilenet_v2_cifar-w2-q1000",
+          "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+          "pin_memory": false,
+          "semantics": "FP32; fixed batch normalization statistics with trainable affine; no dropout; mean CE and SGD accumulation; H2.6 CPU Pillow bicubic/blur/Lanczos pipeline",
+          "workers": 2
+        }
+      },
+      "normal": {
+        "binding": {
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+          "plan_id": "sha256:b3fb1bd71bc440f20aa65b4ea8f3f279e4e35bb83845d43c94b0c59a416c057a",
+          "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d"
+        },
+        "dataset": {
+          "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+          "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+          "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+          "dataset": "CIFAR-10",
+          "member": "cifar-10-batches-bin/data_batch_1.bin",
+          "rows": 10000,
+          "split": "train"
+        },
+        "device": {
+          "count": 1,
+          "driver": "546.30",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "vram_capacity_bytes": 6442450944
+        },
+        "input_pipeline": {
+          "microbatches": 1,
+          "pipeline": "CIFAR mmap; bicubic 448x448, Gaussian blur 1.25, Lanczos 32x32",
+          "torch_dataloader_prefetch_factor": null,
+          "type": "bounded ThreadPool preprocessor; one microbatch of futures"
+        },
+        "job_commit_peak_bytes": {
+          "max": 1981923328,
+          "median": 1979789312,
+          "min": 1977114624,
+          "n": 5
+        },
+        "mean_cpu_use": {
+          "max": 2.362257313365098,
+          "median": 2.336392562385362,
+          "min": 2.2529498672661146,
+          "n": 5
+        },
+        "measured_steps_per_repeat": 7,
+        "native_cpu": {
+          "parent_readback_bp": null,
+          "readback_bp": 2000,
+          "requested_bp": 2000,
+          "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "pinned_total_bytes": null,
+        "process_tree_cpu_seconds": {
+          "max": 4.34375,
+          "median": 3.984375,
+          "min": 3.828125,
+          "n": 5
+        },
+        "replicates": [
+          {
+            "repeat_id": "sha256:d72d7672d01247d478fa1b830bb8414fac4489ccb1e2adbb3bdd1a3a96992711",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q2000-r0",
+            "seed": 26001
+          },
+          {
+            "repeat_id": "sha256:569a089ef2f3f4807cd65a4a06eba13c8bf34e2caa79894a45e181227783ae7e",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q2000-r1",
+            "seed": 26002
+          },
+          {
+            "repeat_id": "sha256:8afbc7ba2d796a78b92a3517090973c1720e27c4a050fa2f59fc655ee6159d70",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q2000-r2",
+            "seed": 26003
+          },
+          {
+            "repeat_id": "sha256:057397b0a9e2696b8e837585768434ed75921fbc25292e689de2f7e50370b853",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q2000-r3",
+            "seed": 26004
+          },
+          {
+            "repeat_id": "sha256:0d84c96a1832773d5922599b4983b8143d93d7fac52553fa39c87268516dcb69",
+            "run_id": "h26-A-cpu_sweep-mobilenet_v2_cifar-w2-q2000-r4",
+            "seed": 26005
+          }
+        ],
+        "rss_peak_bytes": {
+          "max": 856932352,
+          "median": 854228992,
+          "min": 850210816,
+          "n": 5
+        },
+        "runtime": {
+          "cohost": null,
+          "cpu_affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda": "11.8",
+          "cudnn": 90100,
+          "host_label": "win-rtx3060-laptop",
+          "host_ram_bytes": 14702026752,
+          "logical_cpus": 16,
+          "numpy": "2.3.4",
+          "os": "Windows",
+          "os_version": "10.0.26300",
+          "psutil": "7.1.3",
+          "python": "3.13.9",
+          "torch": "2.7.1+cu118",
+          "torchvision": "0.22.1+cu118"
+        },
+        "source_file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+        "source_sha256": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829",
+        "step_time": {
+          "max": 0.2624194428540899,
+          "median": 0.2421815142858707,
+          "min": 0.2394234857097867,
+          "n": 5
+        },
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "training": {
+          "accumulation": 2,
+          "allocator_limit_bytes": 1610612736,
+          "controls": {
+            "cpu_unit": "windows_job_cycle_basis_points",
+            "cpu_value": 2000,
+            "memory_kind": "windows_job_commit_limit",
+            "memory_limit_bytes": 4294967296
+          },
+          "dtype": "float32",
+          "global_batch": 32,
+          "microbatch": 16,
+          "model": "mobilenet_v2_cifar",
+          "name": "mobilenet_v2_cifar-w2-q2000",
+          "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+          "pin_memory": false,
+          "semantics": "FP32; fixed batch normalization statistics with trainable affine; no dropout; mean CE and SGD accumulation; H2.6 CPU Pillow bicubic/blur/Lanczos pipeline",
+          "workers": 2
+        }
+      }
+    },
+    "profile_class": "MEASURED_TRAINING_SOLO",
+    "strict_deployment_resource_bounds": null
+  },
+  "low": {
+    "alpha_cpu": 1.0101167046081059,
+    "paired_distribution": {
+      "max": 1.0431152245195547,
+      "median": 1.0101167046081059,
+      "min": 1.0058565981597607,
+      "n": 3
+    },
+    "paired_ratios": [
+      1.0431152245195547,
+      1.0058565981597607,
+      1.0101167046081059
+    ],
+    "physical_pair_slowdown": null,
+    "plans": {
+      "cpu-lean": {
+        "binding": {
+          "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+          "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+          "plan_id": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+          "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+        },
+        "dataset": {
+          "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+          "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+          "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+          "dataset": "CIFAR-10",
+          "member": "cifar-10-batches-bin/data_batch_1.bin",
+          "rows": 10000,
+          "split": "train"
+        },
+        "device": {
+          "count": 1,
+          "pci_bus_id": "00000000:01:00.0",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "vram_capacity_bytes": 6442450944
+        },
+        "input_pipeline": {
+          "microbatches": 1,
+          "pipeline": "CIFAR mmap; bicubic 448x448, Gaussian blur 1.25, Lanczos 32x32",
+          "torch_dataloader_prefetch_factor": null,
+          "type": "bounded ThreadPool preprocessor; one microbatch of futures"
+        },
+        "job_commit_peak_bytes": {
+          "max": 1735323648,
+          "mean": 1733969237.3333333,
+          "median": 1733677056,
+          "min": 1732907008,
+          "n": 3,
+          "p95": 1735323648
+        },
+        "mean_cpu_use": {
+          "max": 1.9259328428564502,
+          "mean": 1.909451627751578,
+          "median": 1.904987504575924,
+          "min": 1.8974345358223599,
+          "n": 3,
+          "p95": 1.9259328428564502
+        },
+        "measured_steps_per_repeat": 30,
+        "native_cpu": {
+          "affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "child_commit_limit_bytes": 4294967296,
+          "child_readback_bp": 5000,
+          "child_requested_bp": 5000,
+          "effective_system_bp": null,
+          "parent": {
+            "ambient_immediate_cpu_rate": {
+              "flags": 0,
+              "raw_rate": 0
+            },
+            "ambient_job_before_attach": true,
+            "basis": "AMBIENT_JOB_CHAIN",
+            "commit_limit_bytes": 6442450944,
+            "readback_bp": 4000,
+            "requested_bp": 4000,
+            "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+            "unit": "windows_job_cycle_basis_points"
+          },
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "pinned_total_bytes": null,
+        "process_tree_cpu_seconds": {
+          "max": 26.8125,
+          "mean": 26.541666666666668,
+          "median": 26.5,
+          "min": 26.3125,
+          "n": 3,
+          "p95": 26.8125
+        },
+        "replicates": [
+          {
+            "repeat_id": "sha256:f1684f946a4260afaa17a6a22f3100df3588f2568eb2d1d54a979f4bfda8276c",
+            "source_file": "cpu-lean-solo-r0.json",
+            "source_sha256": "3a285ba83c47146bad6557c4ed9d91fdb4e6c5c3757750bd501e87b36d5351d7",
+            "worker": "w0"
+          },
+          {
+            "repeat_id": "sha256:ff6ee24fa53c46ea4529b9f788cbdde72408f6890a3321c029254cc939a73e23",
+            "source_file": "cpu-lean-solo-r1.json",
+            "source_sha256": "59e636d0d5cbdb4afae78be5a612607ac1a9a52ee90592a10650b64a5dc77ff5",
+            "worker": "w0"
+          },
+          {
+            "repeat_id": "sha256:e9f795a5332d70b091a1bd9af06eab3662fdc493e7664cf992e5e9d106a8497b",
+            "source_file": "cpu-lean-solo-r2.json",
+            "source_sha256": "6c2cfe188fdee7d55d4edb6593000c21cd12b872986c476551155180e74a8b35",
+            "worker": "w0"
+          }
+        ],
+        "rss_peak_bytes": {
+          "max": 885899264,
+          "mean": 882420394.6666666,
+          "median": 881012736,
+          "min": 880349184,
+          "n": 3,
+          "p95": 885899264
+        },
+        "runtime": {
+          "cuda": "11.8",
+          "cudnn": 90100,
+          "numpy": "2.3.4",
+          "os": "Windows-11-10.0.26300-SP0",
+          "pillow": "12.0.0",
+          "psutil": "7.1.3",
+          "python": "3.13.9",
+          "torch": "2.7.1+cu118",
+          "torchvision": "0.22.1+cu118"
+        },
+        "source_file": "research/implementation/hera/h3_5/results/profiles.json",
+        "source_sha256": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694",
+        "step_time": {
+          "max": 0.4640608333333333,
+          "mean": 0.4633342888888889,
+          "median": 0.46369508,
+          "min": 0.4622469533333333,
+          "n": 3,
+          "p95": 0.4640608333333333
+        },
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "training": {
+          "accumulation": 2,
+          "cublas_workspace_config": ":4096:8",
+          "deterministic_cudnn": true,
+          "global_batch": 32,
+          "microbatch": 16,
+          "model": "resnet18_cifar",
+          "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+          "pin_memory": false,
+          "precision": "float32",
+          "workers": 2
+        }
+      },
+      "normal": {
+        "binding": {
+          "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+          "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+          "plan_id": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+          "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+        },
+        "dataset": {
+          "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+          "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+          "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+          "dataset": "CIFAR-10",
+          "member": "cifar-10-batches-bin/data_batch_1.bin",
+          "rows": 10000,
+          "split": "train"
+        },
+        "device": {
+          "count": 1,
+          "pci_bus_id": "00000000:01:00.0",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "vram_capacity_bytes": 6442450944
+        },
+        "input_pipeline": {
+          "microbatches": 1,
+          "pipeline": "CIFAR mmap; bicubic 448x448, Gaussian blur 1.25, Lanczos 32x32",
+          "torch_dataloader_prefetch_factor": null,
+          "type": "bounded ThreadPool preprocessor; one microbatch of futures"
+        },
+        "job_commit_peak_bytes": {
+          "max": 1736351744,
+          "mean": 1734205440,
+          "median": 1733165056,
+          "min": 1733099520,
+          "n": 3,
+          "p95": 1736351744
+        },
+        "mean_cpu_use": {
+          "max": 1.956403754324219,
+          "mean": 1.932159878173135,
+          "median": 1.9231251133543266,
+          "min": 1.9169507668408594,
+          "n": 3,
+          "p95": 1.956403754324219
+        },
+        "measured_steps_per_repeat": 30,
+        "native_cpu": {
+          "affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "child_commit_limit_bytes": 4294967296,
+          "child_readback_bp": 10000,
+          "child_requested_bp": 10000,
+          "effective_system_bp": null,
+          "parent": {
+            "ambient_immediate_cpu_rate": {
+              "flags": 0,
+              "raw_rate": 0
+            },
+            "ambient_job_before_attach": true,
+            "basis": "AMBIENT_JOB_CHAIN",
+            "commit_limit_bytes": 6442450944,
+            "readback_bp": 4000,
+            "requested_bp": 4000,
+            "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+            "unit": "windows_job_cycle_basis_points"
+          },
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "pinned_total_bytes": null,
+        "process_tree_cpu_seconds": {
+          "max": 27.078125,
+          "mean": 26.348958333333332,
+          "median": 26.484375,
+          "min": 25.484375,
+          "n": 3,
+          "p95": 27.078125
+        },
+        "replicates": [
+          {
+            "repeat_id": "sha256:3022109ee0860e1b46d2e7a936d9ac6326eaa1185f4ff48a1bfd4fdb2420dca6",
+            "source_file": "normal-solo-r0.json",
+            "source_sha256": "f42d169386ff7e3a5013b1b8925b6bf6d184462e02e7c04bb95345fa3176edd1",
+            "worker": "w0"
+          },
+          {
+            "repeat_id": "sha256:a7d2e41072590cde6be191522571a9ac081cdb3d5d0a1f85ee4c9bf37ec5f4cd",
+            "source_file": "normal-solo-r1.json",
+            "source_sha256": "943861c653aa1bdc0820fb06f072b6889b94af901d84ca4b211d97dc97cb1fab",
+            "worker": "w0"
+          },
+          {
+            "repeat_id": "sha256:a4d7f998fee6293b3616a31ae376c745b179841353387296e9f13c187dd11069",
+            "source_file": "normal-solo-r2.json",
+            "source_sha256": "c2ec4268349853f9a93c3416ee91ab39e22e3e75c4496345e4a44fd24943c8e5",
+            "worker": "w0"
+          }
+        ],
+        "rss_peak_bytes": {
+          "max": 882524160,
+          "mean": 881765034.6666666,
+          "median": 881610752,
+          "min": 881160192,
+          "n": 3,
+          "p95": 882524160
+        },
+        "runtime": {
+          "cuda": "11.8",
+          "cudnn": 90100,
+          "numpy": "2.3.4",
+          "os": "Windows-11-10.0.26300-SP0",
+          "pillow": "12.0.0",
+          "psutil": "7.1.3",
+          "python": "3.13.9",
+          "torch": "2.7.1+cu118",
+          "torchvision": "0.22.1+cu118"
+        },
+        "source_file": "research/implementation/hera/h3_5/results/profiles.json",
+        "source_sha256": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694",
+        "step_time": {
+          "max": 0.46135884,
+          "mean": 0.4545168911111111,
+          "median": 0.4590509966666667,
+          "min": 0.44314083666666665,
+          "n": 3,
+          "p95": 0.46135884
+        },
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "training": {
+          "accumulation": 2,
+          "cublas_workspace_config": ":4096:8",
+          "deterministic_cudnn": true,
+          "global_batch": 32,
+          "microbatch": 16,
+          "model": "resnet18_cifar",
+          "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+          "pin_memory": false,
+          "precision": "float32",
+          "workers": 2
+        }
+      }
+    },
+    "profile_class": "MEASURED_TRAINING_SOLO",
+    "strict_deployment_resource_bounds": null
+  },
+  "middle": {
+    "alpha_cpu": 1.3528534162870038,
+    "paired_distribution": {
+      "max": 1.4283212391086102,
+      "median": 1.3724942413157861,
+      "min": 1.2799290440197755,
+      "n": 5
+    },
+    "paired_ratios": [
+      1.4283212391086102,
+      1.2799290440197755,
+      1.3772832214361561,
+      1.3724942413157861,
+      1.341775715832663
+    ],
+    "physical_pair_slowdown": null,
+    "plans": {
+      "cpu-lean": {
+        "binding": {
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+          "plan_id": "sha256:73bdc2e065ecc92ab472d3799134ac8271bdfafe50ef107347d1616d7ccce485",
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6"
+        },
+        "dataset": {
+          "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+          "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+          "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+          "dataset": "CIFAR-10",
+          "member": "cifar-10-batches-bin/data_batch_1.bin",
+          "rows": 10000,
+          "split": "train"
+        },
+        "device": {
+          "count": 1,
+          "driver": "546.30",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "vram_capacity_bytes": 6442450944
+        },
+        "input_pipeline": {
+          "microbatches": 1,
+          "pipeline": "CIFAR mmap; bicubic 448x448, Gaussian blur 1.25, Lanczos 32x32",
+          "torch_dataloader_prefetch_factor": null,
+          "type": "bounded ThreadPool preprocessor; one microbatch of futures"
+        },
+        "job_commit_peak_bytes": {
+          "max": 2108002304,
+          "median": 2107285504,
+          "min": 2105942016,
+          "n": 5
+        },
+        "mean_cpu_use": {
+          "max": 1.6414431910410567,
+          "median": 1.6047873765751435,
+          "min": 1.5701004416360484,
+          "n": 5
+        },
+        "measured_steps_per_repeat": 7,
+        "native_cpu": {
+          "parent_readback_bp": null,
+          "readback_bp": 1000,
+          "requested_bp": 1000,
+          "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "pinned_total_bytes": null,
+        "process_tree_cpu_seconds": {
+          "max": 3.9375,
+          "median": 3.8125,
+          "min": 3.609375,
+          "n": 5
+        },
+        "replicates": [
+          {
+            "repeat_id": "sha256:215bcd972e60283a9fc042405bf79fd6f931964e75050e32628f3c06a5d91777",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q1000-r0",
+            "seed": 26001
+          },
+          {
+            "repeat_id": "sha256:193fe05e3070f564e7543a9aa9487ebe954630b7705017c0bfe2da66e53fdee8",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q1000-r1",
+            "seed": 26002
+          },
+          {
+            "repeat_id": "sha256:c622001c8d37655d3eca3e58677fa63d5649521c4a2a9e5c9439360750f2f16e",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q1000-r2",
+            "seed": 26003
+          },
+          {
+            "repeat_id": "sha256:faeefd6fd9cdbe717ec863236a2c143774454e2699c65fdcf782c41f66ac4e1d",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q1000-r3",
+            "seed": 26004
+          },
+          {
+            "repeat_id": "sha256:6869521e31f4aac7322f19940c5a5ef4d4ba980c6ae2edbe75339a55f17c2a86",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q1000-r4",
+            "seed": 26005
+          }
+        ],
+        "rss_peak_bytes": {
+          "max": 880205824,
+          "median": 874225664,
+          "min": 870055936,
+          "n": 5
+        },
+        "runtime": {
+          "cohost": null,
+          "cpu_affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda": "11.8",
+          "cudnn": 90100,
+          "host_label": "win-rtx3060-laptop",
+          "host_ram_bytes": 14702026752,
+          "logical_cpus": 16,
+          "numpy": "2.3.4",
+          "os": "Windows",
+          "os_version": "10.0.26300",
+          "psutil": "7.1.3",
+          "python": "3.13.9",
+          "torch": "2.7.1+cu118",
+          "torchvision": "0.22.1+cu118"
+        },
+        "source_file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+        "source_sha256": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829",
+        "step_time": {
+          "max": 0.3412131428527313,
+          "median": 0.33516081427972366,
+          "min": 0.3254838714284623,
+          "n": 5
+        },
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "training": {
+          "accumulation": 2,
+          "allocator_limit_bytes": 1610612736,
+          "controls": {
+            "cpu_unit": "windows_job_cycle_basis_points",
+            "cpu_value": 1000,
+            "memory_kind": "windows_job_commit_limit",
+            "memory_limit_bytes": 4294967296
+          },
+          "dtype": "float32",
+          "global_batch": 32,
+          "microbatch": 16,
+          "model": "resnet18_cifar",
+          "name": "resnet18_cifar-w2-q1000",
+          "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+          "pin_memory": false,
+          "semantics": "FP32; fixed batch normalization statistics with trainable affine; no dropout; mean CE and SGD accumulation; H2.6 CPU Pillow bicubic/blur/Lanczos pipeline",
+          "workers": 2
+        }
+      },
+      "normal": {
+        "binding": {
+          "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+          "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+          "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+          "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6"
+        },
+        "dataset": {
+          "archive_md5": "c32a1d4ab5d03f1284b67883e8d87530",
+          "archive_sha256": "c4a38c50a1bc5f3a1c5537f2155ab9d68f9f25eb1ed8d9ddda3db29a59bca1dd",
+          "content_sha256": "cee916563c9f80d84e3cc88e17fdc0941787f1244f00a67874d45b261883ada5",
+          "dataset": "CIFAR-10",
+          "member": "cifar-10-batches-bin/data_batch_1.bin",
+          "rows": 10000,
+          "split": "train"
+        },
+        "device": {
+          "count": 1,
+          "driver": "546.30",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+          "vram_capacity_bytes": 6442450944
+        },
+        "input_pipeline": {
+          "microbatches": 1,
+          "pipeline": "CIFAR mmap; bicubic 448x448, Gaussian blur 1.25, Lanczos 32x32",
+          "torch_dataloader_prefetch_factor": null,
+          "type": "bounded ThreadPool preprocessor; one microbatch of futures"
+        },
+        "job_commit_peak_bytes": {
+          "max": 2108649472,
+          "median": 2107068416,
+          "min": 2105151488,
+          "n": 5
+        },
+        "mean_cpu_use": {
+          "max": 2.1934258847076515,
+          "median": 2.165193720298168,
+          "min": 2.132999516065954,
+          "n": 5
+        },
+        "measured_steps_per_repeat": 7,
+        "native_cpu": {
+          "parent_readback_bp": null,
+          "readback_bp": 2000,
+          "requested_bp": 2000,
+          "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+          "unit": "windows_job_cycle_basis_points"
+        },
+        "pinned_total_bytes": null,
+        "process_tree_cpu_seconds": {
+          "max": 3.875,
+          "median": 3.75,
+          "min": 3.5,
+          "n": 5
+        },
+        "replicates": [
+          {
+            "repeat_id": "sha256:abd36398d11ae7f9a25a86334a7fec2433ed9e4b884c2968a5355b8cca575633",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r0",
+            "seed": 26001
+          },
+          {
+            "repeat_id": "sha256:9364f6fef2ce73f6baf6e4bf6fab722370171b8974ede11a5e024a58f693edaf",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r1",
+            "seed": 26002
+          },
+          {
+            "repeat_id": "sha256:fa380c54d13960e565b31b114260255036b2356235ad40214d7d730fad195729",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r2",
+            "seed": 26003
+          },
+          {
+            "repeat_id": "sha256:c1b818dbfc6e1e30db43e1123d371d0dd7998bde6e7b7dc64f23186a56e0fffb",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r3",
+            "seed": 26004
+          },
+          {
+            "repeat_id": "sha256:6a900b4f4899588c8db00c96de97fe55b011feac2bee8b4becebfd8387dd6b9e",
+            "run_id": "h26-A-cpu_sweep-resnet18_cifar-w2-q2000-r4",
+            "seed": 26005
+          }
+        ],
+        "rss_peak_bytes": {
+          "max": 880209920,
+          "median": 876462080,
+          "min": 874627072,
+          "n": 5
+        },
+        "runtime": {
+          "cohost": null,
+          "cpu_affinity": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "cuda": "11.8",
+          "cudnn": 90100,
+          "host_label": "win-rtx3060-laptop",
+          "host_ram_bytes": 14702026752,
+          "logical_cpus": 16,
+          "numpy": "2.3.4",
+          "os": "Windows",
+          "os_version": "10.0.26300",
+          "psutil": "7.1.3",
+          "python": "3.13.9",
+          "torch": "2.7.1+cu118",
+          "torchvision": "0.22.1+cu118"
+        },
+        "source_file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+        "source_sha256": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829",
+        "step_time": {
+          "max": 0.2542983714208406,
+          "median": 0.24774362857403634,
+          "min": 0.229001985717332,
+          "n": 5
+        },
+        "throttled_events": null,
+        "throttled_seconds": null,
+        "training": {
+          "accumulation": 2,
+          "allocator_limit_bytes": 1610612736,
+          "controls": {
+            "cpu_unit": "windows_job_cycle_basis_points",
+            "cpu_value": 2000,
+            "memory_kind": "windows_job_commit_limit",
+            "memory_limit_bytes": 4294967296
+          },
+          "dtype": "float32",
+          "global_batch": 32,
+          "microbatch": 16,
+          "model": "resnet18_cifar",
+          "name": "resnet18_cifar-w2-q2000",
+          "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+          "pin_memory": false,
+          "semantics": "FP32; fixed batch normalization statistics with trainable affine; no dropout; mean CE and SGD accumulation; H2.6 CPU Pillow bicubic/blur/Lanczos pipeline",
+          "workers": 2
+        }
+      }
+    },
+    "profile_class": "MEASURED_TRAINING_SOLO",
+    "strict_deployment_resource_bounds": null
+  }
+}

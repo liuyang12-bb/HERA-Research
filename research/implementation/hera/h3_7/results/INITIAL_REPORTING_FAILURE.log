@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "experiments\hera\h3_7\run.py", line 154, in <module>
+    main()
+    ~~~~^^
+  File "experiments\hera\h3_7\run.py", line 150, in main
+    execute(args.out.resolve(), read(FROZEN))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments\hera\h3_7\run.py", line 133, in execute
+    case = run_case(cfg, scene, policy, rows, profiles, records, workload)
+  File "experiments\hera\h3_7\run.py", line 80, in run_case
+    result = run_prepared(spec, scene_name, system, prepare, diagnostics=cfg["diagnostics"],
+                          round_log=cfg["round_log_mode"], round_sample_limit=cfg["round_sample_limit"])
+  File "experiments\hera\h2_9_2\resource_replay.py", line 442, in run_prepared
+    metrics = summarize(system, jobs, rounds, reservations, timing_scope)
+  File "benchmark\metrics\__init__.py", line 32, in summarize
+    "submitted_jobs": simulated(len(jobs), "job", "submitted envelope count"),
+                      ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "benchmark\metrics\__init__.py", line 25, in simulated
+    return unknown(unit, source, supports) if value is None else Field(
+                                                                 ~~~~~^
+        value, unit, source, Evidence.SIMULATED, supports)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<string>", line 8, in __init__
+  File "benchmark\evidence.py", line 30, in __post_init__
+    raise ValueError("Invalid system in field support")
+ValueError: Invalid system in field support

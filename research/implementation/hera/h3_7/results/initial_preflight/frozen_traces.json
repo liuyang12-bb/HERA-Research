@@ -1,0 +1,778 @@
+{
+  "A-roomy": [
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j00",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j01",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j02",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j03",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j04",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j05",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j06",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j07",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j08",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j09",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j10",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j11",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j12",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j13",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j14",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j15",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j16",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j17",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j18",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j19",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j20",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j21",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j22",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j23",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    }
+  ],
+  "B-tight": [
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j00",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j01",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j02",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j03",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j04",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j05",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j06",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j07",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j08",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j09",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j10",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j11",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j12",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j13",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j14",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j15",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j16",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j17",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j18",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j19",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j20",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j21",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j22",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j23",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    }
+  ],
+  "C-staggered": [
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j00",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j01",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j02",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j03",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j04",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j05",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j06",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j07",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j08",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j09",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j10",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j11",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j12",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j13",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j14",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 5,
+      "global_batch": 32,
+      "job_id": "j15",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j16",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j17",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j18",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j19",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j20",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j21",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "middle"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j22",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 12,
+      "global_batch": 32,
+      "job_id": "j23",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    }
+  ],
+  "D-complementary": [
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j00",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j01",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j02",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j03",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j04",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j05",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j06",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j07",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j08",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j09",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j10",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j11",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j12",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j13",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j14",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j15",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j16",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j17",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j18",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j19",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j20",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j21",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j22",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "low"
+    },
+    {
+      "at_s": 0,
+      "global_batch": 32,
+      "job_id": "j23",
+      "optimizer_steps": 30,
+      "training_samples": 960,
+      "workload_type": "high"
+    }
+  ]
+}

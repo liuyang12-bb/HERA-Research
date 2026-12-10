@@ -1,0 +1,94 @@
+B-tight--Static-Normal COMPLETE 35.39364181853876
+B-tight--Static-Lean COMPLETE 23.899511199969645
+B-tight--HERA-Static-Normal COMPLETE 35.39364181853876
+B-tight--HERA-Static-Lean COMPLETE 23.899511199969645
+B-tight--HERA-Adaptive COMPLETE 26.5918998143198
+upstream\arena\scheduler.py:1334: SyntaxWarning: invalid escape sequence '\e'
+  - Global migration num = \eta_g / \sum_i (gpu_num_i)
+B-tight--Arena-Normal-View COMPLETE 35.39364181853876
+B-tight--Arena-Lean-View COMPLETE 23.899511199969645
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "experiments\hera\h3_7\run.py", line 157, in <module>
+    main()
+    ~~~~^^
+  File "experiments\hera\h3_7\run.py", line 153, in main
+    execute(args.out.resolve(), read(FROZEN))
+    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "experiments\hera\h3_7\run.py", line 136, in execute
+    case = run_case(cfg, scene, policy, traces[scene], profiles, records, workload)
+  File "experiments\hera\h3_7\run.py", line 80, in run_case
+    result = run_prepared(spec, scene_name, system, prepare, diagnostics=cfg["diagnostics"],
+                          round_log=cfg["round_log_mode"], round_sample_limit=cfg["round_sample_limit"])
+  File "experiments\hera\h2_9_2\resource_replay.py", line 337, in run_prepared
+    snapshot, catalog, trace, engine = prepare()
+                                       ~~~~~~~^^
+  File "experiments\hera\h3_7\run.py", line 71, in prepare
+    engine = RubickEpisode(snap, {key: view.execution(key).template for key in owns}, spec,
+                           fallback_config=fallback, profile_view=view, single_gpu_view=True,
+                           native_model_names={kind: work.model_revision for kind, work in workload.items()})
+  File "experiments\hera\h2_9_2\resource_replay.py", line 125, in __init__
+    self.official = RubickPolicy()
+                    ~~~~~~~~~~~~^^
+  File "adapters\rubick.py", line 83, in __init__
+    self.model = official_module("morphling_sched.policy.morphling")
+                 ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "adapters\rubick.py", line 21, in official_module
+    module = import_module(name)
+  File "<python-stdlib>\importlib\__init__.py", line 88, in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1310, in _find_and_load_unlocked
+  File "<frozen importlib._bootstrap>", line 488, in _call_with_frames_removed
+  File "<frozen importlib._bootstrap>", line 1387, in _gcd_import
+  File "<frozen importlib._bootstrap>", line 1360, in _find_and_load
+  File "<frozen importlib._bootstrap>", line 1324, in _find_and_load_unlocked
+ModuleNotFoundError: No module named 'morphling_sched'
+B-tight--Static-Normal REUSED_ARCHIVE 35.39364181853876
+B-tight--Static-Lean REUSED_ARCHIVE 23.899511199969645
+B-tight--HERA-Static-Normal REUSED_ARCHIVE 35.39364181853876
+B-tight--HERA-Static-Lean REUSED_ARCHIVE 23.899511199969645
+B-tight--HERA-Adaptive REUSED_ARCHIVE 26.5918998143198
+B-tight--Arena-Normal-View REUSED_ARCHIVE 35.39364181853876
+B-tight--Arena-Lean-View REUSED_ARCHIVE 23.899511199969645
+B-tight--Rubick-Normal-View COMPLETE 35.39364181853876
+B-tight--Rubick-Lean-View COMPLETE 23.899511199969645
+B-tight--HERA-Adaptive-no-CPU-cost COMPLETE 35.39364181853876
+A-roomy--Static-Normal COMPLETE 20.359644452432587
+A-roomy--Static-Lean COMPLETE 23.899511199969645
+A-roomy--HERA-Static-Normal COMPLETE 20.359644452432587
+A-roomy--HERA-Static-Lean COMPLETE 23.899511199969645
+A-roomy--HERA-Adaptive COMPLETE 20.359644452432587
+upstream\arena\scheduler.py:1334: SyntaxWarning: invalid escape sequence '\e'
+  - Global migration num = \eta_g / \sum_i (gpu_num_i)
+A-roomy--Arena-Normal-View COMPLETE 20.359644452432587
+A-roomy--Arena-Lean-View COMPLETE 23.899511199969645
+A-roomy--Rubick-Normal-View COMPLETE 20.359644452432587
+A-roomy--Rubick-Lean-View COMPLETE 23.899511199969645
+C-staggered--Static-Normal COMPLETE 31.339590984007653
+C-staggered--Static-Lean COMPLETE 18.534551733305314
+C-staggered--HERA-Static-Normal COMPLETE 31.339590984007653
+C-staggered--HERA-Static-Lean COMPLETE 18.534551733305314
+C-staggered--HERA-Adaptive COMPLETE 21.013856472631883
+C-staggered--Arena-Normal-View COMPLETE 31.339590984007653
+C-staggered--Arena-Lean-View COMPLETE 18.534551733305314
+C-staggered--Rubick-Normal-View COMPLETE 31.339590984007653
+C-staggered--Rubick-Lean-View COMPLETE 18.534551733305314
+C-staggered--HERA-Adaptive-no-CPU-cost COMPLETE 31.339590984007653
+D-complementary--Static-Normal COMPLETE 35.18818570715224
+D-complementary--Static-Lean COMPLETE 24.013641867996288
+D-complementary--HERA-Static-Normal COMPLETE 35.18818570715224
+D-complementary--HERA-Static-Lean COMPLETE 24.013641867996288
+D-complementary--HERA-Adaptive COMPLETE 26.66667821431493
+D-complementary--Arena-Normal-View COMPLETE 35.18818570715224
+D-complementary--Arena-Lean-View COMPLETE 24.013641867996288
+D-complementary--Rubick-Normal-View COMPLETE 35.18818570715224
+D-complementary--Rubick-Lean-View COMPLETE 24.013641867996288
+D-complementary--HERA-Adaptive-no-CPU-cost COMPLETE 35.18818570715224

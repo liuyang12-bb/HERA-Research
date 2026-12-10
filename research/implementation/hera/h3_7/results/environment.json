@@ -1,0 +1,18 @@
+{
+  "device_probe": "nvidia-smi, no CUDA training",
+  "gpus": [
+    {
+      "driver": "546.30",
+      "pci_bus_id": "00000000:01:00.0",
+      "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+      "uuid": "GPU-ff06d2cc-32c6-6374-e6c7-1ba1ebd029f8",
+      "vram_available_mib": 6010,
+      "vram_total_mib": 6144
+    }
+  ],
+  "logical_cpu_count": 16,
+  "new_gpu_training_runs": 0,
+  "physical_pair_measurement": null,
+  "platform": "Windows-11-10.0.26300-SP0",
+  "python": "3.13.9"
+}

@@ -1,0 +1,500 @@
+{
+  "A-roomy": {
+    "all_nodes_homogeneous": true,
+    "combinations": [
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "normal"
+        ]
+      },
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "cause": "NO_GPU_SLOT",
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "normal"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "cause": "NO_GPU_SLOT",
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "cause": "NO_GPU_SLOT",
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "normal"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "cause": "NO_GPU_SLOT",
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "cpu-lean"
+        ]
+      }
+    ],
+    "solo_by_type": {
+      "high": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      },
+      "low": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      },
+      "middle": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      }
+    },
+    "witness_node": "n0"
+  },
+  "B-tight": {
+    "all_nodes_homogeneous": true,
+    "combinations": [
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "normal"
+        ]
+      },
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 0,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 10000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "normal"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 0,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 5000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 10000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "normal"
+        ]
+      },
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "cpu-lean"
+        ]
+      }
+    ],
+    "solo_by_type": {
+      "high": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      },
+      "low": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      },
+      "middle": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      }
+    },
+    "witness_node": "n0"
+  },
+  "C-staggered": {
+    "all_nodes_homogeneous": true,
+    "combinations": [
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "normal"
+        ]
+      },
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 0,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 10000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "normal"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 0,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 5000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 10000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "normal"
+        ]
+      },
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "cpu-lean"
+        ]
+      }
+    ],
+    "solo_by_type": {
+      "high": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      },
+      "low": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      },
+      "middle": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      }
+    },
+    "witness_node": "n0"
+  },
+  "D-complementary": {
+    "all_nodes_homogeneous": true,
+    "combinations": [
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "normal"
+        ]
+      },
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 0,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 10000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "normal"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 0,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 5000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "normal",
+          "cpu-lean"
+        ]
+      },
+      {
+        "accepted": false,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "checks": [
+              {
+                "available": 5000,
+                "code": "CAPACITY_EXCEEDED",
+                "reason": "Requested amount exceeds currently available capacity",
+                "requested": 10000,
+                "status": "FAIL",
+                "subject": "PARENT_CPU_BUDGET/n0/virtual-n0/host-parent"
+              }
+            ],
+            "status": "FAIL"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "normal"
+        ]
+      },
+      {
+        "accepted": true,
+        "path": [
+          {
+            "status": "PASS"
+          },
+          {
+            "status": "PASS"
+          }
+        ],
+        "plans": [
+          "cpu-lean",
+          "cpu-lean"
+        ]
+      }
+    ],
+    "solo_by_type": {
+      "high": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      },
+      "low": {
+        "cpu-lean": "PASS",
+        "normal": "PASS"
+      }
+    },
+    "witness_node": "n0"
+  }
+}

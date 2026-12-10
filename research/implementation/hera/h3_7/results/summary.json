@@ -1,0 +1,2897 @@
+{
+  "A-roomy--Arena-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.21746706909179028,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.4349341381835806,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.10873353454589516,
+    "result_write_wall_ns": 8111000,
+    "retry_events": [],
+    "rounds": 8,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 38851900,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 46875000,
+      "end_to_end_wall_ns": 48749900,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 86100,
+      "initialization_cpu_ns": 15625000,
+      "initialization_wall_ns": 6716600,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 92200,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 38851900
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--Arena-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576121,
+        "mean_jct": 14.459951840508525,
+        "mean_waiting": 7.194506411932404,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 25.1054632238506,
+        "mean_waiting": 11.333933323850596,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 16.767699521520626,
+        "mean_waiting": 9.335390664299535,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22060727588318513,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8824291035327405,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 35.9015930430183,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 20.359644452432587,
+    "mean_waiting": 9.799440930983282,
+    "p50_jct": 21.036975328576123,
+    "p95_jct": 34.9753686572211,
+    "p99_jct": 35.9015930430183,
+    "parent_cpu_budget_reservation": 0.8824291035327401,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147832,
+    "ram_reservation": 0.11030363794159256,
+    "result_write_wall_ns": 10710100,
+    "retry_events": [],
+    "rounds": 10,
+    "scheduler_cpu_time": 46875000,
+    "scheduler_wall_time": 41964000,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 1015625000,
+      "end_to_end_wall_ns": 1372042500,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 146600,
+      "initialization_cpu_ns": 968750000,
+      "initialization_wall_ns": 1324736600,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 160500,
+      "scheduler_core_cpu_ns": 46875000,
+      "scheduler_core_wall_ns": 41964000
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--HERA-Adaptive": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576121,
+        "mean_jct": 14.459951840508525,
+        "mean_waiting": 7.194506411932404,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 25.1054632238506,
+        "mean_waiting": 11.333933323850596,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 16.767699521520626,
+        "mean_waiting": 9.335390664299535,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 124,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22060727588318513,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8824291035327405,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 35.9015930430183,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 20.359644452432587,
+    "mean_waiting": 9.799440930983282,
+    "p50_jct": 21.036975328576123,
+    "p95_jct": 34.9753686572211,
+    "p99_jct": 35.9015930430183,
+    "parent_cpu_budget_reservation": 0.8824291035327401,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147832,
+    "ram_reservation": 0.11030363794159256,
+    "result_write_wall_ns": 4608400,
+    "retry_events": [],
+    "rounds": 10,
+    "scheduler_cpu_time": 46875000,
+    "scheduler_wall_time": 34584200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 46875000,
+      "end_to_end_wall_ns": 38664200,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1098900,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 66100,
+      "scheduler_core_cpu_ns": 46875000,
+      "scheduler_core_wall_ns": 34584200
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--HERA-Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": 64,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.21746706909179028,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.4349341381835806,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.10873353454589516,
+    "result_write_wall_ns": 3263100,
+    "retry_events": [],
+    "rounds": 8,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 22120100,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 26281700,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1223900,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 61000,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 22120100
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--HERA-Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576121,
+        "mean_jct": 14.459951840508525,
+        "mean_waiting": 7.194506411932404,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 25.1054632238506,
+        "mean_waiting": 11.333933323850596,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 16.767699521520626,
+        "mean_waiting": 9.335390664299535,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 62,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22060727588318513,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8824291035327405,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 35.9015930430183,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 20.359644452432587,
+    "mean_waiting": 9.799440930983282,
+    "p50_jct": 21.036975328576123,
+    "p95_jct": 34.9753686572211,
+    "p99_jct": 35.9015930430183,
+    "parent_cpu_budget_reservation": 0.8824291035327401,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147832,
+    "ram_reservation": 0.11030363794159256,
+    "result_write_wall_ns": 3470300,
+    "retry_events": [],
+    "rounds": 10,
+    "scheduler_cpu_time": 15625000,
+    "scheduler_wall_time": 29525700,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 46875000,
+      "end_to_end_wall_ns": 34429300,
+      "initialization_cpu_ns": 15625000,
+      "initialization_wall_ns": 1087200,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 84200,
+      "scheduler_core_cpu_ns": 15625000,
+      "scheduler_core_wall_ns": 29525700
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--Rubick-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 16,
+    "budget_exhaustion_rate": 0.64,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.21746706909179028,
+    "fallback_checks": 350,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.4349341381835806,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.10873353454589516,
+    "result_write_wall_ns": 13986900,
+    "retry_events": [
+      1,
+      2,
+      3,
+      11.525907571552255,
+      12.525907571552255,
+      13.525907571552255,
+      14.9108524,
+      15.9108524,
+      16.9108524,
+      22.05181514310451,
+      23.05181514310451,
+      24.965676828391707
+    ],
+    "rounds": 25,
+    "scheduler_cpu_time": 328125000,
+    "scheduler_wall_time": 342072200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 328125000,
+      "end_to_end_wall_ns": 352218500,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 7349200,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 3829800,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 320200,
+      "scheduler_core_cpu_ns": 328125000,
+      "scheduler_core_wall_ns": 342072200
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--Rubick-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 16,
+    "budget_exhaustion_rate": 0.6666666666666666,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576121,
+        "mean_jct": 14.459951840508525,
+        "mean_waiting": 7.194506411932404,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 25.1054632238506,
+        "mean_waiting": 11.333933323850596,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 16.767699521520626,
+        "mean_waiting": 9.335390664299535,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22060727588318513,
+    "fallback_checks": 338,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8824291035327405,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 35.9015930430183,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 20.359644452432587,
+    "mean_waiting": 9.799440930983282,
+    "p50_jct": 21.036975328576123,
+    "p95_jct": 34.9753686572211,
+    "p99_jct": 35.9015930430183,
+    "parent_cpu_budget_reservation": 0.8824291035327403,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147832,
+    "ram_reservation": 0.11030363794159256,
+    "result_write_wall_ns": 13130100,
+    "retry_events": [
+      1,
+      2,
+      3,
+      8.432308857221091,
+      9.432308857221091,
+      10.432308857221091,
+      15.697754285797211,
+      16.69775428579721,
+      23.1300631430183
+    ],
+    "rounds": 24,
+    "scheduler_cpu_time": 250000000,
+    "scheduler_wall_time": 254363600,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 265625000,
+      "end_to_end_wall_ns": 264049600,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 5815100,
+      "initialization_cpu_ns": 15625000,
+      "initialization_wall_ns": 3993200,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 283100,
+      "scheduler_core_cpu_ns": 250000000,
+      "scheduler_core_wall_ns": 254363600
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": 604,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.21746706909179028,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.4349341381835806,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.10873353454589516,
+    "result_write_wall_ns": 3360700,
+    "retry_events": [],
+    "rounds": 8,
+    "scheduler_cpu_time": 15625000,
+    "scheduler_wall_time": 11368900,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 15625000,
+      "end_to_end_wall_ns": 15008400,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 373400,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 102100,
+      "scheduler_core_cpu_ns": 15625000,
+      "scheduler_core_wall_ns": 11368900
+    },
+    "uncompleted_jobs": []
+  },
+  "A-roomy--Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576121,
+        "mean_jct": 14.459951840508525,
+        "mean_waiting": 7.194506411932404,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 25.1054632238506,
+        "mean_waiting": 11.333933323850596,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 16.767699521520626,
+        "mean_waiting": 9.335390664299535,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 651,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22060727588318513,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8824291035327405,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 35.9015930430183,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 20.359644452432587,
+    "mean_waiting": 9.799440930983282,
+    "p50_jct": 21.036975328576123,
+    "p95_jct": 34.9753686572211,
+    "p99_jct": 35.9015930430183,
+    "parent_cpu_budget_reservation": 0.8824291035327401,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147832,
+    "ram_reservation": 0.11030363794159256,
+    "result_write_wall_ns": 3234800,
+    "retry_events": [],
+    "rounds": 10,
+    "scheduler_cpu_time": 0,
+    "scheduler_wall_time": 6530400,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 0,
+      "end_to_end_wall_ns": 8804300,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 242800,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 66700,
+      "scheduler_core_cpu_ns": 0,
+      "scheduler_core_wall_ns": 6530400
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--Arena-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43493413818358057,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8698682763671612,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.2174670690917903,
+    "result_write_wall_ns": null,
+    "retry_events": [],
+    "rounds": 8,
+    "scheduler_cpu_time": 46875000,
+    "scheduler_wall_time": 39049100,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 46875000,
+      "end_to_end_wall_ns": 52520200,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 126700,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 8289500,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 152600,
+      "scheduler_core_cpu_ns": 46875000,
+      "scheduler_core_wall_ns": 39049100
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--Arena-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 12,
+    "budget_exhaustion_rate": 0.48,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.357126202452406,
+        "mean_waiting": 20.091680773876284,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.771529900000003,
+        "mean_jct": 42.149723434593696,
+        "mean_waiting": 28.3781935345937,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 29.917994202515253,
+        "mean_waiting": 22.48568534529416,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.2460787543079042,
+    "fallback_checks": 432,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4921575086158083,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 64.37087722881552,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 35.39364181853876,
+    "mean_waiting": 24.83343829708946,
+    "p50_jct": 34.808505228576124,
+    "p95_jct": 63.444652843018304,
+    "p99_jct": 64.37087722881552,
+    "parent_cpu_budget_reservation": 0.9843150172316167,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147833,
+    "ram_reservation": 0.12303937715395208,
+    "result_write_wall_ns": null,
+    "retry_events": [
+      1,
+      2,
+      8.432308857221091,
+      9.432308857221091,
+      14.7715299,
+      15.864617714442181,
+      23.1300631430183,
+      30.395508571594423
+    ],
+    "rounds": 25,
+    "scheduler_cpu_time": 406250000,
+    "scheduler_wall_time": 394441100,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 1906250000,
+      "end_to_end_wall_ns": 6105981100,
+      "fallback_phase_cpu_ns": 140625000,
+      "fallback_phase_wall_ns": 167093800,
+      "initialization_cpu_ns": 1500000000,
+      "initialization_wall_ns": 5705713300,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 365200,
+      "scheduler_core_cpu_ns": 406250000,
+      "scheduler_core_wall_ns": 394441100
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--HERA-Adaptive": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.8088557857388095,
+        "mean_jct": 19.822494300078244,
+        "mean_waiting": 12.013638514339434,
+        "plan_counts": {
+          "cpu-lean": 1,
+          "normal": 5
+        }
+      },
+      "low": {
+        "mean_execution": 13.910852399999998,
+        "mean_jct": 32.044601507172366,
+        "mean_waiting": 18.133749107172367,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 8.7435666428064,
+        "mean_jct": 22.45590194285622,
+        "mean_waiting": 13.71233530004982,
+        "plan_counts": {
+          "cpu-lean": 3,
+          "normal": 3
+        }
+      }
+    },
+    "candidate_checks": 62,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.3396117559494082,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 5,
+    "gpu_reservation": 0.6792235118988165,
+    "gpu_seconds": 266.2447633712713,
+    "makespan": 48.99800262857612,
+    "mean_execution": 11.093531807136301,
+    "mean_jct": 26.5918998143198,
+    "mean_waiting": 15.498368007183496,
+    "p50_jct": 27.8217048,
+    "p95_jct": 45.92887654276504,
+    "p99_jct": 48.99800262857612,
+    "parent_cpu_budget_reservation": 0.8287810208011122,
+    "plan_counts": {
+      "cpu-lean": 16,
+      "normal": 8
+    },
+    "pool_basis_point_seconds": 1624344.5854290756,
+    "ram_reservation": 0.16980587797470412,
+    "result_write_wall_ns": null,
+    "retry_events": [],
+    "rounds": 12,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 31433900,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 35523500,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 970100,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 75300,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 31433900
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--HERA-Adaptive-no-CPU-cost": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.357126202452406,
+        "mean_waiting": 20.091680773876284,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.771529900000003,
+        "mean_jct": 42.149723434593696,
+        "mean_waiting": 28.3781935345937,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 29.917994202515253,
+        "mean_waiting": 22.48568534529416,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 68,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.2460787543079042,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4921575086158083,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 64.37087722881552,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 35.39364181853876,
+    "mean_waiting": 24.83343829708946,
+    "p50_jct": 34.808505228576124,
+    "p95_jct": 63.444652843018304,
+    "p99_jct": 64.37087722881552,
+    "parent_cpu_budget_reservation": 0.9843150172316167,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147833,
+    "ram_reservation": 0.12303937715395208,
+    "result_write_wall_ns": 4964800,
+    "retry_events": [],
+    "rounds": 17,
+    "scheduler_cpu_time": 46875000,
+    "scheduler_wall_time": 37299200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 46875000,
+      "end_to_end_wall_ns": 41977300,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1013400,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 97400,
+      "scheduler_core_cpu_ns": 46875000,
+      "scheduler_core_wall_ns": 37299200
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--HERA-Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": 48,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43493413818358057,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8698682763671612,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.2174670690917903,
+    "result_write_wall_ns": null,
+    "retry_events": [],
+    "rounds": 8,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 21248200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 25768300,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1075900,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 60800,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 21248200
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--HERA-Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.357126202452406,
+        "mean_waiting": 20.091680773876284,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.771529900000003,
+        "mean_jct": 42.149723434593696,
+        "mean_waiting": 28.3781935345937,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 29.917994202515253,
+        "mean_waiting": 22.48568534529416,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 34,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.2460787543079042,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4921575086158083,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 64.37087722881552,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 35.39364181853876,
+    "mean_waiting": 24.83343829708946,
+    "p50_jct": 34.808505228576124,
+    "p95_jct": 63.444652843018304,
+    "p99_jct": 64.37087722881552,
+    "parent_cpu_budget_reservation": 0.9843150172316167,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147833,
+    "ram_reservation": 0.12303937715395208,
+    "result_write_wall_ns": null,
+    "retry_events": [],
+    "rounds": 17,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 25121100,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 29528100,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 979300,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 86600,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 25121100
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--Rubick-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 6,
+    "budget_exhaustion_rate": 0.35294117647058826,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43493413818358057,
+    "fallback_checks": 216,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8698682763671612,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.2174670690917903,
+    "result_write_wall_ns": 6976200,
+    "retry_events": [
+      1,
+      2,
+      11.525907571552255,
+      14.9108524
+    ],
+    "rounds": 17,
+    "scheduler_cpu_time": 78125000,
+    "scheduler_wall_time": 85045200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 93750000,
+      "end_to_end_wall_ns": 90452500,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 1770600,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 2699300,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 100200,
+      "scheduler_core_cpu_ns": 78125000,
+      "scheduler_core_wall_ns": 85045200
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--Rubick-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 15,
+    "budget_exhaustion_rate": 0.5,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.357126202452406,
+        "mean_waiting": 20.091680773876284,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.771529900000003,
+        "mean_jct": 42.149723434593696,
+        "mean_waiting": 28.3781935345937,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 29.917994202515253,
+        "mean_waiting": 22.48568534529416,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.24607875430790419,
+    "fallback_checks": 490,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4921575086158083,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 64.37087722881552,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 35.39364181853876,
+    "mean_waiting": 24.83343829708946,
+    "p50_jct": 34.808505228576124,
+    "p95_jct": 63.444652843018304,
+    "p99_jct": 64.37087722881552,
+    "parent_cpu_budget_reservation": 0.9843150172316167,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147833,
+    "ram_reservation": 0.12303937715395208,
+    "result_write_wall_ns": 13397400,
+    "retry_events": [
+      1,
+      2,
+      3,
+      8.432308857221091,
+      9.432308857221091,
+      14.7715299,
+      15.864617714442181,
+      16.864617714442183,
+      23.1300631430183,
+      30.395508571594423
+    ],
+    "rounds": 30,
+    "scheduler_cpu_time": 312500000,
+    "scheduler_wall_time": 343795400,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 343750000,
+      "end_to_end_wall_ns": 362736600,
+      "fallback_phase_cpu_ns": 93750000,
+      "fallback_phase_wall_ns": 107064500,
+      "initialization_cpu_ns": 15625000,
+      "initialization_wall_ns": 14975700,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 227500,
+      "scheduler_core_cpu_ns": 312500000,
+      "scheduler_core_wall_ns": 343795400
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.704626971533575,
+        "mean_waiting": 9.178719399981322,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 27.68726567138461,
+        "mean_waiting": 13.776413271384609,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 20.518886485575795,
+        "mean_waiting": 10.464062057184085,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": 308,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43493413818358057,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671612,
+    "gpu_seconds": 290.41462079966374,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 23.899511199969645,
+    "mean_waiting": 11.798901999983656,
+    "p50_jct": 23.965676828391707,
+    "p95_jct": 37.87652922839171,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8698682763671612,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983188,
+    "ram_reservation": 0.2174670690917903,
+    "result_write_wall_ns": null,
+    "retry_events": [],
+    "rounds": 8,
+    "scheduler_cpu_time": 15625000,
+    "scheduler_wall_time": 9838200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 15625000,
+      "end_to_end_wall_ns": 13402300,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 217400,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 110100,
+      "scheduler_core_cpu_ns": 15625000,
+      "scheduler_core_wall_ns": 9838200
+    },
+    "uncompleted_jobs": []
+  },
+  "B-tight--Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.357126202452406,
+        "mean_waiting": 20.091680773876284,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.771529900000003,
+        "mean_jct": 42.149723434593696,
+        "mean_waiting": 28.3781935345937,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.43230885722109,
+        "mean_jct": 29.917994202515253,
+        "mean_waiting": 22.48568534529416,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 723,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.2460787543079042,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4921575086158083,
+    "gpu_seconds": 253.4448845147833,
+    "makespan": 64.37087722881552,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 35.39364181853876,
+    "mean_waiting": 24.83343829708946,
+    "p50_jct": 34.808505228576124,
+    "p95_jct": 63.444652843018304,
+    "p99_jct": 64.37087722881552,
+    "parent_cpu_budget_reservation": 0.9843150172316167,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.845147833,
+    "ram_reservation": 0.12303937715395208,
+    "result_write_wall_ns": null,
+    "retry_events": [],
+    "rounds": 17,
+    "scheduler_cpu_time": 125000000,
+    "scheduler_wall_time": 132969400,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 125000000,
+      "end_to_end_wall_ns": 137122400,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 239700,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 237300,
+      "scheduler_core_cpu_ns": 125000000,
+      "scheduler_core_wall_ns": 132969400
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--Arena-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 16.99910703346829,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 20.30553800472261,
+        "mean_waiting": 6.3946856047226115,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 16.528023890307743,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.4349341381835807,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671615,
+    "gpu_seconds": 290.4146207996638,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 18.534551733305314,
+    "mean_waiting": 6.433942533319324,
+    "p50_jct": 18.965676828391707,
+    "p95_jct": 26.347612371552252,
+    "p99_jct": 29.732557200000002,
+    "parent_cpu_budget_reservation": 0.8698682763671611,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983185,
+    "ram_reservation": 0.21746706909179037,
+    "result_write_wall_ns": 6093800,
+    "retry_events": [],
+    "rounds": 9,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 33166900,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 44641200,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 126000,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 7166900,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 158400,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 33166900
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--Arena-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 5,
+    "budget_exhaustion_rate": 0.2631578947368421,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 30.871479469119073,
+        "mean_waiting": 23.60603404054295,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 33.42797726791282,
+        "mean_waiting": 19.65644736791282,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.432308857221089,
+        "mean_jct": 27.6309299310859,
+        "mean_waiting": 20.198621073864807,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22401758262776036,
+    "fallback_checks": 309,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4480351652555206,
+    "gpu_seconds": 253.44488451478327,
+    "makespan": 70.71009827159442,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 31.339590984007653,
+    "mean_waiting": 20.77938746255835,
+    "p50_jct": 29.808505228576124,
+    "p95_jct": 51.27778941437334,
+    "p99_jct": 58.71009827159442,
+    "parent_cpu_budget_reservation": 0.8960703305110411,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.8451478323,
+    "ram_reservation": 0.11200879131388015,
+    "result_write_wall_ns": 25749300,
+    "retry_events": [
+      8.432308857221091,
+      14.7715299,
+      22.203838757221092,
+      29.469284185797214
+    ],
+    "rounds": 19,
+    "scheduler_cpu_time": 265625000,
+    "scheduler_wall_time": 262451600,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 265625000,
+      "end_to_end_wall_ns": 274948300,
+      "fallback_phase_cpu_ns": 93750000,
+      "fallback_phase_wall_ns": 116686200,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 6632200,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 274200,
+      "scheduler_core_cpu_ns": 265625000,
+      "scheduler_core_wall_ns": 262451600
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--HERA-Adaptive": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.8088557857388095,
+        "mean_jct": 19.957061490508348,
+        "mean_waiting": 12.14820570476954,
+        "plan_counts": {
+          "cpu-lean": 1,
+          "normal": 5
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 23.074462419076433,
+        "mean_waiting": 9.163610019076433,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 8.743566642806401,
+        "mean_jct": 17.949439561866313,
+        "mean_waiting": 9.20587291905991,
+        "plan_counts": {
+          "cpu-lean": 3,
+          "normal": 3
+        }
+      }
+    },
+    "candidate_checks": 64,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.3342438410402145,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 6,
+    "gpu_reservation": 0.6684876820804291,
+    "gpu_seconds": 266.2447633712713,
+    "makespan": 49.78490451437332,
+    "mean_execution": 11.093531807136303,
+    "mean_jct": 21.013856472631883,
+    "mean_waiting": 9.92032466549558,
+    "p50_jct": 22.807403142580633,
+    "p95_jct": 33.333310714132885,
+    "p99_jct": 37.78490451437332,
+    "parent_cpu_budget_reservation": 0.8156812799350222,
+    "plan_counts": {
+      "cpu-lean": 16,
+      "normal": 8
+    },
+    "pool_basis_point_seconds": 1624344.5854290756,
+    "ram_reservation": 0.16712192052010727,
+    "result_write_wall_ns": 6673700,
+    "retry_events": [],
+    "rounds": 13,
+    "scheduler_cpu_time": 78125000,
+    "scheduler_wall_time": 67563100,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 78125000,
+      "end_to_end_wall_ns": 76839700,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1741700,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 193500,
+      "scheduler_core_cpu_ns": 78125000,
+      "scheduler_core_wall_ns": 67563100
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--HERA-Adaptive-no-CPU-cost": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 30.871479469119073,
+        "mean_waiting": 23.60603404054295,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 33.42797726791282,
+        "mean_waiting": 19.65644736791282,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.432308857221089,
+        "mean_jct": 27.6309299310859,
+        "mean_waiting": 20.198621073864807,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 76,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22401758262776036,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4480351652555206,
+    "gpu_seconds": 253.44488451478327,
+    "makespan": 70.71009827159442,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 31.339590984007653,
+    "mean_waiting": 20.77938746255835,
+    "p50_jct": 29.808505228576124,
+    "p95_jct": 51.27778941437334,
+    "p99_jct": 58.71009827159442,
+    "parent_cpu_budget_reservation": 0.8960703305110411,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.8451478323,
+    "ram_reservation": 0.11200879131388015,
+    "result_write_wall_ns": 7159500,
+    "retry_events": [],
+    "rounds": 15,
+    "scheduler_cpu_time": 78125000,
+    "scheduler_wall_time": 71912200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 78125000,
+      "end_to_end_wall_ns": 81125100,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1414800,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 186000,
+      "scheduler_core_cpu_ns": 78125000,
+      "scheduler_core_wall_ns": 71912200
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--HERA-Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 16.99910703346829,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 20.30553800472261,
+        "mean_waiting": 6.3946856047226115,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 16.528023890307743,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": 45,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.4349341381835807,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671615,
+    "gpu_seconds": 290.4146207996638,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 18.534551733305314,
+    "mean_waiting": 6.433942533319324,
+    "p50_jct": 18.965676828391707,
+    "p95_jct": 26.347612371552252,
+    "p99_jct": 29.732557200000002,
+    "parent_cpu_budget_reservation": 0.8698682763671611,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983185,
+    "ram_reservation": 0.21746706909179037,
+    "result_write_wall_ns": 7083600,
+    "retry_events": [],
+    "rounds": 9,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 38686700,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 45596900,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1219600,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 126400,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 38686700
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--HERA-Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 30.871479469119073,
+        "mean_waiting": 23.60603404054295,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 33.42797726791282,
+        "mean_waiting": 19.65644736791282,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.432308857221089,
+        "mean_jct": 27.6309299310859,
+        "mean_waiting": 20.198621073864807,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 38,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22401758262776036,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4480351652555206,
+    "gpu_seconds": 253.44488451478327,
+    "makespan": 70.71009827159442,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 31.339590984007653,
+    "mean_waiting": 20.77938746255835,
+    "p50_jct": 29.808505228576124,
+    "p95_jct": 51.27778941437334,
+    "p99_jct": 58.71009827159442,
+    "parent_cpu_budget_reservation": 0.8960703305110411,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.8451478323,
+    "ram_reservation": 0.11200879131388015,
+    "result_write_wall_ns": 8554200,
+    "retry_events": [],
+    "rounds": 15,
+    "scheduler_cpu_time": 46875000,
+    "scheduler_wall_time": 52276400,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 62500000,
+      "end_to_end_wall_ns": 60397700,
+      "initialization_cpu_ns": 15625000,
+      "initialization_wall_ns": 1642500,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 158500,
+      "scheduler_core_cpu_ns": 46875000,
+      "scheduler_core_wall_ns": 52276400
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--Rubick-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 3,
+    "budget_exhaustion_rate": 0.16666666666666666,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 16.99910703346829,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 20.30553800472261,
+        "mean_waiting": 6.3946856047226115,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 16.528023890307743,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43493413818358073,
+    "fallback_checks": 168,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671615,
+    "gpu_seconds": 290.4146207996638,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 18.534551733305314,
+    "mean_waiting": 6.433942533319324,
+    "p50_jct": 18.965676828391707,
+    "p95_jct": 26.347612371552252,
+    "p99_jct": 29.732557200000002,
+    "parent_cpu_budget_reservation": 0.8698682763671611,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983185,
+    "ram_reservation": 0.21746706909179037,
+    "result_write_wall_ns": 13499500,
+    "retry_events": [
+      6,
+      13,
+      14.9108524
+    ],
+    "rounds": 18,
+    "scheduler_cpu_time": 140625000,
+    "scheduler_wall_time": 167811700,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 187500000,
+      "end_to_end_wall_ns": 177350400,
+      "fallback_phase_cpu_ns": 15625000,
+      "fallback_phase_wall_ns": 3717600,
+      "initialization_cpu_ns": 15625000,
+      "initialization_wall_ns": 4478700,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 205700,
+      "scheduler_core_cpu_ns": 140625000,
+      "scheduler_core_wall_ns": 167811700
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--Rubick-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 9,
+    "budget_exhaustion_rate": 0.34615384615384615,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 30.871479469119073,
+        "mean_waiting": 23.60603404054295,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 33.42797726791282,
+        "mean_waiting": 19.65644736791282,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.432308857221089,
+        "mean_jct": 27.6309299310859,
+        "mean_waiting": 20.198621073864807,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22401758262776036,
+    "fallback_checks": 365,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4480351652555206,
+    "gpu_seconds": 253.44488451478327,
+    "makespan": 70.71009827159442,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 31.339590984007653,
+    "mean_waiting": 20.77938746255835,
+    "p50_jct": 29.808505228576124,
+    "p95_jct": 51.27778941437334,
+    "p99_jct": 58.71009827159442,
+    "parent_cpu_budget_reservation": 0.8960703305110411,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.8451478323,
+    "ram_reservation": 0.11200879131388015,
+    "result_write_wall_ns": 21444400,
+    "retry_events": [
+      6,
+      8.432308857221091,
+      13,
+      14.7715299,
+      15.7715299,
+      22.203838757221092,
+      29.469284185797214,
+      35.808505228576124
+    ],
+    "rounds": 26,
+    "scheduler_cpu_time": 437500000,
+    "scheduler_wall_time": 454709800,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 437500000,
+      "end_to_end_wall_ns": 464603800,
+      "fallback_phase_cpu_ns": 125000000,
+      "fallback_phase_wall_ns": 144983100,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 3343200,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 340300,
+      "scheduler_core_cpu_ns": 437500000,
+      "scheduler_core_wall_ns": 454709800
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 16.99910703346829,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 20.30553800472261,
+        "mean_waiting": 6.3946856047226115,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 10.05482442839171,
+        "mean_jct": 16.528023890307743,
+        "mean_waiting": 6.473199461916036,
+        "plan_counts": {
+          "cpu-lean": 6
+        }
+      }
+    },
+    "candidate_checks": 244,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.4349341381835807,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8698682763671615,
+    "gpu_seconds": 290.4146207996638,
+    "makespan": 41.7325572,
+    "mean_execution": 12.10060919998599,
+    "mean_jct": 18.534551733305314,
+    "mean_waiting": 6.433942533319324,
+    "p50_jct": 18.965676828391707,
+    "p95_jct": 26.347612371552252,
+    "p99_jct": 29.732557200000002,
+    "parent_cpu_budget_reservation": 0.8698682763671611,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1452073.1039983185,
+    "ram_reservation": 0.21746706909179037,
+    "result_write_wall_ns": 5792900,
+    "retry_events": [],
+    "rounds": 9,
+    "scheduler_cpu_time": 15625000,
+    "scheduler_wall_time": 13095600,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 15625000,
+      "end_to_end_wall_ns": 18535100,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 512400,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 298000,
+      "scheduler_core_cpu_ns": 15625000,
+      "scheduler_core_wall_ns": 13095600
+    },
+    "uncompleted_jobs": []
+  },
+  "C-staggered--Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 30.871479469119073,
+        "mean_waiting": 23.60603404054295,
+        "plan_counts": {
+          "normal": 6
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 33.42797726791282,
+        "mean_waiting": 19.65644736791282,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "middle": {
+        "mean_execution": 7.432308857221089,
+        "mean_jct": 27.6309299310859,
+        "mean_waiting": 20.198621073864807,
+        "plan_counts": {
+          "normal": 6
+        }
+      }
+    },
+    "candidate_checks": 550,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22401758262776036,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4480351652555206,
+    "gpu_seconds": 253.44488451478327,
+    "makespan": 70.71009827159442,
+    "mean_execution": 10.560203521449303,
+    "mean_jct": 31.339590984007653,
+    "mean_waiting": 20.77938746255835,
+    "p50_jct": 29.808505228576124,
+    "p95_jct": 51.27778941437334,
+    "p99_jct": 58.71009827159442,
+    "parent_cpu_budget_reservation": 0.8960703305110411,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2534448.8451478323,
+    "ram_reservation": 0.11200879131388015,
+    "result_write_wall_ns": 10664200,
+    "retry_events": [],
+    "rounds": 15,
+    "scheduler_cpu_time": 203125000,
+    "scheduler_wall_time": 200319100,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 203125000,
+      "end_to_end_wall_ns": 206105500,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 318200,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 224100,
+      "scheduler_core_cpu_ns": 203125000,
+      "scheduler_core_wall_ns": 200319100
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--Arena-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.26657445732838,
+        "mean_waiting": 8.740666885776127,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.910852400000001,
+        "mean_jct": 28.76070927866419,
+        "mean_waiting": 14.849856878664191,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43916719243517127,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8783343848703422,
+    "gpu_seconds": 293.241119658627,
+    "makespan": 41.7325572,
+    "mean_execution": 12.218379985776128,
+    "mean_jct": 24.013641867996288,
+    "mean_waiting": 11.79526188222016,
+    "p50_jct": 24.436759971552256,
+    "p95_jct": 38.34761237155226,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8783343848703423,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1466205.5982931352,
+    "ram_reservation": 0.21958359621758555,
+    "result_write_wall_ns": 7021600,
+    "retry_events": [],
+    "rounds": 6,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 27895000,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 42304600,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 65800,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 11092300,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 83200,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 27895000
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--Arena-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 10,
+    "budget_exhaustion_rate": 0.43478260869565216,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.760247051200253,
+        "mean_waiting": 20.49480162262413,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 42.616124363104234,
+        "mean_waiting": 28.844594463104233,
+        "plan_counts": {
+          "normal": 12
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22663615390584665,
+    "fallback_checks": 393,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4532723078116932,
+    "gpu_seconds": 252.44370394291343,
+    "makespan": 69.61701045715225,
+    "mean_execution": 10.518487664288061,
+    "mean_jct": 35.18818570715224,
+    "mean_waiting": 24.669698042864184,
+    "p50_jct": 29.061781714304484,
+    "p95_jct": 63.11092598572837,
+    "p99_jct": 69.61701045715225,
+    "parent_cpu_budget_reservation": 0.9065446156233867,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2524437.039429135,
+    "ram_reservation": 0.1133180769529233,
+    "result_write_wall_ns": 23833400,
+    "retry_events": [
+      1,
+      2,
+      8.265445428576122,
+      9.265445428576122,
+      15.530890857152242,
+      22.796336285728362
+    ],
+    "rounds": 23,
+    "scheduler_cpu_time": 281250000,
+    "scheduler_wall_time": 269232700,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 281250000,
+      "end_to_end_wall_ns": 282576600,
+      "fallback_phase_cpu_ns": 140625000,
+      "fallback_phase_wall_ns": 115209800,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 9042400,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 234300,
+      "scheduler_core_cpu_ns": 281250000,
+      "scheduler_core_wall_ns": 269232700
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--HERA-Adaptive": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.80885578573881,
+        "mean_jct": 20.36837567145896,
+        "mean_waiting": 12.559519885720151,
+        "plan_counts": {
+          "cpu-lean": 2,
+          "normal": 10
+        }
+      },
+      "low": {
+        "mean_execution": 13.9108524,
+        "mean_jct": 32.9649807571709,
+        "mean_waiting": 19.0541283571709,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      }
+    },
+    "candidate_checks": 78,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.328303592460637,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 5,
+    "gpu_reservation": 0.6566071849212739,
+    "gpu_seconds": 260.63649822886566,
+    "makespan": 49.618041085728365,
+    "mean_execution": 10.859854092869405,
+    "mean_jct": 26.66667821431493,
+    "mean_waiting": 15.806824121445526,
+    "p50_jct": 27.8217048,
+    "p95_jct": 46.23309625728062,
+    "p99_jct": 49.618041085728365,
+    "parent_cpu_budget_reservation": 0.839641552804297,
+    "plan_counts": {
+      "cpu-lean": 14,
+      "normal": 10
+    },
+    "pool_basis_point_seconds": 1666454.7625731346,
+    "ram_reservation": 0.16415179623031848,
+    "result_write_wall_ns": 8816000,
+    "retry_events": [],
+    "rounds": 10,
+    "scheduler_cpu_time": 62500000,
+    "scheduler_wall_time": 57375000,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 62500000,
+      "end_to_end_wall_ns": 65798400,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1640100,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 145300,
+      "scheduler_core_cpu_ns": 62500000,
+      "scheduler_core_wall_ns": 57375000
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--HERA-Adaptive-no-CPU-cost": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.760247051200253,
+        "mean_waiting": 20.49480162262413,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 42.616124363104234,
+        "mean_waiting": 28.844594463104233,
+        "plan_counts": {
+          "normal": 12
+        }
+      }
+    },
+    "candidate_checks": 68,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22663615390584665,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4532723078116932,
+    "gpu_seconds": 252.44370394291343,
+    "makespan": 69.61701045715225,
+    "mean_execution": 10.518487664288061,
+    "mean_jct": 35.18818570715224,
+    "mean_waiting": 24.669698042864184,
+    "p50_jct": 29.061781714304484,
+    "p95_jct": 63.11092598572837,
+    "p99_jct": 69.61701045715225,
+    "parent_cpu_budget_reservation": 0.9065446156233867,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2524437.039429135,
+    "ram_reservation": 0.1133180769529233,
+    "result_write_wall_ns": 6501300,
+    "retry_events": [],
+    "rounds": 17,
+    "scheduler_cpu_time": 62500000,
+    "scheduler_wall_time": 69778000,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 62500000,
+      "end_to_end_wall_ns": 76794400,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1476700,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 157400,
+      "scheduler_core_cpu_ns": 62500000,
+      "scheduler_core_wall_ns": 69778000
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--HERA-Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.26657445732838,
+        "mean_waiting": 8.740666885776127,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.910852400000001,
+        "mean_jct": 28.76070927866419,
+        "mean_waiting": 14.849856878664191,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      }
+    },
+    "candidate_checks": 51,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43916719243517127,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8783343848703422,
+    "gpu_seconds": 293.241119658627,
+    "makespan": 41.7325572,
+    "mean_execution": 12.218379985776128,
+    "mean_jct": 24.013641867996288,
+    "mean_waiting": 11.79526188222016,
+    "p50_jct": 24.436759971552256,
+    "p95_jct": 38.34761237155226,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8783343848703423,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1466205.5982931352,
+    "ram_reservation": 0.21958359621758555,
+    "result_write_wall_ns": 5343400,
+    "retry_events": [],
+    "rounds": 6,
+    "scheduler_cpu_time": 31250000,
+    "scheduler_wall_time": 32604400,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 31250000,
+      "end_to_end_wall_ns": 39119200,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1541200,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 77700,
+      "scheduler_core_cpu_ns": 31250000,
+      "scheduler_core_wall_ns": 32604400
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--HERA-Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.760247051200253,
+        "mean_waiting": 20.49480162262413,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 42.616124363104234,
+        "mean_waiting": 28.844594463104233,
+        "plan_counts": {
+          "normal": 12
+        }
+      }
+    },
+    "candidate_checks": 34,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22663615390584665,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4532723078116932,
+    "gpu_seconds": 252.44370394291343,
+    "makespan": 69.61701045715225,
+    "mean_execution": 10.518487664288061,
+    "mean_jct": 35.18818570715224,
+    "mean_waiting": 24.669698042864184,
+    "p50_jct": 29.061781714304484,
+    "p95_jct": 63.11092598572837,
+    "p99_jct": 69.61701045715225,
+    "parent_cpu_budget_reservation": 0.9065446156233867,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2524437.039429135,
+    "ram_reservation": 0.1133180769529233,
+    "result_write_wall_ns": 11425800,
+    "retry_events": [],
+    "rounds": 17,
+    "scheduler_cpu_time": 46875000,
+    "scheduler_wall_time": 40798400,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 46875000,
+      "end_to_end_wall_ns": 47116300,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 1346400,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 128500,
+      "scheduler_core_cpu_ns": 46875000,
+      "scheduler_core_wall_ns": 40798400
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--Rubick-Lean-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 4,
+    "budget_exhaustion_rate": 0.2857142857142857,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.26657445732838,
+        "mean_waiting": 8.740666885776127,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.910852400000001,
+        "mean_jct": 28.76070927866419,
+        "mean_waiting": 14.849856878664191,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43916719243517127,
+    "fallback_checks": 164,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8783343848703422,
+    "gpu_seconds": 293.241119658627,
+    "makespan": 41.7325572,
+    "mean_execution": 12.218379985776128,
+    "mean_jct": 24.013641867996288,
+    "mean_waiting": 11.79526188222016,
+    "p50_jct": 24.436759971552256,
+    "p95_jct": 38.34761237155226,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8783343848703423,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1466205.5982931352,
+    "ram_reservation": 0.21958359621758555,
+    "result_write_wall_ns": 8398900,
+    "retry_events": [
+      1,
+      2,
+      11.525907571552255,
+      14.9108524
+    ],
+    "rounds": 14,
+    "scheduler_cpu_time": 109375000,
+    "scheduler_wall_time": 123744400,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 109375000,
+      "end_to_end_wall_ns": 132118300,
+      "fallback_phase_cpu_ns": 0,
+      "fallback_phase_wall_ns": 2417100,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 4277500,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 134300,
+      "scheduler_core_cpu_ns": 109375000,
+      "scheduler_core_wall_ns": 123744400
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--Rubick-Normal-View": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 13,
+    "budget_exhaustion_rate": 0.4482758620689655,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.760247051200253,
+        "mean_waiting": 20.49480162262413,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 42.616124363104234,
+        "mean_waiting": 28.844594463104233,
+        "plan_counts": {
+          "normal": 12
+        }
+      }
+    },
+    "candidate_checks": null,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22663615390584665,
+    "fallback_checks": 450,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4532723078116932,
+    "gpu_seconds": 252.44370394291343,
+    "makespan": 69.61701045715225,
+    "mean_execution": 10.518487664288061,
+    "mean_jct": 35.18818570715224,
+    "mean_waiting": 24.669698042864184,
+    "p50_jct": 29.061781714304484,
+    "p95_jct": 63.11092598572837,
+    "p99_jct": 69.61701045715225,
+    "parent_cpu_budget_reservation": 0.9065446156233867,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2524437.039429135,
+    "ram_reservation": 0.1133180769529233,
+    "result_write_wall_ns": 17735700,
+    "retry_events": [
+      1,
+      2,
+      3,
+      8.265445428576122,
+      9.265445428576122,
+      15.530890857152242,
+      16.530890857152244,
+      22.796336285728362,
+      30.061781714304484
+    ],
+    "rounds": 29,
+    "scheduler_cpu_time": 406250000,
+    "scheduler_wall_time": 401264200,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 421875000,
+      "end_to_end_wall_ns": 411630900,
+      "fallback_phase_cpu_ns": 109375000,
+      "fallback_phase_wall_ns": 126084400,
+      "initialization_cpu_ns": 15625000,
+      "initialization_wall_ns": 4713900,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 300100,
+      "scheduler_core_cpu_ns": 406250000,
+      "scheduler_core_wall_ns": 401264200
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--Static-Lean": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 10.525907571552255,
+        "mean_jct": 19.26657445732838,
+        "mean_waiting": 8.740666885776127,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.910852400000001,
+        "mean_jct": 28.76070927866419,
+        "mean_waiting": 14.849856878664191,
+        "plan_counts": {
+          "cpu-lean": 12
+        }
+      }
+    },
+    "candidate_checks": 224,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.43916719243517127,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 8,
+    "gpu_reservation": 0.8783343848703422,
+    "gpu_seconds": 293.241119658627,
+    "makespan": 41.7325572,
+    "mean_execution": 12.218379985776128,
+    "mean_jct": 24.013641867996288,
+    "mean_waiting": 11.79526188222016,
+    "p50_jct": 24.436759971552256,
+    "p95_jct": 38.34761237155226,
+    "p99_jct": 41.7325572,
+    "parent_cpu_budget_reservation": 0.8783343848703423,
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "pool_basis_point_seconds": 1466205.5982931352,
+    "ram_reservation": 0.21958359621758555,
+    "result_write_wall_ns": 5500400,
+    "retry_events": [],
+    "rounds": 6,
+    "scheduler_cpu_time": 15625000,
+    "scheduler_wall_time": 14352900,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 15625000,
+      "end_to_end_wall_ns": 18020100,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 442100,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 87000,
+      "scheduler_core_cpu_ns": 15625000,
+      "scheduler_core_wall_ns": 14352900
+    },
+    "uncompleted_jobs": []
+  },
+  "D-complementary--Static-Normal": {
+    "admission_rate": 1.0,
+    "budget_exhausted_rounds": 0,
+    "budget_exhaustion_rate": 0.0,
+    "by_type": {
+      "high": {
+        "mean_execution": 7.265445428576122,
+        "mean_jct": 27.760247051200253,
+        "mean_waiting": 20.49480162262413,
+        "plan_counts": {
+          "normal": 12
+        }
+      },
+      "low": {
+        "mean_execution": 13.7715299,
+        "mean_jct": 42.616124363104234,
+        "mean_waiting": 28.844594463104233,
+        "plan_counts": {
+          "normal": 12
+        }
+      }
+    },
+    "candidate_checks": 644,
+    "completed_jobs": 24,
+    "cpu_reservation": 0.22663615390584665,
+    "fallback_checks": 0,
+    "fallback_successes": 0,
+    "final_claims": {},
+    "first_wave_jobs": 4,
+    "gpu_reservation": 0.4532723078116932,
+    "gpu_seconds": 252.44370394291343,
+    "makespan": 69.61701045715225,
+    "mean_execution": 10.518487664288061,
+    "mean_jct": 35.18818570715224,
+    "mean_waiting": 24.669698042864184,
+    "p50_jct": 29.061781714304484,
+    "p95_jct": 63.11092598572837,
+    "p99_jct": 69.61701045715225,
+    "parent_cpu_budget_reservation": 0.9065446156233867,
+    "plan_counts": {
+      "normal": 24
+    },
+    "pool_basis_point_seconds": 2524437.039429135,
+    "ram_reservation": 0.1133180769529233,
+    "result_write_wall_ns": 10125600,
+    "retry_events": [],
+    "rounds": 17,
+    "scheduler_cpu_time": 250000000,
+    "scheduler_wall_time": 242378600,
+    "started_jobs": 24,
+    "submitted_jobs": 24,
+    "timing": {
+      "diagnostics_cpu_ns": 0,
+      "diagnostics_wall_ns": 0,
+      "end_to_end_cpu_ns": 250000000,
+      "end_to_end_wall_ns": 248485600,
+      "initialization_cpu_ns": 0,
+      "initialization_wall_ns": 220500,
+      "round_log_cpu_ns": 0,
+      "round_log_wall_ns": 303800,
+      "scheduler_core_cpu_ns": 250000000,
+      "scheduler_core_wall_ns": 242378600
+    },
+    "uncompleted_jobs": []
+  }
+}

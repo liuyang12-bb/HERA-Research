@@ -26,7 +26,7 @@ class Field:
         object.__setattr__(self, "supported_systems", tuple(self.supported_systems))
         if not self.unit or not self.source:
             raise ValueError("Field requires a unit and source")
-        if not set(self.supported_systems) <= {*SYSTEMS, "rubick"}:
+        if not set(self.supported_systems) <= {*SYSTEMS, "rubick", "fifo"}:
             raise ValueError("Invalid system in field support")
         if (self.evidence_status == Evidence.UNKNOWN) != (self.value is None):
             raise ValueError("UNKNOWN must be represented with null")

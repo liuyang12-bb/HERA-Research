@@ -1,0 +1,148 @@
+{
+  "baseline": "98a4cb8fa964827a418cf3db5d1d70fc5a1d8b0f",
+  "data_class": "MEASURED_SOLO_STEP_TIMES_WITH_SYNTHETIC_RESERVATION_CONTRACT_AND_NO_ADDED_COLOCATION_SLOWDOWN",
+  "h2_6_source": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+  "h2_6_design": "experiments/hera/h2_6/design.json",
+  "h3_6_frozen": "experiments/hera/h3_6/frozen.json",
+  "sensitivity_definition": "Ratio of per-plan medians of independent solo steady mean step times. Middle and high are relative cohort labels.",
+  "profile_inputs": {
+    "low": {
+      "stage": "H3.5",
+      "model": "resnet18_cifar",
+      "native_caps": {
+        "normal": 10000,
+        "cpu-lean": 5000
+      }
+    },
+    "middle": {
+      "stage": "H2.6",
+      "model": "resnet18_cifar",
+      "native_caps": {
+        "normal": 2000,
+        "cpu-lean": 1000
+      }
+    },
+    "high": {
+      "stage": "H2.6",
+      "model": "mobilenet_v2_cifar",
+      "native_caps": {
+        "normal": 2000,
+        "cpu-lean": 1000
+      }
+    }
+  },
+  "contract": {
+    "gpu_slots_total": 8,
+    "cpu_millicores_per_node": 8000,
+    "host_ram_bytes_per_node": 8589934592,
+    "vram_bytes_per_gpu": 6442450944,
+    "cpu_millicores_per_job": 2000,
+    "host_ram_bytes_per_job": 1073741824,
+    "vram_bytes_per_job": 536870912,
+    "parent_pool_bp": 10000,
+    "parent_job_bp": {
+      "normal": 10000,
+      "cpu-lean": 5000
+    }
+  },
+  "optimizer_steps": 30,
+  "global_batch": 32,
+  "budget_mode": "deterministic_replay",
+  "diagnostics": "off",
+  "round_log_mode": "bounded",
+  "round_sample_limit": 4,
+  "policy": "no-fragmentation",
+  "max_cases": 40,
+  "policy_order": [
+    "Static-Normal",
+    "Static-Lean",
+    "HERA-Static-Normal",
+    "HERA-Static-Lean",
+    "HERA-Adaptive",
+    "Arena-Normal-View",
+    "Arena-Lean-View",
+    "Rubick-Normal-View",
+    "Rubick-Lean-View",
+    "HERA-Adaptive-no-CPU-cost"
+  ],
+  "scenes": {
+    "B-tight": {
+      "seed": 37002,
+      "nodes": 4,
+      "gpus_per_node": 2,
+      "arrival_batches": [
+        {
+          "at_s": 0,
+          "low": 12,
+          "middle": 6,
+          "high": 6
+        }
+      ]
+    },
+    "A-roomy": {
+      "seed": 37002,
+      "nodes": 8,
+      "gpus_per_node": 1,
+      "arrival_batches": [
+        {
+          "at_s": 0,
+          "low": 12,
+          "middle": 6,
+          "high": 6
+        }
+      ]
+    },
+    "C-staggered": {
+      "seed": 37003,
+      "nodes": 4,
+      "gpus_per_node": 2,
+      "arrival_batches": [
+        {
+          "at_s": 0,
+          "low": 4,
+          "middle": 2,
+          "high": 2
+        },
+        {
+          "at_s": 5,
+          "low": 4,
+          "middle": 2,
+          "high": 2
+        },
+        {
+          "at_s": 12,
+          "low": 4,
+          "middle": 2,
+          "high": 2
+        }
+      ]
+    },
+    "D-complementary": {
+      "seed": 37004,
+      "nodes": 4,
+      "gpus_per_node": 2,
+      "arrival_batches": [
+        {
+          "at_s": 0,
+          "low": 12,
+          "middle": 0,
+          "high": 12
+        }
+      ]
+    }
+  },
+  "decision_witnesses_max": 6,
+  "run_accounting": {
+    "initial_attempt": {
+      "scene": "B-tight",
+      "policy": "Static-Normal",
+      "outcome": "REPORTING_SCHEMA_REJECTED_FIFO_TAG"
+    },
+    "omit": [
+      [
+        "A-roomy",
+        "HERA-Adaptive-no-CPU-cost"
+      ]
+    ]
+  }
+}

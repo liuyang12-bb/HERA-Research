@@ -120,7 +120,8 @@ class HeraEpisode:
 class RubickEpisode:
     label = RUBICK_LABEL
 
-    def __init__(self, snapshot, templates, spec, *, fallback_config=None, profile_view=None, single_gpu_view=False):
+    def __init__(self, snapshot, templates, spec, *, fallback_config=None, profile_view=None, single_gpu_view=False,
+                 native_model_names=None):
         self.official = RubickPolicy()
         self.single_gpu_view = single_gpu_view
         self.fallback_config = fallback_config
@@ -141,6 +142,9 @@ class RubickEpisode:
             projections = profile_view.rubick_offers()
         self.offers = {kind: offers for kind, (_, offers) in projections.items()}
         self.batches = {kind: batch for kind, (batch, _) in projections.items()}
+        if native_model_names is not None and native_model_names.keys() != self.offers.keys():
+            raise ValueError("Rubick native model names must cover every projected workload identity")
+        self.native_model_names = native_model_names
         self.matrices = {kind: projected_matrix(offers, self.batches[kind], single_gpu_view=single_gpu_view)
                          for kind, offers in self.offers.items()}
         module = self.official.job_module
@@ -163,6 +167,8 @@ class RubickEpisode:
                          "plan_projection": {k: {g: row["id"] for g, row in offers.items()}
                                              for k, offers in self.offers.items()},
                          "running_resize_or_preemption": "UNSUPPORTED_IN_COMMON_EXECUTION"}
+        if native_model_names is not None:
+            self.metadata["native_model_names"] = dict(native_model_names)
         if profile_view:
             self.metadata.update(profile_view.describe())
             plateau = "2..8" if self.single_gpu_view else "3..8"
@@ -185,7 +191,8 @@ class RubickEpisode:
             job = running.get(key)
             steps = job.attained(at) if job else 0
             batch = self.batches[entry.kind]
-            jobs[key] = job_info(self.official.job_module, entry.kind, self.matrices[entry.kind],
+            model = entry.kind if self.native_model_names is None else self.native_model_names[entry.kind]
+            jobs[key] = job_info(self.official.job_module, model, self.matrices[entry.kind],
                                  self.matrices[entry.kind][1][1][0][0], age=at-entry.arrival,
                                  batch=batch, steps=steps,
                                  throughput=batch / job.allocation["step_s"] if job else 0)
@@ -211,7 +218,7 @@ class RubickEpisode:
             elif self.single_gpu_view and (len(nodes) != 1 or nodes[0] not in self.node_ids
                                            or plan != (self.offers[entry.kind][1]["id"],)):
                 decision["status"] = "REJECTED_OUTSIDE_SINGLE_GPU_VIEW"
-            elif len(set(nodes)) != 1 or nodes[0] not in range(4) or len(plan) != 1:
+            elif len(set(nodes)) != 1 or nodes[0] not in self.node_ids or len(plan) != 1:
                 raise ValueError("Unsupported shape proposed by Rubick common projection")
             else:
                 outcome, allocation = self._attempt(entry, plan[0], nodes[0], gpu_count=len(nodes))

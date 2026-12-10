@@ -1,0 +1,821 @@
+{
+  "configured_bounded_search": {
+    "aging_units_per_second": 0.05,
+    "cache_entries": 4096,
+    "cpu_cost": 0.15,
+    "exact_gpu_sets": false,
+    "fragmentation_cost": 0.75,
+    "indexed_nodes": true,
+    "max_branches_per_plan": 256,
+    "max_candidate_evaluations_per_round": 20000,
+    "max_candidates_per_job": 128,
+    "max_demands_per_evaluation": 64,
+    "max_fragmentation_alternatives_per_round": 20000,
+    "max_jobs_per_round": 256,
+    "max_nodes_per_candidate": 16,
+    "max_placements_per_plan": 8,
+    "max_plans_per_workload": 16,
+    "pareto": true,
+    "per_job_search_budget_ms": 5,
+    "ram_cost": 0.2,
+    "scheduling_round_budget_ms": 100,
+    "strategy": "combined",
+    "use_feasibility_cache": true
+  },
+  "execution_settings": {
+    "horizon_s": 3600,
+    "max_idle_retries": 3,
+    "retry_delay_s": 1
+  },
+  "frozen": {
+    "baseline": "98a4cb8fa964827a418cf3db5d1d70fc5a1d8b0f",
+    "budget_mode": "deterministic_replay",
+    "contract": {
+      "cpu_millicores_per_job": 2000,
+      "cpu_millicores_per_node": 8000,
+      "gpu_slots_total": 8,
+      "host_ram_bytes_per_job": 1073741824,
+      "host_ram_bytes_per_node": 8589934592,
+      "parent_job_bp": {
+        "cpu-lean": 5000,
+        "normal": 10000
+      },
+      "parent_pool_bp": 10000,
+      "vram_bytes_per_gpu": 6442450944,
+      "vram_bytes_per_job": 536870912
+    },
+    "data_class": "MEASURED_SOLO_STEP_TIMES_WITH_SYNTHETIC_RESERVATION_CONTRACT_AND_NO_ADDED_COLOCATION_SLOWDOWN",
+    "decision_witnesses_max": 6,
+    "diagnostics": "off",
+    "global_batch": 32,
+    "h2_6_design": "experiments/hera/h2_6/design.json",
+    "h2_6_source": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+    "h3_6_frozen": "experiments/hera/h3_6/frozen.json",
+    "max_cases": 40,
+    "optimizer_steps": 30,
+    "policy": "no-fragmentation",
+    "policy_order": [
+      "Static-Normal",
+      "Static-Lean",
+      "HERA-Static-Normal",
+      "HERA-Static-Lean",
+      "HERA-Adaptive",
+      "Arena-Normal-View",
+      "Arena-Lean-View",
+      "Rubick-Normal-View",
+      "Rubick-Lean-View",
+      "HERA-Adaptive-no-CPU-cost"
+    ],
+    "profile_inputs": {
+      "high": {
+        "model": "mobilenet_v2_cifar",
+        "native_caps": {
+          "cpu-lean": 1000,
+          "normal": 2000
+        },
+        "stage": "H2.6"
+      },
+      "low": {
+        "model": "resnet18_cifar",
+        "native_caps": {
+          "cpu-lean": 5000,
+          "normal": 10000
+        },
+        "stage": "H3.5"
+      },
+      "middle": {
+        "model": "resnet18_cifar",
+        "native_caps": {
+          "cpu-lean": 1000,
+          "normal": 2000
+        },
+        "stage": "H2.6"
+      }
+    },
+    "round_log_mode": "bounded",
+    "round_sample_limit": 4,
+    "scenes": {
+      "A-roomy": {
+        "arrival_batches": [
+          {
+            "at_s": 0,
+            "high": 6,
+            "low": 12,
+            "middle": 6
+          }
+        ],
+        "gpus_per_node": 1,
+        "nodes": 8,
+        "seed": 37002
+      },
+      "B-tight": {
+        "arrival_batches": [
+          {
+            "at_s": 0,
+            "high": 6,
+            "low": 12,
+            "middle": 6
+          }
+        ],
+        "gpus_per_node": 2,
+        "nodes": 4,
+        "seed": 37002
+      },
+      "C-staggered": {
+        "arrival_batches": [
+          {
+            "at_s": 0,
+            "high": 2,
+            "low": 4,
+            "middle": 2
+          },
+          {
+            "at_s": 5,
+            "high": 2,
+            "low": 4,
+            "middle": 2
+          },
+          {
+            "at_s": 12,
+            "high": 2,
+            "low": 4,
+            "middle": 2
+          }
+        ],
+        "gpus_per_node": 2,
+        "nodes": 4,
+        "seed": 37003
+      },
+      "D-complementary": {
+        "arrival_batches": [
+          {
+            "at_s": 0,
+            "high": 12,
+            "low": 12,
+            "middle": 0
+          }
+        ],
+        "gpus_per_node": 2,
+        "nodes": 4,
+        "seed": 37004
+      }
+    },
+    "sensitivity_definition": "Ratio of per-plan medians of independent solo steady mean step times. Middle and high are relative cohort labels."
+  },
+  "frozen_sha256": "3912928fdca266d47c2e0e1a2a3a7211923cba41ed218ee91e70bc179c3b4173",
+  "projected_records": {
+    "high": {
+      "cpu-lean": {
+        "arena_query_key": [
+          "mobilenet_v2_cifar",
+          "H2.6",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:a77fe500eab68b6652700242c9ecf314197d4305c2704fc7f363505e842cdf73",
+        "fields": {
+          "deployable_resource_bound": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unverified",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "deployment",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "native_cpu": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "native request and readback",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "native_cpu",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "parent_readback_bp": null,
+              "readback_bp": 1000,
+              "requested_bp": 1000,
+              "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "parent_reservation": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "normal and half-size lean share, no millicores conversion",
+            "file": "experiments/hera/h3_7/frozen.json",
+            "key": "contract/parent_job_bp/cpu-lean",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 5000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "3912928fdca266d47c2e0e1a2a3a7211923cba41ed218ee91e70bc179c3b4173"
+          },
+          "raw_binding": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unchanged",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+              "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+              "plan_id": "sha256:630ac55981e1e687c8c047ebb1ea53fdb20e06ef54707f136f4a54f7bff779d5",
+              "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "step_time": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "repeat-median of measured solo steady mean; used unchanged at fixed 30 simulated steps",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "high/cpu-lean",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s/step",
+            "raw_value": 0.3508635857184085,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "cpu-lean",
+        "model_key": "high",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.3508635857184085,
+        "workload_id": "sha256:127aa346a2762ea9956744f7767d21e98f602f9676c91376042b975771aa572e"
+      },
+      "normal": {
+        "arena_query_key": [
+          "mobilenet_v2_cifar",
+          "H2.6",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:54654ad4d61c0dfaf6aac29013fa416ebb05b5e63edc3c40bf40954f19ea845b",
+        "fields": {
+          "deployable_resource_bound": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unverified",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "deployment",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "native_cpu": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "native request and readback",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "native_cpu",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "parent_readback_bp": null,
+              "readback_bp": 2000,
+              "requested_bp": 2000,
+              "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "parent_reservation": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "normal and half-size lean share, no millicores conversion",
+            "file": "experiments/hera/h3_7/frozen.json",
+            "key": "contract/parent_job_bp/normal",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 10000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "3912928fdca266d47c2e0e1a2a3a7211923cba41ed218ee91e70bc179c3b4173"
+          },
+          "raw_binding": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unchanged",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+              "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+              "plan_id": "sha256:b3fb1bd71bc440f20aa65b4ea8f3f279e4e35bb83845d43c94b0c59a416c057a",
+              "workload_id": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "step_time": {
+            "conditions": "high workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "repeat-median of measured solo steady mean; used unchanged at fixed 30 simulated steps",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "high/normal",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s/step",
+            "raw_value": 0.2421815142858707,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "normal",
+        "model_key": "high",
+        "plan_id": "sha256:e9f8cdb8a07b6219ea5847d52fed61acda718205a4cb9ced15bc2fe242c8f183",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.2421815142858707,
+        "workload_id": "sha256:127aa346a2762ea9956744f7767d21e98f602f9676c91376042b975771aa572e"
+      }
+    },
+    "low": {
+      "cpu-lean": {
+        "arena_query_key": [
+          "resnet18_cifar",
+          "H3.5",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:4c0a9fe7f03faccb76aeedf68b35368fa11988c8732a6c61725e2f68b25c18c5",
+        "fields": {
+          "deployable_resource_bound": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unverified",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "deployment",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "native_cpu": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "native request and readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "native_cpu",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 5000,
+              "child_requested_bp": 5000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_reservation": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "normal and half-size lean share, no millicores conversion",
+            "file": "experiments/hera/h3_7/frozen.json",
+            "key": "contract/parent_job_bp/cpu-lean",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 5000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "3912928fdca266d47c2e0e1a2a3a7211923cba41ed218ee91e70bc179c3b4173"
+          },
+          "raw_binding": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unchanged",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "repeat-median of measured solo steady mean; used unchanged at fixed 30 simulated steps",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "low/cpu-lean",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s/step",
+            "raw_value": 0.46369508,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "cpu-lean",
+        "model_key": "low",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.46369508,
+        "workload_id": "sha256:b0610c790bff5e10c00752760812b7a9df46a8b2ced4f425082cf63d431bc519"
+      },
+      "normal": {
+        "arena_query_key": [
+          "resnet18_cifar",
+          "H3.5",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:af227487189a2d956f8493a0c67514bde63e986dac58964dcad42ab5daa14783",
+        "fields": {
+          "deployable_resource_bound": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unverified",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "deployment",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "native_cpu": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "native request and readback",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "native_cpu",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "affinity": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7
+              ],
+              "child_commit_limit_bytes": 4294967296,
+              "child_readback_bp": 10000,
+              "child_requested_bp": 10000,
+              "effective_system_bp": null,
+              "parent": {
+                "ambient_immediate_cpu_rate": {
+                  "flags": 0,
+                  "raw_rate": 0
+                },
+                "ambient_job_before_attach": true,
+                "basis": "AMBIENT_JOB_CHAIN",
+                "commit_limit_bytes": 6442450944,
+                "readback_bp": 4000,
+                "requested_bp": 4000,
+                "scope": "WINDOWS_PARENT_JOB_WITH_LAUNCHER_AND_DESCENDANTS",
+                "unit": "windows_job_cycle_basis_points"
+              },
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "parent_reservation": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "normal and half-size lean share, no millicores conversion",
+            "file": "experiments/hera/h3_7/frozen.json",
+            "key": "contract/parent_job_bp/normal",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 10000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "3912928fdca266d47c2e0e1a2a3a7211923cba41ed218ee91e70bc179c3b4173"
+          },
+          "raw_binding": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unchanged",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:b97f00456bde787babaefbbfdbf4c07eaa1ec7ea294ae6060079caf2565cc636",
+              "placement_id": "sha256:56304ec87f2baec885117d9cfce83466e206775e0d4d4ff06d28663388ff3d81",
+              "plan_id": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+              "workload_id": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          },
+          "step_time": {
+            "conditions": "low workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "repeat-median of measured solo steady mean; used unchanged at fixed 30 simulated steps",
+            "file": "research/implementation/hera/h3_5/results/profiles.json",
+            "key": "low/normal",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s/step",
+            "raw_value": 0.4590509966666667,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "normal",
+        "model_key": "low",
+        "plan_id": "sha256:17e250171933b116f0fc9f767ba7d296b268d34d66ab403323d648c9198c11ea",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.4590509966666667,
+        "workload_id": "sha256:b0610c790bff5e10c00752760812b7a9df46a8b2ced4f425082cf63d431bc519"
+      }
+    },
+    "middle": {
+      "cpu-lean": {
+        "arena_query_key": [
+          "resnet18_cifar",
+          "H2.6",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:788af96b1e7315aa91b7748ca2f35773a91d7dcbf9725fcb8df41ffe99d2d8e4",
+        "fields": {
+          "deployable_resource_bound": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unverified",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "deployment",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "native_cpu": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "native request and readback",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "native_cpu",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "parent_readback_bp": null,
+              "readback_bp": 1000,
+              "requested_bp": 1000,
+              "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "parent_reservation": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "normal and half-size lean share, no millicores conversion",
+            "file": "experiments/hera/h3_7/frozen.json",
+            "key": "contract/parent_job_bp/cpu-lean",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 5000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "3912928fdca266d47c2e0e1a2a3a7211923cba41ed218ee91e70bc179c3b4173"
+          },
+          "raw_binding": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unchanged",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+              "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+              "plan_id": "sha256:73bdc2e065ecc92ab472d3799134ac8271bdfafe50ef107347d1616d7ccce485",
+              "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "step_time": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "repeat-median of measured solo steady mean; used unchanged at fixed 30 simulated steps",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "middle/cpu-lean",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s/step",
+            "raw_value": 0.33516081427972366,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "cpu-lean",
+        "model_key": "middle",
+        "plan_id": "sha256:56ab823d29bdcf21d566aa5347fcc34f60cf63482663ec3bb3f6eb602e539a58",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.33516081427972366,
+        "workload_id": "sha256:d71651e60ec64cd4bab27ba1da090ddcd95d17552783b2c865fc8b32029055fb"
+      },
+      "normal": {
+        "arena_query_key": [
+          "resnet18_cifar",
+          "H2.6",
+          32,
+          "NVIDIA GeForce RTX 3060 Laptop GPU",
+          1,
+          1
+        ],
+        "configuration_fingerprint": "sha256:762b58be8fbc8fd2cc79348b87c1ca2763b311d0746003966637ad56a9551274",
+        "fields": {
+          "deployable_resource_bound": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unverified",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "deployment",
+            "kind": "UNKNOWN",
+            "raw_unit": "n/a",
+            "raw_value": null,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "native_cpu": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "native request and readback",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "native_cpu",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "windows_job_cycle_basis_points",
+            "raw_value": {
+              "parent_readback_bp": null,
+              "readback_bp": 2000,
+              "requested_bp": 2000,
+              "scope": "H2.6 individual Windows Job Object; no shared parent established here",
+              "unit": "windows_job_cycle_basis_points"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "parent_reservation": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "normal and half-size lean share, no millicores conversion",
+            "file": "experiments/hera/h3_7/frozen.json",
+            "key": "contract/parent_job_bp/normal",
+            "kind": "SYNTHETIC_ASSUMPTION",
+            "raw_unit": "parent_cpu_budget_basis_points",
+            "raw_value": 10000,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "3912928fdca266d47c2e0e1a2a3a7211923cba41ed218ee91e70bc179c3b4173"
+          },
+          "raw_binding": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "unchanged",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "binding",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "identity",
+            "raw_value": {
+              "gpu_configuration_id": "sha256:e56797ac60607ee24e9b75c5f7f4cc99211fa94dafad6f2f00370f879018ad30",
+              "placement_id": "sha256:2f50a6f1c611313d601e160f27addd5d2a4e35dd2d900ed767167b9a8b9c6890",
+              "plan_id": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+              "workload_id": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6"
+            },
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          },
+          "step_time": {
+            "conditions": "middle workload, one virtual same-SKU GPU, fixed global batch and profile step time",
+            "conversion": "repeat-median of measured solo steady mean; used unchanged at fixed 30 simulated steps",
+            "file": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "key": "middle/normal",
+            "kind": "SOURCE_MEASURED",
+            "raw_unit": "s/step",
+            "raw_value": 0.24774362857403634,
+            "repository": "liuyang12-bb/HERA-Research",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        },
+        "global_batch": 32,
+        "gpu_count": 1,
+        "label": "normal",
+        "model_key": "middle",
+        "plan_id": "sha256:e8c13ba0101e4fc855e10739d52eb62916380d5a0e6c15d7fd937b98f53d692c",
+        "resolved_node_requests": [
+          {
+            "cpu_millicores": 2000,
+            "gpus_per_node": 1,
+            "host_ram_bytes": 1073741824,
+            "node_role": "single-node",
+            "vram_bytes_per_gpu": 536870912
+          }
+        ],
+        "step_time_s": 0.24774362857403634,
+        "workload_id": "sha256:d71651e60ec64cd4bab27ba1da090ddcd95d17552783b2c865fc8b32029055fb"
+      }
+    }
+  },
+  "views": {
+    "cpu-lean": {
+      "allowed_execution_plan_ids": [
+        "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "sha256:56ab823d29bdcf21d566aa5347fcc34f60cf63482663ec3bb3f6eb602e539a58",
+        "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "sha256:56ab823d29bdcf21d566aa5347fcc34f60cf63482663ec3bb3f6eb602e539a58",
+        "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1"
+      ],
+      "profile_view_hash": "97640e9da4a41f4c36373851c1f1546f5f9fbf349f07e0d33afdc9fac8355c5c",
+      "profile_view_version": "h3.7-cpu-lean-only"
+    },
+    "normal": {
+      "allowed_execution_plan_ids": [
+        "sha256:17e250171933b116f0fc9f767ba7d296b268d34d66ab403323d648c9198c11ea",
+        "sha256:e8c13ba0101e4fc855e10739d52eb62916380d5a0e6c15d7fd937b98f53d692c",
+        "sha256:e9f8cdb8a07b6219ea5847d52fed61acda718205a4cb9ced15bc2fe242c8f183"
+      ],
+      "allowed_prediction_plan_ids": [
+        "sha256:17e250171933b116f0fc9f767ba7d296b268d34d66ab403323d648c9198c11ea",
+        "sha256:e8c13ba0101e4fc855e10739d52eb62916380d5a0e6c15d7fd937b98f53d692c",
+        "sha256:e9f8cdb8a07b6219ea5847d52fed61acda718205a4cb9ced15bc2fe242c8f183"
+      ],
+      "profile_view_hash": "425a989362a60902469af0aed9b64bbcc1bb4d936fbbfcf2b680b1b820093211",
+      "profile_view_version": "h3.7-normal-only"
+    }
+  },
+  "wall_clock_limits_enabled_in_replay": false
+}

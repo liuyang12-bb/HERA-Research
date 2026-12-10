@@ -1,0 +1,2884 @@
+{
+  "active_leases_at_end": [],
+  "claims_at_end": {},
+  "cohort": {
+    "cpu_millicore_seconds": 586482.2393172542,
+    "first_start_s": 0,
+    "first_wave_jobs": 8,
+    "gpu_seconds": 293.241119658627,
+    "host_ram_byte_seconds": 314865254694.0564,
+    "occupancy_events": [
+      {
+        "at_s": 0.0,
+        "cpu_m": 16000,
+        "gpu_count": 8,
+        "host_ram_bytes": 8589934592,
+        "running_jobs": 8
+      },
+      {
+        "at_s": 10.525907571552255,
+        "cpu_m": 16000,
+        "gpu_count": 8,
+        "host_ram_bytes": 8589934592,
+        "running_jobs": 8
+      },
+      {
+        "at_s": 13.9108524,
+        "cpu_m": 16000,
+        "gpu_count": 8,
+        "host_ram_bytes": 8589934592,
+        "running_jobs": 8
+      },
+      {
+        "at_s": 21.05181514310451,
+        "cpu_m": 16000,
+        "gpu_count": 8,
+        "host_ram_bytes": 8589934592,
+        "running_jobs": 8
+      },
+      {
+        "at_s": 24.436759971552256,
+        "cpu_m": 16000,
+        "gpu_count": 8,
+        "host_ram_bytes": 8589934592,
+        "running_jobs": 8
+      },
+      {
+        "at_s": 27.8217048,
+        "cpu_m": 16000,
+        "gpu_count": 8,
+        "host_ram_bytes": 8589934592,
+        "running_jobs": 8
+      },
+      {
+        "at_s": 31.577722714656765,
+        "cpu_m": 14000,
+        "gpu_count": 7,
+        "host_ram_bytes": 7516192768,
+        "running_jobs": 7
+      },
+      {
+        "at_s": 34.96266754310451,
+        "cpu_m": 8000,
+        "gpu_count": 4,
+        "host_ram_bytes": 4294967296,
+        "running_jobs": 4
+      },
+      {
+        "at_s": 38.34761237155225,
+        "cpu_m": 6000,
+        "gpu_count": 3,
+        "host_ram_bytes": 3221225472,
+        "running_jobs": 3
+      },
+      {
+        "at_s": 38.34761237155226,
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "host_ram_bytes": 1073741824,
+        "running_jobs": 1
+      },
+      {
+        "at_s": 41.7325572,
+        "cpu_m": 0,
+        "gpu_count": 0,
+        "host_ram_bytes": 0,
+        "running_jobs": 0
+      }
+    ],
+    "parent_budget_capacity_basis_points": 40000,
+    "parent_cpu_budget_basis_point_seconds": 1466205.5982931352,
+    "parent_cpu_budget_events": [
+      {
+        "at_s": 0.0,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 10000,
+          "virtual-n2/host-parent": 10000,
+          "virtual-n3/host-parent": 10000
+        },
+        "reserved_basis_points": 40000
+      },
+      {
+        "at_s": 10.525907571552255,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 10000,
+          "virtual-n2/host-parent": 10000,
+          "virtual-n3/host-parent": 10000
+        },
+        "reserved_basis_points": 40000
+      },
+      {
+        "at_s": 13.9108524,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 10000,
+          "virtual-n2/host-parent": 10000,
+          "virtual-n3/host-parent": 10000
+        },
+        "reserved_basis_points": 40000
+      },
+      {
+        "at_s": 21.05181514310451,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 10000,
+          "virtual-n2/host-parent": 10000,
+          "virtual-n3/host-parent": 10000
+        },
+        "reserved_basis_points": 40000
+      },
+      {
+        "at_s": 24.436759971552256,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 10000,
+          "virtual-n2/host-parent": 10000,
+          "virtual-n3/host-parent": 10000
+        },
+        "reserved_basis_points": 40000
+      },
+      {
+        "at_s": 27.8217048,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 10000,
+          "virtual-n2/host-parent": 10000,
+          "virtual-n3/host-parent": 10000
+        },
+        "reserved_basis_points": 40000
+      },
+      {
+        "at_s": 31.577722714656765,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 10000,
+          "virtual-n2/host-parent": 5000,
+          "virtual-n3/host-parent": 10000
+        },
+        "reserved_basis_points": 35000
+      },
+      {
+        "at_s": 34.96266754310451,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 5000,
+          "virtual-n2/host-parent": 0,
+          "virtual-n3/host-parent": 5000
+        },
+        "reserved_basis_points": 20000
+      },
+      {
+        "at_s": 38.34761237155225,
+        "domains": {
+          "virtual-n0/host-parent": 10000,
+          "virtual-n1/host-parent": 0,
+          "virtual-n2/host-parent": 0,
+          "virtual-n3/host-parent": 5000
+        },
+        "reserved_basis_points": 15000
+      },
+      {
+        "at_s": 38.34761237155226,
+        "domains": {
+          "virtual-n0/host-parent": 5000,
+          "virtual-n1/host-parent": 0,
+          "virtual-n2/host-parent": 0,
+          "virtual-n3/host-parent": 0
+        },
+        "reserved_basis_points": 5000
+      },
+      {
+        "at_s": 41.7325572,
+        "domains": {
+          "virtual-n0/host-parent": 0,
+          "virtual-n1/host-parent": 0,
+          "virtual-n2/host-parent": 0,
+          "virtual-n3/host-parent": 0
+        },
+        "reserved_basis_points": 0
+      }
+    ],
+    "peak": {
+      "cpu_m": 16000,
+      "gpu_count": 8,
+      "host_ram_bytes": 8589934592,
+      "running_jobs": 8
+    },
+    "plan_counts": {
+      "cpu-lean": 24
+    },
+    "started_at_zero": 8
+  },
+  "comparison_menu": "cpu-lean",
+  "condition": "D-complementary",
+  "data_class": "MEASURED_SOLO_STEP_TIMES_WITH_SYNTHETIC_RESERVATION_CONTRACT_AND_NO_ADDED_COLOCATION_SLOWDOWN",
+  "diagnostics": {
+    "mode": "off",
+    "records": 0,
+    "sample_limits": null
+  },
+  "experiment_policy": "Static-Lean",
+  "incomplete_waiting_reasons": {},
+  "input_seed": 37004,
+  "integral_observation_end_s": 41.7325572,
+  "jobs": [
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 0,
+        "node": "n0",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n0/host-parent",
+        "placement_id": "sha256:07160d4a9f112ed8668b505aa3b21a6230caffa0b7f771d1254fdc0f889e2c5a",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 13.9108524,
+      "execution_s": 13.9108524,
+      "global_batch": 32,
+      "jct_s": 13.9108524,
+      "job_id": "j00",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 0,
+        "node": "n0",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n0/host-parent",
+        "placement_id": "sha256:9adff955f052c27b62277171e19cfe5eba34949f810345265271333fdb86609c",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 10.525907571552255,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 10.525907571552255,
+      "job_id": "j01",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 1,
+        "node": "n1",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n1/host-parent",
+        "placement_id": "sha256:fe822c0dfe4baa1bb9190d57d86b389e5d633c6a034c35c21e9b62e354085e53",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 10.525907571552255,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 10.525907571552255,
+      "job_id": "j02",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 1,
+        "node": "n1",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n1/host-parent",
+        "placement_id": "sha256:cda604a25874462d62931976ee9ea140a3c80f86ddf2d64129a4502d21995c47",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 13.9108524,
+      "execution_s": 13.9108524,
+      "global_batch": 32,
+      "jct_s": 13.9108524,
+      "job_id": "j03",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 2,
+        "node": "n2",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n2/host-parent",
+        "placement_id": "sha256:5ffa028744f93aaf23999334863a1c68dc4d94c8dae677015c172c5148c3229c",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 10.525907571552255,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 10.525907571552255,
+      "job_id": "j04",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 2,
+        "node": "n2",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n2/host-parent",
+        "placement_id": "sha256:ba46fa238133f99cd319fc73790b4fadef153d60174cbacca3e544f603dff385",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 10.525907571552255,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 10.525907571552255,
+      "job_id": "j05",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 3,
+        "node": "n3",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n3/host-parent",
+        "placement_id": "sha256:54cf9ffd4df65a682ddad055c5bcb387336f38cbb53ec3e8b6d1da0750a2c813",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 10.525907571552255,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 10.525907571552255,
+      "job_id": "j06",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 3,
+        "node": "n3",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n3/host-parent",
+        "placement_id": "sha256:a267c59044bc19687ba9e45fd9c5a9b69658fd128415a03589bc3b48cca1d712",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 10.525907571552255,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 10.525907571552255,
+      "job_id": "j07",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 0,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 0,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 0,
+        "node": "n0",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n0/host-parent",
+        "placement_id": "sha256:9adff955f052c27b62277171e19cfe5eba34949f810345265271333fdb86609c",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 24.436759971552256,
+      "execution_s": 13.910852400000001,
+      "global_batch": 32,
+      "jct_s": 24.436759971552256,
+      "job_id": "j08",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 10.525907571552255,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 10.525907571552255,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 1,
+        "node": "n1",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n1/host-parent",
+        "placement_id": "sha256:fe822c0dfe4baa1bb9190d57d86b389e5d633c6a034c35c21e9b62e354085e53",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 21.05181514310451,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 21.05181514310451,
+      "job_id": "j09",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 10.525907571552255,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 10.525907571552255,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 2,
+        "node": "n2",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n2/host-parent",
+        "placement_id": "sha256:5ffa028744f93aaf23999334863a1c68dc4d94c8dae677015c172c5148c3229c",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 21.05181514310451,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 21.05181514310451,
+      "job_id": "j10",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 10.525907571552255,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 10.525907571552255,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 2,
+        "node": "n2",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n2/host-parent",
+        "placement_id": "sha256:ba46fa238133f99cd319fc73790b4fadef153d60174cbacca3e544f603dff385",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 24.436759971552256,
+      "execution_s": 13.910852400000001,
+      "global_batch": 32,
+      "jct_s": 24.436759971552256,
+      "job_id": "j11",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 10.525907571552255,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 10.525907571552255,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 3,
+        "node": "n3",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n3/host-parent",
+        "placement_id": "sha256:54cf9ffd4df65a682ddad055c5bcb387336f38cbb53ec3e8b6d1da0750a2c813",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 21.05181514310451,
+      "execution_s": 10.525907571552255,
+      "global_batch": 32,
+      "jct_s": 21.05181514310451,
+      "job_id": "j12",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 10.525907571552255,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 10.525907571552255,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 3,
+        "node": "n3",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n3/host-parent",
+        "placement_id": "sha256:a267c59044bc19687ba9e45fd9c5a9b69658fd128415a03589bc3b48cca1d712",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 24.436759971552256,
+      "execution_s": 13.910852400000001,
+      "global_batch": 32,
+      "jct_s": 24.436759971552256,
+      "job_id": "j13",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 10.525907571552255,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 10.525907571552255,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 0,
+        "node": "n0",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n0/host-parent",
+        "placement_id": "sha256:07160d4a9f112ed8668b505aa3b21a6230caffa0b7f771d1254fdc0f889e2c5a",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 27.8217048,
+      "execution_s": 13.9108524,
+      "global_batch": 32,
+      "jct_s": 27.8217048,
+      "job_id": "j14",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 13.9108524,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 13.9108524,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 1,
+        "node": "n1",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n1/host-parent",
+        "placement_id": "sha256:cda604a25874462d62931976ee9ea140a3c80f86ddf2d64129a4502d21995c47",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 27.8217048,
+      "execution_s": 13.9108524,
+      "global_batch": 32,
+      "jct_s": 27.8217048,
+      "job_id": "j15",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 13.9108524,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 13.9108524,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 1,
+        "node": "n1",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n1/host-parent",
+        "placement_id": "sha256:fe822c0dfe4baa1bb9190d57d86b389e5d633c6a034c35c21e9b62e354085e53",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 34.96266754310451,
+      "execution_s": 13.9108524,
+      "global_batch": 32,
+      "jct_s": 34.96266754310451,
+      "job_id": "j16",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 21.05181514310451,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 21.05181514310451,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 2,
+        "node": "n2",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n2/host-parent",
+        "placement_id": "sha256:5ffa028744f93aaf23999334863a1c68dc4d94c8dae677015c172c5148c3229c",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 31.577722714656765,
+      "execution_s": 10.525907571552256,
+      "global_batch": 32,
+      "jct_s": 31.577722714656765,
+      "job_id": "j17",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 21.05181514310451,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 21.05181514310451,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 3,
+        "node": "n3",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n3/host-parent",
+        "placement_id": "sha256:54cf9ffd4df65a682ddad055c5bcb387336f38cbb53ec3e8b6d1da0750a2c813",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 34.96266754310451,
+      "execution_s": 13.9108524,
+      "global_batch": 32,
+      "jct_s": 34.96266754310451,
+      "job_id": "j18",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 21.05181514310451,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 21.05181514310451,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 0,
+        "node": "n0",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n0/host-parent",
+        "placement_id": "sha256:9adff955f052c27b62277171e19cfe5eba34949f810345265271333fdb86609c",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 38.34761237155226,
+      "execution_s": 13.910852400000003,
+      "global_batch": 32,
+      "jct_s": 38.34761237155226,
+      "job_id": "j19",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 24.436759971552256,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 24.436759971552256,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 2,
+        "node": "n2",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n2/host-parent",
+        "placement_id": "sha256:ba46fa238133f99cd319fc73790b4fadef153d60174cbacca3e544f603dff385",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 34.96266754310451,
+      "execution_s": 10.525907571552253,
+      "global_batch": 32,
+      "jct_s": 34.96266754310451,
+      "job_id": "j20",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 24.436759971552256,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 24.436759971552256,
+      "workload": "high",
+      "workload_type": "high"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 3,
+        "node": "n3",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n3/host-parent",
+        "placement_id": "sha256:a267c59044bc19687ba9e45fd9c5a9b69658fd128415a03589bc3b48cca1d712",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 38.34761237155226,
+      "execution_s": 13.910852400000003,
+      "global_batch": 32,
+      "jct_s": 38.34761237155226,
+      "job_id": "j21",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 24.436759971552256,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 24.436759971552256,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g0"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 0,
+        "node": "n0",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n0/host-parent",
+        "placement_id": "sha256:07160d4a9f112ed8668b505aa3b21a6230caffa0b7f771d1254fdc0f889e2c5a",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+        "step_s": 0.46369508,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.0101167046081059,
+      "arrival_s": 0,
+      "completion_s": 41.7325572,
+      "execution_s": 13.910852400000003,
+      "global_batch": 32,
+      "jct_s": 41.7325572,
+      "job_id": "j22",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 27.8217048,
+      "training_model": "resnet18_cifar",
+      "training_samples": 960,
+      "waiting_s": 27.8217048,
+      "workload": "low",
+      "workload_type": "low"
+    },
+    {
+      "allocation": {
+        "cpu_m": 2000,
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g1"
+        ],
+        "host_ram_bytes": 1073741824,
+        "native_node": 1,
+        "node": "n1",
+        "parent_cpu_budget_basis_points": 5000,
+        "parent_cpu_budget_domain": "virtual-n1/host-parent",
+        "placement_id": "sha256:cda604a25874462d62931976ee9ea140a3c80f86ddf2d64129a4502d21995c47",
+        "plan": "cpu-lean",
+        "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+        "step_s": 0.3508635857184085,
+        "vram_bytes": 536870912
+      },
+      "alpha_cpu": 1.4487628700853263,
+      "arrival_s": 0,
+      "completion_s": 38.34761237155225,
+      "execution_s": 10.525907571552253,
+      "global_batch": 32,
+      "jct_s": 38.34761237155225,
+      "job_id": "j23",
+      "optimizer_steps": 30,
+      "post_start_pause_s": 0.0,
+      "start_s": 27.8217048,
+      "training_model": "mobilenet_v2_cifar",
+      "training_samples": 960,
+      "waiting_s": 27.8217048,
+      "workload": "high",
+      "workload_type": "high"
+    }
+  ],
+  "metadata": {
+    "allowed_execution_plan_ids": [
+      "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+      "sha256:56ab823d29bdcf21d566aa5347fcc34f60cf63482663ec3bb3f6eb602e539a58",
+      "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1"
+    ],
+    "allowed_prediction_plan_ids": [
+      "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+      "sha256:56ab823d29bdcf21d566aa5347fcc34f60cf63482663ec3bb3f6eb602e539a58",
+      "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1"
+    ],
+    "comparison_menu": "cpu-lean",
+    "experiment_plan_ids": [
+      "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+      "sha256:56ab823d29bdcf21d566aa5347fcc34f60cf63482663ec3bb3f6eb602e539a58",
+      "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1"
+    ],
+    "experiment_policy": "Static-Lean",
+    "order": "FIFO, ascending node ID, first free GPU",
+    "profile_view_hash": "23e8c27abad8ee5fab5b0a44d34aa5ff166c17b6abcf144195b069ca4b3fb729",
+    "profile_view_version": "h3.7-cpu-lean-only",
+    "search_settings": {
+      "aging_units_per_second": 0.05,
+      "cache_entries": 4096,
+      "cpu_cost": 0.15,
+      "exact_gpu_sets": false,
+      "fragmentation_cost": 0.75,
+      "indexed_nodes": true,
+      "max_branches_per_plan": 256,
+      "max_candidate_evaluations_per_round": 20000,
+      "max_candidates_per_job": 128,
+      "max_demands_per_evaluation": 64,
+      "max_fragmentation_alternatives_per_round": 20000,
+      "max_jobs_per_round": 256,
+      "max_nodes_per_candidate": 16,
+      "max_placements_per_plan": 8,
+      "max_plans_per_workload": 16,
+      "pareto": true,
+      "per_job_search_budget_ms": null,
+      "ram_cost": 0.2,
+      "scheduling_round_budget_ms": null,
+      "strategy": "combined",
+      "use_feasibility_cache": true
+    },
+    "timing_scope": {
+      "total": "FIFO traversal, placement attempts and shared admission"
+    }
+  },
+  "metrics": {
+    "admission_rate": {
+      "evidence_status": "SIMULATED",
+      "source": "first allocation / submitted",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "ratio",
+      "value": 1.0
+    },
+    "completed_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "native completion events",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "job",
+      "value": 24
+    },
+    "cpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger CPU integral / capacity-time",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "ratio",
+      "value": 0.43916719243517127
+    },
+    "gpu_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger GPU_SLOT integral / capacity-time",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "ratio",
+      "value": 0.8783343848703422
+    },
+    "makespan": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "s",
+      "value": 41.7325572
+    },
+    "mean_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "s",
+      "value": 24.013641867996288
+    },
+    "mean_waiting": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "s",
+      "value": 11.79526188222016
+    },
+    "p50_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "s",
+      "value": 24.436759971552256
+    },
+    "p95_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "s",
+      "value": 38.34761237155226
+    },
+    "p99_jct": {
+      "evidence_status": "SIMULATED",
+      "source": "complete submitted set; native simulated seconds",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "s",
+      "value": 41.7325572
+    },
+    "parent_cpu_budget_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger PARENT_CPU_BUDGET integral / capacity-time",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "ratio",
+      "value": 0.8783343848703423
+    },
+    "ram_reservation": {
+      "evidence_status": "SIMULATED",
+      "source": "shared ledger HOST_RAM integral / capacity-time",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "ratio",
+      "value": 0.21958359621758555
+    },
+    "scheduler_cpu_time": {
+      "evidence_status": "MEASURED",
+      "source": "FIFO traversal, placement attempts and shared admission; Python process CPU time including native in-process solver",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "ns",
+      "value": 15625000
+    },
+    "scheduler_wall_time": {
+      "evidence_status": "MEASURED",
+      "source": "FIFO traversal, placement attempts and shared admission; elapsed wall clock",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "ns",
+      "value": 14352900
+    },
+    "started_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "first nonempty native allocations",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "job",
+      "value": 24
+    },
+    "submitted_jobs": {
+      "evidence_status": "SIMULATED",
+      "source": "submitted envelope count",
+      "supported_systems": [
+        "fifo"
+      ],
+      "unit": "job",
+      "value": 24
+    }
+  },
+  "never_submitted_before_stop": [],
+  "policy": "Static-Lean",
+  "raw_reservation_integrals": {
+    "CPU": 586482.2393172542,
+    "GPU_SLOT": 293.241119658627,
+    "HOST_RAM": 314865254694.0564,
+    "PARENT_CPU_BUDGET": 1466205.5982931352
+  },
+  "retry_events_s": [],
+  "round_log": {
+    "mode": "bounded",
+    "sample_limit": 4
+  },
+  "rounds": [
+    {
+      "arrivals": [
+        "j00",
+        "j01",
+        "j02",
+        "j03",
+        "j04",
+        "j05",
+        "j06",
+        "j07",
+        "j08",
+        "j09",
+        "j10",
+        "j11",
+        "j12",
+        "j13",
+        "j14",
+        "j15",
+        "j16",
+        "j17",
+        "j18",
+        "j19",
+        "j20",
+        "j21",
+        "j22",
+        "j23"
+      ],
+      "at": 0,
+      "completions": [],
+      "decisions": [
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j00",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j01",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j02",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j03",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j04",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j05",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j06",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j07",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j08",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j09",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j10",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j11",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j12",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j13",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j14",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j15",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j16",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j17",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j18",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j19",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j20",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j21",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j22",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j23",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        }
+      ],
+      "round_evaluated": 84,
+      "round_exhaustion": null,
+      "running_count_after": 8,
+      "running_sample_after": [
+        "j00",
+        "j01",
+        "j02",
+        "j03"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 5462700,
+      "waiting_count_after": 16,
+      "waiting_sample_after": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 10.525907571552255,
+      "completions": [
+        "j01",
+        "j02",
+        "j04",
+        "j05",
+        "j06",
+        "j07"
+      ],
+      "decisions": [
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j08",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j09",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j10",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j11",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j12",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j13",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j14",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j15",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j16",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j17",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j18",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j19",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j20",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j21",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j22",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j23",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        }
+      ],
+      "round_evaluated": 57,
+      "round_exhaustion": null,
+      "running_count_after": 8,
+      "running_sample_after": [
+        "j00",
+        "j03",
+        "j08",
+        "j09"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 3182200,
+      "waiting_count_after": 10,
+      "waiting_sample_after": [
+        "j14",
+        "j15",
+        "j16",
+        "j17"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 13.9108524,
+      "completions": [
+        "j00",
+        "j03"
+      ],
+      "decisions": [
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j14",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j15",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j16",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j17",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j18",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j19",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j20",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j21",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j22",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j23",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        }
+      ],
+      "round_evaluated": 35,
+      "round_exhaustion": null,
+      "running_count_after": 8,
+      "running_sample_after": [
+        "j08",
+        "j09",
+        "j10",
+        "j11"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 868000,
+      "waiting_count_after": 8,
+      "waiting_sample_after": [
+        "j16",
+        "j17",
+        "j18",
+        "j19"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 21.05181514310451,
+      "completions": [
+        "j09",
+        "j10",
+        "j12"
+      ],
+      "decisions": [
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j16",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j17",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j18",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j19",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j20",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j21",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j22",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j23",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        }
+      ],
+      "round_evaluated": 29,
+      "round_exhaustion": null,
+      "running_count_after": 8,
+      "running_sample_after": [
+        "j08",
+        "j11",
+        "j13",
+        "j14"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 1833200,
+      "waiting_count_after": 5,
+      "waiting_sample_after": [
+        "j19",
+        "j20",
+        "j21",
+        "j22"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 24.436759971552256,
+      "completions": [
+        "j08",
+        "j11",
+        "j13"
+      ],
+      "decisions": [
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j19",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j20",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j21",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j22",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "NO_PLACEMENT"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n2",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n3",
+              "status": "NO_GPU_SLOT"
+            }
+          ],
+          "job": "j23",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "NO_PLACEMENT"
+        }
+      ],
+      "round_evaluated": 16,
+      "round_exhaustion": null,
+      "running_count_after": 8,
+      "running_sample_after": [
+        "j14",
+        "j15",
+        "j16",
+        "j17"
+      ],
+      "scheduler_cpu_ns": 15625000,
+      "scheduler_wall_ns": 2123000,
+      "waiting_count_after": 2,
+      "waiting_sample_after": [
+        "j22",
+        "j23"
+      ]
+    },
+    {
+      "arrivals": [],
+      "at": 27.8217048,
+      "completions": [
+        "j14",
+        "j15"
+      ],
+      "decisions": [
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j22",
+          "plan_id": "sha256:3e601ce509f284906c007c6bb595224117e70c3db382bdafb696738bed6e4556",
+          "status": "STARTED"
+        },
+        {
+          "attempts": [
+            {
+              "node": "n0",
+              "status": "NO_GPU_SLOT"
+            },
+            {
+              "node": "n1",
+              "status": "STARTED"
+            }
+          ],
+          "job": "j23",
+          "plan_id": "sha256:c389684498adffd78ee1907bb00821cf9a7a4ef09a4b981287aceb1b93f58de1",
+          "status": "STARTED"
+        }
+      ],
+      "round_evaluated": 3,
+      "round_exhaustion": null,
+      "running_count_after": 8,
+      "running_sample_after": [
+        "j16",
+        "j17",
+        "j18",
+        "j19"
+      ],
+      "scheduler_cpu_ns": 0,
+      "scheduler_wall_ns": 883800,
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    },
+    {
+      "arrivals": [],
+      "at": 31.577722714656765,
+      "completions": [
+        "j17"
+      ],
+      "running_count_after": 7,
+      "running_sample_after": [
+        "j16",
+        "j18",
+        "j19",
+        "j20"
+      ],
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    },
+    {
+      "arrivals": [],
+      "at": 34.96266754310451,
+      "completions": [
+        "j16",
+        "j18",
+        "j20"
+      ],
+      "running_count_after": 4,
+      "running_sample_after": [
+        "j19",
+        "j21",
+        "j22",
+        "j23"
+      ],
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    },
+    {
+      "arrivals": [],
+      "at": 38.34761237155225,
+      "completions": [
+        "j23"
+      ],
+      "running_count_after": 3,
+      "running_sample_after": [
+        "j19",
+        "j21",
+        "j22"
+      ],
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    },
+    {
+      "arrivals": [],
+      "at": 38.34761237155226,
+      "completions": [
+        "j19",
+        "j21"
+      ],
+      "running_count_after": 1,
+      "running_sample_after": [
+        "j22"
+      ],
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    },
+    {
+      "arrivals": [],
+      "at": 41.7325572,
+      "completions": [
+        "j22"
+      ],
+      "running_count_after": 0,
+      "running_sample_after": [],
+      "waiting_count_after": 0,
+      "waiting_sample_after": []
+    }
+  ],
+  "scheduler_candidate_evaluations": null,
+  "stop_reason": "ALL_JOBS_COMPLETE",
+  "termination": "COMPLETE",
+  "timing": {
+    "diagnostics_cpu_ns": 0,
+    "diagnostics_wall_ns": 0,
+    "end_to_end_cpu_ns": 15625000,
+    "end_to_end_wall_ns": 18020100,
+    "initialization_cpu_ns": 0,
+    "initialization_wall_ns": 442100,
+    "round_log_cpu_ns": 0,
+    "round_log_wall_ns": 87000,
+    "scheduler_core_cpu_ns": 15625000,
+    "scheduler_core_wall_ns": 14352900
+  },
+  "uncompleted_jobs": [],
+  "waiting_at_end": []
+}
