@@ -1,0 +1,608 @@
+{
+  "schema_version": 1,
+  "resource_class": "EXPLICIT_SIMULATION_RESERVATION",
+  "workload_types": {
+    "low-v100": {
+      "model": "moe",
+      "arena_variant": "690M",
+      "identity": "h39/B/low/v100/690M-256/fixed-SKU",
+      "global_batch": 256,
+      "plans": [
+        {
+          "name": "lean-1gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 1,
+              "cpu_m": 1500,
+              "ram_bytes": 4294967296,
+              "vram_bytes": 9663676416
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d/synthetic/lean-1gpu",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "SYNTHETIC_PROFILE",
+            "seconds_per_step": 8.460062456130983,
+            "sku": "v100",
+            "gpu_count": 1,
+            "global_batch": 256,
+            "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/moe_690M_256/1_v100_1_n_1_d"
+              ],
+              [
+                "sensitivity_class",
+                "low"
+              ],
+              [
+                "multiplier",
+                "1.05"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "wide-2gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 2,
+              "cpu_m": 2500,
+              "ram_bytes": 4294967296,
+              "vram_bytes": 9663676416
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "PUBLIC_PROFILE",
+            "seconds_per_step": 4.452996730804443,
+            "sku": "v100",
+            "gpu_count": 2,
+            "global_batch": 256,
+            "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/moe_690M_256/1_v100_1_n_2_d"
+              ],
+              [
+                "sensitivity_class",
+                "low"
+              ],
+              [
+                "multiplier",
+                "1.0"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "ram-heavy-1gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 1,
+              "cpu_m": 1500,
+              "ram_bytes": 8589934592,
+              "vram_bytes": 9663676416
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "PUBLIC_PROFILE",
+            "seconds_per_step": 8.057202339172363,
+            "sku": "v100",
+            "gpu_count": 1,
+            "global_batch": 256,
+            "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/moe_690M_256/1_v100_1_n_1_d"
+              ],
+              [
+                "sensitivity_class",
+                "low"
+              ],
+              [
+                "multiplier",
+                "1.0"
+              ]
+            ]
+          }
+        }
+      ],
+      "dtype": "UNKNOWN",
+      "optimizer": "UNKNOWN",
+      "training_semantics": "Arena published iteration as modeled optimizer step"
+    },
+    "middle-v100": {
+      "model": "bert",
+      "arena_variant": "760M",
+      "identity": "h39/B/middle/v100/760M-128/fixed-SKU",
+      "global_batch": 128,
+      "plans": [
+        {
+          "name": "lean-1gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 1,
+              "cpu_m": 1500,
+              "ram_bytes": 5368709120,
+              "vram_bytes": 9663676416
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d/synthetic/lean-1gpu",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "SYNTHETIC_PROFILE",
+            "seconds_per_step": 15.95085983276367,
+            "sku": "v100",
+            "gpu_count": 1,
+            "global_batch": 128,
+            "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/bert_760M_128/1_v100_1_n_1_d"
+              ],
+              [
+                "sensitivity_class",
+                "middle"
+              ],
+              [
+                "multiplier",
+                "1.2"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "wide-2gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 2,
+              "cpu_m": 2500,
+              "ram_bytes": 6442450944,
+              "vram_bytes": 9663676416
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "PUBLIC_PROFILE",
+            "seconds_per_step": 6.990918159484863,
+            "sku": "v100",
+            "gpu_count": 2,
+            "global_batch": 128,
+            "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/bert_760M_128/1_v100_1_n_2_d"
+              ],
+              [
+                "sensitivity_class",
+                "middle"
+              ],
+              [
+                "multiplier",
+                "1.0"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "ram-heavy-1gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 1,
+              "cpu_m": 1500,
+              "ram_bytes": 10737418240,
+              "vram_bytes": 9663676416
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "PUBLIC_PROFILE",
+            "seconds_per_step": 13.292383193969727,
+            "sku": "v100",
+            "gpu_count": 1,
+            "global_batch": 128,
+            "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/bert_760M_128/1_v100_1_n_1_d"
+              ],
+              [
+                "sensitivity_class",
+                "middle"
+              ],
+              [
+                "multiplier",
+                "1.0"
+              ]
+            ]
+          }
+        }
+      ],
+      "dtype": "UNKNOWN",
+      "optimizer": "UNKNOWN",
+      "training_semantics": "Arena published iteration as modeled optimizer step"
+    },
+    "high-v100": {
+      "model": "wide_resnet",
+      "arena_variant": "500M",
+      "identity": "h39/B/high/v100/500M-256/fixed-SKU",
+      "global_batch": 256,
+      "plans": [
+        {
+          "name": "lean-1gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 6442450944,
+              "vram_bytes": 10737418240
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d/synthetic/lean-1gpu",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "SYNTHETIC_PROFILE",
+            "seconds_per_step": 26.35427474975586,
+            "sku": "v100",
+            "gpu_count": 1,
+            "global_batch": 256,
+            "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+              ],
+              [
+                "sensitivity_class",
+                "high"
+              ],
+              [
+                "multiplier",
+                "1.4"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "wide-2gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 2,
+              "cpu_m": 2500,
+              "ram_bytes": 7516192768,
+              "vram_bytes": 10737418240
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "PUBLIC_PROFILE",
+            "seconds_per_step": 10.718208312988281,
+            "sku": "v100",
+            "gpu_count": 2,
+            "global_batch": 256,
+            "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+              ],
+              [
+                "sensitivity_class",
+                "high"
+              ],
+              [
+                "multiplier",
+                "1.0"
+              ]
+            ]
+          }
+        },
+        {
+          "name": "ram-heavy-1gpu",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "v100",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 12884901888,
+              "vram_bytes": 10737418240
+            }
+          ],
+          "backend": "arena-opaque-profile",
+          "backend_version": "87b09e9109158e351803a940ef089b75d581485a",
+          "parallelism": null,
+          "accumulation": null,
+          "microbatch": null,
+          "zero_stage": null,
+          "offload_target": null,
+          "activation_checkpointing": null,
+          "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+          "topology_class": "same-node",
+          "timing": {
+            "evidence": "PUBLIC_PROFILE",
+            "seconds_per_step": 18.824481964111328,
+            "sku": "v100",
+            "gpu_count": 1,
+            "global_batch": 256,
+            "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+            "locator": "upstream/arena/database/prof_database.pkl",
+            "revision": "87b09e9109158e351803a940ef089b75d581485a",
+            "key": [
+              [
+                "row",
+                "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+              ],
+              [
+                "sensitivity_class",
+                "high"
+              ],
+              [
+                "multiplier",
+                "1.0"
+              ]
+            ]
+          }
+        }
+      ],
+      "dtype": "UNKNOWN",
+      "optimizer": "UNKNOWN",
+      "training_semantics": "Arena published iteration as modeled optimizer step"
+    }
+  },
+  "jobs": [
+    {
+      "id": "j00",
+      "workload": "middle-v100",
+      "arrival_s": 0,
+      "steps": 13
+    },
+    {
+      "id": "j01",
+      "workload": "middle-v100",
+      "arrival_s": 0,
+      "steps": 6
+    },
+    {
+      "id": "j02",
+      "workload": "low-v100",
+      "arrival_s": 0,
+      "steps": 13
+    },
+    {
+      "id": "j03",
+      "workload": "low-v100",
+      "arrival_s": 0,
+      "steps": 17
+    },
+    {
+      "id": "j04",
+      "workload": "middle-v100",
+      "arrival_s": 0,
+      "steps": 9
+    },
+    {
+      "id": "j05",
+      "workload": "high-v100",
+      "arrival_s": 0,
+      "steps": 17
+    },
+    {
+      "id": "j06",
+      "workload": "high-v100",
+      "arrival_s": 0,
+      "steps": 17
+    },
+    {
+      "id": "j07",
+      "workload": "low-v100",
+      "arrival_s": 0,
+      "steps": 13
+    },
+    {
+      "id": "j08",
+      "workload": "middle-v100",
+      "arrival_s": 38,
+      "steps": 9
+    },
+    {
+      "id": "j09",
+      "workload": "low-v100",
+      "arrival_s": 38,
+      "steps": 9
+    },
+    {
+      "id": "j10",
+      "workload": "high-v100",
+      "arrival_s": 38,
+      "steps": 17
+    },
+    {
+      "id": "j11",
+      "workload": "middle-v100",
+      "arrival_s": 38,
+      "steps": 6
+    },
+    {
+      "id": "j12",
+      "workload": "low-v100",
+      "arrival_s": 38,
+      "steps": 6
+    },
+    {
+      "id": "j13",
+      "workload": "middle-v100",
+      "arrival_s": 38,
+      "steps": 13
+    },
+    {
+      "id": "j14",
+      "workload": "high-v100",
+      "arrival_s": 38,
+      "steps": 13
+    },
+    {
+      "id": "j15",
+      "workload": "high-v100",
+      "arrival_s": 38,
+      "steps": 9
+    },
+    {
+      "id": "j16",
+      "workload": "low-v100",
+      "arrival_s": 82,
+      "steps": 17
+    },
+    {
+      "id": "j17",
+      "workload": "low-v100",
+      "arrival_s": 82,
+      "steps": 6
+    },
+    {
+      "id": "j18",
+      "workload": "high-v100",
+      "arrival_s": 82,
+      "steps": 9
+    },
+    {
+      "id": "j19",
+      "workload": "high-v100",
+      "arrival_s": 82,
+      "steps": 9
+    },
+    {
+      "id": "j20",
+      "workload": "middle-v100",
+      "arrival_s": 82,
+      "steps": 13
+    },
+    {
+      "id": "j21",
+      "workload": "high-v100",
+      "arrival_s": 82,
+      "steps": 17
+    },
+    {
+      "id": "j22",
+      "workload": "low-v100",
+      "arrival_s": 82,
+      "steps": 13
+    },
+    {
+      "id": "j23",
+      "workload": "middle-v100",
+      "arrival_s": 82,
+      "steps": 9
+    }
+  ]
+}

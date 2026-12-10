@@ -1,0 +1,524 @@
+{
+  "schema_version": 1,
+  "base": "a3db292732983723305e33def7c2b22d7eb401de",
+  "upstream": {
+    "arena": "87b09e9109158e351803a940ef089b75d581485a",
+    "rubick": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+    "sia": "aaf7a0de7b6cb5eab06ea020467ede5d2fd18e70",
+    "synergy": "1bb2bed6edc9c5f953d0b7f0a40e4fdad053489c"
+  },
+  "models": {
+    "low": {
+      "model": "moe",
+      "variant": "690M",
+      "batch": 256,
+      "lean_multiplier": 1.05,
+      "vram_gib": 9
+    },
+    "middle": {
+      "model": "bert",
+      "variant": "760M",
+      "batch": 128,
+      "lean_multiplier": 1.2,
+      "vram_gib": 9
+    },
+    "high": {
+      "model": "wide_resnet",
+      "variant": "500M",
+      "batch": 256,
+      "lean_multiplier": 1.4,
+      "vram_gib": 10
+    }
+  },
+  "scenes": {
+    "A": {
+      "nodes": [
+        [
+          "a100",
+          6000,
+          64
+        ],
+        [
+          "a100",
+          6000,
+          64
+        ],
+        [
+          "a100",
+          6000,
+          64
+        ],
+        [
+          "a100",
+          6000,
+          64
+        ],
+        [
+          "v100",
+          6000,
+          64
+        ],
+        [
+          "v100",
+          6000,
+          64
+        ],
+        [
+          "v100",
+          6000,
+          64
+        ],
+        [
+          "v100",
+          6000,
+          64
+        ]
+      ],
+      "classes": [
+        [
+          "low",
+          "a100"
+        ],
+        [
+          "middle",
+          "a100"
+        ],
+        [
+          "high",
+          "a100"
+        ],
+        [
+          "low",
+          "v100"
+        ],
+        [
+          "middle",
+          "v100"
+        ],
+        [
+          "high",
+          "v100"
+        ]
+      ],
+      "nodes_gpu_slots": 4,
+      "arrivals": [
+        0,
+        38,
+        82
+      ],
+      "sizes": [
+        24,
+        30,
+        36
+      ],
+      "seeds": [
+        39101,
+        39102,
+        39103
+      ],
+      "steps": [
+        6,
+        9,
+        13,
+        17
+      ],
+      "rank": {
+        "low": [
+          [
+            1500,
+            5
+          ],
+          [
+            2500,
+            7
+          ]
+        ],
+        "middle": [
+          [
+            1500,
+            5
+          ],
+          [
+            2500,
+            7
+          ]
+        ],
+        "high": [
+          [
+            2000,
+            6
+          ],
+          [
+            2500,
+            8
+          ]
+        ]
+      }
+    },
+    "B": {
+      "nodes": [
+        [
+          "v100",
+          16000,
+          10
+        ],
+        [
+          "v100",
+          16000,
+          16
+        ],
+        [
+          "v100",
+          16000,
+          20
+        ],
+        [
+          "v100",
+          16000,
+          28
+        ]
+      ],
+      "classes": [
+        [
+          "low",
+          "v100"
+        ],
+        [
+          "middle",
+          "v100"
+        ],
+        [
+          "high",
+          "v100"
+        ]
+      ],
+      "nodes_gpu_slots": 4,
+      "arrivals": [
+        0,
+        38,
+        82
+      ],
+      "sizes": [
+        24
+      ],
+      "seeds": [
+        39201
+      ],
+      "steps": [
+        6,
+        9,
+        13,
+        17
+      ],
+      "rank": {
+        "low": [
+          [
+            1500,
+            4
+          ],
+          [
+            2500,
+            4
+          ]
+        ],
+        "middle": [
+          [
+            1500,
+            5
+          ],
+          [
+            2500,
+            6
+          ]
+        ],
+        "high": [
+          [
+            2000,
+            6
+          ],
+          [
+            2500,
+            7
+          ]
+        ]
+      },
+      "evidence_gate": "DESIGN_AND_THEORY_ONLY: No measured RAM demand delta from a matched execution-plan change."
+    },
+    "C": {
+      "nodes": [
+        [
+          "v100",
+          4000,
+          48
+        ],
+        [
+          "v100",
+          12000,
+          12
+        ],
+        [
+          "a100",
+          16000,
+          48
+        ],
+        [
+          "v100",
+          4000,
+          12
+        ]
+      ],
+      "classes": [
+        [
+          "low",
+          "v100"
+        ],
+        [
+          "middle",
+          "v100"
+        ],
+        [
+          "high",
+          "v100"
+        ],
+        [
+          "low",
+          "v100"
+        ],
+        [
+          "middle",
+          "v100"
+        ],
+        [
+          "high",
+          "a100"
+        ]
+      ],
+      "nodes_gpu_slots": 4,
+      "arrivals": [
+        0,
+        44,
+        97
+      ],
+      "sizes": [
+        24,
+        30,
+        36
+      ],
+      "seeds": [
+        39301,
+        39302,
+        39303
+      ],
+      "steps": [
+        5,
+        9,
+        12,
+        16
+      ],
+      "rank": {
+        "low": [
+          [
+            1500,
+            12
+          ],
+          [
+            1500,
+            10
+          ]
+        ],
+        "middle": [
+          [
+            3500,
+            3
+          ],
+          [
+            3000,
+            2
+          ]
+        ],
+        "high": [
+          [
+            1500,
+            4
+          ],
+          [
+            2500,
+            6
+          ]
+        ]
+      }
+    },
+    "D": {
+      "nodes": [
+        [
+          "a100",
+          7000,
+          26
+        ],
+        [
+          "a100",
+          6000,
+          38
+        ],
+        [
+          "a100",
+          9000,
+          24
+        ],
+        [
+          "a100",
+          8000,
+          32
+        ],
+        [
+          "v100",
+          7000,
+          26
+        ],
+        [
+          "v100",
+          6000,
+          38
+        ],
+        [
+          "v100",
+          9000,
+          24
+        ],
+        [
+          "v100",
+          8000,
+          32
+        ]
+      ],
+      "classes": [
+        [
+          "low",
+          "a100"
+        ],
+        [
+          "middle",
+          "a100"
+        ],
+        [
+          "high",
+          "a100"
+        ],
+        [
+          "low",
+          "v100"
+        ],
+        [
+          "middle",
+          "v100"
+        ],
+        [
+          "high",
+          "v100"
+        ]
+      ],
+      "nodes_gpu_slots": 4,
+      "arrivals": [
+        0,
+        35,
+        75,
+        125
+      ],
+      "sizes": [
+        48
+      ],
+      "seeds": [
+        39401
+      ],
+      "steps": [
+        6,
+        10,
+        15,
+        19
+      ],
+      "rank": {
+        "low": [
+          [
+            1500,
+            5
+          ],
+          [
+            2500,
+            8
+          ]
+        ],
+        "middle": [
+          [
+            3500,
+            3
+          ],
+          [
+            3000,
+            4
+          ]
+        ],
+        "high": [
+          [
+            2000,
+            7
+          ],
+          [
+            2500,
+            9
+          ]
+        ]
+      }
+    }
+  },
+  "contract": "Virtual per-node CPU millicore and Host RAM reservations. All host and VRAM requests are synthetic. Arena profile times apply only to matching modeled optimizer iteration.",
+  "run_order": [
+    "native-arena",
+    "native-rubick",
+    "A1",
+    "A2",
+    "A3",
+    "C1",
+    "C2",
+    "C3",
+    "A1-queue",
+    "C1-queue",
+    "A1-host-score-off",
+    "D1"
+  ],
+  "primary_policies": [
+    "HERA",
+    "Arena-shared",
+    "Rubick-shared"
+  ],
+  "secondary": [
+    [
+      "A1",
+      "HERA-queue"
+    ],
+    [
+      "C1",
+      "HERA-queue"
+    ],
+    [
+      "A1",
+      "HERA-host-score-off"
+    ],
+    [
+      "D1",
+      "HERA"
+    ]
+  ],
+  "fallback": {
+    "max_candidates_per_job": 6,
+    "max_checks_per_round": 24,
+    "time_budget_ms": null
+  },
+  "simulation": {
+    "budget_mode": "deterministic_replay",
+    "horizon_s": 3600,
+    "retry_s": 1,
+    "max_idle_retries": 3,
+    "diagnostics": "off"
+  },
+  "replay_limit": 24
+}

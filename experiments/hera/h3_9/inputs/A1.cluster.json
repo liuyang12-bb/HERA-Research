@@ -1,0 +1,230 @@
+{
+  "schema_version": 1,
+  "resource_class": "EXPLICIT_SIMULATION_RESERVATION",
+  "nodes": [
+    {
+      "id": "n0",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n0/g0",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n0/g1",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n0/g2",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n0/g3",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n1/g0",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n1/g1",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n1/g2",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n1/g3",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n2/g0",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n2/g1",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n2/g2",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n2/g3",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n3/g0",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n3/g1",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n3/g2",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        },
+        {
+          "id": "n3/g3",
+          "sku": "a100",
+          "vram_bytes": 42949672960
+        }
+      ]
+    },
+    {
+      "id": "n4",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n4/g0",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n4/g1",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n4/g2",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n4/g3",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        }
+      ]
+    },
+    {
+      "id": "n5",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n5/g0",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n5/g1",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n5/g2",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n5/g3",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        }
+      ]
+    },
+    {
+      "id": "n6",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n6/g0",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n6/g1",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n6/g2",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n6/g3",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        }
+      ]
+    },
+    {
+      "id": "n7",
+      "cpu_m": 6000,
+      "ram_bytes": 68719476736,
+      "numa": [],
+      "gpus": [
+        {
+          "id": "n7/g0",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n7/g1",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n7/g2",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        },
+        {
+          "id": "n7/g3",
+          "sku": "v100",
+          "vram_bytes": 34359738368
+        }
+      ]
+    }
+  ]
+}

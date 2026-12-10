@@ -1,0 +1,172 @@
+{
+  "baseline": "a3db292732983723305e33def7c2b22d7eb401de",
+  "upstream": {
+    "arena": "87b09e9109158e351803a940ef089b75d581485a",
+    "rubick": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+    "sia": "aaf7a0de7b6cb5eab06ea020467ede5d2fd18e70",
+    "synergy": "1bb2bed6edc9c5f953d0b7f0a40e4fdad053489c"
+  },
+  "design_sha256": "03fd20c77459bbe8879f0d208be9ff36c4bdb9c49fa987251ceb869279292e55",
+  "cases": {
+    "A1": {
+      "seed": 39101,
+      "jobs": 24,
+      "scene": "A"
+    },
+    "A2": {
+      "seed": 39102,
+      "jobs": 30,
+      "scene": "A"
+    },
+    "A3": {
+      "seed": 39103,
+      "jobs": 36,
+      "scene": "A"
+    },
+    "B1": {
+      "seed": 39201,
+      "jobs": 24,
+      "scene": "B"
+    },
+    "C1": {
+      "seed": 39301,
+      "jobs": 24,
+      "scene": "C"
+    },
+    "C2": {
+      "seed": 39302,
+      "jobs": 30,
+      "scene": "C"
+    },
+    "C3": {
+      "seed": 39303,
+      "jobs": 36,
+      "scene": "C"
+    },
+    "D1": {
+      "seed": 39401,
+      "jobs": 48,
+      "scene": "D"
+    }
+  },
+  "controlled": [
+    [
+      "A1",
+      "HERA"
+    ],
+    [
+      "A1",
+      "Arena-shared"
+    ],
+    [
+      "A1",
+      "Rubick-shared"
+    ],
+    [
+      "A2",
+      "HERA"
+    ],
+    [
+      "A2",
+      "Arena-shared"
+    ],
+    [
+      "A2",
+      "Rubick-shared"
+    ],
+    [
+      "A3",
+      "HERA"
+    ],
+    [
+      "A3",
+      "Arena-shared"
+    ],
+    [
+      "A3",
+      "Rubick-shared"
+    ],
+    [
+      "C1",
+      "HERA"
+    ],
+    [
+      "C1",
+      "Arena-shared"
+    ],
+    [
+      "C1",
+      "Rubick-shared"
+    ],
+    [
+      "C2",
+      "HERA"
+    ],
+    [
+      "C2",
+      "Arena-shared"
+    ],
+    [
+      "C2",
+      "Rubick-shared"
+    ],
+    [
+      "C3",
+      "HERA"
+    ],
+    [
+      "C3",
+      "Arena-shared"
+    ],
+    [
+      "C3",
+      "Rubick-shared"
+    ],
+    [
+      "A1",
+      "HERA-queue"
+    ],
+    [
+      "C1",
+      "HERA-queue"
+    ],
+    [
+      "A1",
+      "HERA-host-score-off"
+    ],
+    [
+      "D1",
+      "HERA"
+    ]
+  ],
+  "native": [
+    "arena",
+    "rubick"
+  ],
+  "actual_replay_cap": 24,
+  "native_or_search_input_sha256": {
+    "benchmark/small.json": "e93ca17094e4a027cd4577754901f883f5892223d97bf44a63b270cb43f17d24",
+    "experiments/hera/h3_8/inputs/rubick_native.csv": "263b0004752a69fdf37d6a68e09b4f5b70d347dc1761c534e8f11cc9377e5cde",
+    "hera/search/defaults.json": "f63520829f6cc2e57d9a976938bd2092089536feffbd7798621a0b2d729cd184"
+  },
+  "input_sha256": {
+    "A1.cluster.json": "ef3182086cd200fbf916954dd7582836999f369771cb926beae591be170bd4fe",
+    "A1.workload.json": "b15bb14f2b347becdf057dc3244491807cc44f15241b311b4ea87099fbe100ea",
+    "A2.cluster.json": "ef3182086cd200fbf916954dd7582836999f369771cb926beae591be170bd4fe",
+    "A2.workload.json": "44fbad492b80b6f5e8c4c4325132eb392d03739c245fda92bd7f09ca6dcd55c5",
+    "A3.cluster.json": "ef3182086cd200fbf916954dd7582836999f369771cb926beae591be170bd4fe",
+    "A3.workload.json": "310533f2d379deacbb76db3a92280d4d4c5f269479c1ad0dd37555fdd684d996",
+    "B1.cluster.json": "bb7ed846ad80acc44e7f395172d0b792cfc2d04c28ec7837f62717b9c775f8fe",
+    "B1.workload.json": "2f0c395e206e42299042d31b82c055ac8796b3aa318263134d2e540c0a0f0021",
+    "C1.cluster.json": "25d78bb42ff49d5e028ae366e32c944650a6b2b1ad5ed3cdcd61d369ef535e8f",
+    "C1.workload.json": "9b92e224a2901f46c4c915630e02ddad2a033168d903a8d93121edf39d1674d3",
+    "C2.cluster.json": "25d78bb42ff49d5e028ae366e32c944650a6b2b1ad5ed3cdcd61d369ef535e8f",
+    "C2.workload.json": "bb095457872afd5becaa0b9e97db75ee9436dab1d6d15993836596290e946200",
+    "C3.cluster.json": "25d78bb42ff49d5e028ae366e32c944650a6b2b1ad5ed3cdcd61d369ef535e8f",
+    "C3.workload.json": "6e11469af2ce1f3192c81b55ce96afc73a80de60d7b0979c56051fe392c11fde",
+    "D1.cluster.json": "db15ce6cad2763e83fb94b22b86bee19b58cf2e13e15cef6955b5f0eb0cc6736",
+    "D1.workload.json": "7f899da3e87548cd073afe40ef7710c92d0331e70a5a8b054c8e4d2cf6e97311",
+    "profile_catalog.json": "02cdaff549a55897707589cd214025b14fe789d2b14d8e2ac8f492be673b43c5",
+    "source_evidence.json": "61353d428a21072803a9ed1d4453778b966010ac1973016547f2b070337b03b4"
+  }
+}

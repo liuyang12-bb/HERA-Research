@@ -121,7 +121,7 @@ class RubickEpisode:
     label = RUBICK_LABEL
 
     def __init__(self, snapshot, templates, spec, *, fallback_config=None, profile_view=None, single_gpu_view=False,
-                 native_model_names=None):
+                 native_model_names=None, physical_node_map=None):
         self.official = RubickPolicy()
         self.single_gpu_view = single_gpu_view
         self.fallback_config = fallback_config
@@ -129,6 +129,9 @@ class RubickEpisode:
         self.retry_needed = False
         self.label = FALLBACK_LABEL if fallback_config else RUBICK_LABEL
         self.node_ids = tuple(range(len(snapshot.nodes)))
+        self.physical_node_map = tuple(physical_node_map) if physical_node_map is not None else None
+        if self.physical_node_map is not None and self.physical_node_map != tuple(n.node_id for n in snapshot.nodes):
+            raise ValueError("Rubick node mapping must follow the native inventory order")
         self.ledger = IndexedResourceLedger(snapshot)
         self.templates = templates
         self.plan_key = "plan_id" if profile_view else "plan"
@@ -170,6 +173,8 @@ class RubickEpisode:
                          "plan_projection": {k: {g: row["id"] for g, row in offers.items()}
                                              for k, offers in self.offers.items()},
                          "running_resize_or_preemption": "UNSUPPORTED_IN_COMMON_EXECUTION"}
+        if self.physical_node_map is not None:
+            self.metadata["physical_node_by_native_index"] = dict(enumerate(self.physical_node_map))
         if native_model_names is not None:
             self.metadata["native_model_names"] = dict(native_model_names)
         if profile_view:
@@ -253,7 +258,8 @@ class RubickEpisode:
                 or template.plan.workload != entry.job.workload):
             raise ValueError("Rubick proposal disagrees with its exact plan binding")
         with self.ledger.read() as state:
-            node = state.resource_maps[0][f"n{node_id}"]
+            physical = self.physical_node_map[node_id] if self.physical_node_map is not None else f"n{node_id}"
+            node = state.resource_maps[0][physical]
             candidate = instance_on(state, template, entry.job, node)
             if candidate is None:
                 return {"status": "REJECTED_GPU_SLOTS"}, None
@@ -263,6 +269,7 @@ class RubickEpisode:
                 return {"status": "REJECTED_HARD_GATE",
                         "checks": [asdict(check) for check in error.report.checks if check.status != "PASS"]}, None
             row = reservation(candidate, lease)
+            row["native_node"] = node_id
             return {"status": "STARTED", "allocation": row}, row
 
     def release(self, key):

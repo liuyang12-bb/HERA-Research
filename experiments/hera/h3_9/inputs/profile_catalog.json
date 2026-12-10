@@ -1,0 +1,3323 @@
+[
+  {
+    "case": "A1",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 3.9574062466621402,
+    "throughput_samples_s": 64.68883507118387,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 3.9574062466621402,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 2.068690061569214,
+    "throughput_samples_s": 123.74980900029561,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 2.068690061569214,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 7.890324211120605,
+    "throughput_samples_s": 16.22240057253884,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 7.890324211120605,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 3.4391345977783203,
+    "throughput_samples_s": 37.21866544062799,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 3.4391345977783203,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 19.158434486389158,
+    "throughput_samples_s": 13.362260897771769,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 19.158434486389158,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 7.771370887756348,
+    "throughput_samples_s": 32.941420979318245,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 7.771370887756348,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 3.9574062466621402,
+    "throughput_samples_s": 64.68883507118387,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 3.9574062466621402,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 2.068690061569214,
+    "throughput_samples_s": 123.74980900029561,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 2.068690061569214,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 7.890324211120605,
+    "throughput_samples_s": 16.22240057253884,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 7.890324211120605,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 3.4391345977783203,
+    "throughput_samples_s": 37.21866544062799,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 3.4391345977783203,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 19.158434486389158,
+    "throughput_samples_s": 13.362260897771769,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 19.158434486389158,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 7.771370887756348,
+    "throughput_samples_s": 32.941420979318245,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 7.771370887756348,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A2",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 3.9574062466621402,
+    "throughput_samples_s": 64.68883507118387,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 3.9574062466621402,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 2.068690061569214,
+    "throughput_samples_s": 123.74980900029561,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 2.068690061569214,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 7.890324211120605,
+    "throughput_samples_s": 16.22240057253884,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 7.890324211120605,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 3.4391345977783203,
+    "throughput_samples_s": 37.21866544062799,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 3.4391345977783203,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 19.158434486389158,
+    "throughput_samples_s": 13.362260897771769,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 19.158434486389158,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 7.771370887756348,
+    "throughput_samples_s": 32.941420979318245,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 7.771370887756348,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "A3",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "ram-heavy-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.057202339172363,
+    "throughput_samples_s": 31.772815081903026,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 8.057202339172363,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "ram-heavy-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 13.292383193969727,
+    "throughput_samples_s": 9.629574932662862,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 10737418240,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 13.292383193969727,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "B1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "ram-heavy-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 18.824481964111328,
+    "throughput_samples_s": 13.599311815754678,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 12884901888,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 18.824481964111328,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 12884901888,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 10737418240,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 3500,
+    "ram_bytes_per_rank": 3221225472,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 3000,
+    "ram_bytes_per_rank": 2147483648,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 19.158434486389158,
+    "throughput_samples_s": 13.362260897771769,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 19.158434486389158,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C1",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 7.771370887756348,
+    "throughput_samples_s": 32.941420979318245,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 7.771370887756348,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 12884901888,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 10737418240,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 3500,
+    "ram_bytes_per_rank": 3221225472,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 3000,
+    "ram_bytes_per_rank": 2147483648,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 19.158434486389158,
+    "throughput_samples_s": 13.362260897771769,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 19.158434486389158,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C2",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 7.771370887756348,
+    "throughput_samples_s": 32.941420979318245,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 7.771370887756348,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 12884901888,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 10737418240,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 3500,
+    "ram_bytes_per_rank": 3221225472,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 3000,
+    "ram_bytes_per_rank": 2147483648,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 19.158434486389158,
+    "throughput_samples_s": 13.362260897771769,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 19.158434486389158,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "C3",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 7.771370887756348,
+    "throughput_samples_s": 32.941420979318245,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 6442450944,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 7.771370887756348,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 3.9574062466621402,
+    "throughput_samples_s": 64.68883507118387,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 3.9574062466621402,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "low-a100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 2.068690061569214,
+    "throughput_samples_s": 123.74980900029561,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 2.068690061569214,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 7.890324211120605,
+    "throughput_samples_s": 16.22240057253884,
+    "cpu_m_per_rank": 3500,
+    "ram_bytes_per_rank": 3221225472,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 7.890324211120605,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "middle-a100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 3.4391345977783203,
+    "throughput_samples_s": 37.21866544062799,
+    "cpu_m_per_rank": 3000,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 3.4391345977783203,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "a100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 19.158434486389158,
+    "throughput_samples_s": 13.362260897771769,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 19.158434486389158,
+      "sku": "a100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "high-a100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "a100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 7.771370887756348,
+    "throughput_samples_s": 32.941420979318245,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 9663676416,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 7.771370887756348,
+      "sku": "a100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_a100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_a100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 8.460062456130983,
+    "throughput_samples_s": 30.259823887526686,
+    "cpu_m_per_rank": 1500,
+    "ram_bytes_per_rank": 5368709120,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 8.460062456130983,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.05"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "low-v100",
+    "model": "moe",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 4.452996730804443,
+    "throughput_samples_s": 57.489375240065144,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 8589934592,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 4.452996730804443,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/moe_690M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/moe_690M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "low"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 15.95085983276367,
+    "throughput_samples_s": 8.024645777219053,
+    "cpu_m_per_rank": 3500,
+    "ram_bytes_per_rank": 3221225472,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 15.95085983276367,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.2"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "middle-v100",
+    "model": "bert",
+    "batch": 128,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 6.990918159484863,
+    "throughput_samples_s": 18.309469096893544,
+    "cpu_m_per_rank": 3000,
+    "ram_bytes_per_rank": 4294967296,
+    "vram_bytes_per_gpu": 9663676416,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 6.990918159484863,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 128,
+      "source_binding": "optimal/bert_760M_128/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/bert_760M_128/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "middle"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "lean-1gpu",
+    "sku": "v100",
+    "gpu_count": 1,
+    "parallelism": null,
+    "step_time_s": 26.35427474975586,
+    "throughput_samples_s": 9.713794154110484,
+    "cpu_m_per_rank": 2000,
+    "ram_bytes_per_rank": 7516192768,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "SYNTHETIC",
+    "provenance": {
+      "evidence": "SYNTHETIC_PROFILE",
+      "seconds_per_step": 26.35427474975586,
+      "sku": "v100",
+      "gpu_count": 1,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_1_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_1_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.4"
+        ]
+      ]
+    }
+  },
+  {
+    "case": "D1",
+    "workload": "high-v100",
+    "model": "wide_resnet",
+    "batch": 256,
+    "profile_shape": "wide-2gpu",
+    "sku": "v100",
+    "gpu_count": 2,
+    "parallelism": null,
+    "step_time_s": 10.718208312988281,
+    "throughput_samples_s": 23.88458896528259,
+    "cpu_m_per_rank": 2500,
+    "ram_bytes_per_rank": 9663676416,
+    "vram_bytes_per_gpu": 10737418240,
+    "resource_evidence_type": "SYNTHETIC",
+    "evidence_type": "PUBLIC_MEASURED",
+    "provenance": {
+      "evidence": "PUBLIC_PROFILE",
+      "seconds_per_step": 10.718208312988281,
+      "sku": "v100",
+      "gpu_count": 2,
+      "global_batch": 256,
+      "source_binding": "optimal/wide_resnet_500M_256/1_v100_1_n_2_d",
+      "locator": "upstream/arena/database/prof_database.pkl",
+      "revision": "87b09e9109158e351803a940ef089b75d581485a",
+      "key": [
+        [
+          "row",
+          "optimal/wide_resnet_500M_256/1_v100_1_n_2_d"
+        ],
+        [
+          "sensitivity_class",
+          "high"
+        ],
+        [
+          "multiplier",
+          "1.0"
+        ]
+      ]
+    }
+  }
+]

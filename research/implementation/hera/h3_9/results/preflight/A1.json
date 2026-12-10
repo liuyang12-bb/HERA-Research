@@ -1,0 +1,5283 @@
+{
+  "scope": "Offline full trace and bounded exact node GPU combinations; heuristic feasible schedules, not replays.",
+  "solo_matrix": [
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n0",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n1",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n2",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n3",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n4",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n5",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n6",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3",
+      "node": "n7",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n0",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n1",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n2",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n3",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n4",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n5",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n6",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece",
+      "node": "n7",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n0",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n1",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n2",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n3",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n4",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n5",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n6",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e",
+      "node": "n7",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n0",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n1",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n2",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n3",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n4",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n5",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n6",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac",
+      "node": "n7",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n0",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n1",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n2",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n3",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n4",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n5",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n6",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995",
+      "node": "n7",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n0",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n1",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n2",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n3",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n4",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n5",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n6",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-a100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080",
+      "node": "n7",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n0",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n1",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n2",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n3",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n4",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n5",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n6",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b",
+      "node": "n7",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n0",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n1",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n2",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n3",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n4",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n5",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n6",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "low-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274",
+      "node": "n7",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n0",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n1",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n2",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n3",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n4",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n5",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n6",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af",
+      "node": "n7",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n0",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n1",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n2",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n3",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n4",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n5",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n6",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "middle-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4",
+      "node": "n7",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n0",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n1",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n2",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n3",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n4",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n5",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n6",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "lean-1gpu",
+      "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0",
+      "node": "n7",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n0",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n1",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n2",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n3",
+      "status": "FAIL",
+      "reason": "SKU_OR_SLOT"
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n4",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n5",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n6",
+      "status": "PASS",
+      "checks": []
+    },
+    {
+      "workload": "high-v100",
+      "plan": "wide-2gpu",
+      "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a",
+      "node": "n7",
+      "status": "PASS",
+      "checks": []
+    }
+  ],
+  "pair_matrix": [
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 1000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 1000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 1000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 500
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n0": 4000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 500
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n0": 4000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 500
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n0",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 500
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 500
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n0": 4000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n0": 500
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n0",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n0": 4000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n0",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n0": 4000
+      }
+    },
+    {
+      "node": "n0",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n0",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n0": 4000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 1000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 1000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 1000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 500
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n1": 4000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 500
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n1": 4000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 500
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n1",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 500
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 500
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n1": 4000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n1": 500
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n1",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n1": 4000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n1",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n1": 4000
+      }
+    },
+    {
+      "node": "n1",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n1",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n1": 4000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 1000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 1000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 1000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 500
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n2": 4000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 500
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n2": 4000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 500
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n2",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 500
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 500
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n2": 4000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n2": 500
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n2",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n2": 4000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n2",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n2": 4000
+      }
+    },
+    {
+      "node": "n2",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n2",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n2": 4000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 1000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 1000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 1000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 500
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n3": 4000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 500
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n3": 4000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 500
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n3",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 500
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 500
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "low-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n3": 4000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n3": 500
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n3",
+      "types": [
+        "high-a100",
+        "high-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n3": 4000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n3",
+      "types": [
+        "low-a100",
+        "low-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n3": 4000
+      }
+    },
+    {
+      "node": "n3",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n3",
+      "types": [
+        "middle-a100",
+        "middle-a100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n3": 4000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 1000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 1000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 1000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 500
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n4": 4000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 500
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n4": 4000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 500
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n4",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 500
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 500
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n4": 4000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n4": 500
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n4",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n4": 4000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n4",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n4": 4000
+      }
+    },
+    {
+      "node": "n4",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n4",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n4": 4000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 1000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 1000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 1000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 500
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n5": 4000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 500
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n5": 4000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 500
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n5",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 500
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 500
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n5": 4000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n5": 500
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n5",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n5": 4000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n5",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n5": 4000
+      }
+    },
+    {
+      "node": "n5",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n5",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n5": 4000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 1000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 1000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 1000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 500
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n6": 4000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 500
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n6": 4000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 500
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n6",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 500
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 500
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n6": 4000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n6": 500
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n6",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n6": 4000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n6",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n6": 4000
+      }
+    },
+    {
+      "node": "n6",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n6",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n6": 4000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 1000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 1000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 1000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 500
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n7": 4000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 500
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n7": 4000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 500
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n7",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 500
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 500
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "low-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n7": 4000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 3,
+      "deficits": {
+        "CPU/n7": 500
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n7",
+      "types": [
+        "high-v100",
+        "high-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n7": 4000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n7",
+      "types": [
+        "low-v100",
+        "low-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n7": 4000
+      }
+    },
+    {
+      "node": "n7",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "lean-1gpu",
+        "lean-1gpu"
+      ],
+      "gpus": 2,
+      "deficits": {}
+    },
+    {
+      "node": "n7",
+      "types": [
+        "middle-v100",
+        "middle-v100"
+      ],
+      "plans": [
+        "wide-2gpu",
+        "wide-2gpu"
+      ],
+      "gpus": 4,
+      "deficits": {
+        "CPU/n7": 4000
+      }
+    }
+  ],
+  "reference_schedules": {
+    "gpu_only": {
+      "metrics": {
+        "completed": 24,
+        "host_excess": {
+          "cpu_m": 4000,
+          "host_ram_bytes": 0
+        },
+        "mean_jct_s": 60.21867884198824,
+        "makespan_s": 214.1133050918579
+      },
+      "jobs": [
+        {
+          "job_id": "j00",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j01",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n0",
+          "gpus": [
+            "n0/g2",
+            "n0/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j02",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 96.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j03",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 20.634807586669922,
+          "jct_s": 20.634807586669922,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j04",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 58.465288162231445,
+          "jct_s": 58.465288162231445,
+          "node": "n1",
+          "gpus": [
+            "n1/g2",
+            "n1/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j05",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 62.91826343536377,
+          "jct_s": 62.91826343536377,
+          "node": "n4",
+          "gpus": [
+            "n4/g2",
+            "n4/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j06",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 69.94233798980713,
+          "jct_s": 69.94233798980713,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j07",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 26.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j08",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 156.84560871124268,
+          "jct_s": 118.84560871124268,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j09",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 58.63480758666992,
+          "jct_s": 20.634807586669922,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j10",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 50.41214036941528,
+          "jct_s": 12.412140369415283,
+          "node": "n0",
+          "gpus": [
+            "n0/g2",
+            "n0/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j11",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 170.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j12",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 170.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n2",
+          "gpus": [
+            "n2/g2",
+            "n2/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j13",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 58.63480758666992,
+          "jct_s": 20.634807586669922,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j14",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 134.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n5",
+          "gpus": [
+            "n5/g2",
+            "n5/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j15",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 95.88895750045776,
+          "jct_s": 57.888957500457764,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j16",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 214.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j17",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 108.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n4",
+          "gpus": [
+            "n4/g2",
+            "n4/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j18",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 108.89297080039978,
+          "jct_s": 26.89297080039978,
+          "node": "n0",
+          "gpus": [
+            "n0/g2",
+            "n0/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j19",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 108.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n6",
+          "gpus": [
+            "n6/g2",
+            "n6/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j20",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 123.94550895690918,
+          "jct_s": 41.94550895690918,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j21",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 146.3092498779297,
+          "jct_s": 64.30924987792969,
+          "node": "n7",
+          "gpus": [
+            "n7/g2",
+            "n7/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j22",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 214.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n1",
+          "gpus": [
+            "n1/g2",
+            "n1/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j23",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 112.95221138000488,
+          "jct_s": 30.952211380004883,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        }
+      ]
+    },
+    "cpu_constrained": {
+      "metrics": {
+        "completed": 24,
+        "host_excess": {
+          "cpu_m": 0,
+          "host_ram_bytes": 0
+        },
+        "mean_jct_s": 76.23972255984943,
+        "makespan_s": 247.56682443618774
+      },
+      "jobs": [
+        {
+          "job_id": "j00",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j01",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j02",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 96.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j03",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 20.634807586669922,
+          "jct_s": 20.634807586669922,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j04",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 58.465288162231445,
+          "jct_s": 58.465288162231445,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j05",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 62.91826343536377,
+          "jct_s": 62.91826343536377,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j06",
+          "arrival_s": 0,
+          "start_s": 18.618210554122925,
+          "finish_s": 88.56054854393005,
+          "jct_s": 88.56054854393005,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j07",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 26.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j08",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 156.84560871124268,
+          "jct_s": 118.84560871124268,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j09",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 58.63480758666992,
+          "jct_s": 20.634807586669922,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j10",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 50.41214036941528,
+          "jct_s": 12.412140369415283,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j11",
+          "arrival_s": 38,
+          "start_s": 50.41214036941528,
+          "finish_s": 182.5254454612732,
+          "jct_s": 144.5254454612732,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j12",
+          "arrival_s": 38,
+          "start_s": 58.465288162231445,
+          "finish_s": 190.57859325408936,
+          "jct_s": 152.57859325408936,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j13",
+          "arrival_s": 38,
+          "start_s": 58.63480758666992,
+          "finish_s": 79.26961517333984,
+          "jct_s": 41.269615173339844,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j14",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 134.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j15",
+          "arrival_s": 38,
+          "start_s": 62.91826343536377,
+          "finish_s": 120.80722093582153,
+          "jct_s": 82.80722093582153,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j16",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 214.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j17",
+          "arrival_s": 82,
+          "start_s": 96.46387481689453,
+          "finish_s": 123.18185520172119,
+          "jct_s": 41.18185520172119,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j18",
+          "arrival_s": 82,
+          "start_s": 88.56054854393005,
+          "finish_s": 115.45351934432983,
+          "jct_s": 33.453519344329834,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j19",
+          "arrival_s": 82,
+          "start_s": 120.80722093582153,
+          "finish_s": 147.5252013206482,
+          "jct_s": 65.5252013206482,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j20",
+          "arrival_s": 82,
+          "start_s": 123.18185520172119,
+          "finish_s": 165.12736415863037,
+          "jct_s": 83.12736415863037,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j21",
+          "arrival_s": 82,
+          "start_s": 134.46387481689453,
+          "finish_s": 198.77312469482422,
+          "jct_s": 116.77312469482422,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j22",
+          "arrival_s": 82,
+          "start_s": 115.45351934432983,
+          "finish_s": 247.56682443618774,
+          "jct_s": 165.56682443618774,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j23",
+          "arrival_s": 82,
+          "start_s": 182.5254454612732,
+          "finish_s": 213.47765684127808,
+          "jct_s": 131.47765684127808,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        }
+      ]
+    },
+    "ram_constrained": {
+      "metrics": {
+        "completed": 24,
+        "host_excess": {
+          "cpu_m": 4000,
+          "host_ram_bytes": 0
+        },
+        "mean_jct_s": 60.21867884198824,
+        "makespan_s": 214.1133050918579
+      },
+      "jobs": [
+        {
+          "job_id": "j00",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j01",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n0",
+          "gpus": [
+            "n0/g2",
+            "n0/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j02",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 96.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j03",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 20.634807586669922,
+          "jct_s": 20.634807586669922,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j04",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 58.465288162231445,
+          "jct_s": 58.465288162231445,
+          "node": "n1",
+          "gpus": [
+            "n1/g2",
+            "n1/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j05",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 62.91826343536377,
+          "jct_s": 62.91826343536377,
+          "node": "n4",
+          "gpus": [
+            "n4/g2",
+            "n4/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j06",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 69.94233798980713,
+          "jct_s": 69.94233798980713,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j07",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 26.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j08",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 156.84560871124268,
+          "jct_s": 118.84560871124268,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j09",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 58.63480758666992,
+          "jct_s": 20.634807586669922,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j10",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 50.41214036941528,
+          "jct_s": 12.412140369415283,
+          "node": "n0",
+          "gpus": [
+            "n0/g2",
+            "n0/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j11",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 170.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j12",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 170.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n2",
+          "gpus": [
+            "n2/g2",
+            "n2/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j13",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 58.63480758666992,
+          "jct_s": 20.634807586669922,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j14",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 134.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n5",
+          "gpus": [
+            "n5/g2",
+            "n5/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j15",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 95.88895750045776,
+          "jct_s": 57.888957500457764,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j16",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 214.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j17",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 108.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n4",
+          "gpus": [
+            "n4/g2",
+            "n4/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j18",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 108.89297080039978,
+          "jct_s": 26.89297080039978,
+          "node": "n0",
+          "gpus": [
+            "n0/g2",
+            "n0/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j19",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 108.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n6",
+          "gpus": [
+            "n6/g2",
+            "n6/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j20",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 123.94550895690918,
+          "jct_s": 41.94550895690918,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j21",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 146.3092498779297,
+          "jct_s": 64.30924987792969,
+          "node": "n7",
+          "gpus": [
+            "n7/g2",
+            "n7/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j22",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 214.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n1",
+          "gpus": [
+            "n1/g2",
+            "n1/g3"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j23",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 112.95221138000488,
+          "jct_s": 30.952211380004883,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        }
+      ]
+    },
+    "joint_feasible_reference": {
+      "metrics": {
+        "completed": 24,
+        "host_excess": {
+          "cpu_m": 0,
+          "host_ram_bytes": 0
+        },
+        "mean_jct_s": 76.23972255984943,
+        "makespan_s": 247.56682443618774
+      },
+      "jobs": [
+        {
+          "job_id": "j00",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j01",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j02",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 96.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j03",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 20.634807586669922,
+          "jct_s": 20.634807586669922,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j04",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 58.465288162231445,
+          "jct_s": 58.465288162231445,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j05",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 62.91826343536377,
+          "jct_s": 62.91826343536377,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j06",
+          "arrival_s": 0,
+          "start_s": 18.618210554122925,
+          "finish_s": 88.56054854393005,
+          "jct_s": 88.56054854393005,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j07",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 26.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j08",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 156.84560871124268,
+          "jct_s": 118.84560871124268,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j09",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 58.63480758666992,
+          "jct_s": 20.634807586669922,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j10",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 50.41214036941528,
+          "jct_s": 12.412140369415283,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j11",
+          "arrival_s": 38,
+          "start_s": 50.41214036941528,
+          "finish_s": 182.5254454612732,
+          "jct_s": 144.5254454612732,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j12",
+          "arrival_s": 38,
+          "start_s": 58.465288162231445,
+          "finish_s": 190.57859325408936,
+          "jct_s": 152.57859325408936,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j13",
+          "arrival_s": 38,
+          "start_s": 58.63480758666992,
+          "finish_s": 79.26961517333984,
+          "jct_s": 41.269615173339844,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j14",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 134.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j15",
+          "arrival_s": 38,
+          "start_s": 62.91826343536377,
+          "finish_s": 120.80722093582153,
+          "jct_s": 82.80722093582153,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j16",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 214.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j17",
+          "arrival_s": 82,
+          "start_s": 96.46387481689453,
+          "finish_s": 123.18185520172119,
+          "jct_s": 41.18185520172119,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j18",
+          "arrival_s": 82,
+          "start_s": 88.56054854393005,
+          "finish_s": 115.45351934432983,
+          "jct_s": 33.453519344329834,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j19",
+          "arrival_s": 82,
+          "start_s": 120.80722093582153,
+          "finish_s": 147.5252013206482,
+          "jct_s": 65.5252013206482,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j20",
+          "arrival_s": 82,
+          "start_s": 123.18185520172119,
+          "finish_s": 165.12736415863037,
+          "jct_s": 83.12736415863037,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j21",
+          "arrival_s": 82,
+          "start_s": 134.46387481689453,
+          "finish_s": 198.77312469482422,
+          "jct_s": 116.77312469482422,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j22",
+          "arrival_s": 82,
+          "start_s": 115.45351934432983,
+          "finish_s": 247.56682443618774,
+          "jct_s": 165.56682443618774,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j23",
+          "arrival_s": 82,
+          "start_s": 182.5254454612732,
+          "finish_s": 213.47765684127808,
+          "jct_s": 131.47765684127808,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        }
+      ]
+    }
+  },
+  "all_fixed_references": {
+    "lean-1gpu": {
+      "metrics": {
+        "completed": 24,
+        "host_excess": {
+          "cpu_m": 0,
+          "host_ram_bytes": 0
+        },
+        "mean_jct_s": 140.58290819376705,
+        "makespan_s": 407.6933862686157
+      },
+      "jobs": [
+        {
+          "job_id": "j00",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 35.61665621995926,
+          "jct_s": 35.61665621995926,
+          "node": "n0",
+          "gpus": [
+            "n0/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3"
+        },
+        {
+          "job_id": "j01",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 35.61665621995926,
+          "jct_s": 35.61665621995926,
+          "node": "n0",
+          "gpus": [
+            "n0/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3"
+        },
+        {
+          "job_id": "j02",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 237.18847274780273,
+          "jct_s": 237.18847274780273,
+          "node": "n4",
+          "gpus": [
+            "n4/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0"
+        },
+        {
+          "job_id": "j03",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 47.34194526672363,
+          "jct_s": 47.34194526672363,
+          "node": "n0",
+          "gpus": [
+            "n0/g2"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e"
+        },
+        {
+          "job_id": "j04",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 134.13551158905028,
+          "jct_s": 134.13551158905028,
+          "node": "n0",
+          "gpus": [
+            "n0/g3"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e"
+        },
+        {
+          "job_id": "j05",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 143.55773849487304,
+          "jct_s": 143.55773849487304,
+          "node": "n4",
+          "gpus": [
+            "n4/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af"
+        },
+        {
+          "job_id": "j06",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 172.42591037750242,
+          "jct_s": 172.42591037750242,
+          "node": "n1",
+          "gpus": [
+            "n1/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995"
+        },
+        {
+          "job_id": "j07",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 50.76037473678589,
+          "jct_s": 50.76037473678589,
+          "node": "n4",
+          "gpus": [
+            "n4/g2"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b"
+        },
+        {
+          "job_id": "j08",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 309.1646171569824,
+          "jct_s": 271.1646171569824,
+          "node": "n5",
+          "gpus": [
+            "n5/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af"
+        },
+        {
+          "job_id": "j09",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 85.34194526672363,
+          "jct_s": 47.34194526672363,
+          "node": "n0",
+          "gpus": [
+            "n0/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e"
+        },
+        {
+          "job_id": "j10",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 61.744437479972845,
+          "jct_s": 23.744437479972845,
+          "node": "n0",
+          "gpus": [
+            "n0/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3"
+        },
+        {
+          "job_id": "j11",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 363.6933862686157,
+          "jct_s": 325.6933862686157,
+          "node": "n1",
+          "gpus": [
+            "n1/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995"
+        },
+        {
+          "job_id": "j12",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 363.6933862686157,
+          "jct_s": 325.6933862686157,
+          "node": "n1",
+          "gpus": [
+            "n1/g2"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995"
+        },
+        {
+          "job_id": "j13",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 85.34194526672363,
+          "jct_s": 47.34194526672363,
+          "node": "n2",
+          "gpus": [
+            "n2/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e"
+        },
+        {
+          "job_id": "j14",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 275.18847274780273,
+          "jct_s": 237.18847274780273,
+          "node": "n5",
+          "gpus": [
+            "n5/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0"
+        },
+        {
+          "job_id": "j15",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 147.98081192970278,
+          "jct_s": 109.98081192970278,
+          "node": "n5",
+          "gpus": [
+            "n5/g2"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b"
+        },
+        {
+          "job_id": "j16",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 407.6933862686157,
+          "jct_s": 325.6933862686157,
+          "node": "n0",
+          "gpus": [
+            "n0/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995"
+        },
+        {
+          "job_id": "j17",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 132.76037473678588,
+          "jct_s": 50.76037473678588,
+          "node": "n4",
+          "gpus": [
+            "n4/g2"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b"
+        },
+        {
+          "job_id": "j18",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 133.4462812066078,
+          "jct_s": 51.44628120660781,
+          "node": "n2",
+          "gpus": [
+            "n2/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:f3094055e4677af748468fe948881103dde1be07b70af553283009df955bbdc3"
+        },
+        {
+          "job_id": "j19",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 132.76037473678588,
+          "jct_s": 50.76037473678588,
+          "node": "n6",
+          "gpus": [
+            "n6/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:257e4e170c5e75e81a02f35690b6bb5e8b69cb6d1b30acd1abf599ceeb09bb0b"
+        },
+        {
+          "job_id": "j20",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 177.70515899658204,
+          "jct_s": 95.70515899658204,
+          "node": "n6",
+          "gpus": [
+            "n6/g1"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:b1529262caa0663a95effc4d550ee3c47b5bb5a91a912b5d2c6f627f89bf83af"
+        },
+        {
+          "job_id": "j21",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 240.12564849853516,
+          "jct_s": 158.12564849853516,
+          "node": "n6",
+          "gpus": [
+            "n6/g2"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:6019e5d115e0a4c7f01d97fae6157b6c872d4fe250d8ec1c766d7ca5f6a0cfb0"
+        },
+        {
+          "job_id": "j22",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 407.6933862686157,
+          "jct_s": 325.6933862686157,
+          "node": "n2",
+          "gpus": [
+            "n2/g2"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:e9bd6618ee887e412357f6c2e56408d355c67cced9cb9341e6e6753964a14995"
+        },
+        {
+          "job_id": "j23",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 153.01291790008543,
+          "jct_s": 71.01291790008543,
+          "node": "n3",
+          "gpus": [
+            "n3/g0"
+          ],
+          "strategy": "lean-1gpu",
+          "plan_id": "sha256:639095f52a39a58dc266c83cd7866e5c3857b125d0471361baa9a74b8de8be3e"
+        }
+      ]
+    },
+    "wide-2gpu": {
+      "metrics": {
+        "completed": 24,
+        "host_excess": {
+          "cpu_m": 0,
+          "host_ram_bytes": 0
+        },
+        "mean_jct_s": 76.23972255984943,
+        "makespan_s": 247.56682443618774
+      },
+      "jobs": [
+        {
+          "job_id": "j00",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j01",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 18.618210554122925,
+          "jct_s": 18.618210554122925,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j02",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 96.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j03",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 20.634807586669922,
+          "jct_s": 20.634807586669922,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j04",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 58.465288162231445,
+          "jct_s": 58.465288162231445,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j05",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 62.91826343536377,
+          "jct_s": 62.91826343536377,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j06",
+          "arrival_s": 0,
+          "start_s": 18.618210554122925,
+          "finish_s": 88.56054854393005,
+          "jct_s": 88.56054854393005,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j07",
+          "arrival_s": 0,
+          "start_s": 0,
+          "finish_s": 26.71798038482666,
+          "jct_s": 26.71798038482666,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j08",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 156.84560871124268,
+          "jct_s": 118.84560871124268,
+          "node": "n6",
+          "gpus": [
+            "n6/g0",
+            "n6/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j09",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 58.63480758666992,
+          "jct_s": 20.634807586669922,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j10",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 50.41214036941528,
+          "jct_s": 12.412140369415283,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j11",
+          "arrival_s": 38,
+          "start_s": 50.41214036941528,
+          "finish_s": 182.5254454612732,
+          "jct_s": 144.5254454612732,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j12",
+          "arrival_s": 38,
+          "start_s": 58.465288162231445,
+          "finish_s": 190.57859325408936,
+          "jct_s": 152.57859325408936,
+          "node": "n3",
+          "gpus": [
+            "n3/g0",
+            "n3/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j13",
+          "arrival_s": 38,
+          "start_s": 58.63480758666992,
+          "finish_s": 79.26961517333984,
+          "jct_s": 41.269615173339844,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        },
+        {
+          "job_id": "j14",
+          "arrival_s": 38,
+          "start_s": 38,
+          "finish_s": 134.46387481689453,
+          "jct_s": 96.46387481689453,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j15",
+          "arrival_s": 38,
+          "start_s": 62.91826343536377,
+          "finish_s": 120.80722093582153,
+          "jct_s": 82.80722093582153,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j16",
+          "arrival_s": 82,
+          "start_s": 82,
+          "finish_s": 214.1133050918579,
+          "jct_s": 132.1133050918579,
+          "node": "n1",
+          "gpus": [
+            "n1/g0",
+            "n1/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j17",
+          "arrival_s": 82,
+          "start_s": 96.46387481689453,
+          "finish_s": 123.18185520172119,
+          "jct_s": 41.18185520172119,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j18",
+          "arrival_s": 82,
+          "start_s": 88.56054854393005,
+          "finish_s": 115.45351934432983,
+          "jct_s": 33.453519344329834,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:c5930226aa4615c3df806669b9be1fd144c6fc6c5d017fba9e82a1fe9fdf7ece"
+        },
+        {
+          "job_id": "j19",
+          "arrival_s": 82,
+          "start_s": 120.80722093582153,
+          "finish_s": 147.5252013206482,
+          "jct_s": 65.5252013206482,
+          "node": "n5",
+          "gpus": [
+            "n5/g0",
+            "n5/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:224ff8faf5121fc54ef6d49d87000d2e3ebe0db5be21013a0fe4febca613a274"
+        },
+        {
+          "job_id": "j20",
+          "arrival_s": 82,
+          "start_s": 123.18185520172119,
+          "finish_s": 165.12736415863037,
+          "jct_s": 83.12736415863037,
+          "node": "n4",
+          "gpus": [
+            "n4/g0",
+            "n4/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:9af1eae5c228751f93202a8f0c6dbb074c8d878e207ed07b053740baf8d8bde4"
+        },
+        {
+          "job_id": "j21",
+          "arrival_s": 82,
+          "start_s": 134.46387481689453,
+          "finish_s": 198.77312469482422,
+          "jct_s": 116.77312469482422,
+          "node": "n7",
+          "gpus": [
+            "n7/g0",
+            "n7/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:49faf2f9c96e0aab411287dfe30d3367af4e5d7880d7cbe5c54f949b9294207a"
+        },
+        {
+          "job_id": "j22",
+          "arrival_s": 82,
+          "start_s": 115.45351934432983,
+          "finish_s": 247.56682443618774,
+          "jct_s": 165.56682443618774,
+          "node": "n0",
+          "gpus": [
+            "n0/g0",
+            "n0/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:6a06086b7292e0ba4af97e2c36f7ea716d821fb7d51a66aa9059ecf4b4ca5080"
+        },
+        {
+          "job_id": "j23",
+          "arrival_s": 82,
+          "start_s": 182.5254454612732,
+          "finish_s": 213.47765684127808,
+          "jct_s": 131.47765684127808,
+          "node": "n2",
+          "gpus": [
+            "n2/g0",
+            "n2/g1"
+          ],
+          "strategy": "wide-2gpu",
+          "plan_id": "sha256:ae1e3cf3e222a14fe395eca412647bed5d79fe362b8d0d3a96e09a0803fd05ac"
+        }
+      ]
+    }
+  },
+  "best_known_fixed": "wide-2gpu",
+  "lower_bound": {
+    "single_job_s": 214.1133050918579,
+    "resource_area_s": {
+      "GPU_SLOT": 89.68792780674993,
+      "CPU": 127.39241082705557,
+      "HOST_RAM": 37.065724673238584
+    },
+    "makespan_lower_bound_s": 214.1133050918579
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "repository": "https://github.com/msr-fiddle/synergy",
+  "commit": "1bb2bed6edc9c5f953d0b7f0a40e4fdad053489c",
+  "path": "simulator/models/bert_1.py",
+  "source_sha256": "49c6ce68e9e0da7eb982415182cc769f47d6a48c6ff084e9d2dd1f24b4663b35",
+  "key": "bert_1.update_stats",
+  "model": "bert_1",
+  "gpu_count": 1,
+  "gpu_sku": null,
+  "profile_batch": 20,
+  "step_time_s": 0.011,
+  "throughput_ratio_row": [
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "cpu_setting": 1,
+  "evidence_type": "PUBLIC_ESTIMATED",
+  "usage": "AUDIT_ONLY: native fixture semantics and SKU are not compatible with Arena 760M/128."
+}

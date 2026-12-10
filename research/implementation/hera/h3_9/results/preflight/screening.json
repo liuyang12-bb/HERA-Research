@@ -1,0 +1,210 @@
+{
+  "A1": {
+    "gpu_only_host_excess": {
+      "cpu_m": 4000,
+      "host_ram_bytes": 0
+    },
+    "hard_feasible_reference": {
+      "completed": 24,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 76.23972255984943,
+      "makespan_s": 247.56682443618774
+    },
+    "best_known_fixed": "wide-2gpu",
+    "lower_bound": {
+      "single_job_s": 214.1133050918579,
+      "resource_area_s": {
+        "GPU_SLOT": 89.68792780674993,
+        "CPU": 127.39241082705557,
+        "HOST_RAM": 37.065724673238584
+      },
+      "makespan_lower_bound_s": 214.1133050918579
+    },
+    "status": "PRIMARY_CPU"
+  },
+  "A2": {
+    "gpu_only_host_excess": {
+      "cpu_m": 4000,
+      "host_ram_bytes": 0
+    },
+    "hard_feasible_reference": {
+      "completed": 30,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 102.86923883756002,
+      "makespan_s": 342.05534172058105
+    },
+    "best_known_fixed": "wide-2gpu",
+    "lower_bound": {
+      "single_job_s": 221.33670806884766,
+      "resource_area_s": {
+        "GPU_SLOT": 113.5136181462556,
+        "CPU": 152.25403916922707,
+        "HOST_RAM": 44.915908841066994
+      },
+      "makespan_lower_bound_s": 221.33670806884766
+    },
+    "status": "PRIMARY_CPU"
+  },
+  "A3": {
+    "gpu_only_host_excess": {
+      "cpu_m": 4000,
+      "host_ram_bytes": 0
+    },
+    "hard_feasible_reference": {
+      "completed": 36,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 134.2147677540779,
+      "makespan_s": 391.9370861053467
+    },
+    "best_known_fixed": "wide-2gpu",
+    "lower_bound": {
+      "single_job_s": 264.2095413208008,
+      "resource_area_s": {
+        "GPU_SLOT": 151.97604511603717,
+        "CPU": 211.2519456031422,
+        "HOST_RAM": 61.81184072303586
+      },
+      "makespan_lower_bound_s": 264.2095413208008
+    },
+    "status": "PRIMARY_CPU"
+  },
+  "B1": {
+    "gpu_only_host_excess": {
+      "cpu_m": 0,
+      "host_ram_bytes": 17179869184
+    },
+    "hard_feasible_reference": {
+      "completed": 24,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 173.71491362849872,
+      "makespan_s": 503.7557907104492
+    },
+    "best_known_fixed": "wide-2gpu",
+    "lower_bound": {
+      "single_job_s": 264.2095413208008,
+      "resource_area_s": {
+        "GPU_SLOT": 239.20168507099152,
+        "CPU": 105.58378855884075,
+        "HOST_RAM": 346.05067280434275
+      },
+      "makespan_lower_bound_s": 346.05067280434275
+    },
+    "status": "RAM_EVIDENCE_GATE_DESIGN_ONLY"
+  },
+  "C1": {
+    "gpu_only_host_excess": {
+      "cpu_m": 8000,
+      "host_ram_bytes": 30064771072
+    },
+    "hard_feasible_reference": {
+      "completed": 24,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 160.91112801631292,
+      "makespan_s": 397.72279744148256
+    },
+    "best_known_fixed": "wide-2gpu",
+    "lower_bound": {
+      "single_job_s": 208.8546905517578,
+      "resource_area_s": {
+        "GPU_SLOT": 176.94014117121696,
+        "CPU": 177.14152144988378,
+        "HOST_RAM": 115.20098741531372
+      },
+      "makespan_lower_bound_s": 208.8546905517578
+    },
+    "status": "PRIMARY_JOINT_HOST"
+  },
+  "C2": {
+    "gpu_only_host_excess": {
+      "cpu_m": 7000,
+      "host_ram_bytes": 30064771072
+    },
+    "hard_feasible_reference": {
+      "completed": 30,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 330.4784508800506,
+      "makespan_s": 971.5567934513092
+    },
+    "best_known_fixed": "wide-2gpu",
+    "lower_bound": {
+      "single_job_s": 268.4913330078125,
+      "resource_area_s": {
+        "GPU_SLOT": 297.95339181423185,
+        "CPU": 287.32552996476494,
+        "HOST_RAM": 200.3041457939148
+      },
+      "makespan_lower_bound_s": 297.95339181423185
+    },
+    "status": "PRIMARY_JOINT_HOST"
+  },
+  "C3": {
+    "gpu_only_host_excess": {
+      "cpu_m": 8000,
+      "host_ram_bytes": 30064771072
+    },
+    "hard_feasible_reference": {
+      "completed": 36,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 284.03314746883177,
+      "makespan_s": 855.6380023956299
+    },
+    "best_known_fixed": "lean-1gpu",
+    "lower_bound": {
+      "single_job_s": 268.4913330078125,
+      "resource_area_s": {
+        "GPU_SLOT": 320.5674882471562,
+        "CPU": 306.42124855120977,
+        "HOST_RAM": 218.08508561452228
+      },
+      "makespan_lower_bound_s": 320.5674882471562
+    },
+    "status": "PRIMARY_JOINT_HOST"
+  },
+  "D1": {
+    "gpu_only_host_excess": {
+      "cpu_m": 5000,
+      "host_ram_bytes": 12884901888
+    },
+    "hard_feasible_reference": {
+      "completed": 48,
+      "host_excess": {
+        "cpu_m": 0,
+        "host_ram_bytes": 0
+      },
+      "mean_jct_s": 143.96588367000223,
+      "makespan_s": 523.9645080566406
+    },
+    "best_known_fixed": "wide-2gpu",
+    "lower_bound": {
+      "single_job_s": 285.7731246948242,
+      "resource_area_s": {
+        "GPU_SLOT": 217.12429554350672,
+        "CPU": 287.7895400992036,
+        "HOST_RAM": 179.03480228587986
+      },
+      "makespan_lower_bound_s": 287.7895400992036
+    },
+    "status": "DEFERRED_UNTIL_A_AND_C_VALIDATED"
+  }
+}

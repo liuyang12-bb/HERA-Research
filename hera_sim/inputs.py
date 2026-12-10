@@ -112,7 +112,7 @@ def _plan(row, raw, work, source):
     gpu = GPUConfiguration(tuple(groups), raw.get("topology_class", "file-defined"))
     profile = raw["timing"]
     proven = profile["evidence"]
-    if proven not in {"MEASURED_TRAINING_SOLO", "PUBLIC_PROFILE", "SYNTHETIC_PROFILE", "UNKNOWN"}:
+    if proven not in {"MEASURED_TRAINING_SOLO", "PUBLIC_PROFILE", "PUBLIC_ESTIMATED", "SYNTHETIC_PROFILE", "UNKNOWN"}:
         raise ValueError("Step time requires an explicit evidence class")
     locator = profile.get("locator", source.locator)
     timing_source = EvidenceSource(proven, profile.get("revision", source.revision), locator,
@@ -123,17 +123,20 @@ def _plan(row, raw, work, source):
             raise ValueError("Unknown step time cannot carry a value")
         timing = ResourceEvidence.unknown(Unit.SECONDS_PER_STEP, timing_source, "No matching shape timing")
     else:
-        if proven in {"MEASURED_TRAINING_SOLO", "PUBLIC_PROFILE"}:
+        if proven in {"MEASURED_TRAINING_SOLO", "PUBLIC_PROFILE", "PUBLIC_ESTIMATED"}:
             expected = {"sku": groups[0].sku, "gpu_count": gpu.count, "global_batch": batch.global_samples,
                         "source_binding": raw["source_binding"]}
             if not raw["source_binding"] or any(profile.get(k) != v for k, v in expected.items()):
                 raise ValueError("Masked or mismatched timing evidence identity")
-        status = EvidenceStatus.ESTIMATED if proven == "SYNTHETIC_PROFILE" else EvidenceStatus.MEASURED
+        status = (EvidenceStatus.ESTIMATED if proven in {"SYNTHETIC_PROFILE", "PUBLIC_ESTIMATED"}
+                  else EvidenceStatus.MEASURED)
         timing = ResourceEvidence(Unit.SECONDS_PER_STEP, status, timing_source, value=seconds)
-    plan = ExecutionPlan(work, gpu, batch, Parallelism(**raw["parallelism"]), raw["backend"],
+    parallel = raw["parallelism"]
+    offload = raw.get("offload_target", "NONE")
+    plan = ExecutionPlan(work, gpu, batch, Parallelism(**parallel) if parallel is not None else None, raw["backend"],
                          raw["backend_version"], identity("sim-partition", 1, raw["groups"], raw["parallelism"]),
                          identity("sim-execution", 1, {k: v for k, v in raw.items() if k != "timing"}), raw["name"], source,
-                         raw.get("zero_stage", 0), OffloadTarget(raw.get("offload_target", "NONE")),
+                         raw.get("zero_stage", 0), OffloadTarget(offload) if offload is not None else None,
                          raw.get("activation_checkpointing", False),
                          tuple(LinkKind(k) for k in raw.get("required_link_kinds", ())))
     placements = raw.get("allowed_placements")
