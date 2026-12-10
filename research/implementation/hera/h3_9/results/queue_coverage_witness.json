@@ -1,0 +1,212 @@
+{
+  "A1": {
+    "placement_limit_per_plan": 8,
+    "templates_on_empty_topology": {
+      "high-a100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n0": 6,
+            "n1": 2
+          },
+          "lean-1gpu": {
+            "n0": 4,
+            "n1": 4
+          }
+        },
+        "matching_nodes": [
+          "n0",
+          "n1",
+          "n2",
+          "n3"
+        ]
+      },
+      "high-v100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n4": 6,
+            "n5": 2
+          },
+          "lean-1gpu": {
+            "n4": 4,
+            "n5": 4
+          }
+        },
+        "matching_nodes": [
+          "n4",
+          "n5",
+          "n6",
+          "n7"
+        ]
+      },
+      "low-a100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n0": 6,
+            "n1": 2
+          },
+          "lean-1gpu": {
+            "n0": 4,
+            "n1": 4
+          }
+        },
+        "matching_nodes": [
+          "n0",
+          "n1",
+          "n2",
+          "n3"
+        ]
+      },
+      "low-v100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n4": 6,
+            "n5": 2
+          },
+          "lean-1gpu": {
+            "n4": 4,
+            "n5": 4
+          }
+        },
+        "matching_nodes": [
+          "n4",
+          "n5",
+          "n6",
+          "n7"
+        ]
+      },
+      "middle-a100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n0": 6,
+            "n1": 2
+          },
+          "lean-1gpu": {
+            "n0": 4,
+            "n1": 4
+          }
+        },
+        "matching_nodes": [
+          "n0",
+          "n1",
+          "n2",
+          "n3"
+        ]
+      },
+      "middle-v100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n4": 6,
+            "n5": 2
+          },
+          "lean-1gpu": {
+            "n4": 4,
+            "n5": 4
+          }
+        },
+        "matching_nodes": [
+          "n4",
+          "n5",
+          "n6",
+          "n7"
+        ]
+      }
+    },
+    "starts_at_zero_by_node": {
+      "HERA": {
+        "n0": 1,
+        "n1": 1,
+        "n2": 1,
+        "n3": 1,
+        "n4": 1,
+        "n5": 1,
+        "n6": 1
+      },
+      "HERA-queue": {
+        "n0": 1,
+        "n1": 1,
+        "n4": 1,
+        "n5": 1
+      }
+    }
+  },
+  "C1": {
+    "placement_limit_per_plan": 8,
+    "templates_on_empty_topology": {
+      "high-a100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n2": 6
+          },
+          "lean-1gpu": {
+            "n2": 4
+          }
+        },
+        "matching_nodes": [
+          "n2"
+        ]
+      },
+      "high-v100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n1": 6
+          },
+          "lean-1gpu": {
+            "n1": 4,
+            "n3": 4
+          }
+        },
+        "matching_nodes": [
+          "n0",
+          "n1",
+          "n3"
+        ]
+      },
+      "low-v100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n0": 6
+          },
+          "lean-1gpu": {
+            "n1": 4,
+            "n3": 4
+          }
+        },
+        "matching_nodes": [
+          "n0",
+          "n1",
+          "n3"
+        ]
+      },
+      "middle-v100": {
+        "retained_placements_by_node_and_plan": {
+          "wide-2gpu": {
+            "n1": 6
+          },
+          "lean-1gpu": {
+            "n0": 4,
+            "n3": 4
+          }
+        },
+        "matching_nodes": [
+          "n0",
+          "n1",
+          "n3"
+        ]
+      }
+    },
+    "starts_at_zero_by_node": {
+      "HERA": {
+        "n0": 1,
+        "n1": 2,
+        "n2": 1,
+        "n3": 1
+      },
+      "HERA-queue": {
+        "n0": 1,
+        "n1": 2,
+        "n2": 1,
+        "n3": 1
+      }
+    }
+  }
+}
