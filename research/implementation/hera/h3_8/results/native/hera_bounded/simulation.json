@@ -1,0 +1,3400 @@
+{
+  "termination": "COMPLETE",
+  "simulation_end_s": 47.77992122877335,
+  "jobs": [
+    {
+      "job_id": "j00",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 0,
+      "finish_s": 13.9108524,
+      "wait_s": 0,
+      "execution_s": 13.9108524,
+      "jct_s": 13.9108524,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:91ca455655c6eba8acffafa829c800df8073e0733e85956b9413d97cf0f5eddf",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g0"
+        ],
+        "nodes": [
+          "n0"
+        ],
+        "ranks": [
+          {
+            "node": "n0",
+            "gpu_id": "virtual-n0/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n0": 2000,
+          "GPU_SLOT/n0/virtual-n0/g0": 1,
+          "HOST_RAM/n0": 1073741824,
+          "PARENT_CPU_BUDGET/n0/virtual-parent-n0": 5000,
+          "VRAM/n0/virtual-n0/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j01",
+      "workload": "middle",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 1,
+      "finish_s": 8.432308857221091,
+      "wait_s": 1,
+      "execution_s": 7.432308857221091,
+      "jct_s": 8.432308857221091,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "normal",
+        "plan_id": "sha256:bd268eeab08d6ba36cd010694867085dfaaab15cba9502f6e8884c18649a2556",
+        "placement_id": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+        "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g0"
+        ],
+        "nodes": [
+          "n1"
+        ],
+        "ranks": [
+          {
+            "node": "n1",
+            "gpu_id": "virtual-n1/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.24774362857403634,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 10000,
+        "claims": {
+          "CPU/n1": 2000,
+          "GPU_SLOT/n1/virtual-n1/g0": 1,
+          "HOST_RAM/n1": 1073741824,
+          "PARENT_CPU_BUDGET/n1/virtual-parent-n1": 10000,
+          "VRAM/n1/virtual-n1/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j02",
+      "workload": "high",
+      "model": "mobilenet_v2_cifar",
+      "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 2,
+      "finish_s": 9.265445428576122,
+      "wait_s": 2,
+      "execution_s": 7.265445428576122,
+      "jct_s": 9.265445428576122,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "normal",
+        "plan_id": "sha256:8a87286c998dc4940f04d303bf10f7af327b44a3dd522b51cb20a77a3d8bc8bd",
+        "placement_id": "sha256:0269d5d01132d60b0fac3fb6b7243d965f61598a095cb4e9426a3018f246266c",
+        "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g0"
+        ],
+        "nodes": [
+          "n2"
+        ],
+        "ranks": [
+          {
+            "node": "n2",
+            "gpu_id": "virtual-n2/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.2421815142858707,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 10000,
+        "claims": {
+          "CPU/n2": 2000,
+          "GPU_SLOT/n2/virtual-n2/g0": 1,
+          "HOST_RAM/n2": 1073741824,
+          "PARENT_CPU_BUDGET/n2/virtual-parent-n2": 10000,
+          "VRAM/n2/virtual-n2/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j03",
+      "workload": "middle",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 3,
+      "finish_s": 10.432308857221091,
+      "wait_s": 3,
+      "execution_s": 7.432308857221091,
+      "jct_s": 10.432308857221091,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "normal",
+        "plan_id": "sha256:bd268eeab08d6ba36cd010694867085dfaaab15cba9502f6e8884c18649a2556",
+        "placement_id": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+        "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g0"
+        ],
+        "nodes": [
+          "n3"
+        ],
+        "ranks": [
+          {
+            "node": "n3",
+            "gpu_id": "virtual-n3/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.24774362857403634,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 10000,
+        "claims": {
+          "CPU/n3": 2000,
+          "GPU_SLOT/n3/virtual-n3/g0": 1,
+          "HOST_RAM/n3": 1073741824,
+          "PARENT_CPU_BUDGET/n3/virtual-parent-n3": 10000,
+          "VRAM/n3/virtual-n3/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j04",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 4,
+      "finish_s": 17.9108524,
+      "wait_s": 4,
+      "execution_s": 13.9108524,
+      "jct_s": 17.9108524,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:a00dcd5f51807287dd80c1e92b6b3cfaa7bb48c6656d9a96197bde8db29318ee",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g1"
+        ],
+        "nodes": [
+          "n0"
+        ],
+        "ranks": [
+          {
+            "node": "n0",
+            "gpu_id": "virtual-n0/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n0": 2000,
+          "GPU_SLOT/n0/virtual-n0/g1": 1,
+          "HOST_RAM/n0": 1073741824,
+          "PARENT_CPU_BUDGET/n0/virtual-parent-n0": 5000,
+          "VRAM/n0/virtual-n0/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j05",
+      "workload": "middle",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 8.432308857221091,
+      "finish_s": 15.864617714442183,
+      "wait_s": 8.432308857221091,
+      "execution_s": 7.432308857221091,
+      "jct_s": 15.864617714442183,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "normal",
+        "plan_id": "sha256:bd268eeab08d6ba36cd010694867085dfaaab15cba9502f6e8884c18649a2556",
+        "placement_id": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+        "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g0"
+        ],
+        "nodes": [
+          "n1"
+        ],
+        "ranks": [
+          {
+            "node": "n1",
+            "gpu_id": "virtual-n1/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.24774362857403634,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 10000,
+        "claims": {
+          "CPU/n1": 2000,
+          "GPU_SLOT/n1/virtual-n1/g0": 1,
+          "HOST_RAM/n1": 1073741824,
+          "PARENT_CPU_BUDGET/n1/virtual-parent-n1": 10000,
+          "VRAM/n1/virtual-n1/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j06",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 9.265445428576122,
+      "finish_s": 23.17629782857612,
+      "wait_s": 9.265445428576122,
+      "execution_s": 13.9108524,
+      "jct_s": 23.17629782857612,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:0269d5d01132d60b0fac3fb6b7243d965f61598a095cb4e9426a3018f246266c",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g0"
+        ],
+        "nodes": [
+          "n2"
+        ],
+        "ranks": [
+          {
+            "node": "n2",
+            "gpu_id": "virtual-n2/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n2": 2000,
+          "GPU_SLOT/n2/virtual-n2/g0": 1,
+          "HOST_RAM/n2": 1073741824,
+          "PARENT_CPU_BUDGET/n2/virtual-parent-n2": 5000,
+          "VRAM/n2/virtual-n2/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j07",
+      "workload": "high",
+      "model": "mobilenet_v2_cifar",
+      "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 9.432308857221091,
+      "finish_s": 19.958216428773348,
+      "wait_s": 9.432308857221091,
+      "execution_s": 10.525907571552256,
+      "jct_s": 19.958216428773348,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:fd0f2753ba18135dc7ae9542c6215b5af3ffa6be026de9c3c3f9d3c8e7dab6d1",
+        "placement_id": "sha256:3458b28aeba7d99cee09469986aba30b91f3f892328c0804df150e4c599117ec",
+        "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g1"
+        ],
+        "nodes": [
+          "n2"
+        ],
+        "ranks": [
+          {
+            "node": "n2",
+            "gpu_id": "virtual-n2/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.3508635857184085,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n2": 2000,
+          "GPU_SLOT/n2/virtual-n2/g1": 1,
+          "HOST_RAM/n2": 1073741824,
+          "PARENT_CPU_BUDGET/n2/virtual-parent-n2": 5000,
+          "VRAM/n2/virtual-n2/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j08",
+      "workload": "high",
+      "model": "mobilenet_v2_cifar",
+      "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 10.432308857221091,
+      "finish_s": 17.697754285797213,
+      "wait_s": 10.432308857221091,
+      "execution_s": 7.265445428576122,
+      "jct_s": 17.697754285797213,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "normal",
+        "plan_id": "sha256:8a87286c998dc4940f04d303bf10f7af327b44a3dd522b51cb20a77a3d8bc8bd",
+        "placement_id": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+        "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g0"
+        ],
+        "nodes": [
+          "n3"
+        ],
+        "ranks": [
+          {
+            "node": "n3",
+            "gpu_id": "virtual-n3/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.2421815142858707,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 10000,
+        "claims": {
+          "CPU/n3": 2000,
+          "GPU_SLOT/n3/virtual-n3/g0": 1,
+          "HOST_RAM/n3": 1073741824,
+          "PARENT_CPU_BUDGET/n3/virtual-parent-n3": 10000,
+          "VRAM/n3/virtual-n3/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j09",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 13.9108524,
+      "finish_s": 27.8217048,
+      "wait_s": 13.9108524,
+      "execution_s": 13.9108524,
+      "jct_s": 27.8217048,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:91ca455655c6eba8acffafa829c800df8073e0733e85956b9413d97cf0f5eddf",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g0"
+        ],
+        "nodes": [
+          "n0"
+        ],
+        "ranks": [
+          {
+            "node": "n0",
+            "gpu_id": "virtual-n0/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n0": 2000,
+          "GPU_SLOT/n0/virtual-n0/g0": 1,
+          "HOST_RAM/n0": 1073741824,
+          "PARENT_CPU_BUDGET/n0/virtual-parent-n0": 5000,
+          "VRAM/n0/virtual-n0/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j10",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 15.864617714442183,
+      "finish_s": 29.775470114442182,
+      "wait_s": 15.864617714442183,
+      "execution_s": 13.9108524,
+      "jct_s": 29.775470114442182,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g0"
+        ],
+        "nodes": [
+          "n1"
+        ],
+        "ranks": [
+          {
+            "node": "n1",
+            "gpu_id": "virtual-n1/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n1": 2000,
+          "GPU_SLOT/n1/virtual-n1/g0": 1,
+          "HOST_RAM/n1": 1073741824,
+          "PARENT_CPU_BUDGET/n1/virtual-parent-n1": 5000,
+          "VRAM/n1/virtual-n1/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j11",
+      "workload": "high",
+      "model": "mobilenet_v2_cifar",
+      "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 15.9108524,
+      "finish_s": 26.436759971552256,
+      "wait_s": 15.9108524,
+      "execution_s": 10.525907571552256,
+      "jct_s": 26.436759971552256,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:fd0f2753ba18135dc7ae9542c6215b5af3ffa6be026de9c3c3f9d3c8e7dab6d1",
+        "placement_id": "sha256:0571fddc0c66818175e3de4b32cdb8c35ea207f60bb61f0f8a548e0da3391da3",
+        "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g1"
+        ],
+        "nodes": [
+          "n1"
+        ],
+        "ranks": [
+          {
+            "node": "n1",
+            "gpu_id": "virtual-n1/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.3508635857184085,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n1": 2000,
+          "GPU_SLOT/n1/virtual-n1/g1": 1,
+          "HOST_RAM/n1": 1073741824,
+          "PARENT_CPU_BUDGET/n1/virtual-parent-n1": 5000,
+          "VRAM/n1/virtual-n1/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j12",
+      "workload": "high",
+      "model": "mobilenet_v2_cifar",
+      "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 17.697754285797213,
+      "finish_s": 24.963199714373335,
+      "wait_s": 17.697754285797213,
+      "execution_s": 7.265445428576122,
+      "jct_s": 24.963199714373335,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "normal",
+        "plan_id": "sha256:8a87286c998dc4940f04d303bf10f7af327b44a3dd522b51cb20a77a3d8bc8bd",
+        "placement_id": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+        "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g0"
+        ],
+        "nodes": [
+          "n3"
+        ],
+        "ranks": [
+          {
+            "node": "n3",
+            "gpu_id": "virtual-n3/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.2421815142858707,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 10000,
+        "claims": {
+          "CPU/n3": 2000,
+          "GPU_SLOT/n3/virtual-n3/g0": 1,
+          "HOST_RAM/n3": 1073741824,
+          "PARENT_CPU_BUDGET/n3/virtual-parent-n3": 10000,
+          "VRAM/n3/virtual-n3/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j13",
+      "workload": "middle",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 17.9108524,
+      "finish_s": 27.965676828391707,
+      "wait_s": 17.9108524,
+      "execution_s": 10.054824428391708,
+      "jct_s": 27.965676828391707,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:839b5e1e6b92deb53aa6b09b5f1883560c3a738b154a773327bd486d52751aea",
+        "placement_id": "sha256:a00dcd5f51807287dd80c1e92b6b3cfaa7bb48c6656d9a96197bde8db29318ee",
+        "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g1"
+        ],
+        "nodes": [
+          "n0"
+        ],
+        "ranks": [
+          {
+            "node": "n0",
+            "gpu_id": "virtual-n0/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.33516081427972366,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n0": 2000,
+          "GPU_SLOT/n0/virtual-n0/g1": 1,
+          "HOST_RAM/n0": 1073741824,
+          "PARENT_CPU_BUDGET/n0/virtual-parent-n0": 5000,
+          "VRAM/n0/virtual-n0/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j14",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 19.958216428773348,
+      "finish_s": 33.86906882877335,
+      "wait_s": 19.958216428773348,
+      "execution_s": 13.910852400000003,
+      "jct_s": 33.86906882877335,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:3458b28aeba7d99cee09469986aba30b91f3f892328c0804df150e4c599117ec",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g1"
+        ],
+        "nodes": [
+          "n2"
+        ],
+        "ranks": [
+          {
+            "node": "n2",
+            "gpu_id": "virtual-n2/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n2": 2000,
+          "GPU_SLOT/n2/virtual-n2/g1": 1,
+          "HOST_RAM/n2": 1073741824,
+          "PARENT_CPU_BUDGET/n2/virtual-parent-n2": 5000,
+          "VRAM/n2/virtual-n2/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j15",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 23.17629782857612,
+      "finish_s": 37.08715022857612,
+      "wait_s": 23.17629782857612,
+      "execution_s": 13.9108524,
+      "jct_s": 37.08715022857612,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:0269d5d01132d60b0fac3fb6b7243d965f61598a095cb4e9426a3018f246266c",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g0"
+        ],
+        "nodes": [
+          "n2"
+        ],
+        "ranks": [
+          {
+            "node": "n2",
+            "gpu_id": "virtual-n2/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n2": 2000,
+          "GPU_SLOT/n2/virtual-n2/g0": 1,
+          "HOST_RAM/n2": 1073741824,
+          "PARENT_CPU_BUDGET/n2/virtual-parent-n2": 5000,
+          "VRAM/n2/virtual-n2/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j16",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 24.963199714373335,
+      "finish_s": 38.874052114373335,
+      "wait_s": 24.963199714373335,
+      "execution_s": 13.9108524,
+      "jct_s": 38.874052114373335,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g0"
+        ],
+        "nodes": [
+          "n3"
+        ],
+        "ranks": [
+          {
+            "node": "n3",
+            "gpu_id": "virtual-n3/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n3": 2000,
+          "GPU_SLOT/n3/virtual-n3/g0": 1,
+          "HOST_RAM/n3": 1073741824,
+          "PARENT_CPU_BUDGET/n3/virtual-parent-n3": 5000,
+          "VRAM/n3/virtual-n3/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j17",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 25.17629782857612,
+      "finish_s": 39.08715022857612,
+      "wait_s": 25.17629782857612,
+      "execution_s": 13.9108524,
+      "jct_s": 39.08715022857612,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:b2913c17dace538bea76aa6176bb129fa8e0e3d9a8423e6d2ee5f284fd1cd2f8",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n3/g1"
+        ],
+        "nodes": [
+          "n3"
+        ],
+        "ranks": [
+          {
+            "node": "n3",
+            "gpu_id": "virtual-n3/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n3": 2000,
+          "GPU_SLOT/n3/virtual-n3/g1": 1,
+          "HOST_RAM/n3": 1073741824,
+          "PARENT_CPU_BUDGET/n3/virtual-parent-n3": 5000,
+          "VRAM/n3/virtual-n3/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j18",
+      "workload": "middle",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 26.436759971552256,
+      "finish_s": 36.49158439994397,
+      "wait_s": 26.436759971552256,
+      "execution_s": 10.054824428391711,
+      "jct_s": 36.49158439994397,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:839b5e1e6b92deb53aa6b09b5f1883560c3a738b154a773327bd486d52751aea",
+        "placement_id": "sha256:0571fddc0c66818175e3de4b32cdb8c35ea207f60bb61f0f8a548e0da3391da3",
+        "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g1"
+        ],
+        "nodes": [
+          "n1"
+        ],
+        "ranks": [
+          {
+            "node": "n1",
+            "gpu_id": "virtual-n1/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.33516081427972366,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n1": 2000,
+          "GPU_SLOT/n1/virtual-n1/g1": 1,
+          "HOST_RAM/n1": 1073741824,
+          "PARENT_CPU_BUDGET/n1/virtual-parent-n1": 5000,
+          "VRAM/n1/virtual-n1/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j19",
+      "workload": "high",
+      "model": "mobilenet_v2_cifar",
+      "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 27.8217048,
+      "finish_s": 38.34761237155225,
+      "wait_s": 27.8217048,
+      "execution_s": 10.525907571552253,
+      "jct_s": 38.34761237155225,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:fd0f2753ba18135dc7ae9542c6215b5af3ffa6be026de9c3c3f9d3c8e7dab6d1",
+        "placement_id": "sha256:91ca455655c6eba8acffafa829c800df8073e0733e85956b9413d97cf0f5eddf",
+        "workload_id": "sha256:b63e917b4162ed37f568e7f11fe350d2e23a8579d40ec057bb662567fab7d803",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g0"
+        ],
+        "nodes": [
+          "n0"
+        ],
+        "ranks": [
+          {
+            "node": "n0",
+            "gpu_id": "virtual-n0/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.3508635857184085,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n0": 2000,
+          "GPU_SLOT/n0/virtual-n0/g0": 1,
+          "HOST_RAM/n0": 1073741824,
+          "PARENT_CPU_BUDGET/n0/virtual-parent-n0": 5000,
+          "VRAM/n0/virtual-n0/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j20",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 27.965676828391707,
+      "finish_s": 41.8765292283917,
+      "wait_s": 27.965676828391707,
+      "execution_s": 13.910852399999996,
+      "jct_s": 41.8765292283917,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:a00dcd5f51807287dd80c1e92b6b3cfaa7bb48c6656d9a96197bde8db29318ee",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n0/g1"
+        ],
+        "nodes": [
+          "n0"
+        ],
+        "ranks": [
+          {
+            "node": "n0",
+            "gpu_id": "virtual-n0/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n0": 2000,
+          "GPU_SLOT/n0/virtual-n0/g1": 1,
+          "HOST_RAM/n0": 1073741824,
+          "PARENT_CPU_BUDGET/n0/virtual-parent-n0": 5000,
+          "VRAM/n0/virtual-n0/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j21",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 29.775470114442182,
+      "finish_s": 43.68632251444218,
+      "wait_s": 29.775470114442182,
+      "execution_s": 13.9108524,
+      "jct_s": 43.68632251444218,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g0"
+        ],
+        "nodes": [
+          "n1"
+        ],
+        "ranks": [
+          {
+            "node": "n1",
+            "gpu_id": "virtual-n1/g0",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n1": 2000,
+          "GPU_SLOT/n1/virtual-n1/g0": 1,
+          "HOST_RAM/n1": 1073741824,
+          "PARENT_CPU_BUDGET/n1/virtual-parent-n1": 5000,
+          "VRAM/n1/virtual-n1/g0": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j22",
+      "workload": "low",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 33.86906882877335,
+      "finish_s": 47.77992122877335,
+      "wait_s": 33.86906882877335,
+      "execution_s": 13.910852399999996,
+      "jct_s": 47.77992122877335,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+        "placement_id": "sha256:3458b28aeba7d99cee09469986aba30b91f3f892328c0804df150e4c599117ec",
+        "workload_id": "sha256:14400d97ca7e45edcc5bc4615e7505a9fbedebed06add9b966191a597755414d",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n2/g1"
+        ],
+        "nodes": [
+          "n2"
+        ],
+        "ranks": [
+          {
+            "node": "n2",
+            "gpu_id": "virtual-n2/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.46369508,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n2": 2000,
+          "GPU_SLOT/n2/virtual-n2/g1": 1,
+          "HOST_RAM/n2": 1073741824,
+          "PARENT_CPU_BUDGET/n2/virtual-parent-n2": 5000,
+          "VRAM/n2/virtual-n2/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    },
+    {
+      "job_id": "j23",
+      "workload": "middle",
+      "model": "resnet18_cifar",
+      "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+      "arrival_s": 0,
+      "global_batch": 32,
+      "priority": 0.0,
+      "submitted_optimizer_steps": 30,
+      "start_s": 36.49158439994397,
+      "finish_s": 46.54640882833568,
+      "wait_s": 36.49158439994397,
+      "execution_s": 10.054824428391711,
+      "jct_s": 46.54640882833568,
+      "status": "COMPLETED",
+      "allocation": {
+        "plan": "cpu-lean",
+        "plan_id": "sha256:839b5e1e6b92deb53aa6b09b5f1883560c3a738b154a773327bd486d52751aea",
+        "placement_id": "sha256:0571fddc0c66818175e3de4b32cdb8c35ea207f60bb61f0f8a548e0da3391da3",
+        "workload_id": "sha256:75fd0d854373ea09b2b57c319134076d90b62fb88b5d75825cd4c20e4527cd43",
+        "global_batch": 32,
+        "gpu_sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "gpu_count": 1,
+        "gpu_ids": [
+          "virtual-n1/g1"
+        ],
+        "nodes": [
+          "n1"
+        ],
+        "ranks": [
+          {
+            "node": "n1",
+            "gpu_id": "virtual-n1/g1",
+            "rank": 0,
+            "numa_id": null
+          }
+        ],
+        "cpu_m": 2000,
+        "host_ram_bytes": 1073741824,
+        "vram_bytes": 536870912,
+        "step_s": 0.33516081427972366,
+        "timing_source": "MEASURED_TRAINING_SOLO",
+        "parent_cpu_budget_basis_points": 5000,
+        "claims": {
+          "CPU/n1": 2000,
+          "GPU_SLOT/n1/virtual-n1/g1": 1,
+          "HOST_RAM/n1": 1073741824,
+          "PARENT_CPU_BUDGET/n1/virtual-parent-n1": 5000,
+          "VRAM/n1/virtual-n1/g1": 536870912
+        }
+      },
+      "remaining_optimizer_steps": 0
+    }
+  ],
+  "rounds": [
+    {
+      "at": 0,
+      "scheduler_wall_ns": 5455000,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 23,
+      "round_exhaustion": null,
+      "round_evaluated": 23,
+      "decisions": [
+        {
+          "job": "j00",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:91ca455655c6eba8acffafa829c800df8073e0733e85956b9413d97cf0f5eddf",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 24,
+        "released_forecasts": 0,
+        "static_checks": 15,
+        "static_hits": 0,
+        "capacity_checks": 0,
+        "combinations": 0
+      },
+      "at_s": 0,
+      "committed": [
+        "j00"
+      ]
+    },
+    {
+      "at": 1,
+      "scheduler_wall_ns": 15038100,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 22,
+      "round_exhaustion": null,
+      "round_evaluated": 151,
+      "decisions": [
+        {
+          "job": "j01",
+          "status": "STARTED",
+          "chosen_plan": "sha256:bd268eeab08d6ba36cd010694867085dfaaab15cba9502f6e8884c18649a2556",
+          "chosen_placement": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 23,
+        "released_forecasts": 1,
+        "static_checks": 48,
+        "static_hits": 2,
+        "capacity_checks": 96,
+        "combinations": 21
+      },
+      "at_s": 1,
+      "committed": [
+        "j01"
+      ]
+    },
+    {
+      "at": 2,
+      "scheduler_wall_ns": 34314400,
+      "scheduler_cpu_ns": 31250000,
+      "started": 1,
+      "pending": 21,
+      "round_exhaustion": null,
+      "round_evaluated": 444,
+      "decisions": [
+        {
+          "job": "j02",
+          "status": "STARTED",
+          "chosen_plan": "sha256:8a87286c998dc4940f04d303bf10f7af327b44a3dd522b51cb20a77a3d8bc8bd",
+          "chosen_placement": "sha256:0269d5d01132d60b0fac3fb6b7243d965f61598a095cb4e9426a3018f246266c",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 22,
+        "released_forecasts": 2,
+        "static_checks": 48,
+        "static_hits": 10,
+        "capacity_checks": 391,
+        "combinations": 54
+      },
+      "at_s": 2,
+      "committed": [
+        "j02"
+      ]
+    },
+    {
+      "at": 3,
+      "scheduler_wall_ns": 19639100,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 20,
+      "round_exhaustion": null,
+      "round_evaluated": 217,
+      "decisions": [
+        {
+          "job": "j03",
+          "status": "STARTED",
+          "chosen_plan": "sha256:bd268eeab08d6ba36cd010694867085dfaaab15cba9502f6e8884c18649a2556",
+          "chosen_placement": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 21,
+        "released_forecasts": 3,
+        "static_checks": 48,
+        "static_hits": 4,
+        "capacity_checks": 166,
+        "combinations": 24
+      },
+      "at_s": 3,
+      "committed": [
+        "j03"
+      ]
+    },
+    {
+      "at": 4,
+      "scheduler_wall_ns": 5516300,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 19,
+      "round_exhaustion": null,
+      "round_evaluated": 14,
+      "decisions": [
+        {
+          "job": "j04",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:a00dcd5f51807287dd80c1e92b6b3cfaa7bb48c6656d9a96197bde8db29318ee",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 20,
+        "released_forecasts": 4,
+        "static_checks": 13,
+        "static_hits": 0,
+        "capacity_checks": 0,
+        "combinations": 0
+      },
+      "at_s": 4,
+      "committed": [
+        "j04"
+      ]
+    },
+    {
+      "at": 5,
+      "scheduler_wall_ns": 13455100,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 19,
+      "round_exhaustion": null,
+      "round_evaluated": 120,
+      "decisions": [
+        {
+          "job": "j05",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 19,
+        "released_forecasts": 5,
+        "static_checks": 48,
+        "static_hits": 0,
+        "capacity_checks": 72,
+        "combinations": 10
+      },
+      "at_s": 5,
+      "committed": []
+    },
+    {
+      "at": 6,
+      "scheduler_wall_ns": 5112700,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 19,
+      "round_exhaustion": null,
+      "round_evaluated": 21,
+      "decisions": [
+        {
+          "job": "j06",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 18,
+        "released_forecasts": 5,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 5,
+        "combinations": 1
+      },
+      "at_s": 6,
+      "committed": []
+    },
+    {
+      "at": 7,
+      "scheduler_wall_ns": 11284200,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 19,
+      "round_exhaustion": null,
+      "round_evaluated": 114,
+      "decisions": [
+        {
+          "job": "j07",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 17,
+        "released_forecasts": 5,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 82,
+        "combinations": 11
+      },
+      "at_s": 7,
+      "committed": []
+    },
+    {
+      "at": 8.432308857221091,
+      "scheduler_wall_ns": 12960400,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 18,
+      "round_exhaustion": null,
+      "round_evaluated": 118,
+      "decisions": [
+        {
+          "job": "j05",
+          "status": "STARTED",
+          "chosen_plan": "sha256:bd268eeab08d6ba36cd010694867085dfaaab15cba9502f6e8884c18649a2556",
+          "chosen_placement": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 3,
+        "released_forecasts": 4,
+        "static_checks": 48,
+        "static_hits": 0,
+        "capacity_checks": 68,
+        "combinations": 11
+      },
+      "at_s": 8.432308857221091,
+      "committed": [
+        "j05"
+      ]
+    },
+    {
+      "at": 9.265445428576122,
+      "scheduler_wall_ns": 10042500,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 17,
+      "round_exhaustion": null,
+      "round_evaluated": 56,
+      "decisions": [
+        {
+          "job": "j06",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:0269d5d01132d60b0fac3fb6b7243d965f61598a095cb4e9426a3018f246266c",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 18,
+        "released_forecasts": 4,
+        "static_checks": 32,
+        "static_hits": 0,
+        "capacity_checks": 22,
+        "combinations": 4
+      },
+      "at_s": 9.265445428576122,
+      "committed": [
+        "j06"
+      ]
+    },
+    {
+      "at": 9.432308857221091,
+      "scheduler_wall_ns": 11147400,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 16,
+      "round_exhaustion": null,
+      "round_evaluated": 107,
+      "decisions": [
+        {
+          "job": "j07",
+          "status": "STARTED",
+          "chosen_plan": "sha256:fd0f2753ba18135dc7ae9542c6215b5af3ffa6be026de9c3c3f9d3c8e7dab6d1",
+          "chosen_placement": "sha256:3458b28aeba7d99cee09469986aba30b91f3f892328c0804df150e4c599117ec",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 17,
+        "released_forecasts": 5,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 74,
+        "combinations": 10
+      },
+      "at_s": 9.432308857221091,
+      "committed": [
+        "j07"
+      ]
+    },
+    {
+      "at": 10.432308857221091,
+      "scheduler_wall_ns": 9209100,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 15,
+      "round_exhaustion": null,
+      "round_evaluated": 77,
+      "decisions": [
+        {
+          "job": "j08",
+          "status": "STARTED",
+          "chosen_plan": "sha256:8a87286c998dc4940f04d303bf10f7af327b44a3dd522b51cb20a77a3d8bc8bd",
+          "chosen_placement": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 16,
+        "released_forecasts": 5,
+        "static_checks": 32,
+        "static_hits": 0,
+        "capacity_checks": 43,
+        "combinations": 6
+      },
+      "at_s": 10.432308857221091,
+      "committed": [
+        "j08"
+      ]
+    },
+    {
+      "at": 11.432308857221091,
+      "scheduler_wall_ns": 11162400,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 15,
+      "round_exhaustion": null,
+      "round_evaluated": 106,
+      "decisions": [
+        {
+          "job": "j09",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 15,
+        "released_forecasts": 6,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 74,
+        "combinations": 10
+      },
+      "at_s": 11.432308857221091,
+      "committed": []
+    },
+    {
+      "at": 12.432308857221091,
+      "scheduler_wall_ns": 9071700,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 15,
+      "round_exhaustion": null,
+      "round_evaluated": 78,
+      "decisions": [
+        {
+          "job": "j10",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 14,
+        "released_forecasts": 6,
+        "static_checks": 32,
+        "static_hits": 0,
+        "capacity_checks": 46,
+        "combinations": 6
+      },
+      "at_s": 12.432308857221091,
+      "committed": []
+    },
+    {
+      "at": 13.432308857221091,
+      "scheduler_wall_ns": 12166200,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 15,
+      "round_exhaustion": null,
+      "round_evaluated": 107,
+      "decisions": [
+        {
+          "job": "j11",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 13,
+        "released_forecasts": 6,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 75,
+        "combinations": 10
+      },
+      "at_s": 13.432308857221091,
+      "committed": []
+    },
+    {
+      "at": 13.9108524,
+      "scheduler_wall_ns": 10588100,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 14,
+      "round_exhaustion": null,
+      "round_evaluated": 104,
+      "decisions": [
+        {
+          "job": "j09",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:91ca455655c6eba8acffafa829c800df8073e0733e85956b9413d97cf0f5eddf",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 3,
+        "released_forecasts": 5,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 71,
+        "combinations": 11
+      },
+      "at_s": 13.9108524,
+      "committed": [
+        "j09"
+      ]
+    },
+    {
+      "at": 14.9108524,
+      "scheduler_wall_ns": 19614200,
+      "scheduler_cpu_ns": 31250000,
+      "started": 0,
+      "pending": 14,
+      "round_exhaustion": null,
+      "round_evaluated": 184,
+      "decisions": [
+        {
+          "job": "j10",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 14,
+        "released_forecasts": 6,
+        "static_checks": 48,
+        "static_hits": 2,
+        "capacity_checks": 136,
+        "combinations": 18
+      },
+      "at_s": 14.9108524,
+      "committed": []
+    },
+    {
+      "at": 15.864617714442183,
+      "scheduler_wall_ns": 1032100,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 13,
+      "round_exhaustion": null,
+      "round_evaluated": 2,
+      "decisions": [
+        {
+          "job": "j10",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 15.864617714442183,
+      "committed": [
+        "j10"
+      ]
+    },
+    {
+      "at": 15.9108524,
+      "scheduler_wall_ns": 11156000,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 12,
+      "round_exhaustion": null,
+      "round_evaluated": 106,
+      "decisions": [
+        {
+          "job": "j11",
+          "status": "STARTED",
+          "chosen_plan": "sha256:fd0f2753ba18135dc7ae9542c6215b5af3ffa6be026de9c3c3f9d3c8e7dab6d1",
+          "chosen_placement": "sha256:0571fddc0c66818175e3de4b32cdb8c35ea207f60bb61f0f8a548e0da3391da3",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 13,
+        "released_forecasts": 6,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 73,
+        "combinations": 11
+      },
+      "at_s": 15.9108524,
+      "committed": [
+        "j11"
+      ]
+    },
+    {
+      "at": 16.9108524,
+      "scheduler_wall_ns": 8801100,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 12,
+      "round_exhaustion": null,
+      "round_evaluated": 71,
+      "decisions": [
+        {
+          "job": "j12",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 12,
+        "released_forecasts": 7,
+        "static_checks": 32,
+        "static_hits": 0,
+        "capacity_checks": 39,
+        "combinations": 5
+      },
+      "at_s": 16.9108524,
+      "committed": []
+    },
+    {
+      "at": 17.697754285797213,
+      "scheduler_wall_ns": 758000,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 11,
+      "round_exhaustion": null,
+      "round_evaluated": 2,
+      "decisions": [
+        {
+          "job": "j12",
+          "status": "STARTED",
+          "chosen_plan": "sha256:8a87286c998dc4940f04d303bf10f7af327b44a3dd522b51cb20a77a3d8bc8bd",
+          "chosen_placement": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 17.697754285797213,
+      "committed": [
+        "j12"
+      ]
+    },
+    {
+      "at": 17.9108524,
+      "scheduler_wall_ns": 19299100,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 10,
+      "round_exhaustion": null,
+      "round_evaluated": 187,
+      "decisions": [
+        {
+          "job": "j13",
+          "status": "STARTED",
+          "chosen_plan": "sha256:839b5e1e6b92deb53aa6b09b5f1883560c3a738b154a773327bd486d52751aea",
+          "chosen_placement": "sha256:a00dcd5f51807287dd80c1e92b6b3cfaa7bb48c6656d9a96197bde8db29318ee",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 11,
+        "released_forecasts": 6,
+        "static_checks": 32,
+        "static_hits": 4,
+        "capacity_checks": 154,
+        "combinations": 22
+      },
+      "at_s": 17.9108524,
+      "committed": [
+        "j13"
+      ]
+    },
+    {
+      "at": 18.9108524,
+      "scheduler_wall_ns": 12641900,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 10,
+      "round_exhaustion": null,
+      "round_evaluated": 97,
+      "decisions": [
+        {
+          "job": "j14",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 10,
+        "released_forecasts": 7,
+        "static_checks": 16,
+        "static_hits": 4,
+        "capacity_checks": 81,
+        "combinations": 11
+      },
+      "at_s": 18.9108524,
+      "committed": []
+    },
+    {
+      "at": 19.9108524,
+      "scheduler_wall_ns": 5085200,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 10,
+      "round_exhaustion": null,
+      "round_evaluated": 26,
+      "decisions": [
+        {
+          "job": "j15",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 9,
+        "released_forecasts": 7,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 10,
+        "combinations": 2
+      },
+      "at_s": 19.9108524,
+      "committed": []
+    },
+    {
+      "at": 19.958216428773348,
+      "scheduler_wall_ns": 7175700,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 9,
+      "round_exhaustion": null,
+      "round_evaluated": 63,
+      "decisions": [
+        {
+          "job": "j14",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:3458b28aeba7d99cee09469986aba30b91f3f892328c0804df150e4c599117ec"
+        },
+        {
+          "job": "j15",
+          "status": "WAITING_FOR_RELEASE",
+          "chosen_plan": null,
+          "chosen_placement": null
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "COMPARED",
+        "reason": "",
+        "waiting": 2,
+        "released_forecasts": 6,
+        "static_checks": 16,
+        "static_hits": 2,
+        "capacity_checks": 46,
+        "combinations": 6,
+        "predicted_sum_completion_s": 71.4295968844983,
+        "beam_survivors": 4,
+        "launches": 1
+      },
+      "at_s": 19.958216428773348,
+      "committed": [
+        "j14"
+      ]
+    },
+    {
+      "at": 20.9108524,
+      "scheduler_wall_ns": 12201200,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 9,
+      "round_exhaustion": null,
+      "round_evaluated": 106,
+      "decisions": [
+        {
+          "job": "j16",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 8,
+        "released_forecasts": 7,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 74,
+        "combinations": 10
+      },
+      "at_s": 20.9108524,
+      "committed": []
+    },
+    {
+      "at": 21.9108524,
+      "scheduler_wall_ns": 14024600,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 9,
+      "round_exhaustion": null,
+      "round_evaluated": 124,
+      "decisions": [
+        {
+          "job": "j17",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 7,
+        "released_forecasts": 7,
+        "static_checks": 48,
+        "static_hits": 0,
+        "capacity_checks": 76,
+        "combinations": 10
+      },
+      "at_s": 21.9108524,
+      "committed": []
+    },
+    {
+      "at": 22.9108524,
+      "scheduler_wall_ns": 9029100,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 9,
+      "round_exhaustion": null,
+      "round_evaluated": 65,
+      "decisions": [
+        {
+          "job": "j18",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 6,
+        "released_forecasts": 7,
+        "static_checks": 32,
+        "static_hits": 0,
+        "capacity_checks": 33,
+        "combinations": 5
+      },
+      "at_s": 22.9108524,
+      "committed": []
+    },
+    {
+      "at": 23.17629782857612,
+      "scheduler_wall_ns": 5310100,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 8,
+      "round_exhaustion": null,
+      "round_evaluated": 17,
+      "decisions": [
+        {
+          "job": "j15",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:0269d5d01132d60b0fac3fb6b7243d965f61598a095cb4e9426a3018f246266c",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 4,
+        "released_forecasts": 6,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 0,
+        "combinations": 1
+      },
+      "at_s": 23.17629782857612,
+      "committed": [
+        "j15"
+      ]
+    },
+    {
+      "at": 24.17629782857612,
+      "scheduler_wall_ns": 11776500,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 8,
+      "round_exhaustion": null,
+      "round_evaluated": 104,
+      "decisions": [
+        {
+          "job": "j16",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 8,
+        "released_forecasts": 7,
+        "static_checks": 32,
+        "static_hits": 2,
+        "capacity_checks": 72,
+        "combinations": 10
+      },
+      "at_s": 24.17629782857612,
+      "committed": []
+    },
+    {
+      "at": 24.963199714373335,
+      "scheduler_wall_ns": 1330200,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 7,
+      "round_exhaustion": null,
+      "round_evaluated": 2,
+      "decisions": [
+        {
+          "job": "j16",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:3546651f7a66faf7f2f0e496f1c4d314202bdcb6b61125235ef4bc60e046d22e",
+          "limits": [
+            "GPU_ID_EQUIVALENCE"
+          ]
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 24.963199714373335,
+      "committed": [
+        "j16"
+      ]
+    },
+    {
+      "at": 25.17629782857612,
+      "scheduler_wall_ns": 5396400,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 6,
+      "round_exhaustion": null,
+      "round_evaluated": 26,
+      "decisions": [
+        {
+          "job": "j17",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:b2913c17dace538bea76aa6176bb129fa8e0e3d9a8423e6d2ee5f284fd1cd2f8",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 7,
+        "released_forecasts": 7,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 9,
+        "combinations": 2
+      },
+      "at_s": 25.17629782857612,
+      "committed": [
+        "j17"
+      ]
+    },
+    {
+      "at": 26.17629782857612,
+      "scheduler_wall_ns": 5082100,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 6,
+      "round_exhaustion": null,
+      "round_evaluated": 16,
+      "decisions": [
+        {
+          "job": "j18",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 6,
+        "released_forecasts": 8,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 0,
+        "combinations": 1
+      },
+      "at_s": 26.17629782857612,
+      "committed": []
+    },
+    {
+      "at": 26.436759971552256,
+      "scheduler_wall_ns": 993300,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 5,
+      "round_exhaustion": null,
+      "round_evaluated": 1,
+      "decisions": [
+        {
+          "job": "j18",
+          "status": "STARTED",
+          "chosen_plan": "sha256:839b5e1e6b92deb53aa6b09b5f1883560c3a738b154a773327bd486d52751aea",
+          "chosen_placement": "sha256:0571fddc0c66818175e3de4b32cdb8c35ea207f60bb61f0f8a548e0da3391da3",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 26.436759971552256,
+      "committed": [
+        "j18"
+      ]
+    },
+    {
+      "at": 27.17629782857612,
+      "scheduler_wall_ns": 10046000,
+      "scheduler_cpu_ns": 15625000,
+      "started": 0,
+      "pending": 5,
+      "round_exhaustion": null,
+      "round_evaluated": 76,
+      "decisions": [
+        {
+          "job": "j19",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 5,
+        "released_forecasts": 8,
+        "static_checks": 32,
+        "static_hits": 0,
+        "capacity_checks": 44,
+        "combinations": 6
+      },
+      "at_s": 27.17629782857612,
+      "committed": []
+    },
+    {
+      "at": 27.8217048,
+      "scheduler_wall_ns": 634800,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 4,
+      "round_exhaustion": null,
+      "round_evaluated": 1,
+      "decisions": [
+        {
+          "job": "j19",
+          "status": "STARTED",
+          "chosen_plan": "sha256:fd0f2753ba18135dc7ae9542c6215b5af3ffa6be026de9c3c3f9d3c8e7dab6d1",
+          "chosen_placement": "sha256:91ca455655c6eba8acffafa829c800df8073e0733e85956b9413d97cf0f5eddf",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 27.8217048,
+      "committed": [
+        "j19"
+      ]
+    },
+    {
+      "at": 27.965676828391707,
+      "scheduler_wall_ns": 11406300,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 3,
+      "round_exhaustion": null,
+      "round_evaluated": 86,
+      "decisions": [
+        {
+          "job": "j20",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:a00dcd5f51807287dd80c1e92b6b3cfaa7bb48c6656d9a96197bde8db29318ee",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 4,
+        "released_forecasts": 7,
+        "static_checks": 16,
+        "static_hits": 4,
+        "capacity_checks": 69,
+        "combinations": 11
+      },
+      "at_s": 27.965676828391707,
+      "committed": [
+        "j20"
+      ]
+    },
+    {
+      "at": 28.17629782857612,
+      "scheduler_wall_ns": 5168900,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 3,
+      "round_exhaustion": null,
+      "round_evaluated": 16,
+      "decisions": [
+        {
+          "job": "j21",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 3,
+        "released_forecasts": 8,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 0,
+        "combinations": 0
+      },
+      "at_s": 28.17629782857612,
+      "committed": []
+    },
+    {
+      "at": 29.17629782857612,
+      "scheduler_wall_ns": 5070500,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 3,
+      "round_exhaustion": null,
+      "round_evaluated": 19,
+      "decisions": [
+        {
+          "job": "j22",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 2,
+        "released_forecasts": 8,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 3,
+        "combinations": 1
+      },
+      "at_s": 29.17629782857612,
+      "committed": []
+    },
+    {
+      "at": 29.775470114442182,
+      "scheduler_wall_ns": 5383000,
+      "scheduler_cpu_ns": 15625000,
+      "started": 1,
+      "pending": 2,
+      "round_exhaustion": null,
+      "round_evaluated": 17,
+      "decisions": [
+        {
+          "job": "j21",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:6a0fcf6618b20f36f6d291872a938508a228fe02c4f46a3b305a7092d4b520bc",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 2,
+        "released_forecasts": 7,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 0,
+        "combinations": 1
+      },
+      "at_s": 29.775470114442182,
+      "committed": [
+        "j21"
+      ]
+    },
+    {
+      "at": 30.17629782857612,
+      "scheduler_wall_ns": 5074900,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 2,
+      "round_exhaustion": null,
+      "round_evaluated": 18,
+      "decisions": [
+        {
+          "job": "j22",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 2,
+        "released_forecasts": 8,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 2,
+        "combinations": 1
+      },
+      "at_s": 30.17629782857612,
+      "committed": []
+    },
+    {
+      "at": 31.17629782857612,
+      "scheduler_wall_ns": 237500,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 2,
+      "round_exhaustion": null,
+      "round_evaluated": 0,
+      "decisions": [
+        {
+          "job": "j23",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 31.17629782857612,
+      "committed": []
+    },
+    {
+      "at": 33.86906882877335,
+      "scheduler_wall_ns": 5393000,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 1,
+      "round_exhaustion": null,
+      "round_evaluated": 17,
+      "decisions": [
+        {
+          "job": "j22",
+          "status": "STARTED",
+          "chosen_plan": "sha256:7e7e8348c42d475f0603d1a80367c94de3d7c6e0de62c8316e78737a41489cf7",
+          "chosen_placement": "sha256:3458b28aeba7d99cee09469986aba30b91f3f892328c0804df150e4c599117ec",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "FALLBACK",
+        "reason": "JOB_TIME",
+        "waiting": 2,
+        "released_forecasts": 7,
+        "static_checks": 16,
+        "static_hits": 0,
+        "capacity_checks": 0,
+        "combinations": 1
+      },
+      "at_s": 33.86906882877335,
+      "committed": [
+        "j22"
+      ]
+    },
+    {
+      "at": 34.86906882877335,
+      "scheduler_wall_ns": 237500,
+      "scheduler_cpu_ns": 0,
+      "started": 0,
+      "pending": 1,
+      "round_exhaustion": null,
+      "round_evaluated": 0,
+      "decisions": [
+        {
+          "job": "j23",
+          "status": "NO_FEASIBLE_PLACEMENT",
+          "chosen_plan": null,
+          "chosen_placement": null,
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 34.86906882877335,
+      "committed": []
+    },
+    {
+      "at": 36.49158439994397,
+      "scheduler_wall_ns": 768100,
+      "scheduler_cpu_ns": 0,
+      "started": 1,
+      "pending": 0,
+      "round_exhaustion": null,
+      "round_evaluated": 1,
+      "decisions": [
+        {
+          "job": "j23",
+          "status": "STARTED",
+          "chosen_plan": "sha256:839b5e1e6b92deb53aa6b09b5f1883560c3a738b154a773327bd486d52751aea",
+          "chosen_placement": "sha256:0571fddc0c66818175e3de4b32cdb8c35ea207f60bb61f0f8a548e0da3391da3",
+          "limits": []
+        }
+      ],
+      "rolling_progress": false,
+      "joint": {
+        "status": "NO_QUEUE_COMBINATION",
+        "reason": "",
+        "waiting": 1
+      },
+      "at_s": 36.49158439994397,
+      "committed": [
+        "j23"
+      ]
+    }
+  ],
+  "events": [
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 0,
+      "job_id": "j00"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 1,
+      "job_id": "j01"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 2,
+      "job_id": "j02"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 3,
+      "job_id": "j03"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 4,
+      "job_id": "j04"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 5,
+      "job_id": "j05"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 6,
+      "job_id": "j06"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 7,
+      "job_id": "j07"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 8,
+      "job_id": "j08"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 9,
+      "job_id": "j09"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 10,
+      "job_id": "j10"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 11,
+      "job_id": "j11"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 12,
+      "job_id": "j12"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 13,
+      "job_id": "j13"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 14,
+      "job_id": "j14"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 15,
+      "job_id": "j15"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 16,
+      "job_id": "j16"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 17,
+      "job_id": "j17"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 18,
+      "job_id": "j18"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 19,
+      "job_id": "j19"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 20,
+      "job_id": "j20"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 21,
+      "job_id": "j21"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 22,
+      "job_id": "j22"
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_ARRIVAL",
+      "order": 23,
+      "job_id": "j23"
+    },
+    {
+      "at_s": 0,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 24,
+      "job_id": null
+    },
+    {
+      "at_s": 0,
+      "event": "JOB_START",
+      "order": 25,
+      "job_id": "j00"
+    },
+    {
+      "at_s": 1,
+      "event": "JOB_RETRY",
+      "order": 26,
+      "job_id": null
+    },
+    {
+      "at_s": 1,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 28,
+      "job_id": null
+    },
+    {
+      "at_s": 1,
+      "event": "JOB_START",
+      "order": 29,
+      "job_id": "j01"
+    },
+    {
+      "at_s": 2,
+      "event": "JOB_RETRY",
+      "order": 30,
+      "job_id": null
+    },
+    {
+      "at_s": 2,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 32,
+      "job_id": null
+    },
+    {
+      "at_s": 2,
+      "event": "JOB_START",
+      "order": 33,
+      "job_id": "j02"
+    },
+    {
+      "at_s": 3,
+      "event": "JOB_RETRY",
+      "order": 34,
+      "job_id": null
+    },
+    {
+      "at_s": 3,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 36,
+      "job_id": null
+    },
+    {
+      "at_s": 3,
+      "event": "JOB_START",
+      "order": 37,
+      "job_id": "j03"
+    },
+    {
+      "at_s": 4,
+      "event": "JOB_RETRY",
+      "order": 38,
+      "job_id": null
+    },
+    {
+      "at_s": 4,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 40,
+      "job_id": null
+    },
+    {
+      "at_s": 4,
+      "event": "JOB_START",
+      "order": 41,
+      "job_id": "j04"
+    },
+    {
+      "at_s": 5,
+      "event": "JOB_RETRY",
+      "order": 42,
+      "job_id": null
+    },
+    {
+      "at_s": 5,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 44,
+      "job_id": null
+    },
+    {
+      "at_s": 6,
+      "event": "JOB_RETRY",
+      "order": 45,
+      "job_id": null
+    },
+    {
+      "at_s": 6,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 46,
+      "job_id": null
+    },
+    {
+      "at_s": 7,
+      "event": "JOB_RETRY",
+      "order": 47,
+      "job_id": null
+    },
+    {
+      "at_s": 7,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 48,
+      "job_id": null
+    },
+    {
+      "at_s": 8.432308857221091,
+      "event": "JOB_COMPLETION",
+      "order": 31,
+      "job_id": "j01"
+    },
+    {
+      "at_s": 8.432308857221091,
+      "event": "RESOURCE_RELEASE",
+      "order": 49,
+      "job_id": "j01"
+    },
+    {
+      "at_s": 8.432308857221091,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 50,
+      "job_id": null
+    },
+    {
+      "at_s": 8.432308857221091,
+      "event": "JOB_START",
+      "order": 51,
+      "job_id": "j05"
+    },
+    {
+      "at_s": 9.265445428576122,
+      "event": "JOB_COMPLETION",
+      "order": 35,
+      "job_id": "j02"
+    },
+    {
+      "at_s": 9.265445428576122,
+      "event": "RESOURCE_RELEASE",
+      "order": 54,
+      "job_id": "j02"
+    },
+    {
+      "at_s": 9.265445428576122,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 55,
+      "job_id": null
+    },
+    {
+      "at_s": 9.265445428576122,
+      "event": "JOB_START",
+      "order": 56,
+      "job_id": "j06"
+    },
+    {
+      "at_s": 9.432308857221091,
+      "event": "JOB_RETRY",
+      "order": 52,
+      "job_id": null
+    },
+    {
+      "at_s": 9.432308857221091,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 58,
+      "job_id": null
+    },
+    {
+      "at_s": 9.432308857221091,
+      "event": "JOB_START",
+      "order": 59,
+      "job_id": "j07"
+    },
+    {
+      "at_s": 10.432308857221091,
+      "event": "JOB_COMPLETION",
+      "order": 39,
+      "job_id": "j03"
+    },
+    {
+      "at_s": 10.432308857221091,
+      "event": "RESOURCE_RELEASE",
+      "order": 62,
+      "job_id": "j03"
+    },
+    {
+      "at_s": 10.432308857221091,
+      "event": "JOB_RETRY",
+      "order": 60,
+      "job_id": null
+    },
+    {
+      "at_s": 10.432308857221091,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 63,
+      "job_id": null
+    },
+    {
+      "at_s": 10.432308857221091,
+      "event": "JOB_START",
+      "order": 64,
+      "job_id": "j08"
+    },
+    {
+      "at_s": 11.432308857221091,
+      "event": "JOB_RETRY",
+      "order": 65,
+      "job_id": null
+    },
+    {
+      "at_s": 11.432308857221091,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 67,
+      "job_id": null
+    },
+    {
+      "at_s": 12.432308857221091,
+      "event": "JOB_RETRY",
+      "order": 68,
+      "job_id": null
+    },
+    {
+      "at_s": 12.432308857221091,
+      "event": "SCHEDULING_TRIGGER",
+      "order": 69,
+      "job_id": null
+    }
+  ],
+  "diagnostics": "sampled",
+  "metrics": {
+    "submitted_jobs": 24,
+    "completed_jobs": 24,
+    "incomplete_jobs": 0,
+    "admission_rate": 1.0,
+    "mean_jct_s": 28.219052733379364,
+    "mean_wait_s": 16.853815747661717,
+    "mean_execution_s": 11.365236985717647,
+    "p50_jct_s": 27.8217048,
+    "p95_jct_s": 46.54640882833568,
+    "makespan_s": 47.77992122877335,
+    "gpu_reservation_utilization": 0.7135991454213682,
+    "cpu_reservation_utilization": 0.356799572710684,
+    "ram_reservation_utilization": 0.17839978635534204,
+    "parent_cpu_budget_utilization": 0.8289542509851422,
+    "scheduler_wall_ns": 396290000,
+    "scheduler_cpu_ns": 390625000,
+    "search_evaluations": 3307,
+    "budget_exhaustion_rounds": 36,
+    "scheduling_rounds": 45,
+    "peak_simulator_memory_bytes": 26558464,
+    "peak_simulator_memory_scope": "process-lifetime peak resident memory including interpreter and adapter imports"
+  },
+  "reservation_events": [
+    {
+      "at_s": 0,
+      "GPU_SLOT": 1,
+      "CPU": 2000,
+      "HOST_RAM": 1073741824,
+      "PARENT_CPU_BUDGET": 5000
+    },
+    {
+      "at_s": 1,
+      "GPU_SLOT": 2,
+      "CPU": 4000,
+      "HOST_RAM": 2147483648,
+      "PARENT_CPU_BUDGET": 15000
+    },
+    {
+      "at_s": 2,
+      "GPU_SLOT": 3,
+      "CPU": 6000,
+      "HOST_RAM": 3221225472,
+      "PARENT_CPU_BUDGET": 25000
+    },
+    {
+      "at_s": 3,
+      "GPU_SLOT": 4,
+      "CPU": 8000,
+      "HOST_RAM": 4294967296,
+      "PARENT_CPU_BUDGET": 35000
+    },
+    {
+      "at_s": 4,
+      "GPU_SLOT": 5,
+      "CPU": 10000,
+      "HOST_RAM": 5368709120,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 8.432308857221091,
+      "GPU_SLOT": 5,
+      "CPU": 10000,
+      "HOST_RAM": 5368709120,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 9.265445428576122,
+      "GPU_SLOT": 5,
+      "CPU": 10000,
+      "HOST_RAM": 5368709120,
+      "PARENT_CPU_BUDGET": 35000
+    },
+    {
+      "at_s": 9.432308857221091,
+      "GPU_SLOT": 6,
+      "CPU": 12000,
+      "HOST_RAM": 6442450944,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 10.432308857221091,
+      "GPU_SLOT": 6,
+      "CPU": 12000,
+      "HOST_RAM": 6442450944,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 13.9108524,
+      "GPU_SLOT": 6,
+      "CPU": 12000,
+      "HOST_RAM": 6442450944,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 15.864617714442183,
+      "GPU_SLOT": 6,
+      "CPU": 12000,
+      "HOST_RAM": 6442450944,
+      "PARENT_CPU_BUDGET": 35000
+    },
+    {
+      "at_s": 15.9108524,
+      "GPU_SLOT": 7,
+      "CPU": 14000,
+      "HOST_RAM": 7516192768,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 17.697754285797213,
+      "GPU_SLOT": 7,
+      "CPU": 14000,
+      "HOST_RAM": 7516192768,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 17.9108524,
+      "GPU_SLOT": 7,
+      "CPU": 14000,
+      "HOST_RAM": 7516192768,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 19.958216428773348,
+      "GPU_SLOT": 7,
+      "CPU": 14000,
+      "HOST_RAM": 7516192768,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 23.17629782857612,
+      "GPU_SLOT": 7,
+      "CPU": 14000,
+      "HOST_RAM": 7516192768,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 24.963199714373335,
+      "GPU_SLOT": 7,
+      "CPU": 14000,
+      "HOST_RAM": 7516192768,
+      "PARENT_CPU_BUDGET": 35000
+    },
+    {
+      "at_s": 25.17629782857612,
+      "GPU_SLOT": 8,
+      "CPU": 16000,
+      "HOST_RAM": 8589934592,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 26.436759971552256,
+      "GPU_SLOT": 8,
+      "CPU": 16000,
+      "HOST_RAM": 8589934592,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 27.8217048,
+      "GPU_SLOT": 8,
+      "CPU": 16000,
+      "HOST_RAM": 8589934592,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 27.965676828391707,
+      "GPU_SLOT": 8,
+      "CPU": 16000,
+      "HOST_RAM": 8589934592,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 29.775470114442182,
+      "GPU_SLOT": 8,
+      "CPU": 16000,
+      "HOST_RAM": 8589934592,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 33.86906882877335,
+      "GPU_SLOT": 8,
+      "CPU": 16000,
+      "HOST_RAM": 8589934592,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 36.49158439994397,
+      "GPU_SLOT": 8,
+      "CPU": 16000,
+      "HOST_RAM": 8589934592,
+      "PARENT_CPU_BUDGET": 40000
+    },
+    {
+      "at_s": 37.08715022857612,
+      "GPU_SLOT": 7,
+      "CPU": 14000,
+      "HOST_RAM": 7516192768,
+      "PARENT_CPU_BUDGET": 35000
+    },
+    {
+      "at_s": 38.34761237155225,
+      "GPU_SLOT": 6,
+      "CPU": 12000,
+      "HOST_RAM": 6442450944,
+      "PARENT_CPU_BUDGET": 30000
+    },
+    {
+      "at_s": 38.874052114373335,
+      "GPU_SLOT": 5,
+      "CPU": 10000,
+      "HOST_RAM": 5368709120,
+      "PARENT_CPU_BUDGET": 25000
+    },
+    {
+      "at_s": 39.08715022857612,
+      "GPU_SLOT": 4,
+      "CPU": 8000,
+      "HOST_RAM": 4294967296,
+      "PARENT_CPU_BUDGET": 20000
+    },
+    {
+      "at_s": 41.8765292283917,
+      "GPU_SLOT": 3,
+      "CPU": 6000,
+      "HOST_RAM": 3221225472,
+      "PARENT_CPU_BUDGET": 15000
+    },
+    {
+      "at_s": 43.68632251444218,
+      "GPU_SLOT": 2,
+      "CPU": 4000,
+      "HOST_RAM": 2147483648,
+      "PARENT_CPU_BUDGET": 10000
+    },
+    {
+      "at_s": 46.54640882833568,
+      "GPU_SLOT": 1,
+      "CPU": 2000,
+      "HOST_RAM": 1073741824,
+      "PARENT_CPU_BUDGET": 5000
+    },
+    {
+      "at_s": 47.77992122877335,
+      "GPU_SLOT": 0,
+      "CPU": 0,
+      "HOST_RAM": 0,
+      "PARENT_CPU_BUDGET": 0
+    }
+  ],
+  "reservation_capacity": {
+    "GPU_SLOT": 8,
+    "CPU": 32000,
+    "HOST_RAM": 34359738368,
+    "PARENT_CPU_BUDGET": 40000
+  },
+  "reservation_integrals": {
+    "GPU_SLOT": 272.76568765722357,
+    "CPU": 545531.3753144471,
+    "HOST_RAM": 292879926989.6815,
+    "PARENT_CPU_BUDGET": 1584294.7525730762
+  },
+  "claims_at_end": {},
+  "adapter": {
+    "policy": "queue-aware",
+    "ledger_generation": 72
+  },
+  "config": {
+    "policy": "queue-aware",
+    "budget_mode": "bounded",
+    "horizon_s": 3600.0,
+    "retry_s": 1,
+    "max_idle_retries": 3,
+    "diagnostics": "sampled",
+    "audit_limit": 64,
+    "search": {},
+    "joint": {},
+    "effective_search": {
+      "max_plans_per_workload": 16,
+      "max_placements_per_plan": 8,
+      "max_nodes_per_candidate": 16,
+      "max_demands_per_evaluation": 64,
+      "max_candidates_per_job": 128,
+      "max_candidate_evaluations_per_round": 20000,
+      "max_branches_per_plan": 256,
+      "max_fragmentation_alternatives_per_round": 20000,
+      "per_job_search_budget_ms": 5,
+      "scheduling_round_budget_ms": 100,
+      "max_jobs_per_round": 256,
+      "cache_entries": 4096,
+      "strategy": "combined",
+      "exact_gpu_sets": false,
+      "pareto": true,
+      "indexed_nodes": true,
+      "use_feasibility_cache": true,
+      "cpu_cost": 0.15,
+      "ram_cost": 0.2,
+      "fragmentation_cost": 0.75,
+      "aging_units_per_second": 0.05
+    }
+  },
+  "initialization_wall_ns": 4711900,
+  "simulation_wall_ns": 425009000
+}

@@ -1,0 +1,960 @@
+{
+  "representative_node": "n0",
+  "co_placement_feasibility": [
+    {
+      "types": [
+        "high",
+        "high"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "high"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "high"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "high"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "low"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "low"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "low"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "low"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "middle"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "middle"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "middle"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "high",
+        "middle"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "high"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "high"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "high"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "high"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "low"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "low"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "low"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "low"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "middle"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "middle"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "middle"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "low",
+        "middle"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "high"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "high"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "high"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "high"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "low"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "low"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "low"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "low"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "middle"
+      ],
+      "plans": [
+        "normal",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "middle"
+      ],
+      "plans": [
+        "normal",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 5000,
+              "available": 0
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "middle"
+      ],
+      "plans": [
+        "cpu-lean",
+        "normal"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "FAIL",
+          "why": [
+            {
+              "status": "FAIL",
+              "code": "CAPACITY_EXCEEDED",
+              "subject": "PARENT_CPU_BUDGET/n0/virtual-parent-n0",
+              "reason": "Requested amount exceeds currently available capacity",
+              "requested": 10000,
+              "available": 5000
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "types": [
+        "middle",
+        "middle"
+      ],
+      "plans": [
+        "cpu-lean",
+        "cpu-lean"
+      ],
+      "checks": [
+        {
+          "status": "PASS"
+        },
+        {
+          "status": "PASS"
+        }
+      ]
+    }
+  ],
+  "optimistic_lower_bounds": {
+    "normal": {
+      "lower_bound_mean_jct_s": 10.560203521449303,
+      "lower_bound_makespan_s": 63.36122112869583,
+      "makespan_components": {
+        "release_plus_fastest": 13.7715299,
+        "minimum_gpu_work_over_slots": 31.68061056434791,
+        "minimum_parent_reservation_work_over_capacity": 63.36122112869583,
+        "minimum_ram_work_over_capacity": 7.920152641086977
+      }
+    },
+    "cpu-lean": {
+      "lower_bound_mean_jct_s": 12.10060919998599,
+      "lower_bound_makespan_s": 36.301827599957974,
+      "makespan_components": {
+        "release_plus_fastest": 13.9108524,
+        "minimum_gpu_work_over_slots": 36.301827599957974,
+        "minimum_parent_reservation_work_over_capacity": 36.30182759995797,
+        "minimum_ram_work_over_capacity": 9.075456899989494
+      }
+    },
+    "normal+cpu-lean": {
+      "lower_bound_mean_jct_s": 10.560203521449303,
+      "lower_bound_makespan_s": 36.30182759995797,
+      "makespan_components": {
+        "release_plus_fastest": 13.7715299,
+        "minimum_gpu_work_over_slots": 31.68061056434791,
+        "minimum_parent_reservation_work_over_capacity": 36.30182759995797,
+        "minimum_ram_work_over_capacity": 7.920152641086977
+      }
+    }
+  },
+  "input_sha256": {
+    "manifest.json": "af92c107b489bce34a6b3037c6d9c177f26bbc6c98966f9194e6f1f2da8776df",
+    "tight24.cluster.json": "8df19ce9ca0e16ecc619c6cfa6a5453497bb081004d5c84540025a441d258ebc",
+    "tight24.workload.json": "e9e57b45c815682a341b2f239bc543f994cc6ec391b78a4a6e2c78f7b6a1931e"
+  }
+}

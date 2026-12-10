@@ -1,0 +1,79 @@
+{
+  "baseline": "9142b9b2cb4e663afb4f6f96c6fc77a80fe260fc",
+  "profile_inputs": {
+    "research/implementation/hera/h3_7/results/source_profiles.json": "0a9d372ae92dc917219fbbe73696319be4345ee48533225078397880211f57ac",
+    "research/implementation/hera/h3_7/results/frozen_traces.json": "13dcbb93cf5181e602c1edd177220607e0f7a234c27dc7b880787b2de91b63f9"
+  },
+  "suite": [
+    {
+      "name": "tight24",
+      "counts": {
+        "low": 12,
+        "middle": 6,
+        "high": 6
+      },
+      "number_jobs": 24,
+      "views": [
+        "HERA-queue",
+        "HERA-local",
+        "Arena-normal",
+        "Arena-lean",
+        "Rubick-normal",
+        "Rubick-lean",
+        "HERA-fixed-normal",
+        "HERA-fixed-lean"
+      ],
+      "ram_by_type_bytes": {
+        "high": 1073741824,
+        "low": 1073741824,
+        "middle": 1073741824
+      },
+      "ram_capacity_bytes": 8589934592
+    },
+    {
+      "name": "staggered48",
+      "counts": {
+        "middle": 12,
+        "low": 24,
+        "high": 12
+      },
+      "number_jobs": 48,
+      "views": [
+        "HERA-queue",
+        "HERA-local",
+        "Arena-normal",
+        "Arena-lean",
+        "Rubick-normal",
+        "Rubick-lean",
+        "HERA-fixed-normal",
+        "HERA-fixed-lean"
+      ],
+      "ram_by_type_bytes": {
+        "low": 1073741824,
+        "middle": 1610612736,
+        "high": 2147483648
+      },
+      "ram_capacity_bytes": 3221225472
+    }
+  ],
+  "physical_pair": null,
+  "controlled_budget": {
+    "budget_mode": "deterministic_replay",
+    "diagnostics": "off",
+    "retry_s": 1.0
+  },
+  "joint_limits": {
+    "waiting": 32,
+    "plans_per_job": 2,
+    "combinations": 256,
+    "beam_width": 4,
+    "placements_per_plan": 8,
+    "known_releases": 32
+  },
+  "assumptions": [
+    "virtual same-SKU GPU slots",
+    "measured solo seconds per step with no added co-location penalty",
+    "all CPU millicores, host RAM, VRAM, parent reservations and capacity are simulation contracts",
+    "staggered48 synthetic RAM complementarity is independent of measured RSS"
+  ]
+}

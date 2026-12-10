@@ -1,0 +1,569 @@
+{
+  "schema_version": 1,
+  "resource_class": "EXPLICIT_SIMULATION_RESERVATION",
+  "workload_types": {
+    "high": {
+      "model": "mobilenet_v2_cifar",
+      "identity": "sha256:ab1bce5d47cd6724122282f9fd18d258a89b85e5da9a1ada52588f964021979d",
+      "benchmark_stage": "h26",
+      "dtype": "float32",
+      "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+      "global_batch": 32,
+      "plans": [
+        {
+          "name": "normal",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 2147483648,
+              "vram_bytes": 536870912
+            }
+          ],
+          "source_binding": "sha256:b3fb1bd71bc440f20aa65b4ea8f3f279e4e35bb83845d43c94b0c59a416c057a",
+          "backend": "pytorch",
+          "backend_version": "2.7.1+cu118",
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 16,
+          "accumulation": 2,
+          "parent_cpu_budget_basis_points": 10000,
+          "timing": {
+            "evidence": "MEASURED_TRAINING_SOLO",
+            "seconds_per_step": 0.2421815142858707,
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "gpu_count": 1,
+            "global_batch": 32,
+            "source_binding": "sha256:b3fb1bd71bc440f20aa65b4ea8f3f279e4e35bb83845d43c94b0c59a416c057a",
+            "key": [
+              [
+                "measurement_plan_id",
+                "sha256:b3fb1bd71bc440f20aa65b4ea8f3f279e4e35bb83845d43c94b0c59a416c057a"
+              ]
+            ],
+            "locator": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        },
+        {
+          "name": "cpu-lean",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 2147483648,
+              "vram_bytes": 536870912
+            }
+          ],
+          "source_binding": "sha256:630ac55981e1e687c8c047ebb1ea53fdb20e06ef54707f136f4a54f7bff779d5",
+          "backend": "pytorch",
+          "backend_version": "2.7.1+cu118",
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 16,
+          "accumulation": 2,
+          "parent_cpu_budget_basis_points": 5000,
+          "timing": {
+            "evidence": "MEASURED_TRAINING_SOLO",
+            "seconds_per_step": 0.3508635857184085,
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "gpu_count": 1,
+            "global_batch": 32,
+            "source_binding": "sha256:630ac55981e1e687c8c047ebb1ea53fdb20e06ef54707f136f4a54f7bff779d5",
+            "key": [
+              [
+                "measurement_plan_id",
+                "sha256:630ac55981e1e687c8c047ebb1ea53fdb20e06ef54707f136f4a54f7bff779d5"
+              ]
+            ],
+            "locator": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        }
+      ],
+      "training_semantics": "h26 fixed solo CIFAR-10 measurement, no added co-location delay"
+    },
+    "low": {
+      "model": "resnet18_cifar",
+      "identity": "sha256:c153c69a864b0292af75fdf0a8256382e416a8329a6081dd83b2cac3a8967a2a",
+      "benchmark_stage": "h35",
+      "dtype": "float32",
+      "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+      "global_batch": 32,
+      "plans": [
+        {
+          "name": "normal",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 1073741824,
+              "vram_bytes": 536870912
+            }
+          ],
+          "source_binding": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+          "backend": "pytorch",
+          "backend_version": "2.7.1+cu118",
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 16,
+          "accumulation": 2,
+          "parent_cpu_budget_basis_points": 10000,
+          "timing": {
+            "evidence": "MEASURED_TRAINING_SOLO",
+            "seconds_per_step": 0.4590509966666667,
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "gpu_count": 1,
+            "global_batch": 32,
+            "source_binding": "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb",
+            "key": [
+              [
+                "measurement_plan_id",
+                "sha256:3e7003d4cd47aa9d435fd4ac725efad3b4731fdeb201f55b968de0e6ff1a3fcb"
+              ]
+            ],
+            "locator": "research/implementation/hera/h3_5/results/profiles.json",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        },
+        {
+          "name": "cpu-lean",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 1073741824,
+              "vram_bytes": 536870912
+            }
+          ],
+          "source_binding": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+          "backend": "pytorch",
+          "backend_version": "2.7.1+cu118",
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 16,
+          "accumulation": 2,
+          "parent_cpu_budget_basis_points": 5000,
+          "timing": {
+            "evidence": "MEASURED_TRAINING_SOLO",
+            "seconds_per_step": 0.46369508,
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "gpu_count": 1,
+            "global_batch": 32,
+            "source_binding": "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c",
+            "key": [
+              [
+                "measurement_plan_id",
+                "sha256:578b96d5fc0d30c89afbc557a13af4d5823d93362a58798063b22d9b373eba3c"
+              ]
+            ],
+            "locator": "research/implementation/hera/h3_5/results/profiles.json",
+            "revision": "a3a61615eec26c9d76240f8b3e32d56ed8337d6c335fa1cbf433cc7eb0087694"
+          }
+        }
+      ],
+      "training_semantics": "h35 fixed solo CIFAR-10 measurement, no added co-location delay"
+    },
+    "middle": {
+      "model": "resnet18_cifar",
+      "identity": "sha256:d5c530c5ba28c350ccbe24781363d11c0a97cdb9d5f307c708125bca4c812af6",
+      "benchmark_stage": "h26",
+      "dtype": "float32",
+      "optimizer": "SGD(lr=0.01,momentum=0.9,weight_decay=0.0001)",
+      "global_batch": 32,
+      "plans": [
+        {
+          "name": "normal",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 1610612736,
+              "vram_bytes": 536870912
+            }
+          ],
+          "source_binding": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+          "backend": "pytorch",
+          "backend_version": "2.7.1+cu118",
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 16,
+          "accumulation": 2,
+          "parent_cpu_budget_basis_points": 10000,
+          "timing": {
+            "evidence": "MEASURED_TRAINING_SOLO",
+            "seconds_per_step": 0.24774362857403634,
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "gpu_count": 1,
+            "global_batch": 32,
+            "source_binding": "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136",
+            "key": [
+              [
+                "measurement_plan_id",
+                "sha256:c3b73e0cf1d6b513bc05812d6067f046bd6446ac937a14762fd9a6e3b6457136"
+              ]
+            ],
+            "locator": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        },
+        {
+          "name": "cpu-lean",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 1610612736,
+              "vram_bytes": 536870912
+            }
+          ],
+          "source_binding": "sha256:73bdc2e065ecc92ab472d3799134ac8271bdfafe50ef107347d1616d7ccce485",
+          "backend": "pytorch",
+          "backend_version": "2.7.1+cu118",
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 16,
+          "accumulation": 2,
+          "parent_cpu_budget_basis_points": 5000,
+          "timing": {
+            "evidence": "MEASURED_TRAINING_SOLO",
+            "seconds_per_step": 0.33516081427972366,
+            "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "gpu_count": 1,
+            "global_batch": 32,
+            "source_binding": "sha256:73bdc2e065ecc92ab472d3799134ac8271bdfafe50ef107347d1616d7ccce485",
+            "key": [
+              [
+                "measurement_plan_id",
+                "sha256:73bdc2e065ecc92ab472d3799134ac8271bdfafe50ef107347d1616d7ccce485"
+              ]
+            ],
+            "locator": "experiments/hera/h2_6/results/A/calibration.jsonl.gz",
+            "revision": "dbffd1893e4174e880bdc552dcb66d6d373404bc59de9401a2ec411cbc122829"
+          }
+        }
+      ],
+      "training_semantics": "h26 fixed solo CIFAR-10 measurement, no added co-location delay"
+    }
+  },
+  "jobs": [
+    {
+      "id": "j00",
+      "workload": "middle",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j01",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j02",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j03",
+      "workload": "middle",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j04",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j05",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j06",
+      "workload": "high",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j07",
+      "workload": "high",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j08",
+      "workload": "middle",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j09",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j10",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j11",
+      "workload": "middle",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j12",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j13",
+      "workload": "low",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j14",
+      "workload": "high",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j15",
+      "workload": "high",
+      "arrival_s": 0,
+      "steps": 30
+    },
+    {
+      "id": "j16",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j17",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j18",
+      "workload": "high",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j19",
+      "workload": "high",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j20",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j21",
+      "workload": "middle",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j22",
+      "workload": "middle",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j23",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j24",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j25",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j26",
+      "workload": "high",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j27",
+      "workload": "high",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j28",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j29",
+      "workload": "middle",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j30",
+      "workload": "middle",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j31",
+      "workload": "low",
+      "arrival_s": 5,
+      "steps": 30
+    },
+    {
+      "id": "j32",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j33",
+      "workload": "middle",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j34",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j35",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j36",
+      "workload": "high",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j37",
+      "workload": "middle",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j38",
+      "workload": "high",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j39",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j40",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j41",
+      "workload": "middle",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j42",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j43",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j44",
+      "workload": "high",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j45",
+      "workload": "middle",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j46",
+      "workload": "high",
+      "arrival_s": 12,
+      "steps": 30
+    },
+    {
+      "id": "j47",
+      "workload": "low",
+      "arrival_s": 12,
+      "steps": 30
+    }
+  ]
+}

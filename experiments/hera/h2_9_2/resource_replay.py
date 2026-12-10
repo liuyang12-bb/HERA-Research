@@ -133,7 +133,10 @@ class RubickEpisode:
         self.templates = templates
         self.plan_key = "plan_id" if profile_view else "plan"
         self.cpu_unit = spec["rubick_cpu_m_per_accounting_unit"]
-        self.ram_unit = spec["rubick_host_gib_per_accounting_unit"] * GIB
+        self.ram_unit = spec["rubick_host_bytes_per_accounting_unit"] if "rubick_host_bytes_per_accounting_unit" in spec else (
+            spec["rubick_host_gib_per_accounting_unit"] * GIB)
+        if type(self.ram_unit) is not int or self.ram_unit <= 0:
+            raise ValueError("Rubick Host accounting requires positive integral bytes per unit")
         if profile_view is None:
             projections = {kind: (spec["batch"], {row["gpu"]: row for row in family["plans"]
                                                    if row["id"] in family["rubick_visible_offer"]})

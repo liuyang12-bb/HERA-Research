@@ -1,0 +1,23 @@
+{
+  "max_plans_per_workload": 16,
+  "max_placements_per_plan": 8,
+  "max_nodes_per_candidate": 16,
+  "max_demands_per_evaluation": 64,
+  "max_candidates_per_job": 128,
+  "max_candidate_evaluations_per_round": 20000,
+  "max_branches_per_plan": 256,
+  "max_fragmentation_alternatives_per_round": 20000,
+  "per_job_search_budget_ms": 5,
+  "scheduling_round_budget_ms": 100,
+  "max_jobs_per_round": 256,
+  "cache_entries": 4096,
+  "strategy": "combined",
+  "exact_gpu_sets": false,
+  "pareto": true,
+  "indexed_nodes": true,
+  "use_feasibility_cache": true,
+  "cpu_cost": 0.15,
+  "ram_cost": 0.2,
+  "fragmentation_cost": 0.75,
+  "aging_units_per_second": 0.05
+}

@@ -1,0 +1,38 @@
+{
+  "tight24": {
+    "valid_cases": 8,
+    "submitted_per_case": 24,
+    "joint_maxima": {
+      "waiting": 24,
+      "combinations": 182
+    },
+    "scheduler_wall_ns": {
+      "HERA-queue": 974375900,
+      "HERA-local": 42893800,
+      "Arena-normal": 257777600,
+      "Arena-lean": 18455200,
+      "Rubick-normal": 314892100,
+      "Rubick-lean": 86026400,
+      "HERA-fixed-normal": 30227300,
+      "HERA-fixed-lean": 22326500
+    }
+  },
+  "staggered48": {
+    "valid_cases": 8,
+    "submitted_per_case": 48,
+    "joint_maxima": {
+      "waiting": 32,
+      "combinations": 246
+    },
+    "scheduler_wall_ns": {
+      "HERA-queue": 5256918000,
+      "HERA-local": 108261900,
+      "Arena-normal": 1081380700,
+      "Arena-lean": 86587900,
+      "Rubick-normal": 1592147900,
+      "Rubick-lean": 834618500,
+      "HERA-fixed-normal": 102506800,
+      "HERA-fixed-lean": 77231600
+    }
+  }
+}

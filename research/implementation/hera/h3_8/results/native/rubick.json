@@ -1,0 +1,501 @@
+{
+  "mode": "NATIVE",
+  "repository_commit": "80e85248c65c1ae231e2cf8bbfe0918b7af45c98",
+  "native_clock_s": 420,
+  "native_interval_s": 60,
+  "native_max_rounds": 80,
+  "native_source_sha256": "263b0004752a69fdf37d6a68e09b4f5b70d347dc1761c534e8f11cc9377e5cde",
+  "scope": "Official Rubick Cluster.step and MorphlingPolicy using vit artifact models and traces",
+  "shape": {
+    "nodes": 8,
+    "slots_per_node": 2,
+    "cpu_native_per_node": 96,
+    "memory_native_per_node": 1600
+  },
+  "jobs": [
+    {
+      "job_id": "vit-a",
+      "arrival_s": 0,
+      "first_allocation_s": 60,
+      "completion_s": 322.80300283432007,
+      "native_steps": 32,
+      "restarts": 0
+    },
+    {
+      "job_id": "vit-b",
+      "arrival_s": 0,
+      "first_allocation_s": 60,
+      "completion_s": 322.80300283432007,
+      "native_steps": 32,
+      "restarts": 0
+    },
+    {
+      "job_id": "vit-c",
+      "arrival_s": 60,
+      "first_allocation_s": 60,
+      "completion_s": 322.80300283432007,
+      "native_steps": 32,
+      "restarts": 0
+    },
+    {
+      "job_id": "vit-d",
+      "arrival_s": 120,
+      "first_allocation_s": 120,
+      "completion_s": 382.80300283432007,
+      "native_steps": 32,
+      "restarts": 0
+    }
+  ],
+  "native_rounds": [
+    {
+      "timestamp": 60,
+      "num_nodes": 8,
+      "submitted_jobs": [
+        {
+          "name": "vit-a",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-b",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-c",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 60,
+          "completion_time": null
+        }
+      ]
+    },
+    {
+      "timestamp": 120,
+      "num_nodes": 8,
+      "submitted_jobs": [
+        {
+          "name": "vit-a",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-b",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-c",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 60,
+          "completion_time": null
+        },
+        {
+          "name": "vit-d",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 120,
+          "completion_time": null
+        }
+      ]
+    },
+    {
+      "timestamp": 180,
+      "num_nodes": 8,
+      "submitted_jobs": [
+        {
+          "name": "vit-a",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-b",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-c",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 60,
+          "completion_time": null
+        },
+        {
+          "name": "vit-d",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 120,
+          "completion_time": null
+        }
+      ]
+    },
+    {
+      "timestamp": 240,
+      "num_nodes": 8,
+      "submitted_jobs": [
+        {
+          "name": "vit-a",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-b",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-c",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 60,
+          "completion_time": null
+        },
+        {
+          "name": "vit-d",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 120,
+          "completion_time": null
+        }
+      ]
+    },
+    {
+      "timestamp": 300,
+      "num_nodes": 8,
+      "submitted_jobs": [
+        {
+          "name": "vit-a",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-b",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": null
+        },
+        {
+          "name": "vit-c",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 60,
+          "completion_time": null
+        },
+        {
+          "name": "vit-d",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 120,
+          "completion_time": null
+        }
+      ]
+    },
+    {
+      "timestamp": 360,
+      "num_nodes": 8,
+      "submitted_jobs": [
+        {
+          "name": "vit-a",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": 322.80300283432007
+        },
+        {
+          "name": "vit-b",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": 322.80300283432007
+        },
+        {
+          "name": "vit-c",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 60,
+          "completion_time": 322.80300283432007
+        },
+        {
+          "name": "vit-d",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 120,
+          "completion_time": null
+        }
+      ]
+    },
+    {
+      "timestamp": 420,
+      "num_nodes": 8,
+      "submitted_jobs": [
+        {
+          "name": "vit-a",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": 322.80300283432007
+        },
+        {
+          "name": "vit-b",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 0,
+          "completion_time": 322.80300283432007
+        },
+        {
+          "name": "vit-c",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 60,
+          "completion_time": 322.80300283432007
+        },
+        {
+          "name": "vit-d",
+          "num_restarts": 0,
+          "allocation": [],
+          "placement": [
+            2
+          ],
+          "submission_time": 120,
+          "completion_time": 382.80300283432007
+        }
+      ]
+    }
+  ],
+  "native_optimize_calls": [
+    {
+      "at_s": 60,
+      "scheduler_wall_ns": 1535300,
+      "scheduler_cpu_ns": 0,
+      "gpu_allocations": {
+        "vit-a": [
+          0,
+          0
+        ],
+        "vit-b": [
+          1,
+          1
+        ],
+        "vit-c": [
+          2,
+          2
+        ]
+      }
+    },
+    {
+      "at_s": 120,
+      "scheduler_wall_ns": 765100,
+      "scheduler_cpu_ns": 0,
+      "gpu_allocations": {
+        "vit-a": [
+          0,
+          0
+        ],
+        "vit-b": [
+          1,
+          1
+        ],
+        "vit-c": [
+          2,
+          2
+        ],
+        "vit-d": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "at_s": 180,
+      "scheduler_wall_ns": 567500,
+      "scheduler_cpu_ns": 0,
+      "gpu_allocations": {
+        "vit-a": [
+          0,
+          0
+        ],
+        "vit-b": [
+          1,
+          1
+        ],
+        "vit-c": [
+          2,
+          2
+        ],
+        "vit-d": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "at_s": 240,
+      "scheduler_wall_ns": 558200,
+      "scheduler_cpu_ns": 0,
+      "gpu_allocations": {
+        "vit-a": [
+          0,
+          0
+        ],
+        "vit-b": [
+          1,
+          1
+        ],
+        "vit-c": [
+          2,
+          2
+        ],
+        "vit-d": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "at_s": 300,
+      "scheduler_wall_ns": 971500,
+      "scheduler_cpu_ns": 0,
+      "gpu_allocations": {
+        "vit-a": [
+          0,
+          0
+        ],
+        "vit-b": [
+          1,
+          1
+        ],
+        "vit-c": [
+          2,
+          2
+        ],
+        "vit-d": [
+          3,
+          3
+        ]
+      }
+    },
+    {
+      "at_s": 360,
+      "scheduler_wall_ns": 219500,
+      "scheduler_cpu_ns": 0,
+      "gpu_allocations": {
+        "vit-d": [
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "completion_status": "COMPLETE",
+  "metrics": {
+    "completed_jobs": 4,
+    "mean_jct_s": 292.80300283432007,
+    "peak_simulator_memory_bytes": 2316664832,
+    "scheduler_wall_ns": 4617100
+  },
+  "raw_native_gpu_map_at_end": {
+    "vit-d": [
+      3,
+      3
+    ]
+  },
+  "native_episode_wall_ns": 16903089700
+}

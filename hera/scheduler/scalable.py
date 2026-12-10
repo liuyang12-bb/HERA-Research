@@ -17,12 +17,14 @@ from hera.scheduler.incremental_fragmentation import DemandIndex
 from hera.search import AnytimeSearch
 from hera.search.budget import SearchBudgetManager
 from hera.search.completion import CompletionLimits, CompletionObjective, ReleasePrediction
+from hera.search.queue_aware import QueueAwareLimits, QueueAwarePlanSelector
 
 
 LEGACY = "legacy"
 NO_FRAGMENTATION = "no-fragmentation"
 COMPLETION_NO_FRAGMENTATION = "completion-no-fragmentation"
-LIGHTWEIGHT_POLICIES = frozenset((NO_FRAGMENTATION, COMPLETION_NO_FRAGMENTATION))
+QUEUE_AWARE = "queue-aware"
+LIGHTWEIGHT_POLICIES = frozenset((NO_FRAGMENTATION, COMPLETION_NO_FRAGMENTATION, QUEUE_AWARE))
 
 
 @dataclass(frozen=True, slots=True)
@@ -34,7 +36,7 @@ class Submission:
 
 class ScalableScheduler:
     def __init__(self,initial,catalog,pool,settings,*,demand_factory=DemandIndex,decision_sample=None,
-                 completion_limits=None,retain_candidate_outcomes=True,policy=None,changed_prediction_limit=0):
+                 completion_limits=None,retain_candidate_outcomes=True,policy=None,changed_prediction_limit=0, joint_limits=None):
         if policy not in (None, LEGACY, *LIGHTWEIGHT_POLICIES):
             raise ValueError(f"Unknown scalable policy: {policy}")
         if policy == COMPLETION_NO_FRAGMENTATION:
@@ -54,7 +56,10 @@ class ScalableScheduler:
         self.catalog=catalog
         self.queue=IndexedJobQueue(catalog,settings.aging_units_per_second,forecast=completion_limits is not None)
         self.completion = self._completion(initial, completion_limits) if completion_limits else None
-        self.releases = OrderedFrontier() if completion_limits else None
+        if joint_limits is not None and policy != QUEUE_AWARE:
+            raise ValueError("Joint limits apply to the queue-aware policy")
+        self.joint = QueueAwarePlanSelector(initial, catalog, QueueAwareLimits(**(joint_limits or {}))) if policy == QUEUE_AWARE else None
+        self.releases = OrderedFrontier() if completion_limits or self.joint else None
         self.retain_candidate_outcomes = retain_candidate_outcomes
         self.demand_factory=demand_factory
         with self.ledger.read() as state:
@@ -79,10 +84,11 @@ class ScalableScheduler:
             demands=self.demand_factory(state,() if self.lightweight else pool,self.config.cache_entries)
             search=AnytimeSearch(self.catalog,nodes,None if self.lightweight else demands,self.config)
             completion = self._completion(state.inventory, self.completion.limits) if self.completion else None
-            return nodes,demands,search,completion
+            joint = (QueueAwarePlanSelector(state.inventory, self.catalog, self.joint.limits) if self.joint else None)
+            return nodes,demands,search,completion,joint
 
         with self.ledger.read():
-            self.nodes,self.demands,self.search,self.completion=self.ledger.replace_idle_inventory(
+            self.nodes,self.demands,self.search,self.completion,self.joint=self.ledger.replace_idle_inventory(
                 inventory,expected_generation,prepare=prepare)
             self.queue.wake_retries()
             return self.queue.topology_changed()
@@ -105,6 +111,8 @@ class ScalableScheduler:
     def schedule(self,timestamp):
         budget=SearchBudgetManager(self.config)
         started,cpu=perf_counter_ns(),process_time_ns()
+        if self.joint is not None:
+            return self._schedule_joint(timestamp, budget, started, cpu)
         opened=[]
         decisions=[]
         reason=None
@@ -171,6 +179,76 @@ class ScalableScheduler:
         return opened,{"at":timestamp,"scheduler_wall_ns":perf_counter_ns()-started,"scheduler_cpu_ns":process_time_ns()-cpu,
                        "arrived_or_reactivated":len(decisions),"started":len(opened),"pending":len(self.queue),
                        "round_exhaustion":reason,"round_evaluated":budget.round_evaluated,"decisions":decisions}
+
+
+    def _schedule_joint(self, at, manager, start_ns, cpu_ns):
+        limit = min(self.joint.limits.waiting, self.config.max_jobs_per_round or self.joint.limits.waiting)
+        entries = tuple(islice(self.queue.scan(), limit))
+        tail = self.queue.ready()
+        opened, decisions = [], []
+        audit = {"status": "NO_READY_WINDOW", "reason": "", "waiting": len(entries)}
+        if entries:
+            head = entries[0]
+            head_budget = manager.start_job()
+            with self.ledger.read() as state:
+                fallback = self.search.search(head.job, manager, job_budget=head_budget,
+                                              retry_offset=self._attempts[head.job.job_id], retain_outcomes=False)
+                offers = None
+                if len(entries) > 1:
+                    releases = tuple(self.releases.prefix(self.joint.limits.known_releases + 1))
+                    offers, audit = self.joint.select(at, entries, state, releases, manager, head_budget)
+                    if offers is not None and (reason := manager.reason()) is not None:
+                        offers = None
+                        audit.update(status="FALLBACK", reason=reason)
+                else:
+                    audit.update(status="NO_QUEUE_COMBINATION")
+                if offers is None:
+                    # This candidate already passed on the real snapshot using the original scoring.
+                    work = entries[:1]
+                    self.queue.park_window(entries[1:])
+                else:
+                    work = entries
+                for entry in work:
+                    owner = entry.job.job_id
+                    if offers is None:
+                        candidate = fallback.selected
+                        status = fallback.status
+                    elif option := offers.get(owner):
+                        candidate = self.search.bound.bind(option.template, option.physical, entry.job, state)
+                        status = "PLAN_BINDING_UNAVAILABLE"
+                    else:
+                        candidate = None
+                        status = "WAITING_FOR_RELEASE"
+                    lease = None
+                    if candidate is not None:
+                        try:
+                            lease = self.ledger.reserve_and_commit(candidate.allocation, candidate.generation)
+                        except LedgerError as error:
+                            status = type(error).__name__
+                        else:
+                            status = "STARTED"
+                    if lease is None:
+                        transient = (candidate is not None or status == "PLAN_BINDING_UNAVAILABLE"
+                                     or (offers is None and not fallback.complete))
+                        if transient:
+                            self._attempts[owner] += 1
+                            self.queue.park_window((entry,))
+                        else:
+                            self.queue.defer(entry)
+                    else:
+                        self.queue.admitted(entry)
+                        self._attempts.pop(owner, None)
+                        opened.append((entry, candidate, lease))
+                        end = at + entry.job.remaining_optimizer_steps * candidate.iteration_seconds
+                        self.releases.add(end, owner, ReleasePrediction(owner, end, lease.claims))
+                    decisions.append({"job": owner, "status": status, "chosen_plan": lease.plan_id if lease else None,
+                                      "chosen_placement": lease.placement_id if lease else None,
+                                      **({"limits": fallback.audit["limits"]} if offers is None else {})})
+        return opened, {"at": at, "scheduler_wall_ns": perf_counter_ns() - start_ns,
+                        "scheduler_cpu_ns": process_time_ns() - cpu_ns, "started": len(opened),
+                        "pending": len(self.queue), "round_exhaustion": manager.reason(),
+                        "round_evaluated": manager.round_evaluated, "decisions": decisions,
+                        "rolling_progress": bool(entries and tail), "joint": audit}
 
 
 def replay(scheduler,submissions,*,horizon_seconds,retry_seconds,max_idle_retries):

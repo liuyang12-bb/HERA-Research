@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "resource_class": "SYNTHETIC_FIXTURE",
+  "nodes": [
+    {
+      "id": "n0",
+      "cpu_m": 6000,
+      "ram_bytes": 8589934592,
+      "numa": [
+        {
+          "id": "local",
+          "cpu_m": 6000,
+          "ram_bytes": 8589934592
+        }
+      ],
+      "gpus": [
+        {
+          "id": "n0/g0",
+          "sku": "example-A",
+          "numa": "local",
+          "pcie": "p0",
+          "vram_bytes": 8589934592
+        },
+        {
+          "id": "n0/g1",
+          "sku": "example-A",
+          "numa": "local",
+          "pcie": "p0",
+          "vram_bytes": 8589934592
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "cpu_m": 6000,
+      "ram_bytes": 8589934592,
+      "numa": [
+        {
+          "id": "local",
+          "cpu_m": 6000,
+          "ram_bytes": 8589934592
+        }
+      ],
+      "gpus": [
+        {
+          "id": "n1/g0",
+          "sku": "example-A",
+          "numa": "local",
+          "pcie": "p1",
+          "vram_bytes": 8589934592
+        },
+        {
+          "id": "n1/g1",
+          "sku": "example-B",
+          "numa": "local",
+          "pcie": "p1",
+          "vram_bytes": 8589934592
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "cpu_m": 6000,
+      "ram_bytes": 8589934592,
+      "numa": [
+        {
+          "id": "local",
+          "cpu_m": 6000,
+          "ram_bytes": 8589934592
+        }
+      ],
+      "gpus": [
+        {
+          "id": "n2/g0",
+          "sku": "example-B",
+          "numa": "local",
+          "pcie": "p2",
+          "vram_bytes": 8589934592
+        },
+        {
+          "id": "n2/g1",
+          "sku": "example-B",
+          "numa": "local",
+          "pcie": "p2",
+          "vram_bytes": 8589934592
+        }
+      ]
+    }
+  ],
+  "links": [
+    {
+      "id": "network",
+      "kind": "NETWORK",
+      "nodes": [
+        "n0",
+        "n1",
+        "n2"
+      ],
+      "bytes_per_second": 8000000000
+    },
+    {
+      "id": "p0",
+      "kind": "PCIE",
+      "nodes": [
+        "n0"
+      ],
+      "bytes_per_second": 8000000000
+    },
+    {
+      "id": "p1",
+      "kind": "PCIE",
+      "nodes": [
+        "n1"
+      ],
+      "bytes_per_second": 8000000000
+    },
+    {
+      "id": "p2",
+      "kind": "PCIE",
+      "nodes": [
+        "n2"
+      ],
+      "bytes_per_second": 8000000000
+    }
+  ]
+}

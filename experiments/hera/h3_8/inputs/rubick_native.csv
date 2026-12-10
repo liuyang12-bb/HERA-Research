@@ -1,0 +1,5 @@
+name,submission_time,duration,application,num_gpus,num_cpus,bandwidth,exec_plan,steps,is_sla
+vit-a,0,60,vit,2,16,0,zero-dp,32,0
+vit-b,0,60,vit,2,16,0,zero-dp,32,0
+vit-c,60,60,vit,2,16,0,zero-dp,32,0
+vit-d,120,60,vit,2,16,0,zero-dp,32,0

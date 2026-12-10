@@ -41,6 +41,7 @@ class IndexedJobQueue:
         self._blocked=defaultdict(list)
         self._waiting_by_sku=defaultdict(set)
         self._retry=[]
+        self._parked=[]
         self._class_cache={}
         self.examined=0
 
@@ -99,7 +100,7 @@ class IndexedJobQueue:
 
     @property
     def retry_ready(self):
-        return bool(self._retry)
+        return bool(self._retry or self._parked)
 
     def scan(self):
         heads=[(heap[0][:2],family) for family,heap in self._ready.items() if heap]
@@ -146,7 +147,14 @@ class IndexedJobQueue:
     def topology_changed(self):
         return self._wake(tuple(self._blocked))
 
+    def park_window(self, entries):
+        """Hold a visited slice until the ready queue's unvisited tail has had a turn."""
+        self._parked.extend(entries)
+
     def wake_retries(self):
+        if self._parked and not self.ready():
+            self._retry.extend(self._parked)
+            self._parked.clear()
         for entry in self._retry:
             heapq.heappush(self._ready[entry.family],self._key(entry))
         self._retry.clear()

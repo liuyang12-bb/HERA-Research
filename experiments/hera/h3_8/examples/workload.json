@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "resource_class": "SYNTHETIC_FIXTURE",
+  "workload_types": {
+    "flex": {
+      "model": "example-flex",
+      "identity": "example-flex",
+      "global_batch": 16,
+      "dtype": "fp32",
+      "optimizer": "SGD",
+      "training_semantics": "synthetic optimizer steps",
+      "plans": [
+        {
+          "name": "normal",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "example-A",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 2147483648,
+              "vram_bytes": 2147483648,
+              "local_numa": true,
+              "pcie_bytes_per_second": 2000000000
+            }
+          ],
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 8,
+          "accumulation": 2,
+          "backend": "synthetic",
+          "backend_version": "v1",
+          "timing": {
+            "evidence": "SYNTHETIC_PROFILE",
+            "seconds_per_step": 1.1
+          }
+        },
+        {
+          "name": "single-B",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "example-B",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 2147483648,
+              "vram_bytes": 2147483648,
+              "local_numa": true,
+              "pcie_bytes_per_second": 2000000000
+            }
+          ],
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 8,
+          "accumulation": 2,
+          "backend": "synthetic",
+          "backend_version": "v1",
+          "timing": {
+            "evidence": "SYNTHETIC_PROFILE",
+            "seconds_per_step": 1.3
+          }
+        },
+        {
+          "name": "gang-A",
+          "groups": [
+            {
+              "role": "left",
+              "sku": "example-A",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 2147483648,
+              "vram_bytes": 2147483648,
+              "local_numa": true,
+              "pcie_bytes_per_second": 2000000000
+            },
+            {
+              "role": "right",
+              "sku": "example-A",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 2147483648,
+              "vram_bytes": 2147483648,
+              "local_numa": true,
+              "pcie_bytes_per_second": 2000000000
+            }
+          ],
+          "parallelism": {
+            "dp": 2,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 8,
+          "accumulation": 1,
+          "backend": "synthetic",
+          "backend_version": "v1",
+          "timing": {
+            "evidence": "SYNTHETIC_PROFILE",
+            "seconds_per_step": 0.6
+          },
+          "required_link_kinds": [
+            "NETWORK"
+          ],
+          "network_bytes_per_second": 4000000000
+        }
+      ]
+    },
+    "single": {
+      "model": "example-B-only",
+      "identity": "example-B-only",
+      "global_batch": 16,
+      "dtype": "fp32",
+      "optimizer": "SGD",
+      "training_semantics": "synthetic optimizer steps",
+      "plans": [
+        {
+          "name": "normal",
+          "groups": [
+            {
+              "role": "trainer",
+              "sku": "example-B",
+              "count": 1,
+              "cpu_m": 2000,
+              "ram_bytes": 2147483648,
+              "vram_bytes": 2147483648,
+              "local_numa": true,
+              "pcie_bytes_per_second": 2000000000
+            }
+          ],
+          "parallelism": {
+            "dp": 1,
+            "pp": 1,
+            "tp": 1
+          },
+          "microbatch": 8,
+          "accumulation": 2,
+          "backend": "synthetic",
+          "backend_version": "v1",
+          "timing": {
+            "evidence": "SYNTHETIC_PROFILE",
+            "seconds_per_step": 1.1
+          }
+        }
+      ]
+    }
+  },
+  "jobs": [
+    {
+      "id": "gang-0",
+      "workload": "flex",
+      "arrival_s": 0,
+      "steps": 12
+    },
+    {
+      "id": "single-0",
+      "workload": "single",
+      "arrival_s": 0,
+      "steps": 8
+    },
+    {
+      "id": "single-1",
+      "workload": "single",
+      "arrival_s": 4,
+      "steps": 8
+    }
+  ]
+}

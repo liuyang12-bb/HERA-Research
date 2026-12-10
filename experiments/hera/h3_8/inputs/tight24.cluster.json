@@ -1,0 +1,94 @@
+{
+  "schema_version": 1,
+  "resource_class": "EXPLICIT_SIMULATION_RESERVATION",
+  "nodes": [
+    {
+      "id": "n0",
+      "cpu_m": 8000,
+      "ram_bytes": 8589934592,
+      "numa": [],
+      "parent_cpu_budget": {
+        "id": "virtual-parent-n0",
+        "capacity_basis_points": 10000
+      },
+      "gpus": [
+        {
+          "id": "virtual-n0/g0",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        },
+        {
+          "id": "virtual-n0/g1",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        }
+      ]
+    },
+    {
+      "id": "n1",
+      "cpu_m": 8000,
+      "ram_bytes": 8589934592,
+      "numa": [],
+      "parent_cpu_budget": {
+        "id": "virtual-parent-n1",
+        "capacity_basis_points": 10000
+      },
+      "gpus": [
+        {
+          "id": "virtual-n1/g0",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        },
+        {
+          "id": "virtual-n1/g1",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        }
+      ]
+    },
+    {
+      "id": "n2",
+      "cpu_m": 8000,
+      "ram_bytes": 8589934592,
+      "numa": [],
+      "parent_cpu_budget": {
+        "id": "virtual-parent-n2",
+        "capacity_basis_points": 10000
+      },
+      "gpus": [
+        {
+          "id": "virtual-n2/g0",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        },
+        {
+          "id": "virtual-n2/g1",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        }
+      ]
+    },
+    {
+      "id": "n3",
+      "cpu_m": 8000,
+      "ram_bytes": 8589934592,
+      "numa": [],
+      "parent_cpu_budget": {
+        "id": "virtual-parent-n3",
+        "capacity_basis_points": 10000
+      },
+      "gpus": [
+        {
+          "id": "virtual-n3/g0",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        },
+        {
+          "id": "virtual-n3/g1",
+          "sku": "NVIDIA GeForce RTX 3060 Laptop GPU",
+          "vram_bytes": 6442450944
+        }
+      ]
+    }
+  ]
+}

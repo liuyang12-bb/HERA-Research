@@ -127,8 +127,10 @@ class AnytimeSearch:
     def _score(self, instance, report, fastest, placement_loss):
         return self._score_terms(instance, report, fastest, placement_loss)[0]
 
-    def search(self,job,manager,*,retry_offset=0,sample_limit=0,compare=None,retain_outcomes=True):
-        budget=manager.start_job()
+    def search(self,job,manager,*,retry_offset=0,sample_limit=0,compare=None,retain_outcomes=True,job_budget=None):
+        budget=manager.start_job() if job_budget is None else job_budget
+        if budget.manager is not manager:
+            raise ValueError("Search budget belongs to another round")
         cfg=self.config
         state=self.nodes.state
         start_time=perf_counter_ns()
